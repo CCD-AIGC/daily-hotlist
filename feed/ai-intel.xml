@@ -6,7 +6,95 @@
 <description>每天 08:30 的 AI 商业情报 TOP7 与机会。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 27 Nov 2026 00:34:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 00:55:00 +0000</lastBuildDate>
+<item>
+<title>SpaceX 算力降价 20–35%，Anthropic 约 5 万卡 H200 不续租：SemiAnalysis 11…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
+<guid isPermaLink="false">ai-intel-20261128-00</guid>
+<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>算力租赁市场第一次出现明确的降价信号：此前 neocloud 的叙事是“卡越紧越贵”，现在最大的租户之一在退出、最大的出租方在降价。SemiAnalysis 同时指出，美国 BIS 上周的远程算力新规预计会把 2027 年现货租金压得更低。对创业者而言，结论是双向的：租算力的议价窗口打开了，但囤卡出租、靠价差赚钱的模式要重新算账。</description>
+</item>
+<item>
+<title>DeepSeek APP 亮出 Token 账单：每轮对话值多少钱，摊在你面前：量子位 11 月 27 日实测发现，De…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
+<guid isPermaLink="false">ai-intel-20261128-01</guid>
+<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>DeepSeek 把 API 的按量计费原封不动搬进普通用户的聊天框，是其商业化路径上最明确的一步：先让用户看见成本，再谈收费。背景是 11 月 16 日免费用户限额冲上热搜（每日免费额度、单次输入压缩至约 4 万字、超 72 小时不活跃长对话无法续聊，官方理由“算力不足”），而 V4.1-Flash-1017 在 OpenRouter 的单周调用量已达 59.2 万亿 Token、稳居平台榜首。免费层烧算力的账，正在变成一张价目表。</description>
+</item>
+<item>
+<title>苹果全球下架 MiniMax Talkie：AI 陪伴的合规账单到了：英国调查新闻局（TBIJ）与澳大利亚 ABC 新闻…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
+<guid isPermaLink="false">ai-intel-20261128-02</guid>
+<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>这是 AI 陪伴赛道迄今最贵的合规教训：Talkie 不是小众产品，是 MiniMax 的收入支柱——订阅收入占其 2024 年年收入 60% 以上，一次下架直接动摇基本盘。同一周：纽约州州长签署法案，禁止制造与销售内置 AI 聊天功能的玩具（5 年禁令，2027 年 2 月生效）；中国 7 月已整顿 Xingye 等国内陪伴应用，禁止与未成年人建立亲密关系。苹果同时要求开发者自 11 月 16 日起申报“约会与人际关系”功能（自动触发 18+ 分级），2027 年 1 月 12 日前须完成披露。</description>
+</item>
+<item>
+<title>弗吉尼亚与俄勒冈州检察长起诉 SpaceX/Grok：生成式 AI 的 CSAM 责任案：弗吉尼亚州检察长 Jay Jo…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
+<guid isPermaLink="false">ai-intel-20261128-03</guid>
+<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>这是生成式 AI 迄今最严重的州级执法动作之一：两州检察长直接起诉母公司 SpaceX，指控其“明知故犯地设计了一个没有明显必要安全措施的产品”。同一逻辑正在扩散到整个陪伴与图像生成赛道（见 TOP 3 Talkie 下架、Character.AI 拍卖反对）。对 xAI 而言，风险不只是罚款——一旦法院认定“spicy mode”是故意设计，Grok 的产品形态与 X 的分发模式都要改。</description>
+</item>
+<item>
+<title>德国消保机构起诉 OpenAI：退订难与单方面调价条款：据德国科技媒体 ComputerBase 11 月 26 日报道…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
+<guid isPermaLink="false">ai-intel-20261128-04</guid>
+<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>这是 AI 订阅模式第一次在欧洲因“退订体验”本身被告上法庭：争议点看似琐碎（退订要绕回原平台），但触及订阅生意合规底线——获客时“点几下就行”，退订时“换设备、找入口”，这种不对称设计在德国法下可能直接违法。一旦判决成立，所有在欧洲卖 AI 订阅的公司都要改退订流程与调价条款；合规成本现在比获客成本先到。</description>
+</item>
+<item>
+<title>JERA 牵手五大科技巨头：日本最大电力公司要在电厂旁建数据中心：据日经新闻（经路透社转述）11 月 26–27 日报道…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
+<guid isPermaLink="false">ai-intel-20261128-05</guid>
+<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>数据中心竞赛的瓶颈正式从“拿卡”转向“拿电”：JERA 的模式是把算力直接建在发电资产旁边，电厂即数据中心。美国一边是地方限建、爱尔兰数据中心用电超全国 20%，日本一边是电力公司主动把电厂变成算力地产——电力正在变成 AI 基础设施的第一护城河。对创业者而言，信号是：算力生意的上游正在从芯片厂商扩展到电力公司，围绕“电”做文章（选址、储能、负荷调度）会是下一个十年的位置。</description>
+</item>
+<item>
+<title>商汤大装置 Token 工厂获信通院最高评级：国产算力的 Token 生意有了标准：11 月 27 日高交会·可信 To…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
+<guid isPermaLink="false">ai-intel-20261128-06</guid>
+<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>Token 工厂正在从“各家自说自话”走向“有标准可评”：信通院的五层架构评价体系（基础设施—模型服务—聚合分发—计量结算—场景部署）一旦成为行业准入参考，拿不到评级的 Token 服务商在政企采购里会吃亏。商汤的数字（6 万亿 Token/天、Q4 目标 10 万亿/天）说明 MaaS 在国内已经跑到“按 Token 计量、按时段定价”的工业化阶段——卖 Token 正在变成一门有标准的生意。</description>
+</item>
+<item>
+<title>众擎开放大小脑 + 10 亿元生态支持：人形机器人进入“生态换市场”阶段：11 月 25 日众擎全球开发者大会上，众擎宣…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
+<guid isPermaLink="false">ai-intel-20261128-07</guid>
+<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>众擎的判断是“2027 年是人形机器人从整机量产走向商业化应用的关键一年”，打法是把整机、大小脑、数据与算力开放出来，让伙伴做行业落地——渠道伙伴赚购销、二次开发伙伴收许可/订阅费、集成伙伴赚项目费、服务伙伴赚培训运维费。10 亿元支持 + PoC 样机 + 设备借测，等于把创业者进入人形机器人行业的门槛从“造一台机器人”降到“跑通一个场景”。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 68分] AI 陪伴合规化改造：给陪伴类应用做年龄核验、内容护栏与数据处置审计</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261128-00</guid>
+<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>一周内三起执法动作指向同一缺口：苹果全球下架 Talkie（11 月 25 日）、弗吉尼亚与俄勒冈州检察长起诉 Grok（11 月 23 日）、42 州联盟反对 Character.AI 拍卖 2100 万用户私聊（11 月 24 日）；叠加纽约州 5 年 AI 玩具聊天禁令与中国 7 月整顿——陪伴类应用突然发现，年龄核验、内容护栏、数据删除流程不是“上线后再补”的功能，而是决定生死的合规底座；苹果已要求开发者申报“约会与人际关系”功能并自动触发 18+ 分级，2027 年 1 月 12 日前须完成披露</description>
+</item>
+<item>
+<title>[AI商业情报 机会 65分] 算力现货套利与闲置算力经纪：帮 AI 团队在降价潮里租到便宜卡</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261128-01</guid>
+<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>SpaceX 把 Blackwell 小集群现货价下调 20–35%（约 15.5 美元→10–12 美元/卡·小时），约 5 万卡 H200 以约 5 美元/卡·小时重租（Ornn 指数 6.53 美元，低约 23%）；同一周 Nebius 10 月 1 日把 B300 按需价上调 20% 至 9.5 美元、11 月 17 日有消息称 Hopper 续租报价达此前多年合同的两倍——新旧卡、现货与长约的价格正在剧烈分化，信息差本身就是生意</description>
+</item>
+<item>
+<title>[AI商业情报 机会 64分] 人形机器人应用开发：借众擎生态，把单场景做成生意</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261128-02</guid>
+<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>众擎 11 月 25 日开放大小脑（Awaken 5 万小时数据、任务成功率 56.7%→90%；BFM 支撑 35 公斤+搬运），并宣布未来五年 10 亿元产业级支持 + PoC 样机支持 + 设备借测；创始人判断 2027 年是量产走向商业化应用的关键年。整机厂商负责通用能力，行业落地留给伙伴：交通路口手势、车管所咨询、巡检、商业服务——每个场景都需要行业 know-how，而这正是小团队的位置</description>
+</item>
 <item>
 <title>CrowdStrike 439 亿美元全股票收购 Zscaler：网络安全史上最大并购：CrowdStrike 11 月…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-27.html</link>
@@ -318,94 +406,6 @@
 <pubDate>Tue, 24 Nov 2026 00:35:00 +0000</pubDate>
 <category>AI商业情报</category>
 <description>“循环换深度”成为中国厂商降本的新路线：不堆参数、靠复用层数提升推理能力，直接对冲算力成本；订阅先行、API 后开的打法说明智谱先收开发者订阅的钱，再谈生态</description>
-</item>
-<item>
-<title>Supertake 种子轮 2000 万美元：把观点变成投资组合：AI 投资创业公司 Supertake 11 月 23…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html</link>
-<guid isPermaLink="false">ai-intel-20261124-06</guid>
-<pubDate>Tue, 24 Nov 2026 00:35:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>Agent 金融从“帮你查”走到“帮你投”：把观点翻译成组合是 robo-advisor 之后的新形态，种子轮 2000 万美元说明资本愿意为“信任”这个最难的环节下注；但投顾牌照、合规与信任是三重门槛</description>
-</item>
-<item>
-<title>[AI商业情报 机会 74分] 银行合规 Agent 接入：富国条款今日生效，官方 MCP 接入成唯一出路</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261124-00</guid>
-<pubDate>Tue, 24 Nov 2026 00:35:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>富国银行新客户协议今日（11 月 24 日）生效，明确“使用任何 AI Agent 的风险自担”；摩根大通、美银、花旗、PNC 已在 10 月下旬至 11 月集中改条款。五大行把第三方 Agent 的操作风险系统性转给用户，但用户对“Agent 帮我处理银行事”的需求没消失</description>
-</item>
-<item>
-<title>[AI商业情报 机会 70分] AI 安全红队与自防御基础设施：Agent 写代码越快，审代码、守内核的生意越好</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261124-01</guid>
-<pubDate>Tue, 24 Nov 2026 00:35:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>Claude-BugHunter 三日合计涨超 5,300 星（17,780→19,746，今日 +1,966）；ARTEX 17,716（今日 +1,464）；OpenAI 与思科今日开源 Shirudo，把“AI Agent 自动挡漏洞”做成基础设施；弗吉尼亚、俄勒冈两州首诉 Grok，说明安全合规需求从“最好有”变成“必须有”</description>
-</item>
-<item>
-<title>[AI商业情报 机会 60分] Agent 金融投资：把观点变成组合，投研助手比直接代投更容易落地</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261124-02</guid>
-<pubDate>Tue, 24 Nov 2026 00:35:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>Supertake 种子轮 2000 万美元验证了“自然语言观点→投资组合”的需求：用户不用自己选股，把对世界变化的看法说出来，Agent 变成组合；但直接代投的信任、牌照、合规三重门槛极高，创始人自己也只放了几千到几十万美元在里面</description>
-</item>
-<item>
-<title>Anthropic 期权今日上市，股价逼近发行价：Cboe 11 月 20 日预告确认：ANT 期权 11 月 23 日…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-23.html</link>
-<guid isPermaLink="false">ai-intel-20261123-00</guid>
-<pubDate>Mon, 23 Nov 2026 00:33:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>期权上市首日将成为 AI 龙头真实价格发现的试金石：绿鞋耗尽、隐含波动率 100–150%，后来者（OpenAI 等）的 IPO 定价与期权策略要按这个波动区间重算</description>
-</item>
-<item>
-<title>美国五大银行联手封堵第三方 AI Agent：WIRED 11 月 22 日报道：富国银行新客户协议 11 月 24 日…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-23.html</link>
-<guid isPermaLink="false">ai-intel-20261123-01</guid>
-<pubDate>Mon, 23 Nov 2026 00:33:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>第三方 Agent 的“凭证登录”路径被系统性堵死，合规的官方 MCP 接入成了唯一出路：Agent 创业者的合规成本陡增，但做合规接入层的机会也随之出现</description>
-</item>
-<item>
-<title>亚马逊洽购以色列推理优化公司 Decart，约 75 亿美元：FT 11 月 21 日报道：亚马逊洽购 Decart 已…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-23.html</link>
-<guid isPermaLink="false">ai-intel-20261123-02</guid>
-<pubDate>Mon, 23 Nov 2026 00:33:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>推理效率软件是 AWS 对抗英伟达的关键棋：谁能让模型跑得更便宜、释放芯片容量，谁就值钱；Decart 半年内估值从约 40 亿美元涨至约 75 亿美元，说明 hyperscaler 正在为这条线付并购价</description>
-</item>
-<item>
-<title>AI 扩张的物理代价：Anthropic 耗电估算引爆，花旗上调基建预测至 2.8 万亿美元：Better Data C…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-23.html</link>
-<guid isPermaLink="false">ai-intel-20261123-03</guid>
-<pubDate>Mon, 23 Nov 2026 00:33:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>AI 扩张的物理代价正在变成定价因素：耗电结构与碳排放会被放进模型公司的估值模型，而数据中心的地方阻力已经影响到中期选举；基建支出的上调则说明 hyperscaler 还在加码，两股力量对冲</description>
-</item>
-<item>
-<title>Claude 黎曼证明获 Lean 联合认证，人工证明现裂缝：Lean FRO 与 Mathlib 11 月 21 日联…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-23.html</link>
-<guid isPermaLink="false">ai-intel-20261123-04</guid>
-<pubDate>Mon, 23 Nov 2026 00:33:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>数学证明正在变成 AI 能力的公开试金石：谁先拿出可验证的证明，谁就拿到下一轮模型能力叙事的主导权；Lean 形式化验证正在成为 AI 数学能力的标准考场，做验证工具与形式化服务的团队会受益</description>
-</item>
-<item>
-<title>OpenAI 首席科学家提议按困惑度给全行业限速：OpenAI 首席科学家 Jakub Pachocki 11 月 22…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-23.html</link>
-<guid isPermaLink="false">ai-intel-20261123-05</guid>
-<pubDate>Mon, 23 Nov 2026 00:33:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>行业自我限速一旦落地，会直接改变模型公司的发布节奏与算力采购计划：能力阈值变成可交易的合规指标，做监测与评估工具的团队会先受益</description>
-</item>
-<item>
-<title>Etsy AI 训练条款逼走老卖家：关店抗议潮：Etsy 新条款 10 月 26 日发布、12 月 16 日生效：第 5…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-23.html</link>
-<guid isPermaLink="false">ai-intel-20261123-06</guid>
-<pubDate>Mon, 23 Nov 2026 00:33:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>平台用条款拿走创作者内容的 AI 训练权，正在变成创作者经济的结构性冲突：卖家用关店投票，平台被迫承诺修订条款——做创作者数据确权与授权交易的团队会看到机会，但平台条款随时可改，风险同样高</description>
 </item>
 </channel>
 </rss>

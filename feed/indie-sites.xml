@@ -6,7 +6,31 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 27 Nov 2026 04:06:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 04:10:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] Wizstar R1（wizstar.com）— 参考图生成视频模型：单张参考图 + 提示词生成 5–15 秒视频，角色与产品一致性 + 原生音画同步，面向创作者、…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-28.html</link>
+<guid isPermaLink="false">indie-20261128-00</guid>
+<pubDate>Sat, 28 Nov 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 1；$0.06/秒若属实，比 Seedance 2.5 便宜一个量级，直接压低本雷达所有配方的单条成本，值得创作者先试免费额度；注意 $0.06 为发帖自述、官网未逐项核实，且产品 8 月已发布、本次是模型更新重推，非全新上线，留存与出片质量待实测。</description>
+</item>
+<item>
+<title>[新站 跟进] Depost AI（depost.ai）— LinkedIn AI Agent：读你已发帖子、按你自己的均值打分、找 niche 里胜出的写法、按你的语气起草并配图…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-28.html</link>
+<guid isPermaLink="false">indie-20261128-01</guid>
+<pubDate>Sat, 28 Nov 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 2；2 人小团队、“按你自己的均值打分”切中 LinkedIn 创作者“不知道哪篇有效”的痛点，免费工具无需账号即可试；注意 Anthony Rose 推荐与 7.7K 粉丝均为发帖自述，未独立核实，且产品 1 月已发布、本次为更新重推。</description>
+</item>
+<item>
+<title>[新站 跟进] Contral（contral.ai）— 给 AI 编程 Agent 加的教学层：自带 Agent 在你现有编辑器里跑，每轮检查改动与需求是否相符、错了自动纠正、一…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-28.html</link>
+<guid isPermaLink="false">indie-20261128-02</guid>
+<pubDate>Sat, 28 Nov 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 3；“Agent 写代码比人读得快、说 Done 其实没做完”是真实痛点，检查 + 教学卡片是差异化，免费每天 30 条可试；注意产品 3 月已发布、本次为出 beta 更新，非全新上线。</description>
+</item>
 <item>
 <title>[新站 跟进] Hub（usehub.dev）— 开源调度器：浏览器或 Telegram 里写一句话目标，协调器把任务分给多个 Claude Code / Codex 会话，只把需…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-27.html</link>
