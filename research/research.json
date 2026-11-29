@@ -321,8 +321,18 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-11-29",
+   "file": "research/2026-11-29-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-23 至 2026-11-29，83 条唯一 URL（引擎标 recent 53 条），状态 partial；资本口径转向“能落地赚钱的应用”，但李丰的机会窗口前提尚未发生（美国巨头收缩、算力价格跳水）；AI 短剧是本轮唯一有硬数字的变现赛道——2025 年微短剧 3.3 万部、市场规模破 1000 亿，红果月活 4.03 亿，AI 短剧男性占比 36%→48%，但 1000 亿是全行业口径；AI 做视频转向“把旗舰模型能力写成代码”（z-motion-video 开源 skill + V2EX 两条新创作）；风险：本周窗口内 dated 中文一人公司讨论实际为零——头条文仍是 2025-08-10 旧文，百度 10 条与知乎 10 条全部 unknown 日期，抖音 9 条中 8 条与昨日相同；B 站实时热门 5 条 AI 命中（AI 创造公开赛 / AI 全民制作人），抖音两端 50 / 50 条 0 命中；小红书搜索页连续第十一日失败（登录墙）、搜狗微信搜索两词均全白 0 结果、TikTok 仅见美国前 3 话题且无 AI 相关。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }
