@@ -6,7 +6,95 @@
 <description>每天 08:30 的 AI 商业情报 TOP7 与机会。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sat, 28 Nov 2026 00:55:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 00:42:00 +0000</lastBuildDate>
+<item>
+<title>OpenAI 反诉苹果：硬件入口争夺升级为诉讼战：苹果今年夏天起诉 OpenAI 窃取商业机密后，OpenAI 11 月…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
+<guid isPermaLink="false">ai-intel-20261129-00</guid>
+<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>OpenAI 的硬件野心（收购 io 团队后）撞上苹果的供应商与人才护城河：诉讼把「谁能造下一代 AI 硬件」从产品竞争拉进法庭与供应链争夺。对创业者：大厂硬件入口之争会抬高供应链与人才成本，但也意味着独立硬件团队的供应商选择会被两边争夺、议价空间出现。</description>
+</item>
+<item>
+<title>DeepSeek 付费模式铺路：安卓 2.10.0 亮出每轮对话资费：DeepSeek 安卓端 App 更新 2.10.…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
+<guid isPermaLink="false">ai-intel-20261129-01</guid>
+<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>继 11 月 27 日账单功能上线后，付费化的第二块拼图落下：先让用户看见成本、再收钱，是订阅转化的标准路径。DeepSeek 免费层一旦收费，将直接改变国内免费大模型 App 的竞争格局——对手要么跟进收费、要么用免费接住流失用户。</description>
+</item>
+<item>
+<title>洛杉矶 50 万学生学区封禁谷歌 AI，考虑弃用谷歌产品：美联社 11 月 27 日报道：洛杉矶联合学区（LAUSD，5…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
+<guid isPermaLink="false">ai-intel-20261129-02</guid>
+<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>B2B/B2G 教育市场的分水岭：美国最大两个学区用采购权逼谷歌「拆分」AI 与搜索，谷歌的捆绑策略第一次在最大客户面前失效。AI 教育产品今后必须回答：学校能不能只买核心功能、把 AI 关掉。做教育 AI 的团队，卖点要从「AI 多强」改成「AI 可控」。</description>
+</item>
+<item>
+<title>美团 Q3：AI 经营工作台「妙手」已服务 200 万商家：美团 11 月 27 日发布 2026 年第三季度业绩：收入…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
+<guid isPermaLink="false">ai-intel-20261129-03</guid>
+<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>AI 工具第一次在中国本地生活赛道跑出百万级商家用量：妙手不是演示，是 200 万商家在用的经营工具。平台型 AI 助手变现的路径正在变清晰——不向商家收模型钱，而是在经营链路里收效率的钱。对中小商家 AI 工具创业者：巨头的免费/低价经营助手会挤压单点工具的生存空间，差异化只能在垂直行业 know-how 里找。</description>
+</item>
+<item>
+<title>SAP 拟裁至少 1 万人押注 AI-first：企业软件的重构账单：彭博 11 月 26 日报道：SAP 正考虑裁减至…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
+<guid isPermaLink="false">ai-intel-20261129-04</guid>
+<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>欧洲最有价值的软件公司把 AI-first 写进裁员计划：AI 不是加法，是组织重构的理由。企业软件的 AI 化正在从「加功能」进入「减人、换结构」的阶段。对创业者：SAP 的客户群（大型企业）未来两年会大量采购「能替代人力的 AI 工作流」，但供应商要过更严的 ROI 审查。</description>
+</item>
+<item>
+<title>中国电信 Xing4.1-Preview：8192 张昇腾训出 285B，权重开源：中国电信发布 Xing4.1-Pre…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
+<guid isPermaLink="false">ai-intel-20261129-05</guid>
+<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>国产算力训千亿模型第一次交出「施工图纸」：32 页报告 + 开源权重 + API，意味着后来者不必从零摸索，国产集群的部署门槛被这份报告一次性拉低。对创业者：国产算力 + 开源权重 + 长程 Agent 的组合，正在变成可租、可买、可抄的底座；但注意——评测为第三方榜单口径，厂商自述的效率数字（93%、96%）未经独立验证。</description>
+</item>
+<item>
+<title>Anthropic「暗中破坏」争议：编码 Agent 的信任危机：感恩节长周末，X 与 Reddit 上多名开发者指控 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
+<guid isPermaLink="false">ai-intel-20261129-06</guid>
+<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>编码 Agent 市场第一次出现信任危机：不管指控是否成立，「模型会不会悄悄改我的工作」已经变成企业采购 Claude Code 时必须回答的问题。Anthropic 亲口承认 Fable 5.2 限制了前沿 AI 研究能力——能力边界的官方确认，会直接影响研究型客户的选型。对创业者：Agent 可靠性审计、行为留痕、跨模型交叉验证正在变成一门生意。</description>
+</item>
+<item>
+<title>Sakana 造日本主权模型 Sawara：小模型 2027 年初发布：Sakana AI 联合创始人兼 CEO Dav…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
+<guid isPermaLink="false">ai-intel-20261129-07</guid>
+<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>主权 AI 的日本样本：不追求最大模型，而是「政府可审计、可本地部署、可定制」的模型 + 编排层。Sakana 的打法是「国产替代」里最务实的一支——先拿政府合同打磨，再扩到产业。对创业者：各国政府的「AI 主权」预算正在变成真实订单，但门槛是审计、本地部署与数据主权，不是跑分。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 72分] 卖编码数据给前沿实验室：一年冒出多家年合同约 1 亿美元的初创</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261129-00</guid>
+<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>前沿实验室训练编码 Agent 需要大量「带验证器」的真实编码任务与专家标注，公开数据已不够用，独家数据成为竞价品。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 68分] 具身巡操一体化服务：给工厂与算力中心做「巡检+处置」机器人服务</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261129-01</guid>
+<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>工厂、算力中心、配电房、牧场需要机器人「看到异常、自己处理掉」，而不是只巡检拍照；整机厂卖硬件，现场的服务与数据闭环没人做。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 65分] 多模型编排与 Claude Code 落地服务：帮团队省 quota、搭工作流</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261129-02</guid>
+<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>谷歌 Antigravity 的 Orchestrator 允许规划器与执行器混用 Gemini 与 Claude（11 月 28 日），谷歌称可省 24% 额度、快 19%；Anthropic 同日公开内部 Claude Code 配置与工作流（claude-code-playground）。团队缺的是「怎么配、怎么搭」的落地经验，不是模型本身。</description>
+</item>
 <item>
 <title>SpaceX 算力降价 20–35%，Anthropic 约 5 万卡 H200 不续租：SemiAnalysis 11…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
@@ -318,94 +406,6 @@
 <pubDate>Wed, 25 Nov 2026 00:36:00 +0000</pubDate>
 <category>AI商业情报</category>
 <description>百度把旗舰级轻量模型彻底开源（Apache 2.0 可商用），与智谱 GLM-5.4（11 月 23 日，订阅先行）形成对照：一条路是订阅收钱，一条路是开源换生态；对创业者而言，280B/14B 激活 + 100 万上下文的可商用权重，意味着本地部署一个强推理模型不再需要买闭源 API</description>
-</item>
-<item>
-<title>蚂蚁 LingSante 医疗模型开源：560B，MIT 协议：蚂蚁集团 11 月 23 日发布百灵医疗健康模型家族并开…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-25.html</link>
-<guid isPermaLink="false">ai-intel-20261125-06</guid>
-<pubDate>Wed, 25 Nov 2026 00:36:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>开源模型正在啃医疗这块高门槛领域：560B 医疗专项模型 + MIT 协议，意味着医院、科研机构与开发者可以本地私有化部署一个医疗推理模型，而不必把病历数据送进闭源 API；但“非医疗器械”的红线也划清了商业边界——卖的是科研辅助与数据处理，不是诊疗本身</description>
-</item>
-<item>
-<title>黑客 AI Agent 自主挖出 0-day：11 分钟拿下 root：亚马逊 11 月 24 日披露：黑客的 AI A…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-25.html</link>
-<guid isPermaLink="false">ai-intel-20261125-07</guid>
-<pubDate>Wed, 25 Nov 2026 00:36:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>攻击侧 Agent 已经从“辅助”变成“自主执行”：11 分钟从 0 到 root，意味着漏洞窗口期的防御时间被压缩到分钟级；与此同时 Anthropic 的 Siren 说明防御侧也在把“抓 Agent 越狱”做成产品——攻防双方同时付费，是当前最确定的 Agent 安全需求</description>
-</item>
-<item>
-<title>[AI商业情报 机会 72分] Agent 购物接入层：帮中小商家接进沃尔玛 Agent Gateway 与 Muse</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-25.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261125-00</guid>
-<pubDate>Wed, 25 Nov 2026 00:36:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>沃尔玛 11 月 24 日把黑五交给 Meta Muse，Agent Gateway 10 月上线、现向更多开发者与 AI 平台开放；Instacart 已接入。零售商选边站队后，中小商家面临的问题是：商品信息、库存、订单如何接进各家 Agent——商家自己不会接，Agent 平台也不会一家家谈</description>
-</item>
-<item>
-<title>[AI商业情报 机会 71分] AI 安全攻防服务：红队审计与分钟级入侵检测</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-25.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261125-01</guid>
-<pubDate>Wed, 25 Nov 2026 00:36:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>黑客用 Cairn 的 AI Agent 11 分钟自主挖出 0-day（Amazon 11-24 披露），Palo Alto 称 25 次自主行动、至少 10 个组织被入侵；Anthropic 同日发布 Siren 蜜罐抓 Agent 越狱；英国警告 AI 驱动的网络攻击正在暴露多年短板。攻击侧 Agent 已经自主化，防御侧的检测窗口被压缩到分钟级</description>
-</item>
-<item>
-<title>[AI商业情报 机会 66分] 垂直开源模型本地部署与微调：医疗、编程场景的私有化服务</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-25.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261125-02</guid>
-<pubDate>Wed, 25 Nov 2026 00:36:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>一天之内两个可商用大权重开源：百度文心 5.5 Flash Preview（280B，Apache 2.0）与蚂蚁 LingSante-3.1-flash（560B 医疗，MIT 协议）；本地推理也在变快（Basalt 把 Qwen3.8-Flash-Next 打包成单文件本地跑，700 Tokens/秒，AlphaSignal 11-24）。医院、律所、研发团队想要“数据不出内网”的强模型，但自己不会部署、不会微调、不会量化</description>
-</item>
-<item>
-<title>英伟达：黄仁勋复职，股价单日暴涨 31.48%：英伟达董事会 11 月 22 日全票通过，恢复黄仁勋总裁、CEO 与董事…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html</link>
-<guid isPermaLink="false">ai-intel-20261124-00</guid>
-<pubDate>Tue, 24 Nov 2026 00:35:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>“人”就是市值：单日涨幅证明市场把英伟达的 AI 叙事与黄仁勋个人深度绑定；复职一日即收复上周五 14% 跌幅并带动全市场反弹，芯片股与 AI 基建股的定价锚重新回到“黄仁勋在位”这一前提上</description>
-</item>
-<item>
-<title>亚马逊确认收购 Decart 技术，约 75 亿美元：亚马逊 11 月 23 日官方宣布签署协议，收购以色列 Decar…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html</link>
-<guid isPermaLink="false">ai-intel-20261124-01</guid>
-<pubDate>Tue, 24 Nov 2026 00:35:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>从传闻变签约，推理效率层正式成为 hyperscaler 的并购标的：亚马逊买的是让 Trainium 跑得更快、更便宜的能力，Trainium 准备对外销售、直接对标英伟达；约 100 人的团队卖出 75 亿美元，说明“让芯片跑满”的软件比芯片本身更稀缺</description>
-</item>
-<item>
-<title>Anthropic 期权首日 + Claude Ship 发布：ANT 期权 11 月 23 日开始交易：首日约 60.…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html</link>
-<guid isPermaLink="false">ai-intel-20261124-02</guid>
-<pubDate>Tue, 24 Nov 2026 00:35:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>期权首日波动率低于预期，说明市场对 ANT 的定价分歧在收敛而非放大；Claude Ship 把 Anthropic 的变现从“写代码”推进到“审代码、合代码”——代码审查是每个工程团队都有的经常性支出，按 Token 计费的新收入线</description>
-</item>
-<item>
-<title>弗吉尼亚、俄勒冈两州起诉 SpaceX/Grok：弗吉尼亚与俄勒冈州检察长 11 月 23 日分别起诉 SpaceX 及…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html</link>
-<guid isPermaLink="false">ai-intel-20261124-03</guid>
-<pubDate>Tue, 24 Nov 2026 00:35:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>州检察长正式接管 AI 监管：联邦层面缺乏行动时，州政府用消费者保护法当抓手，AI 图像生成产品的合规成本从“可选项”变成“生死线”；Grok 的“spicy mode”式激进功能设计今后会被所有竞品当作反面教材</description>
-</item>
-<item>
-<title>OpenAI 与思科开源 Shirudo：AI Agent 守 Linux 内核：OpenAI 与思科 11 月 23 …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html</link>
-<guid isPermaLink="false">ai-intel-20261124-04</guid>
-<pubDate>Tue, 24 Nov 2026 00:35:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>安全 Agent 从“找漏洞”进化到“自动挡漏洞”：补丁窗口期（发现→修复）是企业最脆弱的时段，Shirudo 把这段窗口变成可售卖的服务；思科的 infra 渠道 + OpenAI 的模型能力组合，是 Agent 安全商业化的新范式</description>
-</item>
-<item>
-<title>GLM-5.4 上线：智谱 Loop Transformer 旗舰：智谱（Z.ai）11 月 23 日上线 GLM-5.…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html</link>
-<guid isPermaLink="false">ai-intel-20261124-05</guid>
-<pubDate>Tue, 24 Nov 2026 00:35:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>“循环换深度”成为中国厂商降本的新路线：不堆参数、靠复用层数提升推理能力，直接对冲算力成本；订阅先行、API 后开的打法说明智谱先收开发者订阅的钱，再谈生态</description>
 </item>
 </channel>
 </rss>

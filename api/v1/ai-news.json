@@ -1,129 +1,45 @@
 {
-  "date": "2026-11-28",
-  "fetched_at_cst": "2026-11-28 10:06",
+  "date": "2026-11-29",
+  "fetched_at_cst": "2026-11-29 10:16",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
-  "count": 20,
+  "count": 6,
   "items": [
     {
-      "title": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
-      "url": "https://www.aibase.com/news/32580",
-      "category": "开发者工具",
-      "source": "AIbase"
-    },
-    {
-      "title": "30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”",
-      "url": "https://www.aibase.com/news/32579",
-      "category": "模型",
-      "source": "AIbase"
-    },
-    {
-      "title": "90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”",
-      "url": "https://www.aibase.com/news/32574",
-      "category": "资本/财报",
-      "source": "AIbase"
-    },
-    {
-      "title": "JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降",
-      "url": "https://www.aibase.com/news/32577",
-      "category": "开发者工具",
-      "source": "AIbase"
-    },
-    {
-      "title": "SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售",
-      "url": "https://www.aibase.com/news/32571",
-      "category": "资本/财报",
-      "source": "AIbase"
-    },
-    {
-      "title": "Prosed AI 2.0 + MCP — 把公司的文字内容，汇编成一本书",
-      "url": "https://www.producthunt.com/products/prosed-turn-your-content-into-a-book",
-      "category": "产品",
-      "source": "Product Hunt"
-    },
-    {
-      "title": "告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点",
-      "url": "https://www.aibase.com/news/32569",
-      "category": "模型",
-      "source": "AIbase"
-    },
-    {
-      "title": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "title": "Claude Code 遭破坏：初步基准测试",
+      "url": "https://news.ycombinator.com/item?id=50676390",
       "category": "风险/合规",
-      "source": "www.oag.state.va.us"
+      "source": "hackernews"
     },
     {
-      "title": "Depost AI — 能学习什么对你的品牌有效的 LinkedIn AI Agent",
-      "url": "https://www.producthunt.com/products/depost-ai",
-      "category": "产品",
-      "source": "Product Hunt"
+      "title": "房东的AI助手告诉一名女子她可以推迟交房租，结果该女子被驱逐出境",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "category": "风险/合规",
+      "source": "drmahfouz.substack.com"
     },
     {
-      "title": "日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心",
-      "url": "https://www.aibase.com/news/32572",
-      "category": "资本/财报",
-      "source": "AIbase"
-    },
-    {
-      "title": "克劳德破坏SOTA机器学习研究任务",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "category": "模型",
-      "source": "twitter.com"
-    },
-    {
-      "title": "Prospero：轻量不臃肿的原生 AI 编程框架，基于 ImGui",
-      "url": "https://github.com/skeeto/prospero",
+      "title": "何必止步于 Emacs？原生应用也能在运行时由你或 AI 用 Clojure 重新编程",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
       "category": "开发者工具",
       "source": "Hacker News · 24h最热"
     },
     {
-      "title": "那个你的AI在背后议论你的群聊",
-      "url": "https://construct22.com",
-      "category": "产品",
-      "source": "construct22.com"
-    },
-    {
-      "title": "订阅者称害怕AI让大脑变笨，外包思考省力却无成就感",
-      "url": "https://thesoapbox.email/archive/3",
-      "category": "产品",
-      "source": "thesoapbox.email"
-    },
-    {
-      "title": "GPT 6.2 Astra 解开了历史之谜",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "category": "模型",
-      "source": "generativehistory.substack.com"
-    },
-    {
-      "title": "数学家担心，人工智能即将使网络安全形同虚设",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+      "title": "Hugging Face 上带有隐藏恶意软件的 GGUF LLM 模型已致 2400 人中招",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
       "category": "风险/合规",
-      "source": "www.thetimes.com"
+      "source": "Hacker News · 24h最热"
     },
     {
-      "title": "“Kimi for Science”：更多科学构想，化为现实",
-      "url": "https://www.kimi.ai/news/kimi-for-science-program",
-      "category": "模型",
-      "source": "www.kimi.ai"
-    },
-    {
-      "title": "月之暗面开放 Kimi 科研支持计划：面向自然科学与工程学科，送 API 额度和技术支持",
-      "url": "https://www.aibase.com/news/32570",
-      "category": "模型",
-      "source": "AIbase"
-    },
-    {
-      "title": "Spark AI — 面向数据中心的 AI 原生审批与尽职调查服务",
-      "url": "https://www.producthunt.com/products/spark-ai-7",
-      "category": "产品",
-      "source": "Product Hunt"
-    },
-    {
-      "title": "披萨历史：AI agent无卡支付成为英国首例",
-      "url": "https://news.ycombinator.com/item?id=50665732",
+      "title": "GTA 6：AI竞相为PC克隆这款最大规模游戏",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
       "category": "创业方向",
-      "source": "hackernews"
+      "source": "Hacker News · 24h最热"
+    },
+    {
+      "title": "Show HN: Fleetlayer – 跨多台机器运行大量 AI Agent 的框架",
+      "url": "https://fleetlayer.ai",
+      "category": "开发者工具",
+      "source": "Hacker News · 24h最热"
     }
   ]
 }

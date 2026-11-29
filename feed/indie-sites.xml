@@ -6,7 +6,31 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sat, 28 Nov 2026 04:10:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 04:10:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] Overads（overads.io）— AI 营销 agent：社媒发帖、付费广告与外联全自动跑，只等人工点批准；支持 Meta、Google Ads、Snapc…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-29.html</link>
+<guid isPermaLink="false">indie-20261129-00</guid>
+<pubDate>Sun, 29 Nov 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 1；$59/月起的营销 agent 覆盖社媒 + 付费广告 + 外联三条线，“先批后发”的审批流是 agent 时代的关键卖点；注意官网营销话术较满，实际出帖质量与广告 ROI 待实测；黑五首月 90% off 降低试错成本。</description>
+</item>
+<item>
+<title>[新站 跟进] RetainIQ（retainiqplatform.com）— 面向 B2B SaaS 团队的客户留存 agent：按收入风险排序“哪个客户需要关注、为什么、下一步…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-29.html</link>
+<guid isPermaLink="false">indie-20261129-01</guid>
+<pubDate>Sun, 29 Nov 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 2；“收入风险排序 + 每条建议附证据”是 SaaS 客户成功团队的真痛点，15 天免费试用可直接验证；注意这是 11-14 首发产品的更新重推，非全新上线，留存数据未公开。</description>
+</item>
+<item>
+<title>[新站 跟进] GrayPass（graypass.com）— Agent 时代的敏感操作验证 SDK：通过行为特征（Brainprint，打字节奏 / 移动 / 滚动）判断当前操…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-29.html</link>
+<guid isPermaLink="false">indie-20261129-02</guid>
+<pubDate>Sun, 29 Nov 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 4 + YC F26；“登录只验一次、敏感操作前再验一次”是 agent 代操作时代的刚需缺口，$66K MRR 两个月 7 倍增长若属实则商业化已验证；注意 MRR 与会话数均为创始人自述，未独立核实，定价未公开。</description>
+</item>
 <item>
 <title>[新站 跟进] Wizstar R1（wizstar.com）— 参考图生成视频模型：单张参考图 + 提示词生成 5–15 秒视频，角色与产品一致性 + 原生音画同步，面向创作者、…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-28.html</link>
