@@ -6,7 +6,31 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sun, 29 Nov 2026 04:10:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 04:10:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] Voice Cursor（voicecursor.ai）— 语音操控电脑：说话即成格式规范的文字，选中文字语音改写，Action Mode 跨应用执行任务；支持 M…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-30.html</link>
+<guid isPermaLink="false">indie-20261130-00</guid>
+<pubDate>Mon, 30 Nov 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 1；语音转文字 + 跨应用执行是办公真痛点，免费起步可直接试；注意 11-04 已有 IG 推广、产品先于 PH 上线，非全新首发；Pro 定价未公开，实际转写质量与 Action Mode 稳定性待实测。</description>
+</item>
+<item>
+<title>[新站 跟进] Skillland（skillland.io）— 给 Claude Code / Codex / Cursor 的 agent 技能（SKILL.md）打分：58 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-30.html</link>
+<guid isPermaLink="false">indie-20261130-01</guid>
+<pubDate>Mon, 30 Nov 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 2；4,462 个热门技能已评分，58 条规则条条有出处，agent 技能生态缺的就是这把尺子；注意作者自述：分数只衡量 SKILL.md 写得规不规范，不是技能本身好不好用；无付费点，商业模式未明，但工具价值实。</description>
+</item>
+<item>
+<title>[新站 观望] Nashra（nashra.ai）— 专家主页（Expert Hub）：发专业内容、AI agent 在 Claude / ChatGPT 里跟进读者，把社交媒体的…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-30.html</link>
+<guid isPermaLink="false">indie-20261130-02</guid>
+<pubDate>Mon, 30 Nov 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 3；“把关注转成客户”是专家的真痛点，500 订阅者免费可直接试；注意这是 2026-06-25 首发产品的第二次上线，非全新产品，AI 跟进只是功能之一、非核心；付费价与留存数据未公开。</description>
+</item>
 <item>
 <title>[新站 跟进] Overads（overads.io）— AI 营销 agent：社媒发帖、付费广告与外联全自动跑，只等人工点批准；支持 Meta、Google Ads、Snapc…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-29.html</link>

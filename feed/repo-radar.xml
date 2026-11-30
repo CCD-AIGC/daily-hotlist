@@ -6,7 +6,95 @@
 <description>每天 08:30 的 GitHub 早期爆款雷达 TOP10。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/repo-radar.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sun, 29 Nov 2026 00:39:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:40:00 +0000</lastBuildDate>
+<item>
+<title>[GitHub雷达 90分] trustno1-coder/VIctory-NVIDIA — VIctory RTX版：Series X 2560x1440 + DLSS约26-3…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
+<guid isPermaLink="false">repo-radar-20261130-00</guid>
+<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>9394★ · 约24h +2,477，全场最大；P1已确认；ossradar当日repo of the day +2.3k与连接器一致；速率约+82/h（LX30 +103/h回落）；fork率约30.9%口径失真（生态fork仓）。 · 上手：需自备RTX显卡与游戏文件，按文档部署，门槛较高。</description>
+</item>
+<item>
+<title>[GitHub雷达 89分] elementalsouls/Claude-BugHunter — Claude Code漏洞猎手技能包：85个skills + 16条斜杠命令。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
+<guid isPermaLink="false">repo-radar-20261130-01</guid>
+<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>28573★ · 约24h +1,241，全场第二；P1已确认；蝉联Trending第1位（今日+1,221）；速率约+40/h；fork率约10.3%健康。 · 上手：按文档装入Claude Code技能目录即用，门槛较低。</description>
+</item>
+<item>
+<title>[GitHub雷达 88分] BaaRai/ARTEX — AI自主渗透测试系统：英文翻译版，上游Autumn-27/ARTEX。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
+<guid isPermaLink="false">repo-radar-20261130-02</guid>
+<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>25765★ · 约24h +1,095；P1已确认；ossradar今日第5位+1k与连接器一致；速率约+38/h；fork率约36.5%（续作仓fork网络膨胀，列观察）。 · 上手：自托管部署，需自备模型API，门槛中等。</description>
+</item>
+<item>
+<title>[GitHub雷达 88分] alesha-pro/llm.asm — Qwen3-0.6B纯汇编推理 + 裸机启动OS：12KB推理、22KB可启动OS。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
+<guid isPermaLink="false">repo-radar-20261130-03</guid>
+<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>3702★ · 约24h +742；P1已确认；速率约+26/h维持≥21/h线；ossradar今日第7位+744与连接器一致；fork率约15.4%健康；创建2026-11-25。 · 上手：下载即跑，x86-64汇编单文件，门槛极低。</description>
+</item>
+<item>
+<title>[GitHub雷达 87分] Reukix/Reloc — iOS配件级位置模拟器（iAP2/MFi协议走本地回环），无需越狱改定位。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
+<guid isPermaLink="false">repo-radar-20261130-04</guid>
+<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>3305★ · 约24h +684，B档第一；P1已确认；速率约+40/h；fork率约21.4%健康；创建2026-11-25。 · 上手：需iOS配件级配对与本地回环配置，门槛较高。</description>
+</item>
+<item>
+<title>[GitHub雷达 82分] ersinkoc/phonebox — 把旧安卓手机变成可自定义桌面面板与触控台。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
+<guid isPermaLink="false">repo-radar-20261130-05</guid>
+<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>8969★ · 约24h +621；P1已确认；ossradar今日第10位+590与连接器基本一致；速率约+26/h；fork率约10.7%健康。 · 上手：旧安卓手机+按文档装应用，门槛较低。</description>
+</item>
+<item>
+<title>[GitHub雷达 84分] gary23w/f-ck_data_brokers — 单脚本自动向数据经纪商发退订/删除请求。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
+<guid isPermaLink="false">repo-radar-20261130-06</guid>
+<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>1950★ · 约24h +600；P1已确认；ossradar今日第17位+482；速率约+28/h；fork率约11.3%健康；创建2026-11-26。 · 上手：单Python脚本，改配置即跑，门槛极低。</description>
+</item>
+<item>
+<title>[GitHub雷达 86分] nexu-io/opengame — The Super Game Agent：把20+编程agent变成全栈AI游戏工作室。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
+<guid isPermaLink="false">repo-radar-20261130-07</guid>
+<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>3544★ · 约24h +574；P1已确认；ossradar今日第15位+514与连接器基本一致；速率约+24/h；fork率约15.4%健康。 · 上手：按文档跑游戏agent流程，需自备模型API，门槛中等。</description>
+</item>
+<item>
+<title>[GitHub雷达 80分] n8n-io/nod — n8n官方个人agent：真实网站代办发票/退订。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
+<guid isPermaLink="false">repo-radar-20261130-08</guid>
+<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>5248★ · 约24h +383；P1已确认；ossradar今日第22位+389与连接器一致；速率约+18/h；fork率约14.7%健康。 · 上手：按文档部署个人agent，需自备模型与账号，门槛中等。</description>
+</item>
+<item>
+<title>[GitHub雷达 81分] 4lwayz/portwatch-vi — GTA VI能否在PC运行的实时追踪页，每日更新重编译与模拟进展。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
+<guid isPermaLink="false">repo-radar-20261130-09</guid>
+<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>7675★ · 约24h +367；P1已确认；速率约+12/h；fork率约3.1%健康。 · 上手：静态追踪页，直接看，门槛为零。</description>
+</item>
+<item>
+<title>[GitHub雷达 82分] DeadInternetStudios/100x-engineer-skill — 前Cursor工程师的技能：把提示词变成形式化验证的生产级代码；P…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
+<guid isPermaLink="false">repo-radar-new-20261130-00</guid>
+<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>前Cursor工程师的技能：把提示词变成形式化验证的生产级代码；P2保持，约24h +532，但近30分钟速率约+2/h崩塌。</description>
+</item>
 <item>
 <title>[GitHub雷达 90分] trustno1-coder/VIctory-NVIDIA — VIctory RTX版：Series X 2560x1440 + DLSS约26-3…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-29.html</link>
@@ -318,94 +406,6 @@
 <pubDate>Thu, 26 Nov 2026 00:35:00 +0000</pubDate>
 <category>GitHub早期爆款</category>
 <description>3065★ · 约24h +1,238；P1已确认；但速率骤冷（LW +68/h→本轮约+12/h），动量转弱；ossradar当日repo of the day +2.8k为旧数据版；fork率约28.7%口径失真（本身为fork仓）。 · 上手：早期研究向，需自备游戏文件与构建环境，门槛较高。</description>
-</item>
-<item>
-<title>[GitHub雷达 91分] EL4CTEO/fast-anything — 只把最慢的5%热点函数交给coding agent移植成Rust，500次实测调用验证、可逆，不用全量…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-26.html</link>
-<guid isPermaLink="false">repo-radar-20261126-06</guid>
-<pubDate>Thu, 26 Nov 2026 00:35:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>3960★ · 约24h +358；P1已确认；增速回落；fork率约7.1%健康。 · 上手：npm一行安装，须自备Rust工具链。</description>
-</item>
-<item>
-<title>[GitHub雷达 90分] sous-labs/songe — 本地模型训练引擎：用闲置算力训练你自己的本地模型。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-26.html</link>
-<guid isPermaLink="false">repo-radar-20261126-07</guid>
-<pubDate>Thu, 26 Nov 2026 00:35:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>860★ · P2保持：约24h +194；fork率约8.3%健康；创建2026-11-20。 · 上手：按文档配置本地算力与模型，门槛中等。</description>
-</item>
-<item>
-<title>[GitHub雷达 89分] AFK-surf/xnulinux — XNU作Linux可加载内核模块：给arm64 Linux一个macOS personality。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-26.html</link>
-<guid isPermaLink="false">repo-radar-20261126-08</guid>
-<pubDate>Thu, 26 Nov 2026 00:35:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>3941★ · P1待确认保持：约24h +584；速率第八轮未加速（约+26/h，仍在横盘区间）；无新增传播证据，不确认；fork率约4.7%健康。 · 上手：内核模块，需自行编译加载，门槛较高。</description>
-</item>
-<item>
-<title>[GitHub雷达 88分] erkamyaman/rust-anything — 把整个应用逐块重写成Rust，每块都对照原应用录制的行为做校验。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-26.html</link>
-<guid isPermaLink="false">repo-radar-20261126-09</guid>
-<pubDate>Thu, 26 Nov 2026 00:35:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>9609★ · 约24h +401；P1待确认保持关闭（远低于+110/h重立线）；ossradar +319（旧数据版）；fork率约8.2%健康。 · 上手：按文档跑对照重写流程，需自备Rust工具链与录制环境。</description>
-</item>
-<item>
-<title>[GitHub雷达 88分] Belobug/VIctory-Belobug-AMD — VIctory AMD版fork（P2昨日新立；创建约23小时1,649星，但本轮+2/约…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-26.html</link>
-<guid isPermaLink="false">repo-radar-new-20261126-04</guid>
-<pubDate>Thu, 26 Nov 2026 00:35:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>VIctory AMD版fork（P2昨日新立；创建约23小时1,649星，但本轮+2/约0.5h≈+4/h大幅冷却）。</description>
-</item>
-<item>
-<title>[GitHub雷达 96分] Marvisak/VIctory — 尝试让GTA VI在PC上运行（Rust重写/重编译尝试）。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-25.html</link>
-<guid isPermaLink="false">repo-radar-20261125-00</guid>
-<pubDate>Wed, 25 Nov 2026 00:35:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>11314★ · 24h增量（LP分片1,337→本轮，约24.5h窗口）约+9,977，距P0的10,000线仅差约23星；但速率六连降（672→631→517→350→169→约102/h），P0暂不升；P1已确认；fork率约14.7%健康。 · 上手：早期研究向，需自备游戏文件与构建环境，门槛较高。</description>
-</item>
-<item>
-<title>[GitHub雷达 95分] xcl-dev/xcl — Xbox Series兼容层：让主机游戏代码在Windows上原生运行。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-25.html</link>
-<guid isPermaLink="false">repo-radar-20261125-01</guid>
-<pubDate>Wed, 25 Nov 2026 00:35:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>7828★ · 滚动约30h（LO分片588→本轮）约+7,240；速率五连降至约+36/h；P0今日已报不重复；P1已确认；fork率约13.3%健康。 · 上手：需自行编译运行，门槛较高。</description>
-</item>
-<item>
-<title>[GitHub雷达 95分] elementalsouls/Claude-BugHunter — Claude Code漏洞猎手技能包：84个skills + 15条斜杠命令，面向…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-25.html</link>
-<guid isPermaLink="false">repo-radar-20261125-02</guid>
-<pubDate>Wed, 25 Nov 2026 00:35:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>21459★ · 约24h +1,711，基线核实口径全场最大；P1已确认；Trending日榜第1位；6h pace约+58/h。 · 上手：按文档装入Claude Code skills目录即用，需自行承担授权合规责任。</description>
-</item>
-<item>
-<title>[GitHub雷达 94分] BaaRai/ARTEX — AI自主渗透测试系统：英文翻译版，上游Autumn-27/ARTEX。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-25.html</link>
-<guid isPermaLink="false">repo-radar-20261125-03</guid>
-<pubDate>Wed, 25 Nov 2026 00:35:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>19278★ · 约24h +1,559；P1已确认；ossradar当日repo of the day +2.1k；fork率约37.3%（翻译fork，列观察）。 · 上手：按文档部署，需自备模型API与测试环境。</description>
-</item>
-<item>
-<title>[GitHub雷达 93分] 4lwayz/portwatch-vi — GTA VI能否在PC运行的实时追踪页，每日更新重编译与模拟进展。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-25.html</link>
-<guid isPermaLink="false">repo-radar-20261125-04</guid>
-<pubDate>Wed, 25 Nov 2026 00:35:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>2853★ · 约24h +2,356；P1已确认；今日新入热池；速率回落（+121→+78→+66/h）；fork率约2.5%健康。 · 上手：静态页面，直接打开即看，门槛极低。</description>
-</item>
-<item>
-<title>[GitHub雷达 92分] fxceless/victory-fork — VIctory的复刻分支：让Xbox Series游戏在Windows PC上渲染运行（不含游戏文件）…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-25.html</link>
-<guid isPermaLink="false">repo-radar-20261125-05</guid>
-<pubDate>Wed, 25 Nov 2026 00:35:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>1827★ · P2今日新立（直核确认）：创建约14小时即1,827星，+94/约0.5h≈+188/h加速中；本身为fork仓，fork率约24.0%口径失真；P1待确认暂不立。 · 上手：早期研究向，需自备游戏文件与构建环境，门槛较高。</description>
 </item>
 </channel>
 </rss>

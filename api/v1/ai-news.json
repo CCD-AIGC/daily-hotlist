@@ -1,44 +1,56 @@
 {
-  "date": "2026-11-29",
-  "fetched_at_cst": "2026-11-29 10:16",
+  "date": "2026-11-30",
+  "fetched_at_cst": "2026-11-30 10:12",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
-  "count": 6,
+  "count": 8,
   "items": [
     {
-      "title": "Claude Code 遭破坏：初步基准测试",
-      "url": "https://news.ycombinator.com/item?id=50676390",
-      "category": "风险/合规",
-      "source": "hackernews"
+      "title": "何夕2077 AI 深度信号周报 2026 W47：委派信任、能力回收与上下文工程",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-22-ai-deep-signals-weekly-2026-w47",
+      "category": "模型",
+      "source": "AI HubToday"
     },
     {
-      "title": "房东的AI助手告诉一名女子她可以推迟交房租，结果该女子被驱逐出境",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "category": "风险/合规",
-      "source": "drmahfouz.substack.com"
+      "title": "何夕2077 AI 深度信号周报 2026 W48：概率校准、评测捷径与行为边界",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-29-ai-deep-signals-weekly-2026-w48",
+      "category": "模型",
+      "source": "AI HubToday"
     },
     {
-      "title": "何必止步于 Emacs？原生应用也能在运行时由你或 AI 用 Clojure 重新编程",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "category": "开发者工具",
+      "title": "Voice Cursor —— 对着电脑说话，剩下的交给它",
+      "url": "https://www.producthunt.com/products/voice-cursor",
+      "category": "产品",
+      "source": "Product Hunt"
+    },
+    {
+      "title": "Munito AI — 面向开放模型的 EU 推理 API，默认保护隐私",
+      "url": "https://www.producthunt.com/products/munito-ai",
+      "category": "模型/产品",
+      "source": "Product Hunt"
+    },
+    {
+      "title": "MIT密码学研讨会举办了一场专题讨论，主题是“如何理解Anthropic的结果",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "category": "风险/合规",
       "source": "Hacker News · 24h最热"
     },
     {
-      "title": "Hugging Face 上带有隐藏恶意软件的 GGUF LLM 模型已致 2400 人中招",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "title": "ContentIn for Agents — 在 Claude 或 ChatGPT 中免费定时发布 LinkedIn 帖子",
+      "url": "https://www.producthunt.com/products/contentin",
+      "category": "产品",
+      "source": "Product Hunt"
+    },
+    {
+      "title": "因使用 Gemini 导致 Google 账号被封",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
       "category": "风险/合规",
       "source": "Hacker News · 24h最热"
     },
     {
-      "title": "GTA 6：AI竞相为PC克隆这款最大规模游戏",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "title": "众包 AI Agents 攻克 P 等于 NP 难题",
+      "url": "https://pequalnp.com/pnp",
       "category": "创业方向",
-      "source": "Hacker News · 24h最热"
-    },
-    {
-      "title": "Show HN: Fleetlayer – 跨多台机器运行大量 AI Agent 的框架",
-      "url": "https://fleetlayer.ai",
-      "category": "开发者工具",
       "source": "Hacker News · 24h最热"
     }
   ]
