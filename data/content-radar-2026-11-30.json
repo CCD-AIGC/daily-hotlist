@@ -1,0 +1,460 @@
+{
+ "date": "2026-11-30",
+ "title": "AI 内容雷达",
+ "tagline": "海外先火的 AI 视频格式，国内还没火之前先看到：每天找一个值得低成本试的拍法。",
+ "generated_at_cst": "2026-11-30 12:10",
+ "formats": [
+  {
+   "name": "REDRED 舞 / REDRED Dance AI",
+   "format_en": "REDRED Dance AI",
+   "score": 88,
+   "scores": {
+    "heat": 38,
+    "ease": 28,
+    "novelty": 22
+   },
+   "verdict": "值得低成本试",
+   "platforms_overseas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "overseas_first_seen": "2026-11-20（TikTok；videosi）",
+   "overseas_heat": "【11-30 更新】仍在 videosi 周榜，状态 Just starting；今日无新播放量数据（详情页最后更新 11-28）。videosi 2026-11-29：11 月 20 日起 TikTok 新浪潮，站着不动听画外音“全镇人都出去派对了，除了我”，随后跳 CORTIS《REDRED》副歌配 Huss Huss Huss phonk；CORTIS 官方版 11-22 发布，截至 11-28 约 3050 万播放；#redred 截至 11-25 有 170,858 条视频 / 32.7 亿播放（makeviral.ai）；原帖 @alexspjeld 11-19 约 390 万播放，滑雪场版 11-22 约 107 万播放；状态 Just starting，AI 版刚起步。",
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-11-30.json 为准）；抖音今日热搜前 50 未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "待观察：海外 11-20 首现，国内热榜暂未出现；已 10 天，官方亲自下场 3050 万播放，窗口刚开，宜本周内尽快试",
+   "recipe": {
+    "tool": "Seedance 2.5 / Kling 3.0 / Veo 3.1；或 CapCut / 模板站（videosi 10 credits，$8.90/10 credits 起）",
+    "effect": "先站着不动耸肩（“除了我没人去派对”），随后跳 REDRED 副歌：X 形交叉臂、耳边扇手、大弓步、提膝跳，配 Huss Huss Huss phonk",
+    "length": "10 秒",
+    "cost": "低：模板站 10 秒约十余元（videosi 10 credits，$8.90/10 credits 起）；真人自拍免费",
+    "difficulty": "低（一张全身照 + 固定舞步；低机位全身镜头脸偏小，需清晰亮面照）"
+   },
+   "verdict_note": "留榜：官方版 3050 万播放 + #redred 32.7 亿播放双实证、AI 版刚起步，一张照片 10 秒成本低。本土化切口：换成“全公司都去团建了，除了我”：工位 / 宿舍版，配中文文案“全镇都去派对了，只有我在加班”；标注 AI 生成。注意配乐是 phonk 混音不是 REDRED 原曲，只用平台曲库版本。"
+  },
+  {
+   "name": "PS5 浴缸 / 清洗男友 PS5 AI",
+   "format_en": "PS5 Bathtub AI",
+   "score": 88,
+   "scores": {
+    "heat": 38,
+    "ease": 28,
+    "novelty": 22
+   },
+   "verdict": "值得低成本试",
+   "platforms_overseas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "overseas_first_seen": "2026-11-14（TikTok 水槽版；videosi）",
+   "overseas_heat": "【11-30 更新】仍在 videosi 周榜，状态 Just starting；今日无新播放量数据（详情页最后更新 11-29）。videosi 2026-11-29：11-14 已有水槽版（配文“为 GTA 6 准备 PlayStation”），爆火原帖 11-21 发布（网红配文“cleaning my boyfriends PS5”），截至 11-29 约 9360 万播放；AI 重制 11-22 起出现，最大约 2.9 万播放；CapCut 模板帖 11-23 起；状态 Just starting，AI 版刚起步。",
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-11-30.json 为准）；抖音今日热搜前 50 未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "待观察：海外原帖 11-21 爆火、AI 版 11-22 才起步，国内热榜暂未出现；原帖 9360 万播放实证极强，窗口仍开，宜本周内尽快试",
+   "recipe": {
+    "tool": "Seedance 2.5 / Kling 3.0；或 CapCut 模板 / 模板站（videosi 10 credits，$8.90/10 credits 起）",
+    "effect": "一镜到底自拍：微笑着把白色 PS5 主机放进满水浴缸，再把手柄也丢进去，最后捂脸大笑，配 The Little Dippers《Forever》",
+    "length": "7 秒",
+    "cost": "低：AI 版一张照片约十余元（videosi 10 credits，$8.90/10 credits 起）；绝不要用真机，真机进水即报废",
+    "difficulty": "低（一张腰部以上正面照；水面反光与手部动作易漂移，需重抽）"
+   },
+   "verdict_note": "留榜：原帖 8 天 9360 万播放、AI 版最大仅约 2.9 万播放，抢的是 AI 重制窗口。本土化切口：情侣整活版——“帮男友清理 PS5”，结尾必须说明是 AI、没有真机下水；或换成“帮室友洗显卡 / 洗手柄”，配中文文案“你对象让我帮你洗一下 PS5”。标注 AI 生成；切勿模仿真机进水，有触电与设备报废风险。"
+  },
+  {
+   "name": "MasterChef 猫 / MasterChef Cat AI",
+   "format_en": "MasterChef Cat AI",
+   "score": 82,
+   "scores": {
+    "heat": 30,
+    "ease": 28,
+    "novelty": 24
+   },
+   "verdict": "值得低成本试",
+   "platforms_overseas": [
+    "Instagram",
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "overseas_first_seen": "2026-11-26（Instagram；videosi）",
+   "overseas_heat": "videosi 2026-11-30：IG 11-26 原帖（AI 猫咪账号，土耳其语对白），截至 11-30 约 220 万播放；同一账号的虎斑猫在各 clip 里换工种（咖啡师、收银员、快递员），这是厨艺赛一集；videosi 11-30 核查 TikTok / IG / YouTube 后未发现第二支同场景真人感复刻，仅一支 3D 卡通版；状态 Just starting。",
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-11-30.json 为准）；抖音今日热搜前 50 未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "待观察：海外 11-26 首现，仅 4 天，国内热榜暂未出现；宠物 AI 喜剧在国内有受众（会说话的动物 / AI 宝宝已验证），窗口刚开",
+   "recipe": {
+    "tool": "Seedance 2.5 / Kling 3.0 / Veo 3.1；或模板站（videosi 10 credits，$8.90/10 credits 起）",
+    "effect": "黑围裙宠物站在料理台前摆盘，倒计时结束所有选手举手，宠物却继续摆盘、偷吃盘里的鱼、对评委喵叫回嘴",
+    "length": "12 秒",
+    "cost": "低：模板站 12 秒约十余元（videosi 10 credits，$8.90/10 credits 起）；自写提示词按模型计费，多次尝试",
+    "difficulty": "低（一张宠物正面照，需露出脸与前腿；土耳其语原声无字幕，宜静音后配中文旁白或字幕）"
+   },
+   "verdict_note": "今日最强新格式之一：220 万播放单帖 + 首现仅 4 天、无第二支同场景复刻，宠物 AI 在国内已被验证。本土化切口：把土耳其语对白换成中文配音 / 字幕（“时间到！”“说了时间到了，儿子”），或换成狗、兔子等宠物参赛；标注 AI 生成、注明与节目无关，是恶搞不是实拍。"
+  },
+  {
+   "name": "Touch My Body 舞 / Touch My Body AI",
+   "format_en": "Touch My Body AI",
+   "score": 81,
+   "scores": {
+    "heat": 33,
+    "ease": 26,
+    "novelty": 22
+   },
+   "verdict": "值得低成本试",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "overseas_first_seen": "2026-11-15（TikTok；videosi）",
+   "overseas_heat": "videosi 2026-11-30：原帖 11-15 TikTok，五名男子水洼球场排成一线跳 Mariah Carey《Touch My Body》，截至 11-30 约 440 万播放；AI 复刻 11-23 起出现（换人进同一队形），CapCut 模板教程同日开始；状态 Just starting，早期扩散中。",
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-11-30.json 为准）；抖音今日热搜前 50 未见同类（#24《迷核舞高燃版》、#46《谭松韵又学会了一支手势舞》均为真人舞蹈，未核实 AI 生成）；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "待观察：海外 11-15 首现，AI 版 11-23 起，国内热榜暂未出现；15 天，群舞类在国内抖音有受众，窗口仍开",
+   "recipe": {
+    "tool": "Seedance 2.5 / Kling 3.0；或 CapCut 模板（11-23 起多支教程）/ 模板站（videosi 10 credits，$8.90/10 credits 起）",
+    "effect": "五人一线站在水洼球场，地面机位拍倒影：前 2 秒只有中间一人动，随后全队遮眼挥臂、弓步、摇头晃脑",
+    "length": "13 秒（或 10 秒前排下蹲版）",
+    "cost": "低：模板站 13 秒约十余元（videosi 10 credits，$8.90/10 credits 起）；CapCut 模板免费",
+    "difficulty": "中低（1–3 张全身照；五人同框易出现人数错乱、腿部粘连，低机位脸部相似度偏弱）"
+   },
+   "verdict_note": "440 万播放原帖 + AI 版刚起步 7 天，群舞换脸是国内抖音验证过的玩法。本土化切口：换成同事 / 室友五人组，或三人闺蜜版，配中文文案“水洼倒影舞”；注意 Mariah Carey 录音版权，用平台曲库版本，标注 AI 生成。"
+  },
+  {
+   "name": "2011 木星事件 / 2011 Jupiter Incident AI",
+   "format_en": "2011 Jupiter Incident AI",
+   "score": 84,
+   "scores": {
+    "heat": 34,
+    "ease": 27,
+    "novelty": 23
+   },
+   "verdict": "值得低成本试",
+   "platforms_overseas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "overseas_first_seen": "2026-11-22（TikTok；videosi）",
+   "overseas_heat": "【11-30 更新】仍在 videosi 周榜，状态 Just starting；今日无新播放量实证。videosi 2026-11-29：虚构 lore 梗——所谓 2011 年 NASA 木星秘密任务、宇航员被巨型金钥匙生物追杀，纯属编造（从未有载人任务飞出月球）；最早帖子 11-22，多为任务日志幻灯片 + 慢速伤感配乐，随后出现 AI 制作的“泄露头盔录像”；详情页 11-28 发布；状态 Just starting，仍在扩散，无单帖播放量实证。",
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-11-30.json 为准）；抖音今日热搜前 50 未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "待观察：海外 11-22 首现，国内热榜暂未出现；已 8 天，伪纪录片 / 泄露录像格式是本雷达少见的非舞蹈新品类，窗口刚开",
+   "recipe": {
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站（videosi 10 credits，$8.90/10 credits 起）",
+    "effect": "7 秒头盔视角“泄露录像”：白衣宇航员对着晃动的头盔镜头尖叫“Help! The keys are chasing me!”，回头见巨型金钥匙，画面 glitch 后变灰噪点",
+    "length": "7 秒",
+    "cost": "低：模板站 7 秒约十余元（videosi 10 credits，$8.90/10 credits 起）；幻灯片版免费（AI 图 + 慢速配乐）",
+    "difficulty": "低（一张正面自拍；头盔特写脸占比大，需清晰亮面照，否则易漂移成原宇航员的脸）"
+   },
+   "verdict_note": "留榜：非舞蹈、非宠物，是伪纪录片 / 泄露录像 lore 梗，国内尚无同类。本土化切口：换成中式 lore——“2011 年某地科考队泄露录像”：宇航服换成科考服、金钥匙换成“会走路的算盘 / 青铜器”，配中文文案“这段录像本不该公开”。必须标注 AI 生成、注明纯属虚构，不得冒充真实事件；NASA / 宇航服元素只作梗，别声称真实任务。"
+  },
+  {
+   "name": "X 战警集结 / To Me My X-Men AI",
+   "format_en": "To Me My X-Men AI",
+   "score": 81,
+   "scores": {
+    "heat": 35,
+    "ease": 24,
+    "novelty": 22
+   },
+   "verdict": "值得低成本试",
+   "platforms_overseas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "overseas_first_seen": "2026-11-23（TikTok；videosi）",
+   "overseas_heat": "【11-30 更新】仍在 videosi 周榜，状态 Just starting；今日无新播放量数据。videosi 2026-11-29：源自 11-23 发布的《复仇者联盟：毁灭日》最终预告——镭射眼触 visor 喊出“To me, my X-Men”，英雄从四面冲入；片方官方 TikTok 截至 11-29 超 1700 万播放；素人 AI 版 11-27 出现，最大一支两天后约 13.3 万播放；状态 Just starting，AI 版刚起步，暂无统一模板与配乐。",
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-11-30.json 为准）；抖音今日热搜前 50 未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "待观察：海外 11-23 首现，国内热榜暂未出现；已 7 天，电影 12-18 北美上映，窗口在预告热度之后，宜在上映前后抢",
+   "recipe": {
+    "tool": "Seedance 2.5（Ultra 档更稳）；或模板站（videosi 10 credits，$8.90/10 credits 起）",
+    "effect": "11 秒：你触碰发光面罩喊出口号，队友依次从烟雾中冲入——紫光双臂、盾牌、金漆脸、双棍、光环拳，战场 + 巨型机器人 + 飞船",
+    "length": "11 秒",
+    "cost": "低：模板站 11 秒约十余元（videosi 10 credits，$8.90/10 credits 起）",
+    "difficulty": "中低（1–3 张照片；7 个快切镜头、面罩遮眼，脸易漂移，需清晰正面照 + Ultra 档）"
+   },
+   "verdict_note": "留榜：预告片官方帖超 1700 万播放，AI 版最大仅约 13.3 万播放，抢的是 AI 重制窗口。本土化切口：别照搬漫威——换成“to me, my 群聊”：宿舍 / 工位 / 球友版，你一声令下队友冲入画面，配中文文案“到我了，我的 X 战警”；标注 AI 生成。注意预告片台词与画面属片方版权，只用素人翻拍版、别直接搬运预告片。"
+  },
+  {
+   "name": "上帝之手 / Hand of God AI",
+   "format_en": "Hand of God AI",
+   "score": 80,
+   "scores": {
+    "heat": 30,
+    "ease": 28,
+    "novelty": 22
+   },
+   "verdict": "值得低成本试",
+   "platforms_overseas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "overseas_first_seen": "2026-11-20（TikTok；videosi）",
+   "overseas_heat": "【11-30 更新】仍在 videosi 周榜，状态 Spreading；今日无新播放量数据。videosi 2026-11-29：11 月 20 日起西班牙语 TikTok 的 CapCut 模板号扩散，两只巨大发光金手把人从地面托起、衣服变成白袍，飞入云端；最大帖截至 11-25 约 10.3 万播放；配乐多为 TikTok 音效“Shofar Celestial”；状态 Spreading。昨日观察池，今日凭模板扩散入选。",
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-11-30.json 为准）；抖音今日热搜前 50 未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "待观察：海外 11-20 首现，国内热榜暂未出现；10 天，最大帖仅约 10.3 万播放，证据弱但成本极低，宜顺手一试",
+   "recipe": {
+    "tool": "Seedance 2.5 / Kling 3.0；或 CapCut“hand of god”模板 / 模板站（videosi 10 credits，$8.90/10 credits 起）",
+    "effect": "5 秒：你走在山坡小路，金手从镜头两侧伸入把你托起，衣服闪变成白袍，飞入云海，配“Shofar Celestial”",
+    "length": "5 秒",
+    "cost": "低：模板站 5 秒约十余元（videosi 10 credits，$8.90/10 credits 起）；CapCut 模板免费",
+    "difficulty": "低（一张全身 / 半身正面照；快推镜头 + 手部闭合易出多指，需重抽）"
+   },
+   "verdict_note": "留榜：5 秒一张照片，模板已扩散。本土化切口：换成“被生活托起”：加班深夜版——金手把工位上的你托起，配中文文案“上帝都看不下去了，亲自来接我下班”；标注 AI 生成。注意宗教意象只作特效梗，别往真实信仰叙事上靠。"
+  },
+  {
+   "name": "November Rain 吉他 Solo / November Rain AI",
+   "format_en": "November Rain AI",
+   "score": 74,
+   "scores": {
+    "heat": 26,
+    "ease": 26,
+    "novelty": 22
+   },
+   "verdict": "观望",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili"
+   ],
+   "overseas_first_seen": "2026-11-12（TikTok；videosi）",
+   "overseas_heat": "videosi 2026-11-30：最早可 dated 的一支 11-12，配文“Perdón Slash…hoy me tocaba a mí”，截至 11-30 约 11.3 万播放；11-18 版约 32.2 万播放；另有金毛犬版等宠物变体；状态 Just starting，仍在缓慢扩散；11 月歌曲季节性回潮，12 月可能回落。",
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-11-30.json 为准）；抖音今日热搜前 50 未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "待观察：海外 11-12 首现，18 天，国内热榜暂未出现；单帖最高仅 32 万播放，热度未达爆款量级",
+   "recipe": {
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站（videosi 10 credits，$8.90/10 credits 起）",
+    "effect": "从沙漠小白教堂走出，航拍俯瞰、环绕、仰拍吉他颈，15 秒弹完《November Rain》吉他 solo 精华段",
+    "length": "15 秒",
+    "cost": "低：模板站 15 秒约十余元（videosi 13 credits，$8.90/10 credits 起）；自写提示词按模型计费",
+    "difficulty": "中（远景人物小、面部相似度弱；手指与琴弦易穿帮，宜选近景多的版本）"
+   },
+   "verdict_note": "观望：格式新但热度证据弱（最高 32 万播放），且是 11 月季节性歌曲，12 月窗口可能收窄；若本周内做，宜选宠物版或“换成国产摇滚 solo”本土化；注意 Guns N' Roses 录音版权，平台可能静音，标注 AI 生成。"
+  }
+ ],
+ "aihot_signals": [
+  {
+   "date": "2026-11-30",
+   "item": "日报：今日安静，无大事发生（11-29 08:00 至 11-30 08:00 无新的 AI 大事）",
+   "signal": "视频相关新信号为零：过去 24 小时精选·模型与精选·产品均为 0 条；7 天模型榜仍是 11-29 的 5 条（MiniMax H3、MAGI-2、Ming-Image-0.2-Design、SWE-2.1、GLM-5.4），无新增。配方不变，仍以 Veo 3.1 / Kling 3.0 / Seedance 2.5 为主。",
+   "source": "日报（/api/v1/agent/daily/2026-11-30，2026-11-30 核实）+ 精选·模型 / 产品 24 小时（0 条）"
+  },
+  {
+   "date": "2026-11-30",
+   "item": "Sand.ai 的 MAGI-2 连续第二日不在当前热点 Top 10",
+   "signal": "新视频模型供给信号继续降级：昨日出榜后今日仍未回榜；1080P 每秒 0.5 元、约为 Seedance 2.5 的 1/10 仍为作者实测说法，未独立核实。配方仍以 Veo 3.1 / Kling 3.0 / Seedance 2.5 为主，MAGI-2 继续观察。",
+   "source": "当前热点（/api/v1/agent/hot，2026-11-30 核实：Top 10 未见 MAGI-2；亦未见 MiniMax H3）"
+  },
+  {
+   "date": "2026-11-30",
+   "item": "MiniMax H3 Family 发布后第 4 天，热点 Top 10 未见",
+   "signal": "H3 旗舰 $0.08/秒、2K 输出的供给信号未进当日热点；配方暂不切换，仍待独立实测。",
+   "source": "当前热点（/api/v1/agent/hot，2026-11-30 核实）"
+  }
+ ],
+ "indie_seed": [],
+ "domestic_today": {
+  "bilibili_ai": "Bilibili 今日前 50：#1《deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】》（114.4 万播放，AI MV 大赛作品登顶）；#28《「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】》（AI 全民制作人参赛作品）。均为 AI 长视频 / 参赛作品，非短格式新发现；昨日 8 个格式今日均未进前 50。",
+  "douyin_ai": "抖音今日热搜（50 条）：无标题直接提及 AI 视频格式；#24《迷核舞高燃版》（热度 7,718,646，舞蹈类，是否 AI 生成未核实）；#46《谭松韵又学会了一支手势舞》（热度 7,623,609，手势舞，是否 AI 生成未核实）。",
+  "note": "与昨日对比：今日新格式 3 个（MasterChef 猫，IG 原帖约 220 万播放；Touch My Body，TikTok 原帖约 440 万播放；November Rain，单帖最高约 32.2 万播放、季节性）；REDRED 舞、PS5 浴缸、2011 木星事件、X 战警集结、上帝之手留榜，分数持平，今日均无新播放量数据；轮换出本期 3 个（拳套敲脸、英雄放克点头舞——仍在周榜但连续两日无新数据；《Deck the Halls》圣诞舞——连续第三日跌出周榜，本期下榜）；观察池另记：功夫火鸡（感恩节 11-26 已过，CapCut 模板约 20.1 万次使用，最热帖破 10 万播放；本土化可迁至年夜饭整活）、爪机宠物（2025-10 首现，2026-02 宝宝版破 500 万播放，11 月宠物版回潮）、感恩节火鸡舞（已过峰）、Polska 跳舞（videosi 详情页 410 已下线、周榜下榜）、圣诞灯妻（videosi 详情页 404、周榜下榜）、奶牛妆（连续 8 日无新播放量数据）、彩纸雨庆祝（连续 6 日无新播放量数据）、墨西哥翼龙（11-14 首现，原片已过峰、进入辟谣+玩梗阶段，连续多日无新播放量数据）、GTA 5 告别（11-11 首现，GTA 6 发售日已过 8 天，连续多日无新数据）、雪人舞（11-08 首现，连续多日无新播放量数据，圣诞簇现剩雪人闺蜜一席（Deck the Halls 本期下榜））、LOVE 倒立（11-15 首现，今日无新数据）、私人飞机下机（11-19 登顶后连续多日无新播放量数据）、If I Was ChatGPT（11-06 首现，热度未证实，单帖仅数十点赞）、Whoville（11-13 首现，单帖不足 1500 播放）、Your Next Opponent Is You（AI 版 11 月扩散，无聚合数据）、Reverse Hurdle（无 AI 版爆量实证，橄榄球国内受众窄）、Tiger Transition（7 月首现，已流行 4.5 个月）、Clone Dance（2023 年老梗，已过峰值）、8 Mile Rap Battle（10-03 首现 7 周未起势，横屏）、火烈鸟漂浮、AI 被捕回眸、Hit the Road Dude、AI wall run、会说话的动物 / AI 宝宝、AI 精灵舞、AI 监控画面（已传入，模板可迁移到新题材）、巨浪、厄齐尔进球换脸、捉弄 AI 面试官、AI 雪花球、AI 歌曲变 MV（11-24 出榜，窗口关闭）、Guzarishon Pe AI（11-20 首现，仍无播放量实证）、ATM Glitch AI（11-10 首现，videosi 已标 Past its peak）、You Are Nice You Are Pretty AI（11-11 首现，宠物夸赞梗，Spreading，暂无播放量实证）、Airport Transition AI（11-16 首现，旅行转场，多为实拍非 AI）、Desi Batman 关联 Kirana Store AI / Sheru AI（印度本土梗，待核查）、GTA 6 洗车任务（11-14 首现，真人洗车帖约 50 万播放，AI 版单帖仅数百至约 1000 播放，证据弱）、You Met Me at a Very Chinese Time（09-02 首现，梗本身已 12 周，原帖 900 万播放、11-13 重剪版破 100 万，AI 版为 PS2 过场动画风）、Come and Get It（10-28 首现，翻拍多仅数百至数千播放，证据弱）、Snowman Bestie（11-18 首现，CapCut 模板教程 11-22 一支约 16.5 万播放，圣诞簇第三席，证据弱）、Cat Taekwondo（2025-10-17 原帖 280 万播放，梗本身已 13 个月，属旧梗重上榜）、AI Letter Cutting ASMR（2025-06-25 首现，videosi 已标 Past its peak）、Big Guy AI（2025-12-27 首现，videosi 已标 Past its peak）、Hanukkah AI（11-15 首现，犹太节日梗，国内受众窄）、Cold Feet Couple AI（2026-07-23 首现，情侣小品梗）、Candle Reveal AI（2025-11-03 首现，蜡烛融化 reveal，旧梗重上榜）、WWE 摔角入场（11-19 首现，今日无新播放量数据，观察池待后续）、乡村蝙蝠侠 / Desi Batman（11-15 首现，今日无新播放量数据，印度本土梗，观察池待后续）、Anone Daisuki（11-10 首现，Just starting，日语歌大臂舞，今日无播放量实证）、Villain AI（11-10 首现，Just starting，反派转椅小品，今日无播放量实证）、Tricycle Crash AI（11-05 首现，Just starting，三轮车撞树整活，今日无播放量实证）、Claw Machine AI（2025-10-25 首现，Spreading，宠物 / 宝宝版回潮）。、《Deck the Halls》圣诞舞（连续第三日跌出 videosi 周榜，11-28、11-29、11-30 均未见，本期下榜）、拳套敲脸（仍在周榜 Spreading，连续两日无新播放量数据，本期轮换）、英雄放克点头舞（仍在周榜 Spreading，连续两日无新播放量数据，本期轮换）",
+  "source": "repo data/2026-11-30.json（Bilibili 50，抓取于 08:21–08:24 CST；抖音 50，官方公开 API）"
+ },
+ "indie_sites": [
+  {
+   "category": "AI 音频与语音",
+   "domain": "voicecursor.ai",
+   "first_seen": "2026-11-30",
+   "industry": "办公效率",
+   "maker": "未公开（PH 发帖团队未具名；hunted by Zac Zuo）",
+   "model": "免费增值",
+   "name": "Voice Cursor",
+   "pricing": "免费起步：免费计划每周 2,000 词、14 天 Pro 试用（据 IG 推广摘要，二手，未独立核实）；PH 标价 0 USD",
+   "sources": [
+    "https://www.producthunt.com/leaderboard/daily/2026/11/29",
+    "https://www.producthunt.com/products/voice-cursor",
+    "https://hunted.space/dashboard/voice-cursor",
+    "https://voicecursor.ai"
+   ],
+   "traction": "PH 11-29 日榜第 1（2026-11-30 12:00 读取，榜单已定榜；hunted.space 11-30 读取：280 票、53 条评论）",
+   "url": "https://voicecursor.ai",
+   "verification": "已核实",
+   "verdict": "跟进",
+   "verdict_note": "PH 日榜第 1；语音转文字 + 跨应用执行是办公真痛点，免费起步可直接试；注意 11-04 已有 IG 推广、产品先于 PH 上线，非全新首发；Pro 定价未公开，实际转写质量与 Action Mode 稳定性待实测。",
+   "viral_channel": "Product Hunt 日榜第 1",
+   "viral_date": "2026-11-29",
+   "what": "语音操控电脑：说话即成格式规范的文字，选中文字语音改写，Action Mode 跨应用执行任务；支持 Mac、Windows、iPhone、Android"
+  },
+  {
+   "category": "开发工具与基础设施",
+   "domain": "skillland.io",
+   "first_seen": "2026-11-30",
+   "industry": "编程开发",
+   "maker": "Evgenii（PH 发帖）",
+   "model": "免费开源",
+   "name": "Skillland",
+   "pricing": "全部免费；校验器开源 MIT",
+   "sources": [
+    "https://www.producthunt.com/leaderboard/daily/2026/11/29",
+    "https://www.producthunt.com/products/skillland",
+    "https://hunted.space/dashboard/skillland",
+    "https://skillland.io"
+   ],
+   "traction": "PH 11-29 日榜第 2（2026-11-30 12:00 读取，榜单已定榜；hunted.space 11-30 读取：192 票）",
+   "url": "https://skillland.io",
+   "verification": "已核实",
+   "verdict": "跟进",
+   "verdict_note": "PH 日榜第 2；4,462 个热门技能已评分，58 条规则条条有出处，agent 技能生态缺的就是这把尺子；注意作者自述：分数只衡量 SKILL.md 写得规不规范，不是技能本身好不好用；无付费点，商业模式未明，但工具价值实。",
+   "viral_channel": "Product Hunt 日榜第 2",
+   "viral_date": "2026-11-29",
+   "what": "给 Claude Code / Codex / Cursor 的 agent 技能（SKILL.md）打分：58 条有据规则，附完整报告、浏览器内校验器、GitHub Action 与 npm CLI"
+  },
+  {
+   "category": "内容与社交玩法",
+   "domain": "nashra.ai",
+   "first_seen": "2026-11-30",
+   "industry": "营销与获客",
+   "maker": "未公开（PH 论坛发帖人 Mo Hakeem，未核实是否为创始人）",
+   "model": "免费增值",
+   "name": "Nashra",
+   "pricing": "500 订阅者以内免费；付费价官网未公开（PH 发帖，2026-11-30 核实）",
+   "sources": [
+    "https://www.producthunt.com/leaderboard/daily/2026/11/29",
+    "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
+    "https://nashra.ai"
+   ],
+   "traction": "PH 11-29 日榜第 3（2026-11-30 12:00 读取，榜单已定榜；票数未在页面文本中显示，未编造）",
+   "url": "https://nashra.ai",
+   "verification": "已核实",
+   "verdict": "观望",
+   "verdict_note": "PH 日榜第 3；“把关注转成客户”是专家的真痛点，500 订阅者免费可直接试；注意这是 2026-06-25 首发产品的第二次上线，非全新产品，AI 跟进只是功能之一、非核心；付费价与留存数据未公开。",
+   "viral_channel": "Product Hunt 日榜第 3",
+   "viral_date": "2026-11-29",
+   "what": "专家主页（Expert Hub）：发专业内容、AI agent 在 Claude / ChatGPT 里跟进读者，把社交媒体的关注转成客户"
+  }
+ ],
+ "backtest": {
+  "conclusion": "按格式级滞后约 4–5 周算，10 月初海外起势的 CCTV 历史 / 灵异版，本应在 11 月初就进入国内观察池；本雷达若当时已运行，武松打虎可提前约 1 个月进入“值得低成本试”名单，而不是等国内报道后再追。",
+  "note": "用户原说法“一个多月前在海外就开始火了”在格式层面成立：AI CCTV 格式 2025 年 7 月动物版已火，2026 年 10 月初历史 / 灵异版在海外起势；但武松打虎这一条本身海外出现（11-07）只比国内报道（11-09）早约 2 天。机会不在跟拍同一条，而在格式刚在海外起势时就搬运与本土化。",
+  "timeline": [
+   {
+    "date": "2025-07",
+    "event": "AI CCTV 动物版（兔子蹦床）TikTok 爆火，格式起源（KreatorFlow 指南）"
+   },
+   {
+    "date": "2026-10-07",
+    "event": "“CCTV AI Trend”教学贴发布（IG @naise_ai，Seedance 2.5 / Flow 工作流）"
+   },
+   {
+    "date": "2026-10-13",
+    "event": "特朗普与老虎 AI 视频（Truth Social @realDonaldTrump）"
+   },
+   {
+    "date": "2026-10-19",
+    "event": "约克郡老虎袭击疑似 AI 造假事件发酵"
+   },
+   {
+    "date": "2026-10-21",
+    "event": "多机位深夜 CCTV 灵异合集（IG，画面时间戳 10-21）"
+   },
+   {
+    "date": "2026-11-07",
+    "event": "武松打虎“CAM 05 景阳冈”剪辑出现在海外 FB / IG（检索到的最早海外帖）"
+   },
+   {
+    "date": "2026-11-09",
+    "event": "半月谈、新京报集中报道“古早监控”走红，国内出圈"
+   },
+   {
+    "date": "2026-11-10",
+    "event": "封面评论等持续跟进，讨论真假边界"
+   }
+  ],
+  "title": "武松打虎回测：格式级滞后约 4–5 周，单条滞后约 2 天"
+ },
+ "method": {
+  "domestic_check": "国内状态以当日 repo 热榜 data/<date>.json 快照为准；“未见”指当日热榜前 50 未见，不等于国内从未出现过。",
+  "overseas_check": "海外热度来自公开指南、检索结果与平台公开帖的二手汇总；未直接读取 TikTok / Instagram 趋势页（需登录或地区限制），未编造任何播放量。本期工具侧更正（沿用 11-25）：多家 11 月指南一致转述 OpenAI 帮助中心——Sora 网页与 App 已于 2026-04-26 停服，API 于 2026-09-24 关闭；各格式配方以 Veo 3.1 / Kling 3.0 / Seedance 2.5 为主。",
+  "scoring": "三维度：海外热度 40 / 复刻容易度 30 / 新颖度 30；评分是主观判断，依据写在每条理由里，不是真实市场统计数字。",
+  "verdicts": [
+   "值得低成本试：海外已验证、国内热榜未见、单条成本低",
+   "观望：已传入正热但成本高，或本土化风险大",
+   "已传入别追了：国内已爆，跟拍同一条无窗口（模板可迁移）"
+  ]
+ },
+ "channel_health": {
+  "Bilibili / 抖音热榜（repo data）": "正常：data/2026-11-30.json（Bilibili 50；抖音 50，官方公开 API 供数；本地 clone 文件抓取于 08:21–08:24 CST）",
+  "Bilibili 午间快照（shared-snapshots）": "未采用：bilibili-popular-midday.json 抓取于 09:59 CST，至出刊已超 90 分钟，按口径未采用",
+  "GitHub 共享快照（shared-snapshots）": "未采用：github-pool-snapshot.json 抓取于 08:39 CST，至出刊已超 90 分钟，按口径未采用",
+  "Hacker News 前页": "正常：无符合门槛（前页 ≥300 分）的 AI 独立站新发现；353 分的 bannedfromgoogle.com 非 AI 站，未入表",
+  "Product Hunt 日榜": "正常（browser.open 读取）：11-29 日榜已定榜；前 5 中 Voice Cursor、Skillland、Nashra 入表；Earth Now（Mac 壁纸）与 IconJar 3（图标库）非 AI 未入表；第 6 名 GLM-5.4 为大厂模型（Z.ai），未入表",
+  "V2EX 分享创造": "失败：/go/creative 返回“节点未找到”，连续第五日；本期未从 V2EX 猎取",
+  "日报 REST（/api/v1/agent*）": "正常：/api/v1/agent/daily/2026-11-30 200（当日头条：今日安静，无大事发生）；ai-models 与 ai-products 过去 24 小时均为 0 条；7 天模型榜 5 条与昨日相同；注意：本轮首次遇到 406 compression required，curl 需加 --compressed 才能取数",
+  "日报 RSS（feed.xml / feed/daily.xml）": "未拉取：本期以 REST 为准；curl 需加 --compressed，否则接口返回 406 compression required（2026-11-30 核实）"
+ },
+ "sources": [
+  "日报 2026-11-30（/api/v1/agent/daily/2026-11-30，2026-11-30 核实；当日头条：今日安静，无大事发生）",
+  "当前热点（/api/v1/agent/hot，2026-11-30 核实：Top 10 未见 MAGI-2 与 MiniMax H3；第 7 名腾讯 Chatterfly 语音助手为音频产品，非视频相关）",
+  "精选·模型 24 小时（/api/v1/agent/latest?category=ai-models，2026-11-30 核实：0 条；7 天 5 条，与昨日相同）",
+  "精选·产品 24 小时（/api/v1/agent/latest?category=ai-products，2026-11-30 核实：0 条；7 天 10 条中无视频相关新品）",
+  "repo data/2026-11-30.json（Bilibili 50；抖音 50，官方公开 API；抓取于 08:21–08:24 CST）",
+  "videosi.io/trending/2026-11-30（本周 66 个新趋势，538 个在榜；MasterChef 猫、November Rain、Touch My Body 今日新上榜）",
+  "videosi.io/masterchef-cat-ai（11-26 首现，Just starting；IG 原帖截至 11-30 约 220 万播放；未见第二支同场景真人感复刻）",
+  "videosi.io/touch-my-body-ai（11-15 首现，Just starting；原帖截至 11-30 约 440 万播放；AI 版 11-23 起，CapCut 模板教程同日开始）",
+  "videosi.io/november-rain-ai（11-12 首现，Just starting；11-18 版截至 11-30 约 32.2 万播放；11 月歌曲季节性回潮）",
+  "videosi.io/redred-ai（11-20 首现，Just starting；详情页最后更新 11-28，今日无新数据）",
+  "videosi.io/ps5-bathtub-ai（11-14 首现，Just starting；详情页最后更新 11-29，今日无新数据；原帖截至 11-29 约 9360 万播放）",
+  "videosi.io/2011-jupiter-incident-ai（11-22 首现，Just starting；今日无新播放量实证）",
+  "videosi.io/to-me-my-x-men-ai（11-23 首现，Just starting；今日无新数据）",
+  "videosi.io/hand-of-god-ai（11-20 首现，Spreading；今日无新数据）",
+  "Product Hunt 日榜 2026-11-29（Voice Cursor 第 1、Skillland 第 2、Nashra 第 3；2026-11-30 读取）",
+  "Hacker News 前页（2026-11-30 读取：无符合门槛的 AI 独立站新发现）",
+  "V2EX /go/creative（2026-11-30 读取失败：返回“节点未找到”，连续第五日）"
+ ]
+}
