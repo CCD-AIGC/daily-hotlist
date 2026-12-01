@@ -2,13 +2,17 @@
 """Build the static RSS + JSON API for CCD-AIGC/daily-hotlist.
 
 Reads data/*.json (ai-intel / repo-radar / content-radar / ai-news /
-hotlist / tracker) and writes, all under the repo root:
+hotlist / tracker / executives) and writes, all under the repo root:
 
   feed.xml, feed/ai-intel.xml, feed/repo-radar.xml,
   feed/content-radar.xml, feed/indie-sites.xml, feed/daily.xml,
+  feed/executives.xml,
   api/v1/latest.json, api/v1/hot.json, api/v1/daily/YYYY-MM-DD.json,
-  api/v1/search.json, api/v1/ai-news.json, api/v1/index.json,
-  openapi.json, agent.md, feed.html
+  api/v1/search.json, api/v1/ai-news.json, api/v1/executives.json,
+  api/v1/index.json, openapi.json, agent.md, feed.html
+
+The executives channel is separate: its items are NOT mixed into
+feed.xml / api/v1/latest.json / api/v1/hot.json / api/v1/search.json.
 
 Stdlib only. No network. No arguments. Dates are never hardcoded:
 everything is scanned from data/*.json, windows are relative to the
@@ -29,11 +33,13 @@ CST = timezone(timedelta(hours=8))
 # Fallback slot time per series, used only when the source JSON has no
 # usable fetched_at_cst / generated_at_cst. Never the script run time.
 SLOT = {"ai-intel": (8, 30), "repo-radar": (8, 30),
-        "content-radar": (12, 0), "ai-news": (9, 51)}
-PRIORITY = {"ai-intel": 0, "repo-radar": 1, "content-radar": 2, "indie": 3}
+        "content-radar": (12, 0), "ai-news": (9, 51),
+        "executives": (9, 31)}
+PRIORITY = {"ai-intel": 0, "repo-radar": 1, "content-radar": 2, "indie": 3,
+            "executives": 4}
 CATEGORY = {"ai-intel": "AI商业情报", "repo-radar": "GitHub早期爆款",
             "content-radar": "AI内容格式", "indie": "AI独立站",
-            "ai-news": "AI创业信息流"}
+            "ai-news": "AI创业信息流", "executives": "上市公司高管"}
 ARCHIVE = {"ai-intel": "archive/ai-intel-{d}.html",
            "repo-radar": "archive/repo-radar-{d}.html",
            "content-radar": "archive/content-radar-{d}.html",
@@ -88,10 +94,11 @@ def trunc(s, n):
 
 
 def parse_time(raw, date, source):
-    """Parse 'YYYY-MM-DD HH:MM' (tolerates a leading '约'). Falls back
-    to the series' daily slot time on the file date. Never now()."""
+    """Parse 'YYYY-MM-DD HH:MM' or ISO 'YYYY-MM-DDTHH:MM:SS+08:00'
+    (tolerates a leading '约'). Falls back to the series' daily slot
+    time on the file date. Never now()."""
     if raw:
-        m = re.search(r"(\d{4})-(\d{2})-(\d{2})\s*(?:约\s*)?(\d{1,2}):(\d{2})",
+        m = re.search(r"(\d{4})-(\d{2})-(\d{2})[T\s]*(?:约\s*)?(\d{1,2}):(\d{2})",
                       str(raw))
         if m:
             y, mo, d, h, mi = map(int, m.groups())
@@ -268,15 +275,76 @@ def build_items():
     return uniq
 
 
+def build_executives_items():
+    """Scan data/executives-YYYY-MM-DD.json -> items (newest first).
+
+    Separate from build_items(): the executives channel is NOT part of
+    the main feed / latest.json / hot.json / search.json. Window is the
+    last 30 days relative to the latest executives file date, so the
+    channel still works before the first real data file lands (empty
+    feed, no error).
+    """
+    items = []
+    data_dir = ROOT / "data"
+    if not data_dir.is_dir():
+        return items
+    for path in sorted(data_dir.glob("executives-[0-9]*.json")):
+        m = re.fullmatch(r"executives-(\d{4}-\d{2}-\d{2})\.json",
+                         path.name)
+        if not m:
+            continue
+        date = m.group(1)
+        try:
+            d = load_json(path)
+        except Exception:
+            continue
+        for i, it in enumerate(d.get("items", [])):
+            person = (it.get("person", "") or "").strip()
+            org = (it.get("org", "") or "").strip()
+            title_raw = (it.get("title", "") or "").strip()
+            if not person or not title_raw:
+                continue
+            who = f"{person}（{org}）" if org else person
+            typ = (it.get("type", "") or "").strip()
+            summary = trunc(it.get("summary", ""), 300)
+            if typ:
+                summary = f"【{typ}】{summary}"
+            src = (it.get("source", "") or "").strip()
+            if src:
+                summary = f"{summary}（来源：{src}）"
+            link = (it.get("link", "") or "").strip()
+            dt = parse_time(it.get("published_at"), date, "executives")
+            items.append({
+                "id": f"executives-{yyyymmdd(date)}-{i:02d}",
+                "title": trunc(f"{who}：{title_raw}", 90),
+                "summary": summary,
+                "link": link or f"{BASE}/data/executives-{date}.json",
+                "source_url": link,
+                "category": CATEGORY["executives"],
+                "source": "executives",
+                "score": None,
+                "verdict": typ or None,
+                "published_at": iso(dt),
+                "date": date,
+                "_dt": dt, "_pri": PRIORITY["executives"], "_seq": i,
+            })
+    items.sort(key=lambda x: (-x["_dt"].timestamp(), x["_seq"]))
+    return items
+
+
 def pub(item):
     return {k: v for k, v in item.items() if not k.startswith("_")}
 
 
 # ---------------------------------------------------------------- rss
 
-def rss_doc(title, desc, self_path, items):
-    last = rfc2822(items[0]["_dt"]) if items else rfc2822(
-        datetime.now(CST))
+def rss_doc(title, desc, self_path, items, fallback_dt=None):
+    if items:
+        last = rfc2822(items[0]["_dt"])
+    elif fallback_dt is not None:
+        last = rfc2822(fallback_dt)
+    else:
+        last = rfc2822(datetime.now(CST))
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
            "<channel>", f"<title>{esc(title)}</title>",
@@ -321,6 +389,9 @@ def feed_html(all_items, ref_date, per_day):
          "feed/content-radar.xml"),
         ("新爆款AI独立站 feed/indie-sites.xml", "每天 0–5 个首次发现",
          "feed/indie-sites.xml"),
+        ("上市公司高管追踪 feed/executives.xml",
+         "每天约 09:31，9 位高管的言论、公司动作与投资动作",
+         "feed/executives.xml"),
         ("日报 feed/daily.xml", "一天一条，各系列条数汇总",
          "feed/daily.xml"),
     ]
@@ -371,13 +442,14 @@ document.querySelectorAll('[data-copy]').forEach(function(b){
 <header class="hero"><div class="wrap" style="padding-bottom:0">
 <span class="date-pill">更新于 {esc(ref_date)}</span>
 <h1>AI Radar RSS 订阅</h1>
-<p>每天的原创筛选，不是转载聚合：AI商业情报 TOP7、GitHub 24h 快涨仓库、海外先火国内未火的 AI 视频格式、新爆款 AI 独立站。</p>
+<p>每天的原创筛选，不是转载聚合：AI商业情报 TOP7、GitHub 24h 快涨仓库、海外先火国内未火的 AI 视频格式、新爆款 AI 独立站、上市公司高管追踪。</p>
 <p>{esc(latest_line)}</p>
 </div></header>
 <div class="wrap">
 <h2>这是什么<small>订阅方式、多久更新、给谁用</small></h2>
 <div class="note-box"><ul>
 <li>主源 feed.xml 每天更新：AI 商业情报（08:30）、GitHub 早期爆款雷达（08:30）、AI 内容雷达（12:00）三个主力系列混合，按发布时间倒序，近 30 天、最多 50 条。</li>
+<li>上市公司高管追踪不在主源 feed.xml 里，单独订阅 feed/executives.xml，每天约 09:31 更新，近 30 天。</li>
 <li>给 agent 用的 JSON API 在 api/v1/：latest.json（近 7 天，最多 100 条）、hot.json（当天评分最高前 10 条）、daily/ 按天拆分、search.json 全量索引、ai-news.json（最新一期标题 + 原文链接）。说明见 agent.md，接口定义见 openapi.json。</li>
 <li>这是静态文件托管，没有服务器：?limit= / ?window= / ?q= 不是服务器端参数，客户端拿到 JSON 后自己按 limit / window / category 过滤。建议 30 分钟刷一次，不要每分钟刷。</li>
 <li>GitHub Pages 的静态文件没有精细的 Cache-Control / ETag 控制；feed.xml 的 Content-Type 可能是 application/xml 而不是 application/rss+xml，这是 GitHub Pages 的默认行为，订阅器一般都能正常解析。</li>
@@ -412,7 +484,7 @@ document.querySelectorAll('[data-copy]').forEach(function(b){
 def agent_md():
     return f"""# CCD-AIGC daily-hotlist — 给 agent 的订阅与调用说明
 
-> 每天的原创筛选，不是转载聚合：AI 商业情报 TOP7、GitHub 24h 快涨仓库、海外先火国内未火的 AI 视频格式、新爆款 AI 独立站。
+> 每天的原创筛选，不是转载聚合：AI 商业情报 TOP7、GitHub 24h 快涨仓库、海外先火国内未火的 AI 视频格式、新爆款 AI 独立站、上市公司高管追踪。
 > 全部内容由 CCD-AIGC/daily-hotlist 每天定时生成，托管在 GitHub Pages 上。
 
 ## 订阅（RSS 2.0）
@@ -430,6 +502,7 @@ def agent_md():
 {BASE}/feed/repo-radar.xml    # GitHub 早期爆款雷达，每天 08:30
 {BASE}/feed/content-radar.xml # AI 内容雷达（只含“值得低成本试”），每天 12:00
 {BASE}/feed/indie-sites.xml   # 新爆款 AI 独立站，每天 0–5 个首次发现
+{BASE}/feed/executives.xml    # 上市公司高管追踪，每天约 09:31
 {BASE}/feed/daily.xml         # 一天一条，各系列条数汇总
 ```
 
@@ -443,6 +516,7 @@ def agent_md():
 {BASE}/api/v1/daily/2026-11-19.json  # 按天拆分，一天一个文件
 {BASE}/api/v1/search.json            # 全量索引：id / title / summary / category / date
 {BASE}/api/v1/ai-news.json           # 最新一期 AI 创业信息流：标题 + 原文链接
+{BASE}/api/v1/executives.json        # 上市公司高管追踪：近 30 天条目
 {BASE}/api/v1/index.json             # 端点目录 + 各系列最新数据文件链接
 ```
 
@@ -453,7 +527,7 @@ def agent_md():
 ## 刷新频率
 
 建议 30 分钟刷一次，不要每分钟刷。GitHub Pages 的静态文件没有精细的
-Cache-Control / ETag 控制。每天的新内容在北京时间 08:30（情报、雷达）、
+Cache-Control / ETag 控制。每天的新内容在北京时间 08:30（情报、雷达）、09:31（高管追踪）、
 09:51（信息流）、12:00（内容雷达）、21:10（跟踪器）前后陆续上线。
 
 ## 字段含义（统一条目模型）
@@ -463,13 +537,13 @@ Cache-Control / ETag 控制。每天的新内容在北京时间 08:30（情报�
 | id | 稳定编号，格式 `{{source}}-{{YYYYMMDD}}-{{序号}}`，重复生成不变 |
 | title | 标题；ai-intel 是 `公司：事件` 前 60 字；雷达是 `[GitHub雷达 89分] 仓库 — 一句话做什么`；内容雷达是 `[内容雷达 87分] 格式名 — 值得低成本试` |
 | summary | 摘要，不超过 300 字；ai-intel 用 commercial_value 原文，雷达用 `星数★ · 增速依据 · 上手：做法` |
-| link | 链回我们自己的存档页（`archive/...-YYYY-MM-DD.html`），不要直接当原文链接用 |
+| link | 链回我们自己的存档页（`archive/...-YYYY-MM-DD.html`），不要直接当原文链接用；高管追踪没有存档页，link 是原文链接，无原文链接时链到当日 data 文件 |
 | source_url | 外部原文链接，有就填，没有为空 |
-| category | AI商业情报 / GitHub早期爆款 / AI内容格式 / AI独立站 |
-| source | ai-intel / repo-radar / content-radar / indie |
+| category | AI商业情报 / GitHub早期爆款 / AI内容格式 / AI独立站 / 上市公司高管 |
+| source | ai-intel / repo-radar / content-radar / indie / executives |
 | score | 评分（有就填）；ai-intel TOP7 本身没有评分，填 null，不要自己编一个 |
-| verdict | 结论，如“值得低成本试”；没有就不填 |
-| published_at | 发布时间，`YYYY-MM-DDTHH:MM:SS+08:00`，取各 JSON 的 fetched_at_cst / generated_at_cst，没有就用当天档期时间（08:30 / 12:00），不是生成脚本的运行时间 |
+| verdict | 结论，如“值得低成本试”；高管追踪填 type（言论 / 公司动作 / 投资动作）；没有就不填 |
+| published_at | 发布时间，`YYYY-MM-DDTHH:MM:SS+08:00`，取各 JSON 的 fetched_at_cst / generated_at_cst / published_at，没有就用当天档期时间（08:30 / 09:31 / 12:00），不是生成脚本的运行时间 |
 | date | 所属日期 `YYYY-MM-DD` |
 
 ## 示例
@@ -480,6 +554,9 @@ curl -s {BASE}/api/v1/latest.json | head -c 1000
 
 # 取当天评分最高的 10 条
 curl -s {BASE}/api/v1/hot.json
+
+# 取高管追踪近 30 天的条目
+curl -s {BASE}/api/v1/executives.json | head -c 1000
 
 # 按天取
 curl -s {BASE}/api/v1/daily/2026-11-19.json
@@ -510,7 +587,7 @@ curl -s {BASE}/feed.xml | head -20
 def openapi_doc():
     desc = ("CCD-AIGC daily-hotlist 的静态 RSS + JSON API：每天的原创筛选——"
             "AI商业情报 TOP7、GitHub 24h 快涨仓库、海外先火的 AI 视频格式、"
-            "新爆款 AI 独立站。\n\n"
+            "新爆款 AI 独立站、上市公司高管的公开言论与投资动作。\n\n"
             "诚实说明：这是静态文件托管在 GitHub Pages 上，没有服务器。"
             "?limit= / ?window= / ?q= 不是服务器端参数，客户端拿到 "
             "latest.json / search.json 后自己按 limit / window / category "
@@ -524,12 +601,14 @@ def openapi_doc():
         ("/feed/repo-radar.xml", "分类源 RSS：GitHub 早期爆款雷达"),
         ("/feed/content-radar.xml", "分类源 RSS：AI 内容雷达（值得低成本试）"),
         ("/feed/indie-sites.xml", "分类源 RSS：新爆款 AI 独立站"),
+        ("/feed/executives.xml", "分类源 RSS：上市公司高管追踪"),
         ("/feed/daily.xml", "日报 RSS：一天一条，各系列条数汇总"),
         ("/api/v1/latest.json", "近 7 天全部条目，最多 100 条"),
         ("/api/v1/hot.json", "当天评分最高的前 10 条"),
         ("/api/v1/daily/{date}.json", "按天拆分，一天一个文件，{date} 如 2026-11-19"),
         ("/api/v1/search.json", "全量索引：id / title / summary / category / date"),
         ("/api/v1/ai-news.json", "最新一期 AI 创业信息流：标题 + 原文链接"),
+        ("/api/v1/executives.json", "上市公司高管追踪：近 30 天条目"),
         ("/api/v1/index.json", "端点目录 + 各系列最新数据文件链接"),
         ("/agent.md", "给 agent 的订阅与调用说明"),
         ("/feed.html", "给人看的订阅展示页"),
@@ -633,6 +712,30 @@ def main():
         "feed/daily.xml", daily_items))
 
     now = datetime.now(CST)
+
+    # ---- executives channel: separate from the main feed / latest /
+    # hot / search — its items never enter build_items().
+    exec_items = build_executives_items()
+    if exec_items:
+        exec_ref = max(it["date"] for it in exec_items)
+        exec_ref_dt = datetime.fromisoformat(exec_ref + "T00:00:00+08:00")
+        exec_win = exec_ref_dt - timedelta(days=29)
+        exec30 = [it for it in exec_items if it["_dt"] >= exec_win][:50]
+        exec_fallback = exec_items[0]["_dt"]
+    else:
+        exec_ref, exec30 = None, []
+        exec_fallback = datetime(ref_dt.year, ref_dt.month, ref_dt.day,
+                                 9, 31, tzinfo=CST)
+    write(ROOT / "feed" / "executives.xml", rss_doc(
+        "CCD-AIGC AI Radar — 上市公司高管追踪",
+        "每天约 09:31：段永平、雷军、马斯克、俞敏洪、董明珠、黄仁勋、"
+        "刘强东、何小鹏、朱啸虎 9 位高管的公开言论、公司动作与投资动作。",
+        "feed/executives.xml", exec30, fallback_dt=exec_fallback))
+    dump_json(ROOT / "api" / "v1" / "executives.json", {
+        "generated_at": iso(now), "window_days": 30,
+        "date": exec_ref, "count": len(exec30),
+        "items": [pub(it) for it in exec30]})
+
     latest7 = [pub(it) for it in items if in7(it)][:100]
     dump_json(ROOT / "api" / "v1" / "latest.json", {
         "generated_at": iso(now), "window_days": 7,
@@ -692,6 +795,8 @@ def main():
         ("content-radar", "content-radar-[0-9]*.json",
          "archive/content-radar-{d}.html"),
         ("ai-news", "ai-[0-9]*.json", "archive/ai-{d}.html"),
+        ("executives", "executives-[0-9]*.json",
+         "data/executives-{d}.json"),
         ("hotlist", "[0-9]*.json", "archive/{d}.html"),
         ("tracker", "tracker-[0-9]*.json", "tracker.html"),
     ]:
@@ -708,11 +813,13 @@ def main():
             "feed_content_radar": "feed/content-radar.xml",
             "feed_indie_sites": "feed/indie-sites.xml",
             "feed_daily": "feed/daily.xml",
+            "feed_executives": "feed/executives.xml",
             "latest": "api/v1/latest.json",
             "hot": "api/v1/hot.json",
             "daily": "api/v1/daily/{YYYY-MM-DD}.json",
             "search": "api/v1/search.json",
             "ai_news": "api/v1/ai-news.json",
+            "executives": "api/v1/executives.json",
             "openapi": "openapi.json",
             "agent": "agent.md",
             "feed_html": "feed.html",
@@ -735,6 +842,9 @@ def main():
     print(f"api/v1/latest.json: {len(latest7)} items, "
           f"latest: {latest7[0]['published_at'] if latest7 else '-'}")
     print(f"api/v1/hot.json: {min(10, len(today))} items")
+    print(f"feed/executives.xml: {len(exec30)} items")
+    print(f"api/v1/executives.json: {len(exec30)} items, "
+          f"latest: {exec_ref}")
     print(f"api/v1/daily: {len(per_day)} files")
     print(f"api/v1/search.json: {len(items)} items")
     print(f"ref_date: {ref_date}")
