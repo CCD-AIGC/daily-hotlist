@@ -71,9 +71,10 @@ def potential_cards(day):
         if c:
             cats[c] = cats.get(c, 0) + 1
         cat_chip = f'<span class="tag">{esc(c)}</span>' if c else ""
+        score_chip = f'<span class="tag">潜力评分 {o["score"]} / 100</span>' if o.get("score") is not None else ""
         setup_line = f'<p>上手：{esc(o["setup"].removeprefix("上手："))}</p>' if o.get("setup") else ""
         cards.append(
-            f'<article class="card"><div class="card-top"><span class="tag">潜力评分 {o["score"]} / 100</span>'
+            f'<article class="card"><div class="card-top">{score_chip}'
             f'<span class="badge same">★ {o["stars"]:,}</span></div>'
             f'<h3>{repo_link(o["repo"])}</h3>'
             + (f'<p>{cat_chip}</p>' if cat_chip else "")
