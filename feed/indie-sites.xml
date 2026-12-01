@@ -6,7 +6,47 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Mon, 30 Nov 2026 04:10:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 04:10:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] Fere AI 2.0（fereai.xyz）— AI 交易 agent：选现成 agent，用 plain English 策略说明 + 完整回测，自动交易美股、…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-01.html</link>
+<guid isPermaLink="false">indie-20261201-00</guid>
+<pubDate>Tue, 01 Dec 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 1；现成 agent + 完整回测 + Coinbase 托管钱包，模式清晰可直接小额试；注意 1.0 自 2026-04-30 已上线，本次为 2.0 上线，非全新首发；真金白银交易有风险，创始人自己也建议先小额观察几周。分类备注：12 行业无金融 / 投资类，最接近为电商与消费（面向散户的消费级投资产品）。</description>
+</item>
+<item>
+<title>[新站 跟进] Episode（useepisode.com）— 给营销人的 AI 建站平台：把 URL、Figma、Claude Design 或提示词变成品牌落地页 + 配套广…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-01.html</link>
+<guid isPermaLink="false">indie-20261201-01</guid>
+<pubDate>Tue, 01 Dec 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 2；从 brief 到上线 + 测试的全链路是营销人的真痛点，免费计划可直接试；注意 PH 上线于 2026-11-23，近 7 天内，仍算新站；付费价未公开，实际转化提升待实测。</description>
+</item>
+<item>
+<title>[新站 观望] fastn（fastn.ai）— AI agent 给 SaaS 产品内置集成：1,000+ 现成集成或一句话描述新建，客户自助定制，API 变更后 agent 自…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-01.html</link>
+<guid isPermaLink="false">indie-20261201-02</guid>
+<pubDate>Tue, 01 Dec 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 3；嵌入式集成是 SaaS 的真痛点，免费 3 连接可直接试；注意产品自 2024-07 已上线，本次为再次上线，非新站；HP 降本 75%、Belami 降本 50% 为创始人自述，未独立核实。</description>
+</item>
+<item>
+<title>[新站 跟进] AEOsome（aeosome.com）— 让电商店铺的产品被 AI 助手推荐：监测 ChatGPT 等助手是否推荐自家产品，审计、给修复建议、再验证，支持 Sho…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-01.html</link>
+<guid isPermaLink="false">indie-20261201-03</guid>
+<pubDate>Tue, 01 Dec 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 4；GEO（AI 搜索优化）是 2026 年电商新需求，免费扫描可直接试；注意团队 2020 年起做 SilFer Bots（1,500+ 店铺），本次为新产品线，非全新团队；AppSumo 买断价未在页面标出，需点进 AppSumo 查看。</description>
+</item>
+<item>
+<title>[新站 跟进] CrowdGPT（crowdgpt.net）— 众包训练 AI：用全球闲置游戏电脑（RTX 显卡）分布式训练一个共享开源模型，不建数据中心，$0 成本</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-01.html</link>
+<guid isPermaLink="false">indie-20261201-04</guid>
+<pubDate>Tue, 01 Dec 2026 04:10:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>HN 350 分；“人人电脑训大模型”是新颖的分布式训练路线，客户端开源可直接装；注意训练质量与经济模型均未验证，属早期实验项目，观望其基准成绩再深入。</description>
+</item>
 <item>
 <title>[新站 跟进] Voice Cursor（voicecursor.ai）— 语音操控电脑：说话即成格式规范的文字，选中文字语音改写，Action Mode 跨应用执行任务；支持 M…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-30.html</link>

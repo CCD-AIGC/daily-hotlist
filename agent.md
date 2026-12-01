@@ -1,6 +1,6 @@
 # CCD-AIGC daily-hotlist — 给 agent 的订阅与调用说明
 
-> 每天的原创筛选，不是转载聚合：AI 商业情报 TOP7、GitHub 24h 快涨仓库、海外先火国内未火的 AI 视频格式、新爆款 AI 独立站。
+> 每天的原创筛选，不是转载聚合：AI 商业情报 TOP7、GitHub 24h 快涨仓库、海外先火国内未火的 AI 视频格式、新爆款 AI 独立站、上市公司高管追踪。
 > 全部内容由 CCD-AIGC/daily-hotlist 每天定时生成，托管在 GitHub Pages 上。
 
 ## 订阅（RSS 2.0）
@@ -18,6 +18,7 @@ https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml      # AI 商业情�
 https://ccd-aigc.github.io/daily-hotlist/feed/repo-radar.xml    # GitHub 早期爆款雷达，每天 08:30
 https://ccd-aigc.github.io/daily-hotlist/feed/content-radar.xml # AI 内容雷达（只含“值得低成本试”），每天 12:00
 https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml   # 新爆款 AI 独立站，每天 0–5 个首次发现
+https://ccd-aigc.github.io/daily-hotlist/feed/executives.xml    # 上市公司高管追踪，每天约 09:31
 https://ccd-aigc.github.io/daily-hotlist/feed/daily.xml         # 一天一条，各系列条数汇总
 ```
 
@@ -31,6 +32,7 @@ https://ccd-aigc.github.io/daily-hotlist/api/v1/hot.json               # 当天�
 https://ccd-aigc.github.io/daily-hotlist/api/v1/daily/2026-11-19.json  # 按天拆分，一天一个文件
 https://ccd-aigc.github.io/daily-hotlist/api/v1/search.json            # 全量索引：id / title / summary / category / date
 https://ccd-aigc.github.io/daily-hotlist/api/v1/ai-news.json           # 最新一期 AI 创业信息流：标题 + 原文链接
+https://ccd-aigc.github.io/daily-hotlist/api/v1/executives.json        # 上市公司高管追踪：近 30 天条目
 https://ccd-aigc.github.io/daily-hotlist/api/v1/index.json             # 端点目录 + 各系列最新数据文件链接
 ```
 
@@ -41,7 +43,7 @@ https://ccd-aigc.github.io/daily-hotlist/api/v1/index.json             # 端点�
 ## 刷新频率
 
 建议 30 分钟刷一次，不要每分钟刷。GitHub Pages 的静态文件没有精细的
-Cache-Control / ETag 控制。每天的新内容在北京时间 08:30（情报、雷达）、
+Cache-Control / ETag 控制。每天的新内容在北京时间 08:30（情报、雷达）、09:31（高管追踪）、
 09:51（信息流）、12:00（内容雷达）、21:10（跟踪器）前后陆续上线。
 
 ## 字段含义（统一条目模型）
@@ -51,13 +53,13 @@ Cache-Control / ETag 控制。每天的新内容在北京时间 08:30（情报�
 | id | 稳定编号，格式 `{source}-{YYYYMMDD}-{序号}`，重复生成不变 |
 | title | 标题；ai-intel 是 `公司：事件` 前 60 字；雷达是 `[GitHub雷达 89分] 仓库 — 一句话做什么`；内容雷达是 `[内容雷达 87分] 格式名 — 值得低成本试` |
 | summary | 摘要，不超过 300 字；ai-intel 用 commercial_value 原文，雷达用 `星数★ · 增速依据 · 上手：做法` |
-| link | 链回我们自己的存档页（`archive/...-YYYY-MM-DD.html`），不要直接当原文链接用 |
+| link | 链回我们自己的存档页（`archive/...-YYYY-MM-DD.html`），不要直接当原文链接用；高管追踪没有存档页，link 是原文链接，无原文链接时链到当日 data 文件 |
 | source_url | 外部原文链接，有就填，没有为空 |
-| category | AI商业情报 / GitHub早期爆款 / AI内容格式 / AI独立站 |
-| source | ai-intel / repo-radar / content-radar / indie |
+| category | AI商业情报 / GitHub早期爆款 / AI内容格式 / AI独立站 / 上市公司高管 |
+| source | ai-intel / repo-radar / content-radar / indie / executives |
 | score | 评分（有就填）；ai-intel TOP7 本身没有评分，填 null，不要自己编一个 |
-| verdict | 结论，如“值得低成本试”；没有就不填 |
-| published_at | 发布时间，`YYYY-MM-DDTHH:MM:SS+08:00`，取各 JSON 的 fetched_at_cst / generated_at_cst，没有就用当天档期时间（08:30 / 12:00），不是生成脚本的运行时间 |
+| verdict | 结论，如“值得低成本试”；高管追踪填 type（言论 / 公司动作 / 投资动作）；没有就不填 |
+| published_at | 发布时间，`YYYY-MM-DDTHH:MM:SS+08:00`，取各 JSON 的 fetched_at_cst / generated_at_cst / published_at，没有就用当天档期时间（08:30 / 09:31 / 12:00），不是生成脚本的运行时间 |
 | date | 所属日期 `YYYY-MM-DD` |
 
 ## 示例
@@ -68,6 +70,9 @@ curl -s https://ccd-aigc.github.io/daily-hotlist/api/v1/latest.json | head -c 10
 
 # 取当天评分最高的 10 条
 curl -s https://ccd-aigc.github.io/daily-hotlist/api/v1/hot.json
+
+# 取高管追踪近 30 天的条目
+curl -s https://ccd-aigc.github.io/daily-hotlist/api/v1/executives.json | head -c 1000
 
 # 按天取
 curl -s https://ccd-aigc.github.io/daily-hotlist/api/v1/daily/2026-11-19.json

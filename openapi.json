@@ -3,7 +3,7 @@
   "info": {
     "title": "CCD-AIGC daily-hotlist RSS + JSON API",
     "version": "1.0.0",
-    "description": "CCD-AIGC daily-hotlist 的静态 RSS + JSON API：每天的原创筛选——AI商业情报 TOP7、GitHub 24h 快涨仓库、海外先火的 AI 视频格式、新爆款 AI 独立站。\n\n诚实说明：这是静态文件托管在 GitHub Pages 上，没有服务器。?limit= / ?window= / ?q= 不是服务器端参数，客户端拿到 latest.json / search.json 后自己按 limit / window / category 过滤。不要假装是动态 API。\n\n缓存建议：30 分钟刷一次，不要每分钟刷。GitHub Pages 的静态文件没有精细的 Cache-Control / ETag 控制。"
+    "description": "CCD-AIGC daily-hotlist 的静态 RSS + JSON API：每天的原创筛选——AI商业情报 TOP7、GitHub 24h 快涨仓库、海外先火的 AI 视频格式、新爆款 AI 独立站、上市公司高管的公开言论与投资动作。\n\n诚实说明：这是静态文件托管在 GitHub Pages 上，没有服务器。?limit= / ?window= / ?q= 不是服务器端参数，客户端拿到 latest.json / search.json 后自己按 limit / window / category 过滤。不要假装是动态 API。\n\n缓存建议：30 分钟刷一次，不要每分钟刷。GitHub Pages 的静态文件没有精细的 Cache-Control / ETag 控制。"
   },
   "servers": [
     {
@@ -54,6 +54,16 @@
     "/feed/indie-sites.xml": {
       "get": {
         "summary": "分类源 RSS：新爆款 AI 独立站",
+        "responses": {
+          "200": {
+            "description": "OK，静态文件内容"
+          }
+        }
+      }
+    },
+    "/feed/executives.xml": {
+      "get": {
+        "summary": "分类源 RSS：上市公司高管追踪",
         "responses": {
           "200": {
             "description": "OK，静态文件内容"
@@ -114,6 +124,16 @@
     "/api/v1/ai-news.json": {
       "get": {
         "summary": "最新一期 AI 创业信息流：标题 + 原文链接",
+        "responses": {
+          "200": {
+            "description": "OK，静态文件内容"
+          }
+        }
+      }
+    },
+    "/api/v1/executives.json": {
+      "get": {
+        "summary": "上市公司高管追踪：近 30 天条目",
         "responses": {
           "200": {
             "description": "OK，静态文件内容"

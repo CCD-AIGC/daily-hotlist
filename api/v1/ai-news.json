@@ -1,57 +1,129 @@
 {
-  "date": "2026-11-30",
-  "fetched_at_cst": "2026-11-30 10:12",
+  "date": "2026-12-01",
+  "fetched_at_cst": "2026-12-01 10:06",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
-  "count": 8,
+  "count": 20,
   "items": [
     {
-      "title": "何夕2077 AI 深度信号周报 2026 W47：委派信任、能力回收与上下文工程",
-      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-22-ai-deep-signals-weekly-2026-w47",
+      "title": "Granite Docling V2：用于端到端文档转换的紧凑型视觉语言模型",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "category": "模型",
-      "source": "AI HubToday"
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "何夕2077 AI 深度信号周报 2026 W48：概率校准、评测捷径与行为边界",
-      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-11-29-ai-deep-signals-weekly-2026-w48",
-      "category": "模型",
-      "source": "AI HubToday"
+      "title": "我们正在为 Search Services History 推出一项新的模型训练控制功能。",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "category": "风险/合规",
+      "source": "Google AI Blog"
     },
     {
-      "title": "Voice Cursor —— 对着电脑说话，剩下的交给它",
-      "url": "https://www.producthunt.com/products/voice-cursor",
+      "title": "推出 Olmicro：小巧高效、公开构建的混合模型",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "category": "模型",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "AutoFA：迈向更有针对性的 AI 改进",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "category": "模型",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "边缘 AI 漫游奇境",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "category": "模型",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
+      "url": "https://www.aibase.com/news/32607",
+      "category": "模型",
+      "source": "AIbase"
+    },
+    {
+      "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
+      "url": "https://www.aibase.com/news/32606",
+      "category": "模型",
+      "source": "AIbase"
+    },
+    {
+      "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
+      "url": "https://www.aibase.com/news/32605",
+      "category": "模型",
+      "source": "AIbase"
+    },
+    {
+      "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
+      "url": "https://www.aibase.com/news/32604",
+      "category": "资本/财报",
+      "source": "AIbase"
+    },
+    {
+      "title": "Anthropic推迟下一代AI模型，Amodei呼吁立法给前沿AI降速",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+      "category": "模型",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
+      "url": "https://www.aibase.com/news/32603",
+      "category": "模型",
+      "source": "AIbase"
+    },
+    {
+      "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
+      "url": "https://www.aibase.com/news/32601",
+      "category": "模型",
+      "source": "AIbase"
+    },
+    {
+      "title": "Fere AI 2.0 — 挑一个 AI Agent，充上资金，它就能 7×24 小时替你交易",
+      "url": "https://www.producthunt.com/products/fere-ai",
       "category": "产品",
       "source": "Product Hunt"
     },
     {
-      "title": "Munito AI — 面向开放模型的 EU 推理 API，默认保护隐私",
-      "url": "https://www.producthunt.com/products/munito-ai",
-      "category": "模型/产品",
-      "source": "Product Hunt"
+      "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
+      "url": "https://www.aibase.com/news/32608",
+      "category": "资本/财报",
+      "source": "AIbase"
     },
     {
-      "title": "MIT密码学研讨会举办了一场专题讨论，主题是“如何理解Anthropic的结果",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "category": "风险/合规",
-      "source": "Hacker News · 24h最热"
-    },
-    {
-      "title": "ContentIn for Agents — 在 Claude 或 ChatGPT 中免费定时发布 LinkedIn 帖子",
-      "url": "https://www.producthunt.com/products/contentin",
+      "title": "Parallel AI 加持 Google Ads —— 别再白白烧广告费，安全地审计、搭建与投放广告系列",
+      "url": "https://www.producthunt.com/products/parallel-4",
       "category": "产品",
       "source": "Product Hunt"
     },
     {
-      "title": "因使用 Gemini 导致 Google 账号被封",
-      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "title": "Anthropic 的密码分析成果：论文标题泄露",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
       "category": "风险/合规",
       "source": "Hacker News · 24h最热"
     },
     {
-      "title": "众包 AI Agents 攻克 P 等于 NP 难题",
-      "url": "https://pequalnp.com/pnp",
-      "category": "创业方向",
+      "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
+      "url": "https://www.aibase.com/news/32612",
+      "category": "模型",
+      "source": "AIbase"
+    },
+    {
+      "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
+      "url": "https://www.aibase.com/news/32611",
+      "category": "模型",
+      "source": "AIbase"
+    },
+    {
+      "title": "我造了个 LLM，初始权重由 Gemini 4 用代码写成（占 97% 的字节）",
+      "url": "https://weights-as-code.pages.dev",
+      "category": "开发者工具",
       "source": "Hacker News · 24h最热"
+    },
+    {
+      "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
+      "url": "https://www.aibase.com/news/32599",
+      "category": "风险/合规",
+      "source": "AIbase"
     }
   ]
 }

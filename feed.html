@@ -43,15 +43,16 @@ footer{margin-top:36px;color:var(--muted);font-size:13px;text-align:center}
 </head>
 <body>
 <header class="hero"><div class="wrap" style="padding-bottom:0">
-<span class="date-pill">更新于 2026-11-30</span>
+<span class="date-pill">更新于 2026-12-01</span>
 <h1>AI Radar RSS 订阅</h1>
-<p>每天的原创筛选，不是转载聚合：AI商业情报 TOP7、GitHub 24h 快涨仓库、海外先火国内未火的 AI 视频格式、新爆款 AI 独立站。</p>
-<p>最新一条：[内容雷达 88分] REDRED 舞 / REDRED Dance AI — 值得低成本试（2026-11-30T12:10:00+08:00）</p>
+<p>每天的原创筛选，不是转载聚合：AI商业情报 TOP7、GitHub 24h 快涨仓库、海外先火国内未火的 AI 视频格式、新爆款 AI 独立站、上市公司高管追踪。</p>
+<p>最新一条：[内容雷达 88分] REDRED 舞 / REDRED Dance AI — 值得低成本试（2026-12-01T12:10:00+08:00）</p>
 </div></header>
 <div class="wrap">
 <h2>这是什么<small>订阅方式、多久更新、给谁用</small></h2>
 <div class="note-box"><ul>
 <li>主源 feed.xml 每天更新：AI 商业情报（08:30）、GitHub 早期爆款雷达（08:30）、AI 内容雷达（12:00）三个主力系列混合，按发布时间倒序，近 30 天、最多 50 条。</li>
+<li>上市公司高管追踪不在主源 feed.xml 里，单独订阅 feed/executives.xml，每天约 09:31 更新，近 30 天。</li>
 <li>给 agent 用的 JSON API 在 api/v1/：latest.json（近 7 天，最多 100 条）、hot.json（当天评分最高前 10 条）、daily/ 按天拆分、search.json 全量索引、ai-news.json（最新一期标题 + 原文链接）。说明见 agent.md，接口定义见 openapi.json。</li>
 <li>这是静态文件托管，没有服务器：?limit= / ?window= / ?q= 不是服务器端参数，客户端拿到 JSON 后自己按 limit / window / category 过滤。建议 30 分钟刷一次，不要每分钟刷。</li>
 <li>GitHub Pages 的静态文件没有精细的 Cache-Control / ETag 控制；feed.xml 的 Content-Type 可能是 application/xml 而不是 application/rss+xml，这是 GitHub Pages 的默认行为，订阅器一般都能正常解析。</li>
@@ -59,7 +60,7 @@ footer{margin-top:36px;color:var(--muted);font-size:13px;text-align:center}
 </ul></div>
 <h2>订阅源<small>点按钮复制地址，粘贴到 RSS 阅读器或 agent 配置里</small></h2>
 <div class="grid">
-<article class="card"><span class="tag">RSS 2.0</span><h3>主源 feed.xml</h3><p>三个主力系列混合，按时间倒序</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed.xml">打开</a></p></article><article class="card"><span class="tag">RSS 2.0</span><h3>AI商业情报 feed/ai-intel.xml</h3><p>每天 08:30 的 TOP7 + 机会</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed/ai-intel.xml">打开</a></p></article><article class="card"><span class="tag">RSS 2.0</span><h3>GitHub早期爆款 feed/repo-radar.xml</h3><p>每天 08:30 的雷达 TOP10</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed/repo-radar.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed/repo-radar.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed/repo-radar.xml">打开</a></p></article><article class="card"><span class="tag">RSS 2.0</span><h3>AI内容雷达 feed/content-radar.xml</h3><p>每天 12:00 值得低成本试的格式</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed/content-radar.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed/content-radar.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed/content-radar.xml">打开</a></p></article><article class="card"><span class="tag">RSS 2.0</span><h3>新爆款AI独立站 feed/indie-sites.xml</h3><p>每天 0–5 个首次发现</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed/indie-sites.xml">打开</a></p></article><article class="card"><span class="tag">RSS 2.0</span><h3>日报 feed/daily.xml</h3><p>一天一条，各系列条数汇总</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed/daily.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed/daily.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed/daily.xml">打开</a></p></article>
+<article class="card"><span class="tag">RSS 2.0</span><h3>主源 feed.xml</h3><p>三个主力系列混合，按时间倒序</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed.xml">打开</a></p></article><article class="card"><span class="tag">RSS 2.0</span><h3>AI商业情报 feed/ai-intel.xml</h3><p>每天 08:30 的 TOP7 + 机会</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed/ai-intel.xml">打开</a></p></article><article class="card"><span class="tag">RSS 2.0</span><h3>GitHub早期爆款 feed/repo-radar.xml</h3><p>每天 08:30 的雷达 TOP10</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed/repo-radar.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed/repo-radar.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed/repo-radar.xml">打开</a></p></article><article class="card"><span class="tag">RSS 2.0</span><h3>AI内容雷达 feed/content-radar.xml</h3><p>每天 12:00 值得低成本试的格式</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed/content-radar.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed/content-radar.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed/content-radar.xml">打开</a></p></article><article class="card"><span class="tag">RSS 2.0</span><h3>新爆款AI独立站 feed/indie-sites.xml</h3><p>每天 0–5 个首次发现</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed/indie-sites.xml">打开</a></p></article><article class="card"><span class="tag">RSS 2.0</span><h3>上市公司高管追踪 feed/executives.xml</h3><p>每天约 09:31，9 位高管的言论、公司动作与投资动作</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed/executives.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed/executives.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed/executives.xml">打开</a></p></article><article class="card"><span class="tag">RSS 2.0</span><h3>日报 feed/daily.xml</h3><p>一天一条，各系列条数汇总</p><p><code>https://ccd-aigc.github.io/daily-hotlist/feed/daily.xml</code></p><p><button class="btn" data-copy="https://ccd-aigc.github.io/daily-hotlist/feed/daily.xml">一键复制订阅地址</button> <a class="btn ghost" href="feed/daily.xml">打开</a></p></article>
 </div>
 <h2>给 agent 的文档<small>JSON API 与调用说明</small></h2>
 <div class="grid">
@@ -75,7 +76,7 @@ footer{margin-top:36px;color:var(--muted);font-size:13px;text-align:center}
 <a class="btn ghost" href="api/v1/index.json">端点目录</a></p></article>
 </div>
 <h2>往期存档入口<small>最近 7 天的日榜存档，全部系列见 hub</small></h2>
-<p class="chips"><a href="./archive/2026-11-30.html">2026-11-30</a> <a href="./archive/2026-11-29.html">2026-11-29</a> <a href="./archive/2026-11-28.html">2026-11-28</a> <a href="./archive/2026-11-27.html">2026-11-27</a> <a href="./archive/2026-11-26.html">2026-11-26</a> <a href="./archive/2026-11-25.html">2026-11-25</a> <a href="./archive/2026-11-24.html">2026-11-24</a> <a href="hub.html">全部系列入口 hub →</a></p>
+<p class="chips"><a href="./archive/2026-12-01.html">2026-12-01</a> <a href="./archive/2026-11-30.html">2026-11-30</a> <a href="./archive/2026-11-29.html">2026-11-29</a> <a href="./archive/2026-11-28.html">2026-11-28</a> <a href="./archive/2026-11-27.html">2026-11-27</a> <a href="./archive/2026-11-26.html">2026-11-26</a> <a href="./archive/2026-11-25.html">2026-11-25</a> <a href="hub.html">全部系列入口 hub →</a></p>
 </div>
 
 <script>
