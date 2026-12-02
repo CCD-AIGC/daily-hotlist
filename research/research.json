@@ -351,8 +351,18 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-02",
+   "file": "research/2026-12-02-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-26 至 2026-12-02，69 条唯一 URL（引擎标 recent 57 条），状态 partial；独立开发推广复盘给出分渠道结果——v2ex.com 与 iui.su 有效、三 GitHub 周刊未收录、知乎掘金纯推广无效，日 UV 从 100 多升到 300 多（作者自述），四件新创作（Ditty、llms.txt 校验器、HanLens、MakerGain MCP）仍在“模型之外找位置”；视频 / 音频工作流链条齐了——字节 Seed Audio 1.5 + Seed TTS 3.0 补声音拼图、Codex + ChatCut 保留可编辑工程、Lenny’s 5 条视频工作流，但数字都是一手转述；语言学习给出本轮唯一带金额的创业案例——前学而思负责人两款 App 月收入数十万美元（文章口径）；风险：百度 6 条全部换新但中置信日期、知乎 10 条 9 条与昨日相同，唯一新入的还是“Coze 月入 8 万”式标题；B 站实时热门 3 条 AI 命中（AI 整活放映厅），抖音两端唯一的 AI 命中是王妈进军 AI 短剧（热度 7,605,674），每日榜单两端 50 / 49 条；小红书发现页 28 条 0 命中、TikTok 浏览器直访趋势页无副业话题。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }
