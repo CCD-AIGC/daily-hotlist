@@ -31,6 +31,26 @@
         }
       }
     },
+    "/feed/ai-intel-daily.xml": {
+      "get": {
+        "summary": "日报推送文案 RSS：AI 商业情报日报，一天一条",
+        "responses": {
+          "200": {
+            "description": "OK，静态文件内容"
+          }
+        }
+      }
+    },
+    "/api/v1/ai-intel-daily.json": {
+      "get": {
+        "summary": "AI 商业情报日报推送文案：近 30 天，一天一条",
+        "responses": {
+          "200": {
+            "description": "OK，静态文件内容"
+          }
+        }
+      }
+    },
     "/feed/repo-radar.xml": {
       "get": {
         "summary": "分类源 RSS：GitHub 早期爆款雷达",

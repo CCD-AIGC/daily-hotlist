@@ -1,6 +1,6 @@
 {
   "title": "CCD-AIGC daily-hotlist API 目录",
-  "updated_at": "2026-12-01T21:28:35+08:00",
+  "updated_at": "2026-12-02T15:10:41+08:00",
   "base": "https://ccd-aigc.github.io/daily-hotlist",
   "endpoints": {
     "feed": "feed.xml",
@@ -10,6 +10,8 @@
     "feed_indie_sites": "feed/indie-sites.xml",
     "feed_daily": "feed/daily.xml",
     "feed_executives": "feed/executives.xml",
+    "feed_ai_intel_daily": "feed/ai-intel-daily.xml",
+    "ai_intel_daily": "api/v1/ai-intel-daily.json",
     "latest": "api/v1/latest.json",
     "hot": "api/v1/hot.json",
     "daily": "api/v1/daily/{YYYY-MM-DD}.json",
@@ -22,34 +24,34 @@
   },
   "series": {
     "ai-intel": {
-      "latest_data": "data/ai-intel-2026-12-01.json",
-      "latest_archive": "archive/ai-intel-2026-12-01.html",
-      "latest_date": "2026-12-01"
+      "latest_data": "data/ai-intel-2026-12-02.json",
+      "latest_archive": "archive/ai-intel-2026-12-02.html",
+      "latest_date": "2026-12-02"
     },
     "repo-radar": {
-      "latest_data": "data/repo-radar-2026-12-01.json",
-      "latest_archive": "archive/repo-radar-2026-12-01.html",
-      "latest_date": "2026-12-01"
+      "latest_data": "data/repo-radar-2026-12-02.json",
+      "latest_archive": "archive/repo-radar-2026-12-02.html",
+      "latest_date": "2026-12-02"
     },
     "content-radar": {
-      "latest_data": "data/content-radar-2026-12-01.json",
-      "latest_archive": "archive/content-radar-2026-12-01.html",
-      "latest_date": "2026-12-01"
+      "latest_data": "data/content-radar-2026-12-02.json",
+      "latest_archive": "archive/content-radar-2026-12-02.html",
+      "latest_date": "2026-12-02"
     },
     "ai-news": {
-      "latest_data": "data/ai-2026-12-01.json",
-      "latest_archive": "archive/ai-2026-12-01.html",
-      "latest_date": "2026-12-01"
+      "latest_data": "data/ai-2026-12-02.json",
+      "latest_archive": "archive/ai-2026-12-02.html",
+      "latest_date": "2026-12-02"
     },
     "executives": {
-      "latest_data": "data/executives-2026-12-01.json",
-      "latest_archive": "data/executives-2026-12-01.json",
-      "latest_date": "2026-12-01"
+      "latest_data": "data/executives-2026-12-02.json",
+      "latest_archive": "data/executives-2026-12-02.json",
+      "latest_date": "2026-12-02"
     },
     "hotlist": {
-      "latest_data": "data/2026-12-01.json",
-      "latest_archive": "archive/2026-12-01.html",
-      "latest_date": "2026-12-01"
+      "latest_data": "data/2026-12-02.json",
+      "latest_archive": "archive/2026-12-02.html",
+      "latest_date": "2026-12-02"
     },
     "tracker": {
       "latest_data": "data/tracker-2026-12-01.json",

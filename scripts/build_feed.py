@@ -6,13 +6,17 @@ hotlist / tracker / executives) and writes, all under the repo root:
 
   feed.xml, feed/ai-intel.xml, feed/repo-radar.xml,
   feed/content-radar.xml, feed/indie-sites.xml, feed/daily.xml,
-  feed/executives.xml,
+  feed/executives.xml, feed/ai-intel-daily.xml,
   api/v1/latest.json, api/v1/hot.json, api/v1/daily/YYYY-MM-DD.json,
   api/v1/search.json, api/v1/ai-news.json, api/v1/executives.json,
+  api/v1/ai-intel-daily.json,
   api/v1/index.json, openapi.json, agent.md, feed.html
 
 The executives channel is separate: its items are NOT mixed into
 feed.xml / api/v1/latest.json / api/v1/hot.json / api/v1/search.json.
+The ai-intel-daily channel is separate in the same way: one item per
+day, the AI商业情报日报 push copy (3 conclusions + top opportunity +
+action), not mixed into the main feed either.
 
 Stdlib only. No network. No arguments. Dates are never hardcoded:
 everything is scanned from data/*.json, windows are relative to the
@@ -332,6 +336,74 @@ def build_executives_items():
     return items
 
 
+def build_ai_intel_daily_items():
+    """Scan data/ai-intel-YYYY-MM-DD.json -> one item per day: the
+    daily push copy.
+
+    Separate from build_items(): these items are NOT mixed into
+    feed.xml / api/v1/latest.json / api/v1/hot.json / api/v1/search.json.
+    Each item is the edition's push copy, derived only from that day's
+    data JSON: the 3 conclusions, the highest-scored opportunity, the
+    money case and the action. Nothing is invented; a missing section
+    is simply left out. Window is the last 30 days relative to the
+    latest ai-intel file date, so the channel still works before the
+    first real data file lands (empty feed, no error).
+    """
+    items = []
+    data_dir = ROOT / "data"
+    if not data_dir.is_dir():
+        return items
+    for path in sorted(data_dir.glob("ai-intel-[0-9]*.json")):
+        m = re.fullmatch(r"ai-intel-(\d{4}-\d{2}-\d{2})\.json",
+                         path.name)
+        if not m:
+            continue
+        date = m.group(1)
+        try:
+            d = load_json(path)
+        except Exception:
+            continue
+        conclusions = [c for c in d.get("conclusions", []) if c]
+        if not conclusions:
+            continue
+        opps = [o for o in d.get("opportunities", []) if o.get("title")]
+        top = max(opps, key=lambda o: o.get("score") or 0) if opps else None
+        parts = [f"{i}、{c}" for i, c in enumerate(conclusions, 1)]
+        body = "【今日 3 条关键结论】" + " ".join(parts)
+        if top is not None:
+            need = trunc(top.get("need", ""), 200)
+            body += (f" 【最值得研究的机会（{top.get('score')}分）】"
+                     f"{top.get('title')}"
+                     + (f"——{need}" if need else ""))
+        money = d.get("money_case") or {}
+        if isinstance(money, dict) and money.get("company"):
+            body += f" 【赚钱案例】{money.get('company')}"
+        action = (d.get("action") or "").strip()
+        if action:
+            body += f" 【今日行动】{trunc(action, 200)}"
+        body += f" 全文：{BASE}/archive/ai-intel-{date}.html"
+        title = f"AI商业情报日报 {date}"
+        if top is not None:
+            title += f"｜最值得研究（{top.get('score')}分）：{top.get('title')}"
+        dt = parse_time(d.get("fetched_at_cst"), date, "ai-intel")
+        items.append({
+            "id": f"ai-intel-daily-{yyyymmdd(date)}",
+            "title": trunc(title, 90),
+            "summary": body,
+            "link": f"{BASE}/archive/ai-intel-{date}.html",
+            "source_url": "",
+            "category": "AI商业情报日报",
+            "source": "ai-intel-daily",
+            "score": top.get("score") if top is not None else None,
+            "verdict": None,
+            "published_at": iso(dt),
+            "date": date,
+            "_dt": dt, "_pri": 0, "_seq": 0,
+        })
+    items.sort(key=lambda x: (-x["_dt"].timestamp(), x["_seq"]))
+    return items
+
+
 def pub(item):
     return {k: v for k, v in item.items() if not k.startswith("_")}
 
@@ -383,6 +455,9 @@ def feed_html(all_items, ref_date, per_day):
         ("主源 feed.xml", "三个主力系列混合，按时间倒序", "feed.xml"),
         ("AI商业情报 feed/ai-intel.xml", "每天 08:30 的 TOP7 + 机会",
          "feed/ai-intel.xml"),
+        ("AI商业情报日报推送文案 feed/ai-intel-daily.xml",
+         "每天 08:30，一天一条：3 条关键结论 + 最高分机会 + 今日行动",
+         "feed/ai-intel-daily.xml"),
         ("GitHub早期爆款 feed/repo-radar.xml", "每天 08:30 的雷达 TOP10",
          "feed/repo-radar.xml"),
         ("AI内容雷达 feed/content-radar.xml", "每天 12:00 值得低成本试的格式",
@@ -450,6 +525,7 @@ document.querySelectorAll('[data-copy]').forEach(function(b){
 <div class="note-box"><ul>
 <li>主源 feed.xml 每天更新：AI 商业情报（08:30）、GitHub 早期爆款雷达（08:30）、AI 内容雷达（12:00）三个主力系列混合，按发布时间倒序，近 30 天、最多 50 条。</li>
 <li>上市公司高管追踪不在主源 feed.xml 里，单独订阅 feed/executives.xml，每天约 09:31 更新，近 30 天。</li>
+<li>AI 商业情报日报推送文案也不在主源 feed.xml 里，单独订阅 feed/ai-intel-daily.xml，每天 08:30 更新，一天一条（3 条关键结论 + 最高分机会 + 今日行动），近 30 天。</li>
 <li>给 agent 用的 JSON API 在 api/v1/：latest.json（近 7 天，最多 100 条）、hot.json（当天评分最高前 10 条）、daily/ 按天拆分、search.json 全量索引、ai-news.json（最新一期标题 + 原文链接）。说明见 agent.md，接口定义见 openapi.json。</li>
 <li>这是静态文件托管，没有服务器：?limit= / ?window= / ?q= 不是服务器端参数，客户端拿到 JSON 后自己按 limit / window / category 过滤。建议 30 分钟刷一次，不要每分钟刷。</li>
 <li>GitHub Pages 的静态文件没有精细的 Cache-Control / ETag 控制；feed.xml 的 Content-Type 可能是 application/xml 而不是 application/rss+xml，这是 GitHub Pages 的默认行为，订阅器一般都能正常解析。</li>
@@ -499,6 +575,7 @@ def agent_md():
 
 ```
 {BASE}/feed/ai-intel.xml      # AI 商业情报，每天 08:30
+{BASE}/feed/ai-intel-daily.xml # AI 商业情报日报推送文案，每天 08:30，一天一条
 {BASE}/feed/repo-radar.xml    # GitHub 早期爆款雷达，每天 08:30
 {BASE}/feed/content-radar.xml # AI 内容雷达（只含“值得低成本试”），每天 12:00
 {BASE}/feed/indie-sites.xml   # 新爆款 AI 独立站，每天 0–5 个首次发现
@@ -517,6 +594,7 @@ def agent_md():
 {BASE}/api/v1/search.json            # 全量索引：id / title / summary / category / date
 {BASE}/api/v1/ai-news.json           # 最新一期 AI 创业信息流：标题 + 原文链接
 {BASE}/api/v1/executives.json        # 上市公司高管追踪：近 30 天条目
+{BASE}/api/v1/ai-intel-daily.json    # AI 商业情报日报推送文案：近 30 天，一天一条
 {BASE}/api/v1/index.json             # 端点目录 + 各系列最新数据文件链接
 ```
 
@@ -598,6 +676,8 @@ def openapi_doc():
     for p, d in [
         ("/feed.xml", "主源 RSS：三个主力系列混合，近 30 天、最多 50 条"),
         ("/feed/ai-intel.xml", "分类源 RSS：AI 商业情报"),
+        ("/feed/ai-intel-daily.xml", "日报推送文案 RSS：AI 商业情报日报，一天一条"),
+        ("/api/v1/ai-intel-daily.json", "AI 商业情报日报推送文案：近 30 天，一天一条"),
         ("/feed/repo-radar.xml", "分类源 RSS：GitHub 早期爆款雷达"),
         ("/feed/content-radar.xml", "分类源 RSS：AI 内容雷达（值得低成本试）"),
         ("/feed/indie-sites.xml", "分类源 RSS：新爆款 AI 独立站"),
@@ -736,6 +816,29 @@ def main():
         "date": exec_ref, "count": len(exec30),
         "items": [pub(it) for it in exec30]})
 
+    # ---- ai-intel-daily channel: one item per day, the push copy.
+    # Separate from the main feed / latest / hot / search.
+    daily_push = build_ai_intel_daily_items()
+    if daily_push:
+        dp_ref = max(it["date"] for it in daily_push)
+        dp_ref_dt = datetime.fromisoformat(dp_ref + "T00:00:00+08:00")
+        dp_win = dp_ref_dt - timedelta(days=29)
+        dp30 = [it for it in daily_push if it["_dt"] >= dp_win][:50]
+        dp_fallback = daily_push[0]["_dt"]
+    else:
+        dp_ref, dp30 = None, []
+        dp_fallback = datetime(ref_dt.year, ref_dt.month, ref_dt.day,
+                               8, 30, tzinfo=CST)
+    write(ROOT / "feed" / "ai-intel-daily.xml", rss_doc(
+        "CCD-AIGC AI Radar — AI商业情报日报推送文案",
+        "每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + "
+        "赚钱案例 + 今日行动。",
+        "feed/ai-intel-daily.xml", dp30, fallback_dt=dp_fallback))
+    dump_json(ROOT / "api" / "v1" / "ai-intel-daily.json", {
+        "generated_at": iso(now), "window_days": 30,
+        "date": dp_ref, "count": len(dp30),
+        "items": [pub(it) for it in dp30]})
+
     latest7 = [pub(it) for it in items if in7(it)][:100]
     dump_json(ROOT / "api" / "v1" / "latest.json", {
         "generated_at": iso(now), "window_days": 7,
@@ -814,6 +917,8 @@ def main():
             "feed_indie_sites": "feed/indie-sites.xml",
             "feed_daily": "feed/daily.xml",
             "feed_executives": "feed/executives.xml",
+            "feed_ai_intel_daily": "feed/ai-intel-daily.xml",
+            "ai_intel_daily": "api/v1/ai-intel-daily.json",
             "latest": "api/v1/latest.json",
             "hot": "api/v1/hot.json",
             "daily": "api/v1/daily/{YYYY-MM-DD}.json",
@@ -843,6 +948,8 @@ def main():
           f"latest: {latest7[0]['published_at'] if latest7 else '-'}")
     print(f"api/v1/hot.json: {min(10, len(today))} items")
     print(f"feed/executives.xml: {len(exec30)} items")
+    print(f"feed/ai-intel-daily.xml: {len(dp30)} items, "
+          f"latest: {dp_ref}")
     print(f"api/v1/executives.json: {len(exec30)} items, "
           f"latest: {exec_ref}")
     print(f"api/v1/daily: {len(per_day)} files")

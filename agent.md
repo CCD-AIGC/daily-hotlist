@@ -15,6 +15,7 @@ https://ccd-aigc.github.io/daily-hotlist/feed.xml
 
 ```
 https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml      # AI 商业情报，每天 08:30
+https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml # AI 商业情报日报推送文案，每天 08:30，一天一条
 https://ccd-aigc.github.io/daily-hotlist/feed/repo-radar.xml    # GitHub 早期爆款雷达，每天 08:30
 https://ccd-aigc.github.io/daily-hotlist/feed/content-radar.xml # AI 内容雷达（只含“值得低成本试”），每天 12:00
 https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml   # 新爆款 AI 独立站，每天 0–5 个首次发现
@@ -33,6 +34,7 @@ https://ccd-aigc.github.io/daily-hotlist/api/v1/daily/2026-11-19.json  # 按天�
 https://ccd-aigc.github.io/daily-hotlist/api/v1/search.json            # 全量索引：id / title / summary / category / date
 https://ccd-aigc.github.io/daily-hotlist/api/v1/ai-news.json           # 最新一期 AI 创业信息流：标题 + 原文链接
 https://ccd-aigc.github.io/daily-hotlist/api/v1/executives.json        # 上市公司高管追踪：近 30 天条目
+https://ccd-aigc.github.io/daily-hotlist/api/v1/ai-intel-daily.json    # AI 商业情报日报推送文案：近 30 天，一天一条
 https://ccd-aigc.github.io/daily-hotlist/api/v1/index.json             # 端点目录 + 各系列最新数据文件链接
 ```
 
