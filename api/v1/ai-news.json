@@ -1,128 +1,128 @@
 {
-  "date": "2026-12-01",
-  "fetched_at_cst": "2026-12-01 10:06",
+  "date": "2026-12-02",
+  "fetched_at_cst": "2026-12-02 10:05",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 20,
   "items": [
     {
-      "title": "Granite Docling V2：用于端到端文档转换的紧凑型视觉语言模型",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "title": "推出 DR Tulu 2：一个在多种模拟环境中训练的开源深度研究 Agent",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
       "category": "模型",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "我们正在为 Search Services History 推出一项新的模型训练控制功能。",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "category": "风险/合规",
-      "source": "Google AI Blog"
-    },
-    {
-      "title": "推出 Olmicro：小巧高效、公开构建的混合模型",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "category": "模型",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "AutoFA：迈向更有针对性的 AI 改进",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "category": "模型",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "边缘 AI 漫游奇境",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "category": "模型",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
-      "url": "https://www.aibase.com/news/32607",
-      "category": "模型",
-      "source": "AIbase"
-    },
-    {
-      "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
-      "url": "https://www.aibase.com/news/32606",
-      "category": "模型",
-      "source": "AIbase"
-    },
-    {
-      "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-      "url": "https://www.aibase.com/news/32605",
-      "category": "模型",
-      "source": "AIbase"
-    },
-    {
-      "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-      "url": "https://www.aibase.com/news/32604",
+      "title": "OpenAI 与 AWS 在 re:Invent 大会上扩大合作",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "category": "资本/财报",
-      "source": "AIbase"
+      "source": "OpenAI News"
     },
     {
-      "title": "Anthropic推迟下一代AI模型，Amodei呼吁立法给前沿AI降速",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+      "title": "CellGemma：预测细胞反应，助力加速癌症研究",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
       "category": "模型",
-      "source": "TechCrunch AI"
+      "source": "Google DeepMind"
     },
     {
-      "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-      "url": "https://www.aibase.com/news/32603",
+      "title": "通过配置实现驾驭工程：VAKRA 给 CUGA 的启示",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
       "category": "模型",
-      "source": "AIbase"
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-      "url": "https://www.aibase.com/news/32601",
-      "category": "模型",
-      "source": "AIbase"
-    },
-    {
-      "title": "Fere AI 2.0 — 挑一个 AI Agent，充上资金，它就能 7×24 小时替你交易",
-      "url": "https://www.producthunt.com/products/fere-ai",
+      "title": "借助 Google Antigravity 精准整理科学数据并核验引文",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
       "category": "产品",
-      "source": "Product Hunt"
+      "source": "Google DeepMind"
     },
     {
-      "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-      "url": "https://www.aibase.com/news/32608",
-      "category": "资本/财报",
-      "source": "AIbase"
-    },
-    {
-      "title": "Parallel AI 加持 Google Ads —— 别再白白烧广告费，安全地审计、搭建与投放广告系列",
-      "url": "https://www.producthunt.com/products/parallel-4",
-      "category": "产品",
-      "source": "Product Hunt"
-    },
-    {
-      "title": "Anthropic 的密码分析成果：论文标题泄露",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "category": "风险/合规",
-      "source": "Hacker News · 24h最热"
-    },
-    {
-      "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-      "url": "https://www.aibase.com/news/32612",
+      "title": "Claude Opus 4.8（fast）将于2026年11月30日停用",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
       "category": "模型",
-      "source": "AIbase"
+      "source": "GitHub Changelog"
     },
     {
-      "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-      "url": "https://www.aibase.com/news/32611",
-      "category": "模型",
-      "source": "AIbase"
-    },
-    {
-      "title": "我造了个 LLM，初始权重由 Gemini 4 用代码写成（占 97% 的字节）",
-      "url": "https://weights-as-code.pages.dev",
+      "title": "更多 Agent，更少盲区：深入 GitHub Copilot 代码审查",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
       "category": "开发者工具",
-      "source": "Hacker News · 24h最热"
+      "source": "GitHub AI & ML"
     },
     {
-      "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-      "url": "https://www.aibase.com/news/32599",
-      "category": "风险/合规",
+      "title": "GitHub Copilot for JetBrains 新增自动化等功能",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "category": "开发者工具",
+      "source": "GitHub Changelog"
+    },
+    {
+      "title": "Hugging Face 开源现状：2026 年秋季",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "category": "创业方向",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+      "url": "https://www.aibase.com/news/32637",
+      "category": "资本/财报",
+      "source": "AIbase"
+    },
+    {
+      "title": "弃用 OAuth 和 GitHub Apps 的 redirect URI fragment",
+      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "category": "开发者工具",
+      "source": "GitHub Changelog"
+    },
+    {
+      "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+      "url": "https://www.aibase.com/news/32636",
+      "category": "创业方向",
+      "source": "AIbase"
+    },
+    {
+      "title": "GitHub Code Quality 启用与禁用问题修复",
+      "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "category": "开发者工具",
+      "source": "GitHub Changelog"
+    },
+    {
+      "title": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
+      "url": "https://www.aibase.com/news/32640",
+      "category": "资本/财报",
+      "source": "AIbase"
+    },
+    {
+      "title": "npm 为暂存包推出批量审批发布功能",
+      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "category": "开发者工具",
+      "source": "GitHub Changelog"
+    },
+    {
+      "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+      "url": "https://www.aibase.com/news/32638",
+      "category": "模型",
+      "source": "AIbase"
+    },
+    {
+      "title": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
+      "url": "https://www.aibase.com/news/32641",
+      "category": "产品",
+      "source": "AIbase"
+    },
+    {
+      "title": "VideoGen ChatGPT Plugin — 在 ChatGPT 中生成和编辑视频；ChatGPT 视频生成器",
+      "url": "https://www.producthunt.com/products/videogen",
+      "category": "产品",
+      "source": "Product Hunt"
+    },
+    {
+      "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+      "url": "https://www.aibase.com/news/32629",
+      "category": "模型",
+      "source": "AIbase"
+    },
+    {
+      "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
+      "url": "https://www.aibase.com/news/32628",
+      "category": "创业方向",
       "source": "AIbase"
     }
   ]

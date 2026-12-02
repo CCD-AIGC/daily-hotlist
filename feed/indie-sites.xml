@@ -6,7 +6,31 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 01 Dec 2026 04:10:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 04:00:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] Obvious（obvious.ai）— 软件工程 autopilot：自建软件工厂，agent 按标准写代码、逐项 QA 并附录像 / 测试 / 风险矩阵作证明，…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-02.html</link>
+<guid isPermaLink="false">indie-20261202-00</guid>
+<pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 1；“软件工厂 + 责任险”是 agent 编码的新卖点，$199/座起已有明确付费档；注意创始人称“首个无人审批 PR 责任险”为自述，未独立核实，且 $1K 用量为限时试用权益。</description>
+</item>
+<item>
+<title>[新站 跟进] One（withone.ai）— AI agent 的信任层：一次接好应用，agent 经 MCP / CLI 调用 1100+ 平台的 16 万+ 工具，按 ag…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-02.html</link>
+<guid isPermaLink="false">indie-20261202-01</guid>
+<pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 2；“agent 权限管控 + 全程留日志”是 agent 落地的真痛点，免费起步可直接试；注意 16 万+ 工具、1100+ 平台为创始人自述，未独立核实。</description>
+</item>
+<item>
+<title>[新站 跟进] RELAI Agent Eval Loop（relai.ai）— 开源 coding agent 评测循环插件：用团队已合入 PR 建评测，按通过率 / 可合入度 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-02.html</link>
+<guid isPermaLink="false">indie-20261202-02</guid>
+<pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 4；100% 开源、无账号即装即用，20 个流行开源仓库实测“400 个通过修复仅 172 个（43%）可合入”、Vue 仓库可合入率 23%→49% 的数据具体；注意数据为创始人自述的自家实测，未独立核实。</description>
+</item>
 <item>
 <title>[新站 跟进] Fere AI 2.0（fereai.xyz）— AI 交易 agent：选现成 agent，用 plain English 策略说明 + 完整回测，自动交易美股、…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-01.html</link>
