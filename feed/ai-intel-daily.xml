@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Wed, 02 Dec 2026 00:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 00:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-03｜最值得研究（68分）：卖「网站 Agent 就绪度审计与改造」给中小企业</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261203</guid>
+<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、企业 AI 的战场从「模型调用」转向「部署控制权」：AWS 首次把 Claude 搬进客户自己的数据中心（Nitro v7 硬件隔离，模型厂商也拿不到数据），OpenAI 则把 Salesforce 工作流 + Dots 塞进 12 亿周活用户的 ChatGPT——两边抢的是同一张牌：让合规部门点头。谁能让企业放心把数据交出来，谁就拿到下一轮预算。 2、个人 Agent 的价格锚一夜掉了 80 美元：Dots 从 Pro（$100/月）下放到 Plus（$20/月），1 亿+付费用户突然有了常驻 Agent；与此同时谷歌 Gemini 4 Live 把语音首字压到 0.39 秒、Ora 拿 7500 万美元要把 Agent 浏览网站多耗的 45 倍 token 打掉——Agent 的成本曲线正在从订阅价、延迟、token 三个方向同时下压。 3、安全 Agent 的另一面正在反噬：Perplexity 挡下一场自主 AI 黑客攻击（目标直指 Bedrock 账号），ARTEX 预构建镜像被曝藏有未认证远程执行后门；FBI 已定性的工具 + 被污染的分发链，意味着「Agent 安全」这个赛道今年最大的风险不是没人买，而是工具本身变成攻击面。 【最值得研究的机会（68分）】卖「网站 Agent 就绪度审计与改造」给中小企业——Ora 12 月 2 日拿 7500 万美元验证了「Agent 流量」是门生意：Agent 浏览人类网站多耗 45 倍 token，MongoDB 改造后 Agent 推荐 +25%、转化注册 +270%；但 16 万+企业只用过免费评分工具，真正付费改造的还是头部——中小网站的 Agent 就绪改造仍是空白。 【赚钱案例】Ora（给网站做「Agent 就绪」改造的初创公司）：7500 万美元融资、估值 4.35 亿美元，25 人团队 【今日行动】今晚花 30 分钟做一件事：打开 ora.ai，把你自己的网站（教师日报站，或任何一个你运营的站）跑一遍免费的 Agent 就绪评分，记下它给出的前 3 个卡点；再打开 ChatGPT，用一个 $20 Plus 账号的 Dots 给同一个站下 3 个任务（比如「查一下这个站是做什么的、多少钱、怎么下单」），看 Dots 在哪一步卡住：两个测试对照着看，你会立刻知道「Agent 流量」对你的站是真实… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-02｜最值得研究（72分）：卖「后量子密码（PQC）迁移审计」给有合规压力的企业与政府机构</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-02.html</link>

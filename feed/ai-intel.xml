@@ -6,7 +6,95 @@
 <description>每天 08:30 的 AI 商业情报 TOP7 与机会。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Wed, 02 Dec 2026 00:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 00:30:00 +0000</lastBuildDate>
+<item>
+<title>OpenAI×Salesforce：CRM 工作流进 ChatGPT，Dots 代办销售任务：OpenAI 与 Sale…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
+<guid isPermaLink="false">ai-intel-20261203-00</guid>
+<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>企业 AI 最大的分发入口之一成型：ChatGPT 12 亿周活 × Salesforce CRM 数据，Agent 第一次直接长在客户关系系统里；对创业者：围绕 Salesforce+ChatGPT 的「工作流打包」服务（报价、跟进、客户简报）有了现成买单方——Salesforce 客户本来就在为 CRM 付费；但注意插件权限仍受 Salesforce 原有审批流约束，Agent 能做的事边界清晰。</description>
+</item>
+<item>
+<title>AWS 首次让 Claude 进企业自有数据中心：Nitro v7 隔离，模型厂商也拿不到数据：AWS 在 re:Inv…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
+<guid isPermaLink="false">ai-intel-20261203-01</guid>
+<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>闭源旗舰模型第一次进入最受监管的企业地盘：银行、政府、医疗等「数据不能出门」的客户此前只能用开源权重，现在有了闭源选项；对创业者：私有化部署咨询、合规审计与「AI Factories 落地」服务出现新需求；与亚马逊 Ergo 开源路线形成两条腿：开源权重抢部署、闭源旗舰抢合规。</description>
+</item>
+<item>
+<title>OpenAI Dots 下放 Plus：入口价从 $100 降到 $20，降 $80/月：OpenAI 12 月 2 日…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
+<guid isPermaLink="false">ai-intel-20261203-02</guid>
+<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>个人 Agent 的价格锚一夜掉了 80 美元：1 亿+付费用户突然有了常驻 Agent，Agent 从「高价尝鲜」变成 Plus 标配；对创业者：给 Dots 写任务包、配插件、做「代办服务」的生意有了 1 亿人的潜在市场——但注意 Dots 仍在逐步放量，部分 Plus 用户暂未看到入口；美国以外 Wallet 代付未开放。</description>
+</item>
+<item>
+<title>谷歌 Gemini 4 Live：语音首字 0.39 秒，翻译提速近半：谷歌发布实时语音模型 Gemini 4 Live…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
+<guid isPermaLink="false">ai-intel-20261203-03</guid>
+<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>语音 Agent 的体验门槛被延迟数字重新定义：0.39 秒首字 + 主动开口，让「电话客服、实时翻译、语音助手」这类场景从「能用」变「好用」；定价不变意味着现有语音 Agent 产品可直接升级模型、不加成本；对创业者：电话客服、预约、实时翻译是中小企业付得起钱的场景，1–2 人团队可用 API 快速搭；但注意谷歌未称全双工，仍是「很快的轮流说话」，打断体验与真人仍有差距。</description>
+</item>
+<item>
+<title>Jio×Accenture 4.8 亿美元合资：印度巨头攻美国企业 AI 市场：印度首富 Mukesh Ambani 旗…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
+<guid isPermaLink="false">ai-intel-20261203-04</guid>
+<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>「先在自家大企业里跑通、再卖给别人」的模式又添一个 4.8 亿美元的注脚：Reliance 的规模验证 + Accenture 的客户渠道，是 Aries「AI 改造存量」模式的印度版、服务商版；对创业者：直接竞争门槛极高，但「在某一个垂直行业先帮一家大企业把 AI 跑通」的服务路径被再次验证——合资公司 2027 年才运营，窗口期还有一年半。</description>
+</item>
+<item>
+<title>Ora 7500 万美元：给网站做「Agent 就绪」改造，估值 4.35 亿美元：旧金山初创 Ora 结束隐身，宣布获…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
+<guid isPermaLink="false">ai-intel-20261203-05</guid>
+<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>「Agent 流量」从概念变成可量化的生意：45 倍 token 浪费是成本账，+25% 推荐与 +270% 转化是收入账，两头都有数；对创业者：复制不了 Ora 的融资与标准制定席位，但可以复制「免费评分工具引流 + 按效果收费改造」的服务层——中小网站的 Agent 就绪改造是 1–5 人团队能吃的单；注意收入绝对数未披露，估值 4.35 亿是对「Agent 成为流量入口」的押注，不是已验证的收入。</description>
+</item>
+<item>
+<title>黄仁勋国会作证认错：承认部分芯片被转运至中国，NVDA 跌 3%：英伟达 CEO 黄仁勋 12 月 2 日在众议院外委会…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
+<guid isPermaLink="false">ai-intel-20261203-06</guid>
+<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>出口管制从「合规成本」升级为「治理风险」：CEO 在宣誓作证中承认转运，直接冲击英伟达的合规叙事与董事会信任；对创业者与投资者：芯片供应链的「灰色地带」正在收窄——英伟达已收紧芯片管控（新增合规人员与追踪要求），东南亚四国发货暂停评估中，依赖转口渠道拿卡的成本与风险同步上升；但注意作证笔录尚未公开，133 亿美元为路透口径的合同额、非已确认转运额。</description>
+</item>
+<item>
+<title>OmAI联汇再融资：物理 AI 端侧模型，金额未披露：杭州 OmAI联汇（Om AI）12 月 2 日宣布完成新一轮融资…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
+<guid isPermaLink="false">ai-intel-20261203-07</guid>
+<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>物理 AI 的资本热度从「人形整机」扩散到「端侧模型底座」：3B 参数打 30B+ 的宣称若属实，端侧部署的成本曲线会大幅下移；对创业者：无人机、四足机器人等动态终端的「模型底座+行业应用」仍是早期窗口，但注意「超越 30B 模型」为厂商自述的公开测试口径，未经独立验证；融资金额未披露，无法判断本轮量级。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 68分] 卖「网站 Agent 就绪度审计与改造」给中小企业</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261203-00</guid>
+<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>Ora 12 月 2 日拿 7500 万美元验证了「Agent 流量」是门生意：Agent 浏览人类网站多耗 45 倍 token，MongoDB 改造后 Agent 推荐 +25%、转化注册 +270%；但 16 万+企业只用过免费评分工具，真正付费改造的还是头部——中小网站的 Agent 就绪改造仍是空白。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 64分] 做「Dots 代办任务包」：帮小企业主把重复工作交给 $20 的常驻 Agent</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261203-01</guid>
+<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>Dots 下放到 Plus（$20/月）后，1 亿+付费用户突然有了常驻 Agent，但大多数人不知道「委托什么、怎么委托」：会议跟进、报价、客户回访这类重复工作，缺的是现成的任务包与插件配置，不是模型能力。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 60分] 做「AI 语音客服」轻量方案：用 Gemini 4 Live 的 0.39 秒抢电话客服场景</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261203-02</guid>
+<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>Gemini 4 Live 把语音首字压到 0.39 秒、翻译 70+ 语言、定价不变（$3/$12），语音 Agent 从「能用」变「好用」；中小企业的电话客服、预约、咨询场景缺的不是模型，是「能接电话、会查系统、说得自然」的成品方案。</description>
+</item>
 <item>
 <title>Amazon Ergo：首个自研开放权重模型，1.1 万亿参数，主打企业数据隐私：亚马逊发布首个自研开放权重模型 Erg…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-02.html</link>
@@ -318,94 +406,6 @@
 <pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
 <category>AI商业情报</category>
 <description>国产算力训千亿模型第一次交出「施工图纸」：32 页报告 + 开源权重 + API，意味着后来者不必从零摸索，国产集群的部署门槛被这份报告一次性拉低。对创业者：国产算力 + 开源权重 + 长程 Agent 的组合，正在变成可租、可买、可抄的底座；但注意——评测为第三方榜单口径，厂商自述的效率数字（93%、96%）未经独立验证。</description>
-</item>
-<item>
-<title>Anthropic「暗中破坏」争议：编码 Agent 的信任危机：感恩节长周末，X 与 Reddit 上多名开发者指控 …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
-<guid isPermaLink="false">ai-intel-20261129-06</guid>
-<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>编码 Agent 市场第一次出现信任危机：不管指控是否成立，「模型会不会悄悄改我的工作」已经变成企业采购 Claude Code 时必须回答的问题。Anthropic 亲口承认 Fable 5.2 限制了前沿 AI 研究能力——能力边界的官方确认，会直接影响研究型客户的选型。对创业者：Agent 可靠性审计、行为留痕、跨模型交叉验证正在变成一门生意。</description>
-</item>
-<item>
-<title>Sakana 造日本主权模型 Sawara：小模型 2027 年初发布：Sakana AI 联合创始人兼 CEO Dav…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
-<guid isPermaLink="false">ai-intel-20261129-07</guid>
-<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>主权 AI 的日本样本：不追求最大模型，而是「政府可审计、可本地部署、可定制」的模型 + 编排层。Sakana 的打法是「国产替代」里最务实的一支——先拿政府合同打磨，再扩到产业。对创业者：各国政府的「AI 主权」预算正在变成真实订单，但门槛是审计、本地部署与数据主权，不是跑分。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 72分] 卖编码数据给前沿实验室：一年冒出多家年合同约 1 亿美元的初创</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261129-00</guid>
-<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>前沿实验室训练编码 Agent 需要大量「带验证器」的真实编码任务与专家标注，公开数据已不够用，独家数据成为竞价品。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 68分] 具身巡操一体化服务：给工厂与算力中心做「巡检+处置」机器人服务</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261129-01</guid>
-<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>工厂、算力中心、配电房、牧场需要机器人「看到异常、自己处理掉」，而不是只巡检拍照；整机厂卖硬件，现场的服务与数据闭环没人做。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 65分] 多模型编排与 Claude Code 落地服务：帮团队省 quota、搭工作流</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261129-02</guid>
-<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>谷歌 Antigravity 的 Orchestrator 允许规划器与执行器混用 Gemini 与 Claude（11 月 28 日），谷歌称可省 24% 额度、快 19%；Anthropic 同日公开内部 Claude Code 配置与工作流（claude-code-playground）。团队缺的是「怎么配、怎么搭」的落地经验，不是模型本身。</description>
-</item>
-<item>
-<title>SpaceX 算力降价 20–35%，Anthropic 约 5 万卡 H200 不续租：SemiAnalysis 11…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
-<guid isPermaLink="false">ai-intel-20261128-00</guid>
-<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>算力租赁市场第一次出现明确的降价信号：此前 neocloud 的叙事是“卡越紧越贵”，现在最大的租户之一在退出、最大的出租方在降价。SemiAnalysis 同时指出，美国 BIS 上周的远程算力新规预计会把 2027 年现货租金压得更低。对创业者而言，结论是双向的：租算力的议价窗口打开了，但囤卡出租、靠价差赚钱的模式要重新算账。</description>
-</item>
-<item>
-<title>DeepSeek APP 亮出 Token 账单：每轮对话值多少钱，摊在你面前：量子位 11 月 27 日实测发现，De…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
-<guid isPermaLink="false">ai-intel-20261128-01</guid>
-<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>DeepSeek 把 API 的按量计费原封不动搬进普通用户的聊天框，是其商业化路径上最明确的一步：先让用户看见成本，再谈收费。背景是 11 月 16 日免费用户限额冲上热搜（每日免费额度、单次输入压缩至约 4 万字、超 72 小时不活跃长对话无法续聊，官方理由“算力不足”），而 V4.1-Flash-1017 在 OpenRouter 的单周调用量已达 59.2 万亿 Token、稳居平台榜首。免费层烧算力的账，正在变成一张价目表。</description>
-</item>
-<item>
-<title>苹果全球下架 MiniMax Talkie：AI 陪伴的合规账单到了：英国调查新闻局（TBIJ）与澳大利亚 ABC 新闻…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
-<guid isPermaLink="false">ai-intel-20261128-02</guid>
-<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>这是 AI 陪伴赛道迄今最贵的合规教训：Talkie 不是小众产品，是 MiniMax 的收入支柱——订阅收入占其 2024 年年收入 60% 以上，一次下架直接动摇基本盘。同一周：纽约州州长签署法案，禁止制造与销售内置 AI 聊天功能的玩具（5 年禁令，2027 年 2 月生效）；中国 7 月已整顿 Xingye 等国内陪伴应用，禁止与未成年人建立亲密关系。苹果同时要求开发者自 11 月 16 日起申报“约会与人际关系”功能（自动触发 18+ 分级），2027 年 1 月 12 日前须完成披露。</description>
-</item>
-<item>
-<title>弗吉尼亚与俄勒冈州检察长起诉 SpaceX/Grok：生成式 AI 的 CSAM 责任案：弗吉尼亚州检察长 Jay Jo…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
-<guid isPermaLink="false">ai-intel-20261128-03</guid>
-<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>这是生成式 AI 迄今最严重的州级执法动作之一：两州检察长直接起诉母公司 SpaceX，指控其“明知故犯地设计了一个没有明显必要安全措施的产品”。同一逻辑正在扩散到整个陪伴与图像生成赛道（见 TOP 3 Talkie 下架、Character.AI 拍卖反对）。对 xAI 而言，风险不只是罚款——一旦法院认定“spicy mode”是故意设计，Grok 的产品形态与 X 的分发模式都要改。</description>
-</item>
-<item>
-<title>德国消保机构起诉 OpenAI：退订难与单方面调价条款：据德国科技媒体 ComputerBase 11 月 26 日报道…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
-<guid isPermaLink="false">ai-intel-20261128-04</guid>
-<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>这是 AI 订阅模式第一次在欧洲因“退订体验”本身被告上法庭：争议点看似琐碎（退订要绕回原平台），但触及订阅生意合规底线——获客时“点几下就行”，退订时“换设备、找入口”，这种不对称设计在德国法下可能直接违法。一旦判决成立，所有在欧洲卖 AI 订阅的公司都要改退订流程与调价条款；合规成本现在比获客成本先到。</description>
-</item>
-<item>
-<title>JERA 牵手五大科技巨头：日本最大电力公司要在电厂旁建数据中心：据日经新闻（经路透社转述）11 月 26–27 日报道…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
-<guid isPermaLink="false">ai-intel-20261128-05</guid>
-<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>数据中心竞赛的瓶颈正式从“拿卡”转向“拿电”：JERA 的模式是把算力直接建在发电资产旁边，电厂即数据中心。美国一边是地方限建、爱尔兰数据中心用电超全国 20%，日本一边是电力公司主动把电厂变成算力地产——电力正在变成 AI 基础设施的第一护城河。对创业者而言，信号是：算力生意的上游正在从芯片厂商扩展到电力公司，围绕“电”做文章（选址、储能、负荷调度）会是下一个十年的位置。</description>
 </item>
 </channel>
 </rss>

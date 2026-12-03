@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-02",
-  "fetched_at_cst": "2026-12-02 10:05",
+  "date": "2026-12-03",
+  "fetched_at_cst": "2026-12-03 10:00",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 20,
   "items": [
     {
-      "title": "推出 DR Tulu 2：一个在多种模拟环境中训练的开源深度研究 Agent",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "category": "模型",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "OpenAI 与 AWS 在 re:Invent 大会上扩大合作",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "category": "资本/财报",
+      "title": "对前沿智能的需求",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "category": "企业变现",
       "source": "OpenAI News"
     },
     {
-      "title": "CellGemma：预测细胞反应，助力加速癌症研究",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "category": "模型",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "通过配置实现驾驭工程：VAKRA 给 CUGA 的启示",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "title": "推出 MolmoWeb 2：用强化学习推进开放式视觉网页智能体",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
       "category": "模型",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "借助 Google Antigravity 精准整理科学数据并核验引文",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
-      "category": "产品",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Claude Opus 4.8（fast）将于2026年11月30日停用",
-      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-      "category": "模型",
-      "source": "GitHub Changelog"
-    },
-    {
-      "title": "更多 Agent，更少盲区：深入 GitHub Copilot 代码审查",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-      "category": "开发者工具",
+      "title": "当 AI 写的代码越来越多，你该如何安全地构建？",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "category": "风险/合规",
       "source": "GitHub AI & ML"
     },
     {
-      "title": "GitHub Copilot for JetBrains 新增自动化等功能",
-      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "title": "AI 使用量 REST API 支持按模型拆分 Token",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
       "category": "开发者工具",
       "source": "GitHub Changelog"
     },
     {
-      "title": "Hugging Face 开源现状：2026 年秋季",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "category": "创业方向",
+      "title": "Codex CLI 0.173.0",
+      "url": "https://developers.openai.com/codex/changelog",
+      "category": "开发者工具",
+      "source": "OpenAI Codex Changelog"
+    },
+    {
+      "title": "EVA-Bench 迈入多语言：英文分数看不出的那些事",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "category": "模型",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
-      "url": "https://www.aibase.com/news/32637",
-      "category": "资本/财报",
-      "source": "AIbase"
-    },
-    {
-      "title": "弃用 OAuth 和 GitHub Apps 的 redirect URI fragment",
-      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "title": "Billing usage report API 仅支持查询过去 24 个月的数据",
+      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
       "category": "开发者工具",
       "source": "GitHub Changelog"
     },
     {
-      "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
-      "url": "https://www.aibase.com/news/32636",
-      "category": "创业方向",
-      "source": "AIbase"
+      "title": "OpenAI 与 Salesforce 扩大合作，将把 Salesforce 工作流接入 ChatGPT 和 dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "category": "企业变现",
+      "source": "OpenAI News"
     },
     {
-      "title": "GitHub Code Quality 启用与禁用问题修复",
-      "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "title": "使用报告现在包含用户 ID 列",
+      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
       "category": "开发者工具",
       "source": "GitHub Changelog"
     },
     {
-      "title": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
-      "url": "https://www.aibase.com/news/32640",
-      "category": "资本/财报",
+      "title": "Voice Code Bench 加入开放 ASR 排行榜",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "category": "模型",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "让更多人在 ChatGPT 里用上 dots",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "category": "产品",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+      "url": "https://www.aibase.com/news/32661",
+      "category": "产品",
       "source": "AIbase"
     },
     {
-      "title": "npm 为暂存包推出批量审批发布功能",
-      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-      "category": "开发者工具",
+      "title": "pull_request_target 将于 12 月 2 日起强制执行",
+      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+      "category": "风险/合规",
       "source": "GitHub Changelog"
     },
     {
-      "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
-      "url": "https://www.aibase.com/news/32638",
+      "title": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
+      "url": "https://www.aibase.com/news/32663",
+      "category": "企业变现",
+      "source": "AIbase"
+    },
+    {
+      "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+      "url": "https://www.aibase.com/news/32662",
+      "category": "风险/合规",
+      "source": "AIbase"
+    },
+    {
+      "title": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
+      "url": "https://www.aibase.com/news/32665",
       "category": "模型",
       "source": "AIbase"
     },
     {
-      "title": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
-      "url": "https://www.aibase.com/news/32641",
+      "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
+      "url": "https://www.aibase.com/news/32660",
+      "category": "模型",
+      "source": "AIbase"
+    },
+    {
+      "title": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
+      "url": "https://www.aibase.com/news/32659",
       "category": "产品",
       "source": "AIbase"
     },
     {
-      "title": "VideoGen ChatGPT Plugin — 在 ChatGPT 中生成和编辑视频；ChatGPT 视频生成器",
-      "url": "https://www.producthunt.com/products/videogen",
-      "category": "产品",
+      "title": "Atelier Social MCP — 让你的 AI Agent 接管你的社交媒体",
+      "url": "https://www.producthunt.com/products/atelier-social-mcp",
+      "category": "开发者工具",
       "source": "Product Hunt"
     },
     {
-      "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-      "url": "https://www.aibase.com/news/32629",
-      "category": "模型",
-      "source": "AIbase"
-    },
-    {
-      "title": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
-      "url": "https://www.aibase.com/news/32628",
-      "category": "创业方向",
-      "source": "AIbase"
+      "title": "后量子 WireGuard、WireGuard v2、持续不断的 AI 新发现，等等",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "category": "开发者工具",
+      "source": "lists.zx2c4.com"
     }
   ]
 }
