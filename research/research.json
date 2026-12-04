@@ -371,8 +371,18 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-04",
+   "file": "research/2026-12-04-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-28 至 2026-12-04，61 条唯一 URL（引擎标 recent 51 条），状态 partial；AI 视频创作的成本账与合规账同时收紧——即梦 12-01 上线订阅积分延期卡，广电 12-01 微短剧 5 类压量、红果同日 520 万元点名 7 类题材扶持，B站实时热门 3 条 AI 命中全是 AI 短剧；Vibe-coding 变现转向广告——Emergent 与 Replit 接入 Google Ads，但分成与垃圾风险未给答案，V2EX 当日 4 个 AI 手搓工具全部只有发布帖；个人 Agent 与 AI 同事全面铺开——豆包工作全面开放、Cursor 并入 Grok Build、Claude 上手表，但钛媒体提醒企业 AI 正在追问损益表上的账；风险：百度 7 条只剩“什么是 AI”通用定义页、全部 unknown 日期，本周窗口内 dated 中文一人公司讨论为零（连续第二天）；抖音两端唯一的 AI 命中是 AI 女主米珂穿搭（实时热度 9,112,092）；小红书发现页 27 条 0 命中、TikTok 浏览器直访趋势页前 3 标签无副业话题。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
