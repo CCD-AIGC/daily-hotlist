@@ -1,10 +1,64 @@
 {
-  "date": "2026-12-03",
-  "fetched_at_cst": "2026-12-03 10:00",
+  "date": "2026-12-04",
+  "fetched_at_cst": "2026-12-04 10:07",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 20,
   "items": [
+    {
+      "title": "Molmo 3：让开源视觉语言模型具备 3D 理解与定位能力",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "category": "模型/产品",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "Gemini API 新增对话中途指令功能",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "category": "开发者工具",
+      "source": "Google AI Blog"
+    },
+    {
+      "title": "Intuit 与 OpenAI 联手打造 NightFalcon，为复杂工作流提供安全保障",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "category": "企业变现",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "SHA-256 Git 仓库现已开放公开预览",
+      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+      "category": "开发者工具",
+      "source": "GitHub Changelog"
+    },
+    {
+      "title": "我们如何衡量对齐",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "category": "模型/产品",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "VisionPsy2：推动端侧VLM迈向1B以下新前沿",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "category": "模型/产品",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+      "url": "https://www.aibase.com/news/32695",
+      "category": "企业变现",
+      "source": "AIbase"
+    },
+    {
+      "title": "Leave a Nest 的 CIO 如何用他的 dot 揪出一张过时的幻灯片",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "category": "企业变现",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+      "url": "https://www.aibase.com/news/32694",
+      "category": "企业变现",
+      "source": "AIbase"
+    },
     {
       "title": "对前沿智能的需求",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -12,118 +66,64 @@
       "source": "OpenAI News"
     },
     {
-      "title": "推出 MolmoWeb 2：用强化学习推进开放式视觉网页智能体",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "category": "模型",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "当 AI 写的代码越来越多，你该如何安全地构建？",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-      "category": "风险/合规",
-      "source": "GitHub AI & ML"
-    },
-    {
-      "title": "AI 使用量 REST API 支持按模型拆分 Token",
-      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
-      "category": "开发者工具",
-      "source": "GitHub Changelog"
-    },
-    {
-      "title": "Codex CLI 0.173.0",
-      "url": "https://developers.openai.com/codex/changelog",
-      "category": "开发者工具",
-      "source": "OpenAI Codex Changelog"
-    },
-    {
-      "title": "EVA-Bench 迈入多语言：英文分数看不出的那些事",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "category": "模型",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "Billing usage report API 仅支持查询过去 24 个月的数据",
-      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
-      "category": "开发者工具",
-      "source": "GitHub Changelog"
-    },
-    {
-      "title": "OpenAI 与 Salesforce 扩大合作，将把 Salesforce 工作流接入 ChatGPT 和 dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "category": "企业变现",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "使用报告现在包含用户 ID 列",
-      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
-      "category": "开发者工具",
-      "source": "GitHub Changelog"
-    },
-    {
-      "title": "Voice Code Bench 加入开放 ASR 排行榜",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "category": "模型",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "让更多人在 ChatGPT 里用上 dots",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "category": "产品",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
-      "url": "https://www.aibase.com/news/32661",
-      "category": "产品",
+      "title": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
+      "url": "https://www.aibase.com/news/32693",
+      "category": "模型/产品",
       "source": "AIbase"
     },
     {
-      "title": "pull_request_target 将于 12 月 2 日起强制执行",
-      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-      "category": "风险/合规",
-      "source": "GitHub Changelog"
-    },
-    {
-      "title": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
-      "url": "https://www.aibase.com/news/32663",
+      "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+      "url": "https://www.aibase.com/news/32691",
       "category": "企业变现",
       "source": "AIbase"
     },
     {
-      "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
-      "url": "https://www.aibase.com/news/32662",
-      "category": "风险/合规",
+      "title": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
+      "url": "https://www.aibase.com/news/32688",
+      "category": "资本/财报",
       "source": "AIbase"
     },
     {
-      "title": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
-      "url": "https://www.aibase.com/news/32665",
-      "category": "模型",
+      "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+      "url": "https://www.aibase.com/news/32689",
+      "category": "企业变现",
       "source": "AIbase"
     },
     {
-      "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
-      "url": "https://www.aibase.com/news/32660",
-      "category": "模型",
+      "title": "Wiro AI — 自带电脑的 AI Agent，替你完成外包出去的工作",
+      "url": "https://www.producthunt.com/products/wiro-ai",
+      "category": "创业方向",
+      "source": "Product Hunt"
+    },
+    {
+      "title": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
+      "url": "https://www.aibase.com/news/32690",
+      "category": "资本/财报",
       "source": "AIbase"
     },
     {
-      "title": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
-      "url": "https://www.aibase.com/news/32659",
-      "category": "产品",
-      "source": "AIbase"
-    },
-    {
-      "title": "Atelier Social MCP — 让你的 AI Agent 接管你的社交媒体",
-      "url": "https://www.producthunt.com/products/atelier-social-mcp",
+      "title": "athletedata MCP — Garmin、WHOOP 和 40 多款应用，全都能在 Claude 和 ChatGPT 里使用",
+      "url": "https://www.producthunt.com/products/athletedata-mcp",
       "category": "开发者工具",
       "source": "Product Hunt"
     },
     {
-      "title": "后量子 WireGuard、WireGuard v2、持续不断的 AI 新发现，等等",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "category": "开发者工具",
-      "source": "lists.zx2c4.com"
+      "title": "军事AI杀伤链将生死决策交给有缺陷技术",
+      "url": "https://ai-killchain.airwars.org",
+      "category": "风险/合规",
+      "source": "ai-killchain.airwars.org"
+    },
+    {
+      "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+      "url": "https://www.aibase.com/news/32683",
+      "category": "企业变现",
+      "source": "AIbase"
+    },
+    {
+      "title": "Prelude 9B 开源欧洲模型",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "category": "模型/产品",
+      "source": "openeurollm.eu"
     }
   ]
 }

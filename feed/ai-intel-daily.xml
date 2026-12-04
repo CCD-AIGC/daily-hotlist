@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Thu, 03 Dec 2026 00:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 00:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-04｜最值得研究（78分）：卖「Agent 安全审计」给中小企业</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261204</guid>
+<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、编程 Agent 的收入神话第一次有了对得上账的数字：Cognition 一天之内同时交出超 30 亿美元融资、780 亿美元估值与超 14 亿美元收入跑道（9 月 9 亿美元，三个月 +55%），花旗 1.4 万名工程师部署、供应商支出节省 30%、投资回报 20 倍以上——编码 Agent 从「好用」变成了「算得过账」，55 倍收入跑道的估值锚能不能立住，看的是续费而不是融资新闻。 2、公开市场开始给 AI 实验室重新定价：Anthropic 上市两周从 73.85 美元低点反弹 60% 以上，12 月 3 日收 121.04 美元创收盘新高、市值约 1.6 万亿美元、距 Meta 只差约 300 亿美元，纳斯达克 100 纳入在即；同一天 OpenAI 的 200 亿美元融资却被曝目标从 300 亿下调、季度运营亏损约 135 亿美元——同一条赛道，资本开始分胜负。 3、监管与安全的账单同时到期：黄仁勋参议院公开作证承认芯片可能被转运中国、英伟达新设三个合规岗位；特斯拉股东大会在 SpaceX 合并谈判冲刺期完成连任；与此同时 Intuit 把 NightFalcon 开源、Anthropic 推出 Terraform provider——「Agent 怎么管」正在从合规部门的要求变成可交付的产品。 【最值得研究的机会（78分）】卖「Agent 安全审计」给中小企业——AI 写的代码越来越多，跨服务的授权漏洞靠人工审不过来；一次授权缺口就可能导致数据泄露 【赚钱案例】Visium（生命科学与特种化学品的 Agentic AI 服务公司）：2000 万美元 ARR、8 年 bootstrapped、首轮 900 万美元融资 【今日行动】今晚花 30 分钟做一件事：把 Intuit 开源的 NightFalcon 克隆下来，在你自己的一个项目（教师日报站、独立站，或任何一个你维护的小服务）上跑一次跨服务工作流安全审计，记下它找出的前 3 个授权缺口；再对照 Anthropic 的 Terraform provider 文档，看其中哪一类问题可以进 CI 自动拦截——今天最大的信号是「Agent 安全」从咨询变成了可下载的工具，先在… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-03｜最值得研究（68分）：卖「网站 Agent 就绪度审计与改造」给中小企业</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>

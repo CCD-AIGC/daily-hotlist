@@ -6,7 +6,95 @@
 <description>每天 08:30 的 AI 商业情报 TOP7 与机会。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Thu, 03 Dec 2026 00:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 00:30:00 +0000</lastBuildDate>
+<item>
+<title>Cognition：超 30 亿美元融资、780 亿美元估值、收入跑道超 14 亿美元：Cognition 宣布完成超 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
+<guid isPermaLink="false">ai-intel-20261204-00</guid>
+<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>编码 Agent 头部第一次同时拿出融资规模、估值与收入增速三张牌：Devin 已部署于英伟达、花旗、Gap、高盛、NASA 与美国海军；花旗 1.4 万名工程师部署、供应商支出节省 30%、投资回报 20 倍以上，Gap 上线不到三个月追回数百万美元宕机损失——「编码 Agent 省钱」第一次有了客户侧的量化背书。对创业者：卖「编码 Agent 落地」而不是卖模型，客户要的是合并 PR 数与成本下降的数字。</description>
+</item>
+<item>
+<title>Baseten：30 亿美元 G 轮、300 亿美元估值，ARR 自上轮 3 倍：推理平台 Baseten 宣布完成 3…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
+<guid isPermaLink="false">ai-intel-20261204-01</guid>
+<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>企业正在从闭源模型往开放模型迁移，推理平台吃到了迁移红利：NDR 超 400% 意味着老客户不是在试用、是在成倍扩量；Baseten 累计融资已超 50 亿美元。对创业者：平台层已被巨额资本占住，但「帮企业从闭源 API 迁到开源推理」的评估与实施服务还是空白（见机会 3）。</description>
+</item>
+<item>
+<title>Anthropic 股价：收 121.04 美元创收盘新高，市值约 1.6 万亿美元：Anthropic（NASDAQ:…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
+<guid isPermaLink="false">ai-intel-20261204-02</guid>
+<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>上市两周完成一次完整周期：发行价 83 美元、首日最高 115.10 美元、11 月 25 日低点 73.85 美元、12 月 3 日收 121.04 美元——较发行价 +45.8%、较低点 +64%。公开市场正在给「放慢前沿 + 格密码学」叙事定价。对创业者：Anthropic 的公开财报与电话会将成为 AI 实验室商业模式最透明的参照系，比任何传闻都值得跟。</description>
+</item>
+<item>
+<title>OpenAI 融资：目标从 300 亿下调至 200 亿美元，IPO 推迟至 2027 年上半年：金融时报报道，Open…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
+<guid isPermaLink="false">ai-intel-20261204-03</guid>
+<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>与 Anthropic 公开市场大涨对照，OpenAI 的一级市场议价能力在走弱：11 月 11 家 AI 公司各募 5 亿美元以上、合计占当月风投一半以上，资本在向头部集中的同时也在挑胜者。对创业者：别再把「OpenAI 生态」当唯一赌注，Anthropic、谷歌、开源三条线要同时下注。</description>
+</item>
+<item>
+<title>黄仁勋参议院公开作证：承认芯片可能被转运中国，新设三个合规岗位：英伟达 CEO 黄仁勋在参议院银行委员会公开作证 3 小…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
+<guid isPermaLink="false">ai-intel-20261204-04</guid>
+<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>芯片管制的合规成本正在变成英伟达的固定成本：新增高管岗、追踪技术与配合调查都是持续支出；对创业者：芯片流向追踪、出口合规审计与供应链尽调服务出现持续需求——合规不是一次性项目，是按年收费的服务。</description>
+</item>
+<item>
+<title>特斯拉股东大会：三人连任、薪酬咨询投票通过，SpaceX 合并力争圣诞节前宣布：特斯拉 2026 年股东大会（奥斯汀 G…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
+<guid isPermaLink="false">ai-intel-20261204-05</guid>
+<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>合并谈判从传闻进入倒计时：SpaceX 估值近 1.9 万亿美元、特斯拉约 1.7 万亿美元，合并将是史上最大并购之一。对创业者：若合并落地，机器人、太空算力与自动驾驶三条供应链会出现新的外包窗口；HW3 折扣承诺则意味着特斯拉要靠换购消化老车主的不满，售后与置换服务有短期机会。</description>
+</item>
+<item>
+<title>OceanBase：首轮融资有望超 40 亿元、投后估值有望超 240 亿元：蚂蚁集团旗下 OceanBase 首轮融资…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
+<guid isPermaLink="false">ai-intel-20261204-06</guid>
+<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>模型与算力之后，数据层成为新的投资焦点：OceanBase 近五年营收复合增长超 60%、服务 4,000 多家企业客户、中国分布式数据库份额第一（沙利文 2026）；海外营收占比突破 15%、同比增长超 100%。Databricks 8 月融资时估值 1,900 亿美元是同一逻辑的海外版本。对创业者：数据库迁移、向量化改造与「AI 就绪数据」服务是数据层红利里最接近个人团队的一环。</description>
+</item>
+<item>
+<title>Intuit×OpenAI NightFalcon 开源：87% 发现为已修复的确证漏洞：Intuit 与 OpenAI…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
+<guid isPermaLink="false">ai-intel-20261204-07</guid>
+<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>Agent 安全审计从咨询报告变成了可下载的工具：NightFalcon 开源意味着中小企业第一次有了现成的跨服务审计底座；同一周 Anthropic 推出 Terraform provider、Claude Security 进 CI，「Agent 怎么管」正在产品化。对创业者：用 NightFalcon 给中小企业做「安全审计即服务」，工具成本为零，卖的是审计报告与修复实施（见机会 1）。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 78分] 卖「Agent 安全审计」给中小企业</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261204-00</guid>
+<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>AI 写的代码越来越多，跨服务的授权漏洞靠人工审不过来；一次授权缺口就可能导致数据泄露</description>
+</item>
+<item>
+<title>[AI商业情报 机会 72分] 做「云端浏览器 Agent 应用」：把重复网页操作打包成服务</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261204-01</guid>
+<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>Agent 要替人操作网页，但自己搭浏览器集群贵且不稳定；企业想要的是结果，不是浏览器</description>
+</item>
+<item>
+<title>[AI商业情报 机会 70分] 做「开源模型推理迁移与降本」咨询</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261204-02</guid>
+<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>把部分 workload 从闭源 API 迁到开源模型推理平台，降成本；但企业缺人手做效果评估与切换</description>
+</item>
 <item>
 <title>OpenAI×Salesforce：CRM 工作流进 ChatGPT，Dots 代办销售任务：OpenAI 与 Sale…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
@@ -318,94 +406,6 @@
 <pubDate>Mon, 30 Nov 2026 00:30:00 +0000</pubDate>
 <category>AI商业情报</category>
 <description>具身智能的路线之争第一次有了「产线节拍」这个硬指标：Manifold 的打法是「具身原生模型」（不依赖闭源大模型做外部推理 Agent），与「VLA + Agent 编排」路线正面竞争。500 件/小时、3 天零失误——如果这个数字经得起第三方复核，意味着物理 AI 的商业化叙事从「榜单分」进入「节拍与良率」。对创业者：具身的钱不在整机，在「场景数据 + 后训练 + 交付」这一层；但注意客户未具名、节拍为厂商自述口径，需独立验证。</description>
-</item>
-<item>
-<title>智谱 GLM-5.4：750B 循环架构，不带跑分表上架：Z.ai（智谱）11 月 23 日发布 GLM-5.4：首个 …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-30.html</link>
-<guid isPermaLink="false">ai-intel-20261130-06</guid>
-<pubDate>Mon, 30 Nov 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>一次反常识的产品发布：不跑分、不开放 API，只卖订阅里的模型使用权。智谱赌的是「架构创新（循环深度）+ 订阅制」能绕过参数竞赛；但没有跑分与 API，第三方无法验证「750B 打 2–3T」的说法，企业客户也无法把它接进自己的系统。对创业者：订阅制卖模型是条被验证的路（GLM Coding Plan、Claude Code 订阅都在赚钱），但「无跑分发布」只适合已有品牌与用户池的大厂——小团队照搬等于放弃信任。</description>
-</item>
-<item>
-<title>Anthropic MSCI 纳入今日收盘生效，分析师目标价 120–300 美元大分化：MSCI 将于今日（11 月 …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-30.html</link>
-<guid isPermaLink="false">ai-intel-20261130-07</guid>
-<pubDate>Mon, 30 Nov 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>上市 11 天就进 MSCI World：指数基金今晚收盘必须按收盘价买入，短期供需被动收紧；但 12 月 15 日 3.03 亿股解禁在即，指数买盘与内部抛盘将正面相撞。分析师目标价 120–300 美元的跨度说明市场对「9000 亿美元算力承诺 + 巨额亏损」的定价完全没有共识。对创业者：Anthropic 的故事已从「产品」变成「资本结构」——关心它的人该盯解禁节奏与指数资金流，而不是模型跑分。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 71分] 卖「AI 攻防审计」给用 Agent 的中小团队</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-30.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261130-00</guid>
-<pubDate>Mon, 30 Nov 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>微软 9 倍数据说明攻击者已「工厂化」；GGUF 恶意模型致 2400 人中招；Anthropic「破坏」争议后企业采购 Agent 先问「会不会悄悄改我的工作」。中小团队用 Claude Code、Antigravity、Codex 越来越多，但没人给他们做「Agent 行为审计」。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 72分] WorkBuddy 生态的垂直 Skill 包与落地服务（教师/中小机构）</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-30.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261130-01</guid>
-<pubDate>Mon, 30 Nov 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>WorkBuddy 1000 万 DAU、企业版 50+ 行业，但它是通用办公工作台；教师、医生、律师等垂直人群的专用工作流（备课、病历、案卷）没有现成 Skill，学校与中小机构更缺「把工作流搬上去」的人。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 58分] Rocket 关停潮里的「迁移与接盘」服务</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-30.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261130-02</guid>
-<pubDate>Mon, 30 Nov 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>Rocket 12 月 31 日关停，40 万用户必须在年底前导出代码与数据；vibe-coding 赛道集中度上升，中小平台用户都在担心「下一个关停的是谁」，迁移需求真实且有明确截止日。</description>
-</item>
-<item>
-<title>OpenAI 反诉苹果：硬件入口争夺升级为诉讼战：苹果今年夏天起诉 OpenAI 窃取商业机密后，OpenAI 11 月…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
-<guid isPermaLink="false">ai-intel-20261129-00</guid>
-<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>OpenAI 的硬件野心（收购 io 团队后）撞上苹果的供应商与人才护城河：诉讼把「谁能造下一代 AI 硬件」从产品竞争拉进法庭与供应链争夺。对创业者：大厂硬件入口之争会抬高供应链与人才成本，但也意味着独立硬件团队的供应商选择会被两边争夺、议价空间出现。</description>
-</item>
-<item>
-<title>DeepSeek 付费模式铺路：安卓 2.10.0 亮出每轮对话资费：DeepSeek 安卓端 App 更新 2.10.…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
-<guid isPermaLink="false">ai-intel-20261129-01</guid>
-<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>继 11 月 27 日账单功能上线后，付费化的第二块拼图落下：先让用户看见成本、再收钱，是订阅转化的标准路径。DeepSeek 免费层一旦收费，将直接改变国内免费大模型 App 的竞争格局——对手要么跟进收费、要么用免费接住流失用户。</description>
-</item>
-<item>
-<title>洛杉矶 50 万学生学区封禁谷歌 AI，考虑弃用谷歌产品：美联社 11 月 27 日报道：洛杉矶联合学区（LAUSD，5…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
-<guid isPermaLink="false">ai-intel-20261129-02</guid>
-<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>B2B/B2G 教育市场的分水岭：美国最大两个学区用采购权逼谷歌「拆分」AI 与搜索，谷歌的捆绑策略第一次在最大客户面前失效。AI 教育产品今后必须回答：学校能不能只买核心功能、把 AI 关掉。做教育 AI 的团队，卖点要从「AI 多强」改成「AI 可控」。</description>
-</item>
-<item>
-<title>美团 Q3：AI 经营工作台「妙手」已服务 200 万商家：美团 11 月 27 日发布 2026 年第三季度业绩：收入…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
-<guid isPermaLink="false">ai-intel-20261129-03</guid>
-<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>AI 工具第一次在中国本地生活赛道跑出百万级商家用量：妙手不是演示，是 200 万商家在用的经营工具。平台型 AI 助手变现的路径正在变清晰——不向商家收模型钱，而是在经营链路里收效率的钱。对中小商家 AI 工具创业者：巨头的免费/低价经营助手会挤压单点工具的生存空间，差异化只能在垂直行业 know-how 里找。</description>
-</item>
-<item>
-<title>SAP 拟裁至少 1 万人押注 AI-first：企业软件的重构账单：彭博 11 月 26 日报道：SAP 正考虑裁减至…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
-<guid isPermaLink="false">ai-intel-20261129-04</guid>
-<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>欧洲最有价值的软件公司把 AI-first 写进裁员计划：AI 不是加法，是组织重构的理由。企业软件的 AI 化正在从「加功能」进入「减人、换结构」的阶段。对创业者：SAP 的客户群（大型企业）未来两年会大量采购「能替代人力的 AI 工作流」，但供应商要过更严的 ROI 审查。</description>
-</item>
-<item>
-<title>中国电信 Xing4.1-Preview：8192 张昇腾训出 285B，权重开源：中国电信发布 Xing4.1-Pre…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
-<guid isPermaLink="false">ai-intel-20261129-05</guid>
-<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>国产算力训千亿模型第一次交出「施工图纸」：32 页报告 + 开源权重 + API，意味着后来者不必从零摸索，国产集群的部署门槛被这份报告一次性拉低。对创业者：国产算力 + 开源权重 + 长程 Agent 的组合，正在变成可租、可买、可抄的底座；但注意——评测为第三方榜单口径，厂商自述的效率数字（93%、96%）未经独立验证。</description>
 </item>
 </channel>
 </rss>

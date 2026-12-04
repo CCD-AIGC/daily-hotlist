@@ -6,7 +6,31 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Thu, 03 Dec 2026 04:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 04:00:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] hiCreator（hicreator.ai）— AI agent 跑网红营销：给产品链接或 brief，agent 找内容与受众匹配的创作者、联系谈判、签合同、全…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-04.html</link>
+<guid isPermaLink="false">indie-20261204-00</guid>
+<pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 1；“产品链接变签约合作”是网红营销的真痛点，agent 包办找人、谈判、签约、打款，链路完整；注意订阅档位未核实，且“无平台打款费”为创始人自述的卖点表述。</description>
+</item>
+<item>
+<title>[新站 跟进] CreateOS Sandbox OSS（createos.sh）— 给 AI agent 用的开源沙箱：每个工作负载跑在 Firecracker 微型虚拟机里，独…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-04.html</link>
+<guid isPermaLink="false">indie-20261204-01</guid>
+<pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 3；这是 CreateOS 的第 3 次 PH 发布，底层平台 2026-02-04 曾拿 PH 日榜第 1，自称 2026 年 6 月以来已创建 260 万个沙箱（截至 10-01，未独立核实）；新意在开源版沙箱本身，不是新公司。</description>
+</item>
+<item>
+<title>[新站 跟进] Wiro AI（wiro.ai）— 给 AI agent 配“自己的电脑”：agent 在云端私有容器里装软件、用浏览器、登录你接的工具，按排程 24/7 干活——…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-04.html</link>
+<guid isPermaLink="false">indie-20261204-02</guid>
+<pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 4；“agent 有自己的电脑、10 分钟独立出一条 YouTube 视频”是可验证的卖点，5 美元/月起可直接试；注意 1000+ 模型、10 分钟出片均为创始人自述，未独立核实。</description>
+</item>
 <item>
 <title>[新站 跟进] Wellows（wellows.com）— AI 搜索可见性工具：监测品牌在 ChatGPT / Google AI 回答中的引用，Stickiness Score…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-03.html</link>
@@ -382,14 +406,6 @@
 <pubDate>Fri, 20 Nov 2026 04:10:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 证据实，但本质是融资对接平台、AI 只是面试/复盘环节，价值取决于入驻投资人覆盖面（目前列出 46 家基金标准）；与内容创作者直接关系弱，看模式不直接套用。</description>
-</item>
-<item>
-<title>[新站 跟进] Alsona（alsona.com）— AI 智能体盯 32+ 购买意向信号（招聘、融资、技术栈变化、评论、播客提及等），按 ICP 评分后自动做个性化 Linke…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-15.html</link>
-<guid isPermaLink="false">indie-20261115-00</guid>
-<pubDate>Sun, 15 Nov 2026 04:20:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>新站、证据实（PH 日榜第 1，485 票）、已有付费订阅（$99/月起）；“意向信号 + 智能体触达”模式可复制到中文出海销售场景。注意：定价面向 B2B 销售团队，个人创作者直接用不上，看的是模式不是直接套用。</description>
 </item>
 </channel>
 </rss>

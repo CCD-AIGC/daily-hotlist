@@ -6,7 +6,111 @@
 <description>每天 08:30 的 GitHub 早期爆款雷达 TOP10。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/repo-radar.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Thu, 03 Dec 2026 00:50:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 00:41:00 +0000</lastBuildDate>
+<item>
+<title>[GitHub雷达 85分] mxhm11cr/WSM — 在Windows桌面跑macOS应用（与Reims-Go/daisy同族的Windows–macOS兼容层工具）。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-20261204-00</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>2187★ · P1待确认新立：约24h +1,422，全场最大新仓增量；12小时pace约+1,049/日，较前一窗口仅降约11%，按既定口径判不衰减；6小时速率+61.3/h→+27.4/h回落、近25分钟回升至约+36/h；fork率约6.4%健康；创建2026-12-02。 · 上手：需Windows桌面与macOS应用文件，按文档部署，门槛中等。</description>
+</item>
+<item>
+<title>[GitHub雷达 None分] BaaRai/ARTEX — AI自主渗透测试系统：英文翻译版，上游Autumn-27/ARTEX。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-20261204-01</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>31256★ · 约24h +1,327；P1已确认；ossradar当日第3位+1.4k；速率6小时窗口约+58.5/h。FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork。 · 上手：自托管部署，需自备模型API，门槛中等。</description>
+</item>
+<item>
+<title>[GitHub雷达 89分] elementalsouls/Claude-BugHunter — Claude Code漏洞猎手技能包：85个skills + 16条斜杠命令。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-20261204-02</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>34446★ · 约24h +1,321；P1已确认；蝉联Trending第1位（今日+1,422）；速率6小时窗口约+38.5/h。 · 上手：按文档装入Claude Code技能目录即用，门槛较低。</description>
+</item>
+<item>
+<title>[GitHub雷达 89分] janestreet/agent_skills — Jane Street官方Agent skills合集。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-20261204-03</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>15283★ · 约24h +1,130；P1已确认；ossradar当日第5位+1.1k；速率6小时窗口约+71.5/h；fork率约6.7%健康；创建2026-11-03。 · 上手：按文档装入agent技能目录即用，门槛较低。</description>
+</item>
+<item>
+<title>[GitHub雷达 88分] QuixiAI/nvdriver — 开源Rust Linux内核驱动（nvidia_rs.ko），NVIDIA闭源驱动平替，解锁P2P/Resiza…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-20261204-04</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>6317★ · 约24h +691；P1已确认；速率6小时窗口约+20.8/h；fork率约13.0%健康；创建2026-11-27。 · 上手：需Linux + NVIDIA显卡，按文档从源码构建，门槛较高。</description>
+</item>
+<item>
+<title>[GitHub雷达 84分] ersinkoc/phonebox — 把旧安卓手机变成可定制桌面面板。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-20261204-05</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>11414★ · 约24h +680；P1已确认；ossradar当日第7位+739；速率6小时窗口约+27.2/h。 · 上手：需一台旧安卓手机，按文档配置，门槛中等。</description>
+</item>
+<item>
+<title>[GitHub雷达 83分] storytold/craft-anything — 理解任意软件如何工作，并自己动手做出来。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-20261204-06</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>48084★ · 约24h +639；P1已确认；ossradar当日第15位+648；速率6小时窗口约+14.4/h。 · 上手：按文档上手，需自备模型API，门槛中等。</description>
+</item>
+<item>
+<title>[GitHub雷达 86分] zhouxiaoka/autoclip — 开源OpusClip替代品：本地AI长视频自动剪短视频。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-20261204-07</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>21567★ · 约24h +607；P1已确认；Trending第16位今日+694；ossradar当日第12位+673；速率6小时窗口约+11.6/h。 · 上手：本地运行，按文档配置模型，门槛中等。</description>
+</item>
+<item>
+<title>[GitHub雷达 88分] alesha-pro/llm.asm — Qwen3-0.6B纯汇编推理 + 裸机启动OS：12KB推理、22KB可启动OS。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-20261204-08</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>5544★ · 约24h +575；P1已确认；ossradar当日第9位+724；速率6小时窗口约+10.5/h。 · 上手：下载即跑，x86-64汇编单文件，门槛极低。</description>
+</item>
+<item>
+<title>[GitHub雷达 85分] yetone/magpie — 把各家AI订阅汇成一个共享池、任意agent跨订阅调用。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-20261204-09</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>45337★ · 约24h +455；P1已确认；ossradar当日第19位+482；速率6小时窗口约+7/h回落。 · 上手：按文档接入订阅，门槛较低。</description>
+</item>
+<item>
+<title>[GitHub雷达 86分] Nwflower/Reims-Go — 便携式GPU加速macOS虚拟机启动器（在x86 Windows上跑带图形加速的macOS虚拟机）；P1已确认…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-new-20261204-02</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>便携式GPU加速macOS虚拟机启动器（在x86 Windows上跑带图形加速的macOS虚拟机）；P1已确认，约24h +258，速率回落。</description>
+</item>
+<item>
+<title>[GitHub雷达 82分] wrong-nebula/forma — 1.2MB纯Rust无头Blender重写，面向AI agent的3D B-rep建模引擎+CLI+MCP；…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-new-20261204-03</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>1.2MB纯Rust无头Blender重写，面向AI agent的3D B-rep建模引擎+CLI+MCP；ossradar当日第1位+4k*为估算值非实测，首快照记基线，待下轮确认加速。</description>
+</item>
+<item>
+<title>[GitHub雷达 70分] MiniMax-AI/MiniMax-M4 — MiniMax官方组织新仓，无简介；首个分片差分+20（335→355），待下轮确认加速。</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-04.html</link>
+<guid isPermaLink="false">repo-radar-new-20261204-04</guid>
+<pubDate>Fri, 04 Dec 2026 00:41:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>MiniMax官方组织新仓，无简介；首个分片差分+20（335→355），待下轮确认加速。</description>
+</item>
 <item>
 <title>[GitHub雷达 88分] QuixiAI/nvdriver — 开源Rust Linux内核驱动（nvidia_rs.ko），NVIDIA闭源驱动平替，解锁P2P/Resiza…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-03.html</link>
@@ -302,110 +406,6 @@
 <pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
 <category>GitHub早期爆款</category>
 <description>25765★ · 约24h +1,095；P1已确认；ossradar今日第5位+1k与连接器一致；速率约+38/h；fork率约36.5%（续作仓fork网络膨胀，列观察）。 · 上手：自托管部署，需自备模型API，门槛中等。</description>
-</item>
-<item>
-<title>[GitHub雷达 88分] alesha-pro/llm.asm — Qwen3-0.6B纯汇编推理 + 裸机启动OS：12KB推理、22KB可启动OS。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
-<guid isPermaLink="false">repo-radar-20261130-03</guid>
-<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>3702★ · 约24h +742；P1已确认；速率约+26/h维持≥21/h线；ossradar今日第7位+744与连接器一致；fork率约15.4%健康；创建2026-11-25。 · 上手：下载即跑，x86-64汇编单文件，门槛极低。</description>
-</item>
-<item>
-<title>[GitHub雷达 87分] Reukix/Reloc — iOS配件级位置模拟器（iAP2/MFi协议走本地回环），无需越狱改定位。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
-<guid isPermaLink="false">repo-radar-20261130-04</guid>
-<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>3305★ · 约24h +684，B档第一；P1已确认；速率约+40/h；fork率约21.4%健康；创建2026-11-25。 · 上手：需iOS配件级配对与本地回环配置，门槛较高。</description>
-</item>
-<item>
-<title>[GitHub雷达 82分] ersinkoc/phonebox — 把旧安卓手机变成可自定义桌面面板与触控台。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
-<guid isPermaLink="false">repo-radar-20261130-05</guid>
-<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>8969★ · 约24h +621；P1已确认；ossradar今日第10位+590与连接器基本一致；速率约+26/h；fork率约10.7%健康。 · 上手：旧安卓手机+按文档装应用，门槛较低。</description>
-</item>
-<item>
-<title>[GitHub雷达 84分] gary23w/f-ck_data_brokers — 单脚本自动向数据经纪商发退订/删除请求。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
-<guid isPermaLink="false">repo-radar-20261130-06</guid>
-<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>1950★ · 约24h +600；P1已确认；ossradar今日第17位+482；速率约+28/h；fork率约11.3%健康；创建2026-11-26。 · 上手：单Python脚本，改配置即跑，门槛极低。</description>
-</item>
-<item>
-<title>[GitHub雷达 86分] nexu-io/opengame — The Super Game Agent：把20+编程agent变成全栈AI游戏工作室。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
-<guid isPermaLink="false">repo-radar-20261130-07</guid>
-<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>3544★ · 约24h +574；P1已确认；ossradar今日第15位+514与连接器基本一致；速率约+24/h；fork率约15.4%健康。 · 上手：按文档跑游戏agent流程，需自备模型API，门槛中等。</description>
-</item>
-<item>
-<title>[GitHub雷达 80分] n8n-io/nod — n8n官方个人agent：真实网站代办发票/退订。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
-<guid isPermaLink="false">repo-radar-20261130-08</guid>
-<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>5248★ · 约24h +383；P1已确认；ossradar今日第22位+389与连接器一致；速率约+18/h；fork率约14.7%健康。 · 上手：按文档部署个人agent，需自备模型与账号，门槛中等。</description>
-</item>
-<item>
-<title>[GitHub雷达 81分] 4lwayz/portwatch-vi — GTA VI能否在PC运行的实时追踪页，每日更新重编译与模拟进展。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
-<guid isPermaLink="false">repo-radar-20261130-09</guid>
-<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>7675★ · 约24h +367；P1已确认；速率约+12/h；fork率约3.1%健康。 · 上手：静态追踪页，直接看，门槛为零。</description>
-</item>
-<item>
-<title>[GitHub雷达 82分] DeadInternetStudios/100x-engineer-skill — 前Cursor工程师的技能：把提示词变成形式化验证的生产级代码；P…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-30.html</link>
-<guid isPermaLink="false">repo-radar-new-20261130-00</guid>
-<pubDate>Mon, 30 Nov 2026 00:40:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>前Cursor工程师的技能：把提示词变成形式化验证的生产级代码；P2保持，约24h +532，但近30分钟速率约+2/h崩塌。</description>
-</item>
-<item>
-<title>[GitHub雷达 90分] trustno1-coder/VIctory-NVIDIA — VIctory RTX版：Series X 2560x1440 + DLSS约26-3…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-29.html</link>
-<guid isPermaLink="false">repo-radar-20261129-00</guid>
-<pubDate>Sun, 29 Nov 2026 00:39:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>6917★ · 约24h +3,697，全场最大；P1已确认；ossradar当日repo of the day +3.8k与连接器一致；速率约+58/h（LX29 +119/h回落）；fork率约32.8%口径失真（生态fork仓）。 · 上手：需自备RTX显卡与游戏文件，按文档部署，门槛较高。</description>
-</item>
-<item>
-<title>[GitHub雷达 89分] elementalsouls/Claude-BugHunter — Claude Code漏洞猎手技能包：85个skills + 16条斜杠命令。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-29.html</link>
-<guid isPermaLink="false">repo-radar-20261129-01</guid>
-<pubDate>Sun, 29 Nov 2026 00:39:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>27332★ · 约24h +1,259，全场第二；P1已确认；蝉联Trending第1位；速率约+25/h；fork率约10.4%健康。 · 上手：按文档装入Claude Code技能目录即用，门槛较低。</description>
-</item>
-<item>
-<title>[GitHub雷达 88分] BaaRai/ARTEX — AI自主渗透测试系统：英文翻译版，上游Autumn-27/ARTEX。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-29.html</link>
-<guid isPermaLink="false">repo-radar-20261129-02</guid>
-<pubDate>Sun, 29 Nov 2026 00:39:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>24670★ · 约24h +1,117；P1已确认；ossradar今日第3位+1.1k与连接器一致；速率约+27/h；fork率约36.9%（续作仓fork网络膨胀，列观察）。 · 上手：自托管部署，需自备模型API，门槛中等。</description>
-</item>
-<item>
-<title>[GitHub雷达 87分] Reukix/Reloc — iOS配件级位置模拟器（iAP2/MFi协议走本地回环），无需越狱改定位。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-29.html</link>
-<guid isPermaLink="false">repo-radar-20261129-03</guid>
-<pubDate>Sun, 29 Nov 2026 00:39:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>2621★ · 约24h +1,010，B档第一；P1已确认；速率约+17/h（LX29 +20/h回落）；fork率约21.5%健康；创建2026-11-25。 · 上手：需iOS配件级配对与本地回环配置，门槛较高。</description>
-</item>
-<item>
-<title>[GitHub雷达 88分] alesha-pro/llm.asm — Qwen3-0.6B纯汇编推理 + 裸机启动OS：12KB推理、22KB可启动OS。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-11-29.html</link>
-<guid isPermaLink="false">repo-radar-20261129-04</guid>
-<pubDate>Sun, 29 Nov 2026 00:39:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>2960★ · 今日新确认P1（LX29 08:00轮已报警）：约24h +753；速率+24→+26→+37→+39/h四轮连续加速，本轮约+22/h维持≥21/h；ossradar今日第8位+706为独立传播证据；fork率约15.5%健康；创建2026-11-25。 · 上手：下载即跑，x86-64汇编单文件，门槛极低。</description>
 </item>
 </channel>
 </rss>
