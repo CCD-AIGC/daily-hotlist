@@ -196,6 +196,7 @@ def render(day, all_dates, prev_day=None):
     notes = "\n".join(f"<li>{esc(n)}</li>" for n in day.get("notes", []))
     dy = day.get("douyin", [])
     dy_sub = "标题 + 热度值" if any("hot_value" in it for it in dy) else "标题榜单，来源页未给热度值"
+    snapshot_note = " · 本版为 05:00 快照" if day.get("snapshot_at_cst") else ""
     summary = summary_section(day)
     summary_block = (summary + "\n") if summary else ""
     nav_summary = '<a href="#summary">今日总结</a>' if summary else ""
@@ -212,7 +213,7 @@ def render(day, all_dates, prev_day=None):
 <span class="date-pill">{esc(day['date'])}</span>
 <h1>每日热点榜单</h1>
 <p>B站 + 抖音 · 每天早上更新 · 只看值得注意的变化</p>
-<p>抓取时间（北京时间）：{esc(day.get('fetched_at_cst', ''))} · {baseline}</p>
+<p>抓取时间（北京时间）：{esc(day.get('fetched_at_cst', ''))}{snapshot_note} · {baseline}</p>
 </div></header>
 <div class="wrap">
 <nav class="nav">{nav_summary}<a href="#diff">昨日对比</a><a href="#highlights">值得看</a><a href="#bilibili">B站热门</a><a href="#douyin">抖音热榜</a><a href="#sources">来源与口径</a><a href="#archive">往期存档</a></nav>
