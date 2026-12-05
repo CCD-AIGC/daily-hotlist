@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 04 Dec 2026 00:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-05｜最值得研究（76分）：卖「AI 落地实施（FDE）」服务给中型企业</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-05.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261205</guid>
+<pubDate>Sat, 05 Dec 2026 00:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、AI 繁荣第一次同时收到两张真账单：WSJ 称 OpenAI 年化收入停滞在约 500 亿美元（9 月以来零增长、较内部 Q4 目标低近 20%），Oracle 当日 -7%、纳指 -2.37%；同一天英伟达确认 10-Q 逾期并披露内控失效，NVDA -7.81% 收 138.81 美元。收入增速追不上算力账单时，华尔街开始用现金流而不是叙事给 AI 定价。 2、但资本不是在撤退，是在分胜负：同一天 TSMC 再投 1000 亿美元（美国总投资 3650 亿美元）、Anthropic 收 126.00 美元（+4.10%）连续第五个收盘新高、市值约 1.7 万亿美元超特斯拉。算力供给侧与「放慢前沿+可验证安全」的实验室拿钱，烧钱最快、收入最慢的承压。 3、模型正在变成免费基础设施，钱正在转向「帮企业落地」：一周内 Qwen4-35B-A3B（Apache 2.0、单卡可跑）、MiniMax M4（$0.80/$3.10）、Amazon Ergo 三家开放权重旗舰同台；另一边 Anthropic 的 Ode（15 亿美元服务公司）、豆包 AI 同事（进飞书通讯录、上千家企业试用）都在卖同一件事——把模型装进企业的工作流里。1–5 人团队的机会不在训模型，在做落地的最后一公里。 【最值得研究的机会（76分）】卖「AI 落地实施（FDE）」服务给中型企业——模型已经够好，企业缺的是把模型装进现有系统与流程的人；实验室的部署团队只服务最大客户，中型企业无人接单 【赚钱案例】Sierra（AI 客服 Agent 公司）：ARR 破 4 亿美元、F 轮 17.5 亿美元、估值 300 亿美元 【今日行动】今晚花 30 分钟做一件事：把 Qwen4-35B-A3B 的 GGUF 量化版拉下来，在 LM Studio（或 llama.cpp）里跑一次你自己的真实任务（比如审一份合同、写一段代码），记下它在 24GB 显存下的速度与效果，再对照 MiniMax M4 的 API 价（$0.80/$3.10 每百万 Tokens）算一笔账：这活本地跑便宜还是调 API 便宜。模型 Apache 2.0 免… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-05.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-04｜最值得研究（78分）：卖「Agent 安全审计」给中小企业</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
