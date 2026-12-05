@@ -1,0 +1,900 @@
+{
+  "date": "2026-12-06",
+  "fetched_at_cst": "2026-12-06 07:10",
+  "week_window": "2026-11-30 至 2026-12-06",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "coverage": "本周报基于 2026-11-30 至 2026-12-06 的 7 期日报。日报证据实际覆盖 2026-11-29 至 12-06，近 7 天的重要财报与报告已在日报中标注实际日期；12-06 日报为 05:30 早版。GitHub 星数以 11-29 日报连接器核实值为基线、12-06 日报连接器核实值为终值；11-29 未上榜者以首次出现日为基线，已注明；监控大仓库终值由本版 GitHub 连接器 search_repositories 于 12-06 约 07:10 再次实测。",
+  "daily_editions": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "conclusions": [
+    "钱从「模型叙事」流向「已验证收入的 Agent 与基建」：Cognition 7 个月内三连跳（5 月 260 亿→9 月 480 亿→12 月 780 亿美元估值），ARR 跑道从约 9 亿涨到超 14 亿美元，花旗 14,000 名工程师全员部署 Devin；Baseten 同日以 300 亿美元估值拿下 30 亿美元；同一周 OpenAI 却被曝年化收入停滞在约 500 亿美元、融资目标从 300 亿下调至 200 亿、IPO 推迟至 2027 上半年。资本不是在撤退，是在分胜负——开始用现金流而不是叙事给 AI 定价。",
+    "模型正在变成免费基础设施，钱转向「帮企业落地」：一周内 Qwen4-35B-A3B（Apache 2.0、单卡可跑）、MiniMax M4（$0.80/$3.10）、Amazon Ergo（1.1 万亿参数开放权重）三家开放权重旗舰同台；另一边 Anthropic 的 Ode（15 亿美元服务公司）、豆包 AI 同事（进飞书通讯录、上千家企业试用）、Jio×Accenture（4.8 亿美元合资）都在卖同一件事——把模型装进企业的工作流里。1–5 人团队的机会不在训模型，在做落地的最后一公里，本周最高分的两个机会（78 分）都在这条线上。",
+    "Agent 安全从「咨询」变成「可交付的产品与并购标的」：Perplexity 挡下一场自主 AI 黑客攻击（目标直指 Bedrock 账号），ARTEX 预构建镜像被曝藏有未认证远程执行后门（FBI 已定性），Intuit 把 NightFalcon 开源、Anthropic 推出 Terraform provider、Aikido 以 40 亿美元估值拿下 3.7 亿美元 C 轮；与此同时 Anthropic 格密码学论文+放慢前沿、Dots 从 $100 下放至 $20——Agent 的成本、延迟与合规三条线同时下压，安全审计正在变成刚需，而不是可选项。"
+  ],
+  "cost_trend": {
+    "verdict": "下降加速：开放权重旗舰与 $20 档 Agent 把模型与 Agent 的入口价同时打下来，但算力基建与合规成本在涨价。",
+    "evidence": [
+      "Qwen4-35B-A3B（Apache 2.0）免费、单卡可跑；MiniMax M4 API 价 $0.80/$3.10 每百万 Tokens；Amazon Ergo 1.1 万亿参数开放权重——一周内三家旗舰开放权重同台。",
+      "阶跃 Step 5：1 美元/百万输入 Token，官方称单任务成本降 36%（IT之家 12 月 1 日）。",
+      "Dots 从 Pro（$100/月）下放 Plus（$20/月），降 $80/月；1 亿+付费用户有了常驻 Agent。",
+      "Ora：Agent 浏览网站多耗 45 倍 Token，7500 万美元融资要把这部分打掉；Gemini 4 Live 语音首字压到 0.39 秒，延迟也在降价。",
+      "上周的降价仍在生效：GPT-6.2 Astra 降价 20% + 后台 2 小时 7 折、8 小时 6 折；Gemini 4 Neon 每任务成本比 Carbon 低 32%；Qwen4-Max 缓存价 0.5 元/百万 Tokens。",
+      "反向证据：TSMC 再投 1000 亿美元（美国总投资 3650 亿美元）；OpenAI 季度运营亏损约 135 亿美元（FT 口径、含股权薪酬）；Anthropic 已签约 15 GW 算力——模型调用在降价，电力与算力基建的成本在涨价。"
+    ]
+  },
+  "competition": [
+    {
+      "company": "OpenAI",
+      "action": "年化收入停滞约 500 亿美元（WSJ 12 月 3 日，9 月以来零增长、较内部 Q4 目标低近 20%）；融资目标从 300 亿下调至 200 亿美元、IPO 推迟至 2027 上半年；内部 memo 要求优先短期收入；Dots 从 Pro（$100/月）下放 Plus（$20/月）。",
+      "impact": "同一条赛道资本开始分胜负，烧钱最快、收入最慢的承压；Dots 下放 Plus 是回收用户注意力的对冲，1 亿+付费用户有了常驻 Agent。",
+      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+      "company": "Anthropic",
+      "action": "格密码学论文+放慢前沿（下一代模型预训练推迟到明年 1 月）+100 多名技术员工转对齐与安全；ANT 收 126.00 美元连续第五个收盘新高、市值约 1.7 万亿美元超特斯拉；Ode（15 亿美元服务公司）；AWS 把 Claude 搬进客户自有数据中心；推出 Terraform provider。",
+      "impact": "「放慢前沿+可验证安全」成为新的估值叙事，市场奖励克制；部署控制权与实施服务成为实验室的第二条收入线。",
+      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+      "company": "Cognition",
+      "action": "超 30 亿美元融资、780 亿美元估值、ARR 跑道超 14 亿美元（9 月约 9 亿，三个月 +55%）；花旗 14,000 名工程师全员部署 Devin，供应商支出节省 30%、投资回报 20 倍以上。",
+      "impact": "编码 Agent 第一个跑通「大企业全员付费」闭环；55 倍 ARR 跑道的估值锚能不能立住，看的是续费而不是融资新闻。",
+      "source_url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
+    },
+    {
+      "company": "英伟达",
+      "action": "10-Q 逾期并披露内控失效，NVDA 单日 -7.81% 收 138.81 美元；黄仁勋参议院公开作证承认芯片可能被转运中国，新设三个合规岗位；SpaceX×英伟达 Kyber Galaxy（72 颗 Vera Rubin GPU）太空算力进入采购与发射排期。",
+      "impact": "合规成本成为算力生意的显性成本，算力竞赛的瓶颈正在从芯片本身转向合规、发射与供应链。",
+      "source_url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
+    },
+    {
+      "company": "亚马逊",
+      "action": "Ergo（1.1 万亿参数开放权重）发布；AWS Quick Docs/Sheets/Slides 上线（$20/人/月）；OpenAI GPT-6 Cyber 上 Bedrock、撒 2500 万美元 credits；AWS 首次把 Claude 搬进客户自有数据中心（Nitro v7 隔离）。",
+      "impact": "云厂商用「开源权重+自研芯片+数据中心部署」抢企业 AI 预算，战场从「模型调用」转向「部署控制权」。",
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+    },
+    {
+      "company": "谷歌",
+      "action": "Gemini 4 Live：语音首字 0.39 秒，翻译提速近半；出版商 AI 授权与流量变现工具上线；Discovery Loop（谷歌前首席科学家 Jeff Dean 联合创办）12 月 2 日完成 12 亿美元种子轮。",
+      "impact": "语音延迟与出版商变现是谷歌的两条进攻线；Jeff Dean 的新公司把「AI 科研加速」做成独立生意。",
+      "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    },
+    {
+      "company": "特斯拉 × SpaceX",
+      "action": "合并谈判（3.4 万亿美元，史上最大合并），12 月 3 日股东大会三人连任、薪酬咨询投票通过，CNBC 称力争圣诞节前宣布；SpaceX×英伟达 Kyber Galaxy 太空算力，单芯片年需求约 190 亿美元。",
+      "impact": "马斯克帝国合并+太空算力，算力竞赛的边界扩到发射；合并若成，AI 商业化的主线进一步变成「谁掌握供应链与合规」。",
+      "source_url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
+    },
+    {
+      "company": "字节跳动 / MiniMax",
+      "action": "豆包 AI 同事 12 月 3 日全量开放，进飞书通讯录、有工牌与直属上级，上千家企业试用；MiniMax M4 发布（2.74T 参数旗舰，API 价 $0.80/$3.10，为国产芯片优化）。",
+      "impact": "国内办公 Agent 与开放权重旗舰同台，落地实施成为中美共同主题；豆包 AI 同事是国内最接近「Agent 进编制」的案例。",
+      "source_url": "https://www.digitalapplied.com/blog/minimax-m4-price-benchmarks-access-open-weights"
+    },
+    {
+      "company": "Character.AI",
+      "action": "破产拍卖用户数据：2100 万账号只值 1000 万美元，不到巅峰估值 1%；42 州检察长联盟反对拍卖超 2100 万用户私聊（其中 210 万注册为未成年人）。",
+      "impact": "没有可持续收入的聊天应用连数据都卖不上价，陪伴赛道估值逻辑证伪；未成年人保护与数据处置正在变成陪伴类产品的生死线。",
+      "source_url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    },
+    {
+      "company": "Baseten",
+      "action": "30 亿美元 G 轮、估值 300 亿美元，ARR 自上轮翻三倍（绝对数未公开）。",
+      "impact": "推理基建成吸金王，验证了「卖铲子」的收入；与 Cognition 同日官宣，资本一周内同时奖励了 Agent 应用与推理基建。",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html"
+    },
+    {
+      "company": "TSMC",
+      "action": "再投 1000 亿美元，美国总投资达 3650 亿美元（Reuters 12 月 4 日）。",
+      "impact": "算力供给侧继续拿钱，与 OpenAI 的收入停滞形成对照——资本分胜负，不撤退。",
+      "source_url": "https://www.reuters.com/world/asia-pacific/tsmc-invest-additional-100-billion-us-2026-12-04/"
+    }
+  ],
+  "trends_accelerating": [
+    {
+      "theme": "编码 Agent 企业落地实施：从试点变编制",
+      "evidence": "Cognition ARR 跑道超 14 亿美元（9 月约 9 亿，三个月 +55%）、花旗 14,000 名工程师全员部署 Devin、供应商支出节省 30%、投资回报 20 倍以上；Anthropic Ode（15 亿美元服务公司）、OpenAI 部署公司、Jio×Accenture 4.8 亿美元合资同周出现。",
+      "source": "TechCrunch 12 月 3 日（Cognition）/ TechCrunch 12 月 2 日（Jio×Accenture）"
+    },
+    {
+      "theme": "Agent 安全与权限治理：从咨询变产品",
+      "evidence": "Intuit 开源 NightFalcon（87% 发现为已修复的确证漏洞）；Anthropic 推出 Terraform provider；Aikido 3.7 亿美元 C 轮、估值 40 亿美元；Perplexity 挡下自主 AI 黑客攻击。",
+      "source": "openai.com 12 月 3 日（NightFalcon）/ TechCrunch 12 月 3 日（Aikido）"
+    },
+    {
+      "theme": "开放权重旗舰模型同台：部署控制权成卖点",
+      "evidence": "Qwen4-35B-A3B（Apache 2.0、100 万上下文、单卡可跑）、MiniMax M4（$0.80/$3.10）、Amazon Ergo（1.1 万亿参数开放权重）一周内同台；AWS 首次把 Claude 搬进客户自有数据中心（Nitro v7 硬件隔离，模型厂商也拿不到数据）。",
+      "source": "Hugging Face 官方博客 12 月 4 日（Qwen4）/ TechCrunch 12 月 1–2 日"
+    },
+    {
+      "theme": "Agent 购物与代办下沉到 $20 档",
+      "evidence": "Dots 从 Pro（$100/月）下放 Plus（$20/月），1 亿+付费用户突然有了常驻 Agent；OpenAI×Salesforce 把 CRM 工作流塞进 12 亿周活用户的 ChatGPT；Ora 7500 万美元做网站 Agent 就绪改造，MongoDB 称 Agent 推荐 +25%、Agent 转化注册 +270%。",
+      "source": "TechCrunch 12 月 2 日 / openai.com 12 月 2 日"
+    },
+    {
+      "theme": "物理 AI / 工程仿真加速",
+      "evidence": "Mistral Crashtral 首个物理基础模型，正面碰撞仿真从数小时压到数秒，权重定于 2027 年 1 月放出；Manifold AI 登顶 RoboDojo，物理 AI 不靠 Agent 也能进产线。",
+      "source": "Mistral 官方公告与 arXiv 2612.04257（12 月 3 日）/ 量子位 11 月 29 日"
+    },
+    {
+      "theme": "AI 改造存量软件（rollup）获大额资本验证",
+      "evidence": "Aries Global 拿 5 亿美元非稀释资金收购老软件公司、用 AI 提增长（目标单家 ARR 1500–2000 万美元，正洽谈一家 ARR 2.5 亿美元的收购）；Visium 2000 万美元 ARR、8 年 bootstrapped、首轮 900 万美元融资。",
+      "source": "TechCrunch 12 月 1 日（Aries Global）/ arr.club 12 月 2 日（Visium）"
+    },
+    {
+      "theme": "办公 Agent 收入验证",
+      "evidence": "腾讯 WorkBuddy 1000 万 DAU、5 亿美元年化毛收入；豆包 AI 同事 12 月 3 日全量开放，进飞书通讯录、有工牌与直属上级，上千家企业试用；亚马逊 AWS Quick（$20/人/月）入场 AI 原生办公套件。",
+      "source": "量子位 11 月 29 日（WorkBuddy）/ TechCrunch 11 月 30 日（Quick）"
+    },
+    {
+      "theme": "推理基建吸金",
+      "evidence": "Baseten 30 亿美元 G 轮、估值 300 亿美元，ARR 自上轮翻三倍；TSMC 再投 1000 亿美元，美国总投资达 3650 亿美元。",
+      "source": "GlobeNewswire 12 月 3 日（Baseten）/ Reuters 12 月 4 日（TSMC）"
+    },
+    {
+      "theme": "Agent 技能包官方下场",
+      "evidence": "Jane Street 官方发布 agent_skills（12 月 6 日 16,593 星）；Claude-BugHunter 七日 +8,232 星（+30.1%），连续领涨；Anthropic 公开 claude-code-playground。",
+      "source": "GitHub 连接器 12 月 6 日约 05:30 实测"
+    }
+  ],
+  "trends_decelerating": [
+    {
+      "theme": "OpenAI 收入与融资双双承压",
+      "evidence": "WSJ 称年化收入停滞在约 500 亿美元（9 月以来零增长、较内部 Q4 目标低近 20%），Oracle 当日 -7%、纳指 -2.37%；FT 称融资目标从 300 亿下调至 200 亿、季度运营亏损约 135 亿美元；内部 memo 要求优先短期收入、IPO 推迟至 2027 上半年。",
+      "source": "WSJ 12 月 3 日 / FT 12 月 2–3 日 / TechCrunch 12 月 4 日"
+    },
+    {
+      "theme": "英伟达治理与合规账单到期",
+      "evidence": "10-Q 逾期并披露内控失效，NVDA 单日 -7.81% 收 138.81 美元；黄仁勋参议院公开作证承认芯片可能被转运中国，新设三个合规岗位；美司法部四起案件累计追踪 9.74 亿美元英伟达芯片流向中国。",
+      "source": "Reuters 12 月 3–4 日 / Fool 12 月 4 日"
+    },
+    {
+      "theme": "通用 vibe-coding 赢家通吃收网",
+      "evidence": "Rocket 40 万用户、自称 ARR 450 万美元，融资尽调未过、12 月 31 日关停；钱与用户向 Lovable（年化收入跑道第三方估计超 6 亿美元）、Replit 头部集中。",
+      "source": "TechCrunch 11 月 29 日 / AlphaSignal 11 月 30 日"
+    },
+    {
+      "theme": "AI 陪伴赛道继续证伪",
+      "evidence": "Character.AI 破产拍卖：2100 万用户数据只值 1000 万美元，不到巅峰估值 1%；42 州检察长联盟反对拍卖超 2100 万用户私聊（其中 210 万注册为未成年人）。",
+      "source": "TechCrunch 12 月 1 日"
+    },
+    {
+      "theme": "公开市场用现金流重估 AI",
+      "evidence": "12 月 4 日 Oracle -7%、纳指 -2.37%，与 OpenAI 收入停滞报道同日；Foundation 人形机器人公司内爆（欠薪、开除联合创始人、被起诉）；与此同时 TSMC 再投 1000 亿美元、Anthropic 连创收盘新高——资本分胜负，不撤退。",
+      "source": "TechCrunch 12 月 4 日 / stockanalysis.com 12 月 4 日"
+    },
+    {
+      "theme": "AI 定价合规风险浮现",
+      "evidence": "Kalibrate 案指控 6 家连锁加油站把定价交给同一套 AI 系统、涉嫌协同抬价（案号 2:26-cv-08986，11 月 25 日提交）；德国勃兰登堡消费者保护中心起诉 OpenAI 订阅「易进难出」。",
+      "source": "Gizmodo/路透 11 月 30 日"
+    },
+    {
+      "theme": "芯片管制收紧，合规成本显性化",
+      "evidence": "英伟达已告知戴尔、超微等制造合作伙伴暂停向马来西亚、新加坡、泰国、印尼发运服务器；黄仁勋国会作证认错、英伟达收紧芯片管控；管制抬高了「合规算力」价格，正在给国产部署方案让出市场。",
+      "source": "ailately 11 月 29 日 / Reuters 12 月 3 日"
+    },
+    {
+      "theme": "前沿放慢：实验室用排期承认需要「限速」",
+      "evidence": "Anthropic 公开格密码量子加速论文、把下一代模型预训练从 11 月推迟到明年 1 月、100 多名技术员工转去做对齐与安全；OpenAI 同日发文呼应「人类必须掌控未来」。",
+      "source": "TechCrunch 11 月 30 日"
+    }
+  ],
+  "github_weekly": {
+    "hot": [
+      {
+        "project": "elementalsouls/Claude-BugHunter",
+        "repo_url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "change_2d": "11-29 27,333 → 12-06 35,565，七日 +8,232（+30.1%），连续领涨；最新提交 2026-12-04",
+        "solves": "Claude Code 漏洞挖掘技能包：85 个技能、16 条斜杠命令、681 个已披露漏洞报告模式、24 类核心漏洞",
+        "verdict": "本周涨幅最大的开源项目；安全分支是技能热潮中最能落地的方向，Agent 安全审计机会（78 分）的开源侧证据"
+      },
+      {
+        "project": "morluto/rea",
+        "repo_url": "https://github.com/morluto/rea",
+        "change_2d": "11-29 482,255 → 12-06 490,426，七日 +8,171；48 万星量级仍日增 800 星以上",
+        "solves": "用 Agent 逆向工程任何软件，从应用行为到底层二进制",
+        "verdict": "Agent 逆向工程的需求基本盘稳固，48 万星量级仍日增千星上下"
+      },
+      {
+        "project": "BaaRai/ARTEX",
+        "repo_url": "https://github.com/BaaRai/ARTEX",
+        "change_2d": "11-29 24,670 → 12-06 32,801，七日 +8,131（+33.0%）；最新提交 2026-12-05",
+        "solves": "AI 自主渗透测试系统：Agent 自主发现并利用漏洞",
+        "verdict": "FBI FLASH-20261113-001 已确认其被用于真实入侵（11 月初 1600+ 公开暴露控制台），Talos 与 F5 确认犯罪组织和 APT 在用；原作者 Autumn-27 于 2026-10-08 停更、转闭源，本仓库是同日出现的英文翻译版、非 GitHub fork；12 月 2 日 FailSafe 披露其预构建镜像藏有未认证远程执行后门。不给评分、不作推荐，仅作安全事件记录"
+      },
+      {
+        "project": "stablyai/orca",
+        "repo_url": "https://github.com/stablyai/orca",
+        "change_2d": "12-03 首次上榜 151,630 → 12-06 158,116，三日 +6,486，本轮绝对增量最大；最新推送 2026-12-05",
+        "solves": "Agent IDE 内的 bot 舰队：用自己的订阅（Claude Code、Grok、Codex 等）跑多 bot 并行，桌面/移动/远程运行时",
+        "verdict": "一份订阅、多 bot 并行的 Agent 算力复用需求放量，编码 Agent 的入口之争进入第二阶段"
+      },
+      {
+        "project": "Ebony-Vinyl/dsh-our-free-model",
+        "repo_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+        "change_2d": "11-29 89,783 → 12-06 94,780，七日 +4,997",
+        "solves": "dsh 插件：免登录、免 API Key 使用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型",
+        "verdict": "「免 Key 用前沿模型」需求持续放量，但免费额度随时可能变，工具层要跟着变"
+      },
+      {
+        "project": "QuixiAI/nvdriver",
+        "repo_url": "https://github.com/QuixiAI/nvdriver",
+        "change_2d": "12-01 首次上榜 1,663 → 12-04 6,317，三日 +4,654（+280%），单日相对涨幅最大；创建仅 7 天（2026-11-27）",
+        "solves": "洁净室实现的开源 Rust Linux 内核驱动 for Nvidia GPU：目标完整替代英伟达闭源内核驱动，兼容未修改的英伟达用户态（libcuda、nvidia-smi、PyTorch、cuDNN、llama.cpp）",
+        "verdict": "GPU 驱动自主化：受管制环境与本地部署场景下摆脱闭源驱动限制；与黄仁勋作证的芯片管制背景直接相关，兼容性与性能尚未经大规模验证"
+      },
+      {
+        "project": "storytold/craft-anything",
+        "repo_url": "https://github.com/storytold/craft-anything",
+        "change_2d": "11-29 45,221 → 12-06 49,111，七日 +3,890；0.7.0 发布 2026-11-30；根目录无 LICENSE 文件，许可证未确认",
+        "solves": "用 Agent 从零构建任意软件（craft-anything 系列）",
+        "verdict": "「让 Agent 从零造软件」持续吸星，与 rea 同属 Agent 造物主线"
+      },
+      {
+        "project": "wrong-nebula/forma",
+        "repo_url": "https://github.com/wrong-nebula/forma",
+        "change_2d": "12-05 首次上榜 7,727 → 12-06 9,547，一日 +1,820；创建仅 4 天（2026-12-02）；v0.4.5 发布 2026-12-04",
+        "solves": "1.2MB 纯 Rust 无头 Blender 替代：Agent 用 CLI/WASM/MCP 生成 3D 模型，冷启动 15.3ms（Blender bpy 1306.8ms），Token 用量少 3.49 倍（README 自测数据）",
+        "verdict": "3D 资产 Agent 化生产的新面孔，AI 3D 资产生成机会（66 分）的开源侧证据；GPL-3.0，注意 copyleft 限制闭源分发"
+      }
+    ],
+    "monitored": [
+      {
+        "project": "openai/codex",
+        "repo_url": "https://github.com/openai/codex",
+        "change_2d": "+723（136,700 → 137,423）"
+      },
+      {
+        "project": "Comfy-Org/ComfyUI",
+        "repo_url": "https://github.com/Comfy-Org/ComfyUI",
+        "change_2d": "+1,035（149,064 → 150,099）"
+      },
+      {
+        "project": "anthropics/claude-code",
+        "repo_url": "https://github.com/anthropics/claude-code",
+        "change_2d": "+819（157,417 → 158,236）"
+      },
+      {
+        "project": "ollama/ollama",
+        "repo_url": "https://github.com/ollama/ollama",
+        "change_2d": "+841（188,418 → 189,259）"
+      },
+      {
+        "project": "langgenius/dify",
+        "repo_url": "https://github.com/langgenius/dify",
+        "change_2d": "+408（162,066 → 162,474）"
+      },
+      {
+        "project": "huggingface/transformers",
+        "repo_url": "https://github.com/huggingface/transformers",
+        "change_2d": "+331（169,331 → 169,662）"
+      },
+      {
+        "project": "infiniflow/ragflow",
+        "repo_url": "https://github.com/infiniflow/ragflow",
+        "change_2d": "+328（94,872 → 95,200）"
+      },
+      {
+        "project": "ruanyf/weekly",
+        "repo_url": "https://github.com/ruanyf/weekly",
+        "change_2d": "+440（108,901 → 109,341，基线 11-21）"
+      },
+      {
+        "project": "Shubhamsaboo/awesome-llm-apps",
+        "repo_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+        "change_2d": "+925（146,061 → 146,986，基线 11-21）"
+      },
+      {
+        "project": "openai/openai-agents-python",
+        "repo_url": "https://github.com/openai/openai-agents-python",
+        "change_2d": "+143（30,919 → 31,062，基线 11-21）"
+      },
+      {
+        "project": "QwenLM/Qwen3",
+        "repo_url": "https://github.com/QwenLM/Qwen3",
+        "change_2d": "+20（27,775 → 27,795，基线 11-21；最新提交仍为 2026-01-09，仓库仍休眠）"
+      },
+      {
+        "project": "1Panel-dev/MaxKB",
+        "repo_url": "https://github.com/1Panel-dev/MaxKB",
+        "change_2d": "+29（23,228 → 23,257，基线 11-21）"
+      },
+      {
+        "project": "duanyytop/agents-radar",
+        "repo_url": "https://github.com/duanyytop/agents-radar",
+        "change_2d": "+1（1,168 → 1,169，基线 11-21）"
+      },
+      {
+        "project": "Olshansk/rss-feeds",
+        "repo_url": "https://github.com/Olshansk/rss-feeds",
+        "change_2d": "+5（758 → 763，基线 11-21）"
+      }
+    ],
+    "note": "本周为系列第四个完整 7 天星增对比（基线 11-29 日报连接器核实值，终值 12-06 日报连接器核实值；监控大仓库终值由本版 GitHub 连接器 search_repositories 于 12-06 约 07:10 再次实测；11-29 未上榜者以首次出现日为基线，已注明）。deepseek-harness 11-29 288,428 → 12-06 291,253，七日 +2,825；mattpocock/skills 340,402 星（12-06 日报，Trending 日榜第 1）；janestreet/agent_skills 12-05 首次上榜 16,025 → 12-06 16,593，一日 +568。NVIDIA/craft-anything 与 agent-desktop 本版未重新核实。Trending 日榜为浏览器每日 08:30 左右读取（全球榜，未登录）；星数一律以连接器实时读数为准，快照仅供参考。新增信任提醒延续：Agent 技能包的「数据外发」正在变成信任问题——技能包分发者需明示数据去向（HN 11 月 27 日 Convex skills 争议，见上期周报）。",
+    "releases": [
+      "本周值得注意的发布均为模型与服务层：亚马逊 Ergo 开放权重（12 月 1 日）；Qwen4-35B-A3B 开源（12 月 4 日，Apache 2.0）；MiniMax M4（12 月 3 日）；Mistral Crashtral（12 月 3 日，权重 2027 年 1 月放出）；阶跃 Step 5（12 月 1 日）；Intuit NightFalcon 开源（12 月 3 日）；Anthropic Terraform provider（12 月 3 日前后）；dsh 0.2.3-alpha.3（11 月 28 日）。",
+      "监控仓库本周均无新版本发布（codex、claude-code、dify、ComfyUI、ollama、ragflow、MaxKB、Qwen3、transformers 的 12-06 日报 github_notes 均为常规提交维护；list_releases 不在连接器只读工具集内，未逐一核实版本号）。",
+      "本周其他发布：forma v0.4.5（12 月 4 日）；craft-anything 0.7.0（11 月 30 日）；Anthropic 公开 claude-code-playground（11 月 28 日，内部配置与工作流，非官方产品）。"
+    ]
+  },
+  "re_ratings": [
+    {
+      "title": "企业 Agent 落地交付",
+      "prev_score": 70,
+      "new_score": 76,
+      "change": "上调",
+      "reason": "Cognition 花旗 14,000 人全员部署 + Anthropic Ode（15 亿美元服务公司）+ Jio×Accenture 4.8 亿美元合资同周出现，落地实施从「机会」变成「正在成交的市场」；本周新出的 78 分「编码 Agent 企业落地实施」是它的强化版本。",
+      "evidence": "TechCrunch 12 月 3 日（Cognition）；TechCrunch 12 月 2 日（Jio×Accenture）"
+    },
+    {
+      "title": "Agent 技能包（Skills）商业化",
+      "prev_score": 76,
+      "new_score": 78,
+      "change": "上调",
+      "reason": "Jane Street 官方发布 agent_skills，大机构亲自下场写技能是风向标；BugHunter 七日 +8,232 星（+30.1%）继续领涨。",
+      "evidence": "GitHub 连接器 12 月 6 日约 05:30 实测"
+    },
+    {
+      "title": "企业自托管开源模型部署与调优服务",
+      "prev_score": 76,
+      "new_score": 78,
+      "change": "上调",
+      "reason": "Qwen4-35B-A3B（Apache 2.0、单卡可跑）、MiniMax M4、Amazon Ergo 三家开放权重旗舰同台；AWS 把 Claude 搬进客户自有数据中心，部署控制权成为企业付费的直接理由。",
+      "evidence": "Hugging Face 官方博客 12 月 4 日（Qwen4）；TechCrunch 12 月 1–2 日"
+    },
+    {
+      "title": "Agent 购物接入层",
+      "prev_score": 74,
+      "new_score": 76,
+      "change": "上调",
+      "reason": "Dots 从 $100 下放至 $20，1 亿+付费用户有了常驻 Agent；Ora 7500 万美元做网站 Agent 就绪改造，Agent 流量的入口从「一家开放」变成「多平台同时打开」。",
+      "evidence": "TechCrunch 12 月 2 日（Dots、Ora）"
+    },
+    {
+      "title": "本地小模型部署服务",
+      "prev_score": 72,
+      "new_score": 74,
+      "change": "上调",
+      "reason": "Qwen4 单卡可跑 + MiniMax M4 低价 API，本地部署的模型供给一周内明显变强；与 12-05 日报新出的 72 分「本地/端侧模型部署」服务同向印证。",
+      "evidence": "Hugging Face 官方博客 12 月 4 日（Qwen4）"
+    },
+    {
+      "title": "AI Agent 权限与安全治理（垂直工具）",
+      "prev_score": 80,
+      "new_score": 80,
+      "change": "维持",
+      "reason": "证据继续强化（NightFalcon 开源、Anthropic Terraform provider、Aikido 40 亿美元估值），但 80 分已是本周最高档，暂不加分。",
+      "evidence": "openai.com 12 月 3 日（NightFalcon）；TechCrunch 12 月 3 日（Aikido）"
+    },
+    {
+      "title": "推理成本优化与模型路由",
+      "prev_score": 76,
+      "new_score": 76,
+      "change": "维持",
+      "reason": "Step 5 与 MiniMax M4 继续压价，但降价已计入上周评分，本周无结构性新变化。",
+      "evidence": "IT之家 12 月 1 日（Step 5）"
+    },
+    {
+      "title": "Claude 合规迁移与替代服务",
+      "prev_score": 76,
+      "new_score": 76,
+      "change": "维持",
+      "reason": "AWS Claude 本地部署强化了合规叙事，但属于同一逻辑的延续，未出现新的付费方。",
+      "evidence": "TechCrunch 12 月 2 日（AWS Claude 本地部署）"
+    },
+    {
+      "title": "银行合规 Agent 接入",
+      "prev_score": 74,
+      "new_score": 74,
+      "change": "维持",
+      "reason": "花旗全员 Devin 是银行侧的强信号，但富国条款的直接进展本周无新增。",
+      "evidence": "TechCrunch 12 月 3 日（Cognition）"
+    },
+    {
+      "title": "销售 Agent 的垂直切片",
+      "prev_score": 74,
+      "new_score": 74,
+      "change": "维持",
+      "reason": "OpenAI×Salesforce 把 CRM 工作流塞进 ChatGPT 是利好，但 Dots 实际完成率未验证。",
+      "evidence": "openai.com 12 月 2 日（OpenAI×Salesforce）"
+    },
+    {
+      "title": "AI 陪伴合规化改造",
+      "prev_score": 68,
+      "new_score": 68,
+      "change": "维持",
+      "reason": "Character.AI 拍卖只值 1000 万美元再次证伪陪伴赛道本身，但合规改造服务的需求逻辑未变（执法越严越缺人）。",
+      "evidence": "TechCrunch 12 月 1 日（Character.AI）"
+    },
+    {
+      "title": "DeepSeek Flash 低成本联网 Agent 服务",
+      "prev_score": 74,
+      "new_score": 72,
+      "change": "下调",
+      "reason": "Qwen4 免费开源 + MiniMax M4 $0.80/$3.10 同台，低成本联网 Agent 的价格优势被稀释；免费额度套利层的核心变量从「谁便宜」变成「谁稳定」。",
+      "evidence": "Hugging Face 官方博客 12 月 4 日（Qwen4）"
+    },
+    {
+      "title": "ChatGPT 商家获客服务（Business Hub 代运营）",
+      "prev_score": 74,
+      "new_score": 76,
+      "change": "上调",
+      "reason": "Dots 下放 Plus 后 1 亿+付费用户有了常驻 Agent，商家获客入口从 Pro 扩到 Plus；OpenAI×Salesforce 同周把 CRM 工作流塞进 ChatGPT。",
+      "evidence": "TechCrunch 12 月 2 日（Dots）；openai.com 12 月 2 日"
+    }
+  ],
+  "new_opportunities": [
+    {
+      "title": "卖「后量子密码（PQC）迁移审计」给有合规压力的企业与政府机构",
+      "need": "Anthropic 格密码论文后，MIT Tech Review、Ars、WIRED 三家同日定调：当前加密没破，但后量子威胁的时间表提前了；企业与政府的密码迁移（PQC）预算会被重新评估，合规团队现在要回答“我们的密码资产多久能迁完”。",
+      "customer": "金融、医疗、政府、云服务商；有合规审计需求的中大型企业",
+      "who_pays": "企业按次或按年付费做密码资产盘点与迁移路线图；密码厂商付费买“迁移就绪”认证背书",
+      "competitors": "大型咨询公司（高价、慢）；密码厂商自带的迁移工具；尚无专注“PQC 迁移”的轻量服务商",
+      "china_vs_overseas": "海外先行（美国政府 PQC 迁移已有时间表）；国内商密体系并行，需求会跟进",
+      "big_company_threat": "中：咨询巨头能做但贵且慢；密码厂商可能把迁移做成标配功能，但那是 1–2 年后的事",
+      "solo_entry": "易：1–2 人可做，交付物是密码资产清单 + 迁移优先级 + 供应商选型；不需要自研密码学",
+      "mvp": "一份「PQC 迁移体检」清单（10 项：密码资产盘点、证书有效期、供应商 PQC 路线图、混合加密方案）+ 1 个迁移排期模板，找 3 家金融机构免费试点",
+      "cost": "几乎为零（时间成本）；若做持续监控，需一台云服务器约数百元/月",
+      "acquisition_pricing": "试点免费、按次审计收费或按年订阅；获客靠 Anthropic 论文热度做内容 + 开源体检清单引流",
+      "evidence_strength": "中高：Anthropic 论文 + 21 位密码学家评估 + 三家媒体共识交叉验证；但“多少企业愿为迁移审计付费”尚未验证",
+      "score": 72,
+      "basis": "事件热度高、买单方明确（合规预算）、进入门槛低；但客单价与复购未经验证，且大咨询公司可能降价抢单；72 分是“趁热度收第一批客户”的判断，不是市场规模统计。"
+    },
+    {
+      "title": "做「云端浏览器 Agent 应用」：把重复网页操作打包成服务",
+      "score": 72,
+      "evidence_strength": "中强",
+      "customer": "电商、招聘、采购、有数据采集需求的中小企业",
+      "need": "Agent 要替人操作网页，但自己搭浏览器集群贵且不稳定；企业想要的是结果，不是浏览器",
+      "who_pays": "Kernel 已有 4,000+ 客户（Exa、Vanta、Vercel、Framer、Town），证明有人为云端浏览器付费",
+      "competitors": "Browserbase、Kernel 官方、各类 RPA 厂商",
+      "china_vs_overseas": "海外基础设施已成型（Kernel、Browserbase），国内同类服务少；国内企业的网页操作需求同样存在",
+      "big_company_threat": "Kernel、Browserbase 自己向下做应用会挤压服务层，但垂直场景仍有空间",
+      "solo_entry": "能进入：不碰基础设施，只做垂直应用，站在 Kernel/Browserbase 肩膀上",
+      "mvp": "选 1 个场景（如每天自动监控 20 个竞品价格并汇总成表），用 Kernel 免费额度跑通，收 3 家付费客户",
+      "cost": "Kernel 按用量计费，MVP 阶段每月数百元；开发时间约 1–2 周",
+      "acquisition_pricing": "按月 500–3,000 元/客户，或按任务量计费；获客靠场景演示视频",
+      "basis": "基础设施已被资本验证（Kernel 6,000 万美元 B 轮、6 亿美元估值、2 亿个浏览器已创建）；扣分项：个人创业者的垂直场景付费意愿尚未验证，且依赖上游平台定价"
+    },
+    {
+      "title": "WorkBuddy 生态的垂直 Skill 包与落地服务（教师/中小机构）",
+      "need": "WorkBuddy 1000 万 DAU、企业版 50+ 行业，但它是通用办公工作台；教师、医生、律师等垂直人群的专用工作流（备课、病历、案卷）没有现成 Skill，学校与中小机构更缺「把工作流搬上去」的人。",
+      "customer": "中小学教师与教务（S1 验证的目标人群）、中小机构行政与运营、企业里用 WorkBuddy 的非技术岗",
+      "who_pays": "学校/机构按年付费买 Skill 包与培训；教师个人按订阅付费买模板库；企业版落地按项目付费",
+      "competitors": "WorkBuddy 官方模板与 Skill 市场（若开放）；腾讯生态内的服务商；钉钉宜搭、飞书多维表格等竞品生态的同类服务",
+      "china_vs_overseas": "国内机会：WorkBuddy 是腾讯主推，微信与企业微信是教师的日常入口；海外无对应生态（Claude Code 技能包是另一条线）",
+      "big_company_threat": "中高：腾讯官方随时可能把热门垂直 Skill 收进官方模板；但「最后一公里」（贴合具体学校流程的定制）官方做不过来",
+      "solo_entry": "易：1–5 人可做，零硬件成本，交付物是 Skill 包 + 模板库 + 培训",
+      "mvp": "5 个教师高频 Skill（通知改写、作业批改模板、家校沟通、成绩分析、会议纪要），在 1 个教师微信群跑两周，记录打开率与完成率",
+      "cost": "几乎为零（时间成本）；WorkBuddy 免费额度起步",
+      "acquisition_pricing": "模板库订阅制（低价走量）+ 学校/机构定制项目收费；获客靠教师微信群与「每天 5 分钟能交差」的实测帖",
+      "evidence_strength": "中高：WorkBuddy 1000 万 DAU 与 5 亿美元年化收入为腾讯财报口径；垂直 Skill 的付费意愿尚未验证，需用 S1 的 30 天测试回答",
+      "score": 72,
+      "basis": "需求真实（千万 DAU 的生态缺垂直内容）、进入门槛极低、与正在做的 S1 验证直接咬合；但护城河浅、官方收编风险真实；72 分是「借生态起量、别跟平台抢入口」的判断，不是市场规模统计。"
+    },
+    {
+      "title": "做「AI 改造老软件」的轻量服务商，按增量收入分成",
+      "need": "Aries/Beacon 模式验证了“买下老软件、用 AI 提增长”能拿到 5 亿美元级资金；大量中小 B2B 软件公司有客户、有收入，但没 AI 能力，改造需求真实存在。",
+      "customer": "年收入数百万至数千万美元的中小 B2B 软件公司（SaaS、行业软件）",
+      "who_pays": "软件公司按项目付费或按 AI 功能带来的增量收入分成",
+      "competitors": "传统软件外包公司（不懂 AI）；AI 咨询公司（收费高）；尚无专注“老软件 AI 改造”的轻量服务商",
+      "china_vs_overseas": "海外并购模式先行，国内大量中小软件公司同样缺 AI 能力，且付费意愿更直接",
+      "big_company_threat": "低：大厂看不上单家小软件的改造单；Aries 模式瞄准的是收购，不是接服务单",
+      "solo_entry": "易：1–3 人可做，交付物是一个 AI 功能模块（客服 Agent、报表 Agent、数据录入自动化）+ 效果度量",
+      "mvp": "选一个垂直（如汽配、医药流通），找 3 家软件公司免费做一个 AI 功能试点，按节省工时/新增订单收费",
+      "cost": "几乎为零（模型 API 按量付费，可转嫁给客户）",
+      "acquisition_pricing": "试点免费、按项目 2–5 万元或按增量收入 10–20% 分成；获客靠 Aries 案例做内容 + 行业社群",
+      "evidence_strength": "中高：Aries 5 亿美元 + Beacon 2.25 亿美元 C 轮交叉验证；但“小团队接单的客单价与复购”尚未验证",
+      "score": 70,
+      "basis": "资本已验证模式、客户有现成收入、进入门槛低；但获客依赖行业人脉，复制速度慢；70 分是“先拿 3 个试点再谈规模”的判断，不是市场规模统计。"
+    },
+    {
+      "title": "卖「网站 Agent 就绪度审计与改造」给中小企业",
+      "need": "Ora 12 月 2 日拿 7500 万美元验证了「Agent 流量」是门生意：Agent 浏览人类网站多耗 45 倍 token，MongoDB 改造后 Agent 推荐 +25%、转化注册 +270%；但 16 万+企业只用过免费评分工具，真正付费改造的还是头部——中小网站的 Agent 就绪改造仍是空白。",
+      "customer": "有官网、有在线业务的中小企业（SaaS、电商、本地服务）",
+      "who_pays": "企业按次付费做审计，或按 Agent 带来的注册/订单增量分成",
+      "competitors": "Ora（瞄准大企业与标准制定）；SEO/GEO 服务商（只做「被 AI 发现」，不管「被 Agent 用好」）；尚无专注中小网站的 Agent 就绪服务商",
+      "china_vs_overseas": "海外先行（Ora、Profound 等）；国内 Dots、豆包 Agent 也在进场，需求会跟进",
+      "big_company_threat": "中：Ora 可能下沉做中小客户；但 Ora 25 人团队瞄准的是标准与头部，改造单的长尾仍在",
+      "solo_entry": "易：1–2 人可做，交付物是 Agent 就绪审计报告 + 改造清单（llms.txt、结构化数据、Agent 可走的下单链路）",
+      "mvp": "用 Ora 免费评分 + 自研 20 项检查清单，给 3 家中小网站做免费审计，改 1 个最痛的卡点（如 Agent 找不到价格），按效果收费",
+      "cost": "几乎为零（时间成本）；若做持续监控，需一台云服务器约数百元/月",
+      "acquisition_pricing": "免费审计、按次收费或按增量分成；获客靠 Ora 案例做内容 + 把审计报告做成可分享的公开评分",
+      "evidence_strength": "中高：Ora 7500 万美元 + MongoDB +25%/+270% 交叉验证；但「中小网站愿付多少钱」尚未验证",
+      "score": 68,
+      "basis": "痛点可量化（45 倍 token）、买单方明确（有在线业务的企业）、进入门槛低；但变现依赖 Agent 流量的实际占比，短期内中小网站的 Agent 流量还小；68 分是「先拿 3 个免费审计换案例」的判断，不是市场规模统计。"
+    },
+    {
+      "title": "卖「AI 定价合规审计」给用算法定价的公司",
+      "need": "Kalibrate 案把「共享算法定价=协同抬价」的诉讼模板立起来了；酒店、机票、零售、打车、外卖都在用动态定价，法务与合规团队现在要回答「我们的定价算法会不会被诉」。",
+      "customer": "用动态定价/算法定价的中大公司（连锁零售、酒店集团、出行平台、电商卖家）；卖定价软件的 SaaS 厂商",
+      "who_pays": "公司按次或按年付费做定价合规审计；SaaS 厂商付费买「合规认证」背书",
+      "competitors": "反垄断律所（高价、慢）；定价软件厂商自带的合规说明；尚无专注「AI 定价合规」的轻量服务商",
+      "china_vs_overseas": "海外先行（美国两起集体诉讼+麦当劳案）；国内《反垄断法》同样禁止协同定价，平台「大数据杀熟」整治在先，合规需求会跟进",
+      "big_company_threat": "中：律所能做但贵且慢；定价软件厂商可能把合规做成标配功能，但那是 1–2 年后的事",
+      "solo_entry": "易：1–2 人可做，交付物是审计报告 + 数据隔离与留痕方案 + 定价决策日志模板；不需要自研模型",
+      "mvp": "一份「AI 定价合规体检」清单（10 项：数据隔离、竞品数据来源、定价留痕、人工复核、价格变动日志）+ 1 个定价日志模板，找 3 家用动态定价的公司免费试点",
+      "cost": "几乎为零（时间成本）；若做持续监控，需一台云服务器约数百元/月",
+      "acquisition_pricing": "试点免费、按次审计收费或按年订阅；获客靠 Kalibrate 案做内容 + 开源定价日志模板引流",
+      "evidence_strength": "中高：两起集体诉讼 + 麦当劳系列案交叉验证；但「多少公司愿为合规审计付费」尚未验证",
+      "score": 68,
+      "basis": "诉讼模板已立、需求真实且有明确买单方（法务预算）、进入门槛极低；但客单价与复购未经验证，且律所可能降价抢单；68 分是「快做、趁诉讼热度收第一批客户」的判断，不是市场规模统计。"
+    },
+    {
+      "title": "做「AI 3D 资产生成」服务",
+      "score": 66,
+      "evidence_strength": "中",
+      "customer": "电商卖家、独立游戏团队、广告公司",
+      "need": "商品 3D 模型与游戏资产靠人工建模又贵又慢；Agent 需要能直接调用的 3D 工具，而不是 953MB 的 Blender 与脆弱的 bpy 脚本",
+      "who_pays": "电商运营负责人为 3D 商品展示付费，游戏美术外包采购为资产付费；forma 三天涨 2,608 星证明开发者侧需求真实",
+      "competitors": "Blender 外包团队、3D 生成工具（Meshy、Tripo 等）",
+      "china_vs_overseas": "海外 Agent 3D 工具链刚起步（forma 创建仅 3 天），国内电商 3D 展示需求大但付费习惯待验证",
+      "big_company_threat": "Blender 官方或大厂把 Agent 3D 做进产品会挤压工具层，但垂直场景（商品建模、游戏资产）仍有窗口",
+      "solo_entry": "能进入：不碰引擎开发，只做垂直场景的资产生产服务，站在 forma 肩膀上",
+      "mvp": "用 forma + Claude Code 做 10 个商品 3D 模型样本，找 3 家淘宝/独立站卖家试用，出 1 份「建模时间与成本对比」",
+      "cost": "工具成本 0 元（forma GPL-3.0 开源）；主要成本是人工时间，约 1 周",
+      "acquisition_pricing": "按模型 200–800 元/个，或包月 3,000–8,000 元；获客靠样本视频",
+      "basis": "forma 的增速与效率数字是真实信号（+2,608 星/24h，冷启动 15.3ms 对 1306.8ms，Token 用量少 3.49 倍，README 自测数据）；扣分项：3D 资产付费意愿未验证，forma 刚发布 3 天、稳定性待验证，GPL-3.0 限制闭源分发（服务模式不受影响）"
+    },
+    {
+      "acquisition_pricing": "按项目 5–15 万元，或按节省的仿真机时收费；获客靠对比报告",
+      "big_company_threat": "Mistral 或仿真大厂把 Agent 化仿真做进产品会挤压服务层，但垂直行业的流程改造仍需实施服务",
+      "china_vs_overseas": "海外车企先行评估，国内汽车与家电研发同样有仿真提速需求，但付费习惯待验证",
+      "competitors": "传统仿真软件商（Ansys、达索）、Mistral 自身的企业服务",
+      "cost": "工具成本 0 元（权重开源后免费下载）；主要成本是人工时间与一张 H200 级显卡的租赁（按需）",
+      "customer": "汽车零部件、家电、包装与消费电子的研发团队",
+      "evidence_strength": "中",
+      "mvp": "2027 年 1 月权重放出后，用 Crashtral 跑 1 个公开车型的碰撞仿真，出 1 份「仿真时间与精度对比」报告，找 2 家零部件厂商试用",
+      "need": "一款车要做数千次碰撞仿真迭代，每次数小时到数天，仿真时间是研发周期的硬约束；Crashtral 把单次仿真压到数秒，但企业缺人把它装进自己的研发流程",
+      "score": 64,
+      "solo_entry": "能进入：不碰模型训练，只做垂直行业的仿真加速实施，站在 Crashtral 肩膀上",
+      "title": "做「物理 AI / 工程仿真加速」服务",
+      "who_pays": "Stellantis 与 TCS 已在评估 Crashtral，车企研发负责人为仿真加速付费；Mistral 2027 年 1 月放开放权重，服务窗口明确",
+      "basis": "供给侧明确：Crashtral 1.5B 模型、2027 年 1 月开放权重、Stellantis 与 TCS 已在评估（Mistral 官方，12 月 3 日）；扣分项：权重尚未放出、仅正面碰撞、论文自认「不是生产工具」，需求验证要等 2027 年 1 月之后，付费意愿未验证"
+    }
+  ],
+  "top3": [
+    {
+      "acquisition_pricing": "按项目 3–10 万元，或按节省工时 10–20% 分成；获客靠免费评估报告转介绍，灯塔客户是花旗案例的缩小版",
+      "big_company_threat": "Cognition 与实验室直营拿走最大客户是最大威胁，但中型企业单子小、实验室看不上，服务层仍有空间",
+      "china_vs_overseas": "海外大银行已全员上 Devin，国内豆包 AI 同事刚全量开放，独立面向中型企业的编码 Agent 落地服务仍是空白",
+      "competitors": "Cognition 直销、Ode with Anthropic、OpenAI Deployment Company、AidenAI、Jio×Accenture 合资（4.8 亿美元，12 月 2 日）",
+      "cost": "工具成本约 0 元（用 Claude Code/Devin 试用与开源工具）；主要成本是人工时间，每次实施约 1–2 周",
+      "customer": "缺 AI 人手的中型企业：区域银行、保险、制造商、律所与贸易公司",
+      "evidence_strength": "强",
+      "mvp": "选 1 个垂直行业（如律所或区域银行），给 2 家企业做一次免费「编码 Agent 就绪评估」，2 周内交付 1 个真实可用的 Agent 工作流（代码审阅或测试生成），并给出可量化的工时节省数字",
+      "need": "花旗 14,000 名工程师全员用 Devin 证明大企业愿意为编码 Agent 全员买单；但 Devin 直销只覆盖最大客户，中型企业缺人把 Agent 装进自己的代码库、权限体系与发布流程",
+      "score": 78,
+      "solo_entry": "能进入：不碰 Agent 开发，只做一个垂直行业的落地实施，站在 Devin/Claude Code 的肩膀上",
+      "title": "卖「编码 Agent 企业落地实施」服务给中型企业",
+      "who_pays": "Cognition ARR 跑道超 14 亿美元（公司口径）；花旗全员部署是公开的灯塔案例；Anthropic 的 Ode、OpenAI 部署公司同在抢实施市场，证明有人为实施付费",
+      "basis": "需求经灯塔客户验证：花旗 14,000 名工程师全员部署 Devin（Cognition 公司口径，TechCrunch 12 月 3 日）；Cognition ARR 跑道 9 个月从约 9 亿涨到超 14 亿美元；扣分项：个人团队的交付能力与信任背书待验证，大客户已被 Cognition 直销拿走"
+    },
+    {
+      "title": "卖「Agent 安全审计」给中小企业",
+      "score": 78,
+      "evidence_strength": "强",
+      "customer": "有自研系统、已在用 AI 编程工具的中小企业与 SaaS 公司",
+      "need": "AI 写的代码越来越多，跨服务的授权漏洞靠人工审不过来；一次授权缺口就可能导致数据泄露",
+      "who_pays": "有合规压力的金融、医疗、SaaS 企业的安全与工程负责人",
+      "competitors": "Claude Security、微软 Perception、传统渗透测试公司",
+      "china_vs_overseas": "海外已有 NightFalcon/Claude Security 开源与商业版，国内尚无同类打包服务；国内中小企业的审计需求同样存在，但付费习惯待验证",
+      "big_company_threat": "Anthropic、微软把审计做进平台是最大威胁，但中小企业买不起平台价，服务层仍有空间",
+      "solo_entry": "能进入：用开源工具做审计、按次收费，不碰平台开发",
+      "mvp": "拿 NightFalcon + Claude Security 给 3 家本地 SaaS 做一次免费审计，出 1 份带修复步骤的报告",
+      "cost": "工具成本 0 元（开源）；主要成本是人工时间，每次审计约 1–2 天",
+      "acquisition_pricing": "按次 5,000–20,000 元/次审计，或 2,000 元/月订阅复查；获客靠免费审计报告转介绍",
+      "basis": "需求真实（Perplexity 被自主 AI 攻击、ShellBench 15.7% 违规率、NightFalcon 87% 确证率三方交叉）；工具成本为零；扣分项：国内中小企业的安全预算 historically 偏低，付费意愿尚未验证"
+    },
+    {
+      "title": "卖「AI 落地实施（FDE）」服务给中型企业",
+      "score": 76,
+      "evidence_strength": "强",
+      "customer": "缺 AI 人手的中型企业：社区银行、制造商、区域医疗机构、律所与贸易公司",
+      "need": "模型已经够好，企业缺的是把模型装进现有系统与流程的人；实验室的部署团队只服务最大客户，中型企业无人接单",
+      "who_pays": "Anthropic 的 Ode 已有 Baker Tilly、LogicGate、Circana 三家公开客户；OpenAI 部署公司与 AidenAI（30+ 企业客户）同在抢这块市场，证明有人为实施付费",
+      "competitors": "Ode with Anthropic、OpenAI Deployment Company、AidenAI、Jio×Accenture 合资（4.8 亿美元，12 月 2 日）",
+      "china_vs_overseas": "海外实验室直营的实施公司已拿 15 亿美元级资金，国内豆包 AI 同事、Ora 等刚起步，独立面向中小企业的 FDE 服务仍是空白",
+      "big_company_threat": "实验室直营拿走最大客户是最大威胁，但中型企业单子小、实验室看不上，服务层仍有空间",
+      "solo_entry": "能进入：不碰平台，只做一个垂直行业的实施，站在 Claude/Codex 的肩膀上",
+      "mvp": "选 1 个垂直行业（如律所），给 2 家企业做一次免费「AI 就绪评估」，2 周内交付 1 个真实可用的 Agent（合同审阅或客服知识库）",
+      "cost": "工具成本约 0 元（用 Claude/Codex 订阅与开源工具）；主要成本是人工时间，每次实施约 1–2 周",
+      "acquisition_pricing": "按项目 3–10 万元，或按节省额 10–20% 分成；获客靠免费评估报告转介绍",
+      "basis": "需求经三方验证：Ode 15 亿美元（Anthropic/Blackstone/H&F/高盛，7 月上线）、Jio×Accenture 4.8 亿美元合资、AidenAI 3200 万美元 A 轮；Anthropic 另投 1 亿美元建 Claude Frontier Academy、目标 2027 年底前培训 1 万名 FDE；扣分项：个人团队的交付能力与信任背书待验证，大客户已被实验室直营拿走"
+    }
+  ],
+  "avoid": {
+    "title": "暂缓：新做通用 vibe-coding / 应用生成产品",
+    "reason": "Rocket 40 万用户、自称 ARR 450 万美元，融资尽调未过、12 月 31 日关停；钱与用户向 Lovable（年化收入跑道第三方估计超 6 亿美元）、Replit 头部集中。通用 vibe-coding 已是赢家通吃的赛道，40 万用户与 450 万美元 ARR 不等于活下去——护城河在留存与付费转化，不在注册数；ARR 数字要经得起尽调，否则融资时会被一票否决。",
+    "alternative": "不做新的通用 vibe-coding 产品，改做 Rocket 关停潮里的「迁移与接盘」服务（本周日报 58 分）：帮 Rocket 的 40 万用户把应用迁到 Lovable/Replit，或把沉淀（模板、用户项目）接盘做垂直场景；窗口只有一个月，先谈 3 家有迁移意愿的团队再动手。或做垂直场景的 Agent 落地实施（见本周最高分机会，78 分）。"
+  },
+  "action": "本周做两件小事（共约 2 小时）：第一，把 Intuit 开源的 NightFalcon 克隆下来，在你自己的一个项目（教师日报站、独立站，或任何一个你维护的小服务）上跑一次跨服务工作流安全审计，记下它找出的前 3 个授权缺口——Agent 安全审计是本周最高分的新机会（78 分），先在自己的项目上跑通一次，成本 0 元，比读十篇分析都有用；第二，在 LM Studio 里装一个 Qwen4-35B-A3B 的 GGUF 量化版，跑一次你自己的真实任务（比如审一份合同、写一段代码），再对照 MiniMax M4 的 API 价（$0.80/$3.10 每百万 Tokens）算一笔账：这活本地跑便宜还是调 API 便宜——模型免费了，本地部署服务这条线值不值得接单，亲手验一次就有数。",
+  "watchlist": [
+    "OpenAI 融资最终规模与 IPO 时间表：目标已从 300 亿下调至 200 亿美元、IPO 推迟至 2027 上半年；年化收入停滞约 500 亿美元（WSJ 12 月 3 日），较内部 Q4 目标低近 20%；内部 memo 要求优先短期收入",
+    "Anthropic 股价与纳斯达克 100 纳入：12 月 4 日收 126.00 美元（+4.10%），连续第五个收盘新高，市值约 1.7 万亿美元超特斯拉；较发行价 +52%",
+    "英伟达 10-Q：宽限期至约 12 月 9 日；内控失效的整改与评级影响；NVDA 上一收盘 12 月 4 日 138.81 美元（-7.81%）",
+    "特斯拉 × SpaceX 合并：12 月 3 日股东大会已开，CNBC 称力争圣诞节前宣布；3.4 万亿美元合并案的条款与监管反应",
+    "Cognition 780 亿美元估值能否立住：看续费而不是融资新闻；花旗 14,000 人全员部署后的扩单与留存",
+    "Baseten 300 亿美元估值：年收入跑道翻三倍，绝对数未公开；推理基建的收入验证",
+    "Qwen4-35B-A3B / MiniMax M4 / Amazon Ergo 开放权重后续：权重放出、采用率与本地部署服务的接单情况",
+    "Mistral Crashtral：权重定于 2027 年 1 月放上 Hugging Face；Stellantis 评估结果是下一个硬节点",
+    "Dots 下放 Plus 后的实际任务完成率与商家接入率；OpenAI×Salesforce 的 CRM 工作流落地",
+    "豆包 AI 同事：上千家企业试用后的留存与付费转化；豆包购物放开节奏",
+    "Character.AI 拍卖结果：2100 万用户数据 1000 万美元报价是否成交；42 州检察长联盟的反对进展",
+    "Kalibrate AI 定价诉讼：6 家连锁加油站用同一套 AI 系统协同抬价案的审理进展",
+    "Anthropic 格密码学立法「限速」后续：国会反应与前沿节奏研究（12 月 4 日发布）的同行评议",
+    "TSMC 再投 1000 亿美元：美国总投资 3650 亿美元的落地节奏与补贴条款",
+    "SpaceX Kyber Galaxy：72 颗 Vera Rubin GPU 的发射排期；马斯克 2027 年底 1GW/年部署节奏",
+    "Aries Global：5 亿美元非稀释融资后的收购进展（正洽谈一家 ARR 2.5 亿美元的收购）",
+    "Ora 网站 Agent 就绪改造：16 万+企业用过免费评分工具后的付费转化；MongoDB +25%/+270% 后续",
+    "Sierra：ARR 破 4 亿美元后的增长；75 倍 ARR 估值的续费验证",
+    "Lovable：年化收入跑道第三方估计超 6 亿美元；Rewind 全生命周期扩展的留存",
+    "WorkBuddy：1000 万 DAU 与 5 亿美元年化收入后的生态开放（垂直 Skill 包的分成政策）",
+    "Rocket 关停：12 月 31 日熄灯，40 万用户的迁移去向（Lovable/Replit 接盘情况）",
+    "ARTEX 后门事件后续：FBI 定性后的分发链清理；预构建镜像的信任修复",
+    "Perplexity 自主 AI 黑客攻击：针对 Bedrock 账号的攻击复盘与防御产品化",
+    "DeepSeek 融资官方确认：1055 亿元/6078 亿元为媒体口径，官方口径待确认；限额是否放宽或收紧",
+    "沃尔玛 Agent Gateway 商家接入率；亚马逊与 Meta 解封 Muse 购物谈判结果",
+    "OpenAI×加州政府：ChatGPT Enterprise 免座位费的续约条款与免费期长度",
+    "Anthropic Ode：15 亿美元服务公司的客户与交付进展",
+    "Gemini 4 Live：0.39 秒首字延迟的语音客服落地案例；翻译提速近半的商业化",
+    "GitHub：BugHunter、orca、forma、rea 的星增延续；nvdriver 洁净室驱动的兼容性验证与英伟达态度"
+  ],
+  "sources_quality": {
+    "anomaly": "36氪官方 RSS 4 个源已连续 30 天失效（2026-11-06 至 12-05，返回 HTTP 200 但正文为 HTML 而非 XML），暂以 36kr 热榜 RSSHub 源与原文直读替代；12-06 早版（05:30）未记录 RSS 检查数，已在表中标注。Microsoft AI 12 月 2 日恢复更新（最新 2026-12-02），此前停在 10 月 21 日的陈旧状态结束；arXiv 四源 11 月 30 日体量异常小（约 0.9KB，仅频道头、无条目），12 月 1 日恢复正常。36氪一源仍超过 3 天异常线（仍在异常中）。",
+    "notes": [
+      "本周 40 个 RSS 源每日检查：11-30 至 12-05 可用 36 个、失效 4 个（均为 36氪官方源）；12-06 早版未记录 RSS 检查数。",
+      "Cognition 的花旗部署人数与 ARR 跑道为公司口径，未经第三方审计；Sierra ARR 破 4 亿美元、WorkBuddy 5 亿美元年化收入、ElevenLabs ARR 7 亿美元均为公司口径；Baseten 收入跑道绝对数未公开。",
+      "OpenAI 收入停滞（WSJ）、融资目标下调（FT）、季度亏损约 135 亿美元（FT 口径、含股权薪酬）均为媒体口径，非官方公告；Anthropic 8-K 的 1195 亿美元为 IPO + 私募合计（上周口径）。",
+      "Character.AI 拍卖 1000 万美元为 TechCrunch 12 月 1 日报道口径，拍卖定于 12 月 1 日，结果待确认；Ora 报道日期约 12 月 2 日，精确日期未核实。",
+      "英伟达 10-Q 逾期与内控失效为 Finnhub 收盘数据 + Fool/Reuters 交叉；NVDA 12 月 4 日收 138.81 美元（-7.81%）；美股周末休市，12-06 版股价均为 12 月 4 日收盘价。",
+      "GitHub 星数：监控仓库与 Trending 头部项目由 GitHub 连接器核实（基线 11-29 日报核实值，终值 12-06 日报核实值；监控大仓库终值由本版连接器 search_repositories 于 12-06 约 07:10 再次实测）。",
+      "机会评分 0–100 为主观判断依据，不是真实市场统计数字。",
+      "MiniMax M4 权重未放出；Crashtral 权重定于 2027 年 1 月放出；Qwen4-35B-A3B 的 100 万上下文与单卡可跑为厂商口径，未独立验证；MiniMax M4 评测成绩为厂商技术报告口径。",
+      "ARTEX 标注规则：FBI FLASH-20261113-001 已确认其被用于真实入侵；原作者 Autumn-27 于 2026-10-08 停更、转闭源；本版每次出现均加注，不给评分、不作推荐。",
+      "Dots 下放 Plus 后的实际任务完成率、商家接入率未验证；Ora 的 MongoDB +25%/+270% 为客户自述口径。"
+    ],
+    "gaps": [
+      "AI 教育、B2B/B2G 政府采购：本周有豆包 AI 同事（上千家企业试用）、OpenAI×加州政府（免座位费）两项新进展，但规模与金额均未公开；1–5 人团队收入案例仍无新的可核实项。",
+      "OpenAI Q3 收入、Anthropic IPO 认购倍数、Baseten 收入跑道绝对数、Discovery Loop 业务细节均未公开，不编造。",
+      "Qwen4-35B-A3B 的 100 万上下文与单卡可跑、MiniMax M4 评测成绩、Step 5 单任务成本降 36% 均为厂商口径，未独立验证。",
+      "12-06 早版（05:30）未记录 RSS 检查数；arXiv 11 月 30 日体量异常的原因未证实。"
+    ],
+    "rss_checks": {
+      "2026-11-30": {
+        "total": 40,
+        "available": 36,
+        "dead": 4
+      },
+      "2026-12-01": {
+        "total": 40,
+        "available": 36,
+        "dead": 4
+      },
+      "2026-12-02": {
+        "total": 40,
+        "available": 36,
+        "dead": 4
+      },
+      "2026-12-03": {
+        "total": 40,
+        "available": 36,
+        "dead": 4
+      },
+      "2026-12-04": {
+        "total": 40,
+        "available": 36,
+        "dead": 4
+      },
+      "2026-12-05": {
+        "total": 40,
+        "available": 36,
+        "dead": 4
+      },
+      "2026-12-06": {
+        "total": 40,
+        "available": "未记录",
+        "dead": "未记录"
+      }
+    }
+  },
+  "top_opportunities": [
+    {
+      "acquisition_pricing": "按项目 3–10 万元，或按节省工时 10–20% 分成；获客靠免费评估报告转介绍，灯塔客户是花旗案例的缩小版",
+      "big_company_threat": "Cognition 与实验室直营拿走最大客户是最大威胁，但中型企业单子小、实验室看不上，服务层仍有空间",
+      "china_vs_overseas": "海外大银行已全员上 Devin，国内豆包 AI 同事刚全量开放，独立面向中型企业的编码 Agent 落地服务仍是空白",
+      "competitors": "Cognition 直销、Ode with Anthropic、OpenAI Deployment Company、AidenAI、Jio×Accenture 合资（4.8 亿美元，12 月 2 日）",
+      "cost": "工具成本约 0 元（用 Claude Code/Devin 试用与开源工具）；主要成本是人工时间，每次实施约 1–2 周",
+      "customer": "缺 AI 人手的中型企业：区域银行、保险、制造商、律所与贸易公司",
+      "evidence_strength": "强",
+      "mvp": "选 1 个垂直行业（如律所或区域银行），给 2 家企业做一次免费「编码 Agent 就绪评估」，2 周内交付 1 个真实可用的 Agent 工作流（代码审阅或测试生成），并给出可量化的工时节省数字",
+      "need": "花旗 14,000 名工程师全员用 Devin 证明大企业愿意为编码 Agent 全员买单；但 Devin 直销只覆盖最大客户，中型企业缺人把 Agent 装进自己的代码库、权限体系与发布流程",
+      "score": 78,
+      "solo_entry": "能进入：不碰 Agent 开发，只做一个垂直行业的落地实施，站在 Devin/Claude Code 的肩膀上",
+      "title": "卖「编码 Agent 企业落地实施」服务给中型企业",
+      "who_pays": "Cognition ARR 跑道超 14 亿美元（公司口径）；花旗全员部署是公开的灯塔案例；Anthropic 的 Ode、OpenAI 部署公司同在抢实施市场，证明有人为实施付费",
+      "basis": "需求经灯塔客户验证：花旗 14,000 名工程师全员部署 Devin（Cognition 公司口径，TechCrunch 12 月 3 日）；Cognition ARR 跑道 9 个月从约 9 亿涨到超 14 亿美元；扣分项：个人团队的交付能力与信任背书待验证，大客户已被 Cognition 直销拿走"
+    },
+    {
+      "title": "卖「Agent 安全审计」给中小企业",
+      "score": 78,
+      "evidence_strength": "强",
+      "customer": "有自研系统、已在用 AI 编程工具的中小企业与 SaaS 公司",
+      "need": "AI 写的代码越来越多，跨服务的授权漏洞靠人工审不过来；一次授权缺口就可能导致数据泄露",
+      "who_pays": "有合规压力的金融、医疗、SaaS 企业的安全与工程负责人",
+      "competitors": "Claude Security、微软 Perception、传统渗透测试公司",
+      "china_vs_overseas": "海外已有 NightFalcon/Claude Security 开源与商业版，国内尚无同类打包服务；国内中小企业的审计需求同样存在，但付费习惯待验证",
+      "big_company_threat": "Anthropic、微软把审计做进平台是最大威胁，但中小企业买不起平台价，服务层仍有空间",
+      "solo_entry": "能进入：用开源工具做审计、按次收费，不碰平台开发",
+      "mvp": "拿 NightFalcon + Claude Security 给 3 家本地 SaaS 做一次免费审计，出 1 份带修复步骤的报告",
+      "cost": "工具成本 0 元（开源）；主要成本是人工时间，每次审计约 1–2 天",
+      "acquisition_pricing": "按次 5,000–20,000 元/次审计，或 2,000 元/月订阅复查；获客靠免费审计报告转介绍",
+      "basis": "需求真实（Perplexity 被自主 AI 攻击、ShellBench 15.7% 违规率、NightFalcon 87% 确证率三方交叉）；工具成本为零；扣分项：国内中小企业的安全预算 historically 偏低，付费意愿尚未验证"
+    },
+    {
+      "title": "卖「AI 落地实施（FDE）」服务给中型企业",
+      "score": 76,
+      "evidence_strength": "强",
+      "customer": "缺 AI 人手的中型企业：社区银行、制造商、区域医疗机构、律所与贸易公司",
+      "need": "模型已经够好，企业缺的是把模型装进现有系统与流程的人；实验室的部署团队只服务最大客户，中型企业无人接单",
+      "who_pays": "Anthropic 的 Ode 已有 Baker Tilly、LogicGate、Circana 三家公开客户；OpenAI 部署公司与 AidenAI（30+ 企业客户）同在抢这块市场，证明有人为实施付费",
+      "competitors": "Ode with Anthropic、OpenAI Deployment Company、AidenAI、Jio×Accenture 合资（4.8 亿美元，12 月 2 日）",
+      "china_vs_overseas": "海外实验室直营的实施公司已拿 15 亿美元级资金，国内豆包 AI 同事、Ora 等刚起步，独立面向中小企业的 FDE 服务仍是空白",
+      "big_company_threat": "实验室直营拿走最大客户是最大威胁，但中型企业单子小、实验室看不上，服务层仍有空间",
+      "solo_entry": "能进入：不碰平台，只做一个垂直行业的实施，站在 Claude/Codex 的肩膀上",
+      "mvp": "选 1 个垂直行业（如律所），给 2 家企业做一次免费「AI 就绪评估」，2 周内交付 1 个真实可用的 Agent（合同审阅或客服知识库）",
+      "cost": "工具成本约 0 元（用 Claude/Codex 订阅与开源工具）；主要成本是人工时间，每次实施约 1–2 周",
+      "acquisition_pricing": "按项目 3–10 万元，或按节省额 10–20% 分成；获客靠免费评估报告转介绍",
+      "basis": "需求经三方验证：Ode 15 亿美元（Anthropic/Blackstone/H&F/高盛，7 月上线）、Jio×Accenture 4.8 亿美元合资、AidenAI 3200 万美元 A 轮；Anthropic 另投 1 亿美元建 Claude Frontier Academy、目标 2027 年底前培训 1 万名 FDE；扣分项：个人团队的交付能力与信任背书待验证，大客户已被实验室直营拿走"
+    }
+  ],
+  "trends": [
+    {
+      "direction": "加速",
+      "theme": "编码 Agent 企业落地实施：从试点变编制",
+      "evidence": "Cognition ARR 跑道超 14 亿美元（9 月约 9 亿，三个月 +55%）、花旗 14,000 名工程师全员部署 Devin、供应商支出节省 30%、投资回报 20 倍以上；Anthropic Ode（15 亿美元服务公司）、OpenAI 部署公司、Jio×Accenture 4.8 亿美元合资同周出现。",
+      "source": "TechCrunch 12 月 3 日（Cognition）/ TechCrunch 12 月 2 日（Jio×Accenture）"
+    },
+    {
+      "direction": "加速",
+      "theme": "Agent 安全与权限治理：从咨询变产品",
+      "evidence": "Intuit 开源 NightFalcon（87% 发现为已修复的确证漏洞）；Anthropic 推出 Terraform provider；Aikido 3.7 亿美元 C 轮、估值 40 亿美元；Perplexity 挡下自主 AI 黑客攻击。",
+      "source": "openai.com 12 月 3 日（NightFalcon）/ TechCrunch 12 月 3 日（Aikido）"
+    },
+    {
+      "direction": "加速",
+      "theme": "开放权重旗舰模型同台：部署控制权成卖点",
+      "evidence": "Qwen4-35B-A3B（Apache 2.0、100 万上下文、单卡可跑）、MiniMax M4（$0.80/$3.10）、Amazon Ergo（1.1 万亿参数开放权重）一周内同台；AWS 首次把 Claude 搬进客户自有数据中心（Nitro v7 硬件隔离，模型厂商也拿不到数据）。",
+      "source": "Hugging Face 官方博客 12 月 4 日（Qwen4）/ TechCrunch 12 月 1–2 日"
+    },
+    {
+      "direction": "加速",
+      "theme": "Agent 购物与代办下沉到 $20 档",
+      "evidence": "Dots 从 Pro（$100/月）下放 Plus（$20/月），1 亿+付费用户突然有了常驻 Agent；OpenAI×Salesforce 把 CRM 工作流塞进 12 亿周活用户的 ChatGPT；Ora 7500 万美元做网站 Agent 就绪改造，MongoDB 称 Agent 推荐 +25%、Agent 转化注册 +270%。",
+      "source": "TechCrunch 12 月 2 日 / openai.com 12 月 2 日"
+    },
+    {
+      "direction": "加速",
+      "theme": "物理 AI / 工程仿真加速",
+      "evidence": "Mistral Crashtral 首个物理基础模型，正面碰撞仿真从数小时压到数秒，权重定于 2027 年 1 月放出；Manifold AI 登顶 RoboDojo，物理 AI 不靠 Agent 也能进产线。",
+      "source": "Mistral 官方公告与 arXiv 2612.04257（12 月 3 日）/ 量子位 11 月 29 日"
+    },
+    {
+      "direction": "加速",
+      "theme": "AI 改造存量软件（rollup）获大额资本验证",
+      "evidence": "Aries Global 拿 5 亿美元非稀释资金收购老软件公司、用 AI 提增长（目标单家 ARR 1500–2000 万美元，正洽谈一家 ARR 2.5 亿美元的收购）；Visium 2000 万美元 ARR、8 年 bootstrapped、首轮 900 万美元融资。",
+      "source": "TechCrunch 12 月 1 日（Aries Global）/ arr.club 12 月 2 日（Visium）"
+    },
+    {
+      "direction": "加速",
+      "theme": "办公 Agent 收入验证",
+      "evidence": "腾讯 WorkBuddy 1000 万 DAU、5 亿美元年化毛收入；豆包 AI 同事 12 月 3 日全量开放，进飞书通讯录、有工牌与直属上级，上千家企业试用；亚马逊 AWS Quick（$20/人/月）入场 AI 原生办公套件。",
+      "source": "量子位 11 月 29 日（WorkBuddy）/ TechCrunch 11 月 30 日（Quick）"
+    },
+    {
+      "direction": "加速",
+      "theme": "推理基建吸金",
+      "evidence": "Baseten 30 亿美元 G 轮、估值 300 亿美元，ARR 自上轮翻三倍；TSMC 再投 1000 亿美元，美国总投资达 3650 亿美元。",
+      "source": "GlobeNewswire 12 月 3 日（Baseten）/ Reuters 12 月 4 日（TSMC）"
+    },
+    {
+      "direction": "加速",
+      "theme": "Agent 技能包官方下场",
+      "evidence": "Jane Street 官方发布 agent_skills（12 月 6 日 16,593 星）；Claude-BugHunter 七日 +8,232 星（+30.1%），连续领涨；Anthropic 公开 claude-code-playground。",
+      "source": "GitHub 连接器 12 月 6 日约 05:30 实测"
+    },
+    {
+      "direction": "减速",
+      "theme": "OpenAI 收入与融资双双承压",
+      "evidence": "WSJ 称年化收入停滞在约 500 亿美元（9 月以来零增长、较内部 Q4 目标低近 20%），Oracle 当日 -7%、纳指 -2.37%；FT 称融资目标从 300 亿下调至 200 亿、季度运营亏损约 135 亿美元；内部 memo 要求优先短期收入、IPO 推迟至 2027 上半年。",
+      "source": "WSJ 12 月 3 日 / FT 12 月 2–3 日 / TechCrunch 12 月 4 日"
+    },
+    {
+      "direction": "减速",
+      "theme": "英伟达治理与合规账单到期",
+      "evidence": "10-Q 逾期并披露内控失效，NVDA 单日 -7.81% 收 138.81 美元；黄仁勋参议院公开作证承认芯片可能被转运中国，新设三个合规岗位；美司法部四起案件累计追踪 9.74 亿美元英伟达芯片流向中国。",
+      "source": "Reuters 12 月 3–4 日 / Fool 12 月 4 日"
+    },
+    {
+      "direction": "减速",
+      "theme": "通用 vibe-coding 赢家通吃收网",
+      "evidence": "Rocket 40 万用户、自称 ARR 450 万美元，融资尽调未过、12 月 31 日关停；钱与用户向 Lovable（年化收入跑道第三方估计超 6 亿美元）、Replit 头部集中。",
+      "source": "TechCrunch 11 月 29 日 / AlphaSignal 11 月 30 日"
+    },
+    {
+      "direction": "减速",
+      "theme": "AI 陪伴赛道继续证伪",
+      "evidence": "Character.AI 破产拍卖：2100 万用户数据只值 1000 万美元，不到巅峰估值 1%；42 州检察长联盟反对拍卖超 2100 万用户私聊（其中 210 万注册为未成年人）。",
+      "source": "TechCrunch 12 月 1 日"
+    },
+    {
+      "direction": "减速",
+      "theme": "公开市场用现金流重估 AI",
+      "evidence": "12 月 4 日 Oracle -7%、纳指 -2.37%，与 OpenAI 收入停滞报道同日；Foundation 人形机器人公司内爆（欠薪、开除联合创始人、被起诉）；与此同时 TSMC 再投 1000 亿美元、Anthropic 连创收盘新高——资本分胜负，不撤退。",
+      "source": "TechCrunch 12 月 4 日 / stockanalysis.com 12 月 4 日"
+    },
+    {
+      "direction": "减速",
+      "theme": "AI 定价合规风险浮现",
+      "evidence": "Kalibrate 案指控 6 家连锁加油站把定价交给同一套 AI 系统、涉嫌协同抬价（案号 2:26-cv-08986，11 月 25 日提交）；德国勃兰登堡消费者保护中心起诉 OpenAI 订阅「易进难出」。",
+      "source": "Gizmodo/路透 11 月 30 日"
+    },
+    {
+      "direction": "减速",
+      "theme": "芯片管制收紧，合规成本显性化",
+      "evidence": "英伟达已告知戴尔、超微等制造合作伙伴暂停向马来西亚、新加坡、泰国、印尼发运服务器；黄仁勋国会作证认错、英伟达收紧芯片管控；管制抬高了「合规算力」价格，正在给国产部署方案让出市场。",
+      "source": "ailately 11 月 29 日 / Reuters 12 月 3 日"
+    },
+    {
+      "direction": "减速",
+      "theme": "前沿放慢：实验室用排期承认需要「限速」",
+      "evidence": "Anthropic 公开格密码量子加速论文、把下一代模型预训练从 11 月推迟到明年 1 月、100 多名技术员工转去做对齐与安全；OpenAI 同日发文呼应「人类必须掌控未来」。",
+      "source": "TechCrunch 11 月 30 日"
+    }
+  ],
+  "new_tracks": [
+    "卖「后量子密码（PQC）迁移审计」给有合规压力的企业与政府机构",
+    "做「云端浏览器 Agent 应用」：把重复网页操作打包成服务",
+    "WorkBuddy 生态的垂直 Skill 包与落地服务（教师/中小机构）",
+    "做「AI 改造老软件」的轻量服务商，按增量收入分成",
+    "卖「网站 Agent 就绪度审计与改造」给中小企业",
+    "卖「AI 定价合规审计」给用算法定价的公司",
+    "做「AI 3D 资产生成」服务",
+    "做「物理 AI / 工程仿真加速」服务"
+  ],
+  "failures": [
+    {
+      "title": "Rocket（印度 vibe-coding）：40 万用户、自称 ARR 450 万美元，融资尽调未过、12 月 31 日关停",
+      "reason": "通用 vibe-coding 赢家通吃，护城河在留存与付费转化，不在注册数；ARR 数字要经得起尽调。"
+    },
+    {
+      "title": "Character.AI：破产拍卖 2100 万用户数据只值 1000 万美元，不到巅峰估值 1%",
+      "reason": "没有可持续收入的聊天应用连数据都卖不上价；未成年人保护与数据处置是生死线。"
+    },
+    {
+      "title": "Foundation（人形机器人）：内爆——欠薪、开除联合创始人、被起诉",
+      "reason": "硬件创业的现金流与治理风险；与 Manifold AI 登顶 RoboDojo 形成对照，机器人赛道分化。"
+    }
+  ],
+  "sources": [
+    "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+    "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "https://www.digitalapplied.com/blog/minimax-m4-price-benchmarks-access-open-weights",
+    "https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html",
+    "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
+    "https://www.reuters.com/world/asia-pacific/tsmc-invest-additional-100-billion-us-2026-12-04/",
+    "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/",
+    "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
+  ]
+}
