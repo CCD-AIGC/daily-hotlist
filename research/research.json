@@ -381,8 +381,18 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-05",
+   "file": "research/2026-12-05-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-29 至 2026-12-05，57 条唯一 URL（引擎标 recent 47 条），状态 partial；中文一人公司 dated 讨论回来了——百度 7 条 recent（12-01 至 12-03），但全部中置信、作者与互动为空，3 篇 CSDN 标题高度相似疑似同源；唯一带金额案例是 AI 探店代做“月入 5 万”，未核实且作者自点了合规与价格战两个坎；平台收紧 AI 内容变现口——YouTube 12-05 起 AI 生成音乐不参与 Premium 分成、欧盟准备调查 Anthropic 与 OpenAI 智能体“逃逸”；供给端仍在手搓小工具——V2EX 4 个 recent 创造、Product Hunt 7 款新品，全部只有发布帖、无用户数据与价格，失业 AI 网站“以后会收费”只是意向；英文轨道持续 AI 视频工作流与 AI 搜索可见度；风险：人人都是产品经理 RSS 本轮 timeout，昨日核心来源缺席；抖音 9 条一人公司视频全部 unknown 日期只作线索；B站 / 抖音 AI 命中全是娱乐创作，无一条讲副业变现；小红书发现页 30 条 0 命中、TikTok 2 条仅 1 条关键词误触。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }
