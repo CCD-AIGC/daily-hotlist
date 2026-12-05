@@ -391,6 +391,16 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-06",
+   "file": "research/2026-12-06-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-30 至 2026-12-06，59 条唯一 URL（引擎标 recent 39 条），状态 partial；AI 编程的钱转向吃外包预算——Cognition 新一轮融资超 30 亿美元、估值 780 亿美元，花旗 1.4 万工程师用 Devin、技术供应商支出同比降 30%（文章自注不能全归给 Devin）；Personal Agent 成国内新赛道——5 款同场实测千问 GO 落地性最强，Qoder QBot 做 7×24 云端任务按 Credits 计费；AI 视频与游戏反差——纳米 Work 一口气剪 100 条，AI 游戏 30 日留存仅 3%，HappyWan 爆料未核实；合规收紧线延续——YouTube AI 音乐分成切断有 TechCrunch 原文佐证，巴西就假 AI 医生向 Google 索赔；GitHub 快涨仍在 Agent 基建——orca +1,103/日（158,171 星已核实），池内今日无新面孔；风险：百度本轮只回 1 条 unknown、昨日 7 条 dated 未复现，知乎 10 条与抖音 9 条全部 unknown 日期；B站热门 5 条 AI 命中全是 AI 创作/赛事，抖音两端 0 命中；小红书发现页 26 条 0 命中、TikTok 2 条仅 1 条标签命中。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
