@@ -6,7 +6,31 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sat, 05 Dec 2026 04:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] Clipjack（clipjack.com）— 把 GTA VI 直播录像剪成竖屏带字幕短视频：粘贴 Twitch / Kick / YouTube 链接，AI 像…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-06.html</link>
+<guid isPermaLink="false">indie-20261206-00</guid>
+<pubDate>Sat, 05 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 1；“直播几小时、高光剪辑要一晚上”是主播与剪辑号的真痛点，粘贴链接几分钟出竖屏带字幕成片，付费链路清晰（按观看量结算的剪辑号、Whop 剪辑页）；注意 GTA VI 刚发售，热度与游戏发售周期绑定，窗口随发售热度走。</description>
+</item>
+<item>
+<title>[新站 跟进] CybeDefend Open Source（cybedefend.com）— 开源 Snyk 平替：编程 agent 里敲 /cybedefend 就跑一次完整安…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-06.html</link>
+<guid isPermaLink="false">indie-20261206-01</guid>
+<pubDate>Sat, 05 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 4 + Show HN 同期；“每个漏洞附带 exploit 测试证明”是 AI 编程时代安全审计的真解法，AGPL-3.0 开源可直接自托管试；注意这是 2025 年成立的 11–50 人公司将其已有平台开源，不是全新初创，商业模式靠云端版。</description>
+</item>
+<item>
+<title>[新站 跟进] Toat（toat.ai）— 云端有自己手机的个人 AI 助手：接上常用 App，替你盯外卖、比价、复购、订餐厅，只在需要你时才汇报；不用在手机上装一堆 App</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-06.html</link>
+<guid isPermaLink="false">indie-20261206-02</guid>
+<pubDate>Sat, 05 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 5；“助手在云端有自己的手机，能进 App 里办事”是个人助手从网页 API 走向应用内操作的真解法，免费 + 已覆盖购物比价、复购、订餐；注意目前仅限美国与印度、18+，国内用户暂不能用，变现模式未公布。</description>
+</item>
 <item>
 <title>[新站 跟进] finerd split（finerd.ai）— AI agent 跑群聊分账：加进 WhatsApp / Telegram / iMessage 群聊，发一句“我…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-05.html</link>
@@ -382,30 +406,6 @@
 <pubDate>Sat, 21 Nov 2026 04:30:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>日榜第 2 且评论数全日最高（100 条），群聊+行程 Agent 的场景差异化明显；免费模式下变现路径尚不清晰，值得跟踪其后续收费或合作模式。另注：11-20 日榜 16:00 才定榜，排名为 12:00 实时排名。</description>
-</item>
-<item>
-<title>[新站 观望] Adside（adside.ai）— 一组专业化 AI Agent 团队，代管 Meta/Google/LinkedIn/Reddit/X 全渠道付费广告：研究市场…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-21.html</link>
-<guid isPermaLink="false">indie-20261121-02</guid>
-<pubDate>Sat, 21 Nov 2026 04:30:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>日榜第 5 入围但排名靠后、声量弱于同批前两名；广告代管赛道需真实投放预算验证效果，且带人工代管服务、偏 agency 形态，独立站属性弱于前两者；先观望其后续口碑与案例。另注：Adside 上线于 11-18、排名于 11-19，去重库 41 站中无此域名，按本次任务窗口（11-18 至 11-21 日榜前 5）计为首次发现。</description>
-</item>
-<item>
-<title>[新站 跟进] S.Space（s.space）— 团队与每个人的 AI 智能体共享工作空间：Claude Code、Codex 等跨厂商智能体同屋协作、共享记忆、互相交接工作，人…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-20.html</link>
-<guid isPermaLink="false">indie-20261120-00</guid>
-<pubDate>Fri, 20 Nov 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 1 + AutoGen 原班团队，“多人多智能体协作”概念新；注意官网目前仅等候页、产品仍在早期，且 X 首发播放未达百万级，热度主要靠 PH。另注：本雷达 11-16 至 11-19 四期均报“今日无新发现”，该站 PH 上线日为 11-15，系前几日猎取遗漏，本期按“首次进入本雷达去重库”补录。</description>
-</item>
-<item>
-<title>[新站 观望] Dippr（dippr.ai）— 给智能体的完整数据平台：一句话让智能体查询公司各系统数据、按权限管控、托管智能体建出的内部工具与应用。</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-20.html</link>
-<guid isPermaLink="false">indie-20261120-01</guid>
-<pubDate>Fri, 20 Nov 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 证据实、定价完整，但面向企业数据团队，个人创作者直接用不上，看的是“智能体 + 数据权限”模式；且周榜仅第 19，声量弱于同批前几名。另注：PH 上线日为 11-14，系前几日猎取遗漏，本期补录。</description>
 </item>
 </channel>
 </rss>

@@ -1,9 +1,22 @@
 {
-  "generated_at": "2026-12-05T21:28:36+08:00",
+  "generated_at": "2026-12-06T21:28:29+08:00",
   "window_days": 30,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "count": 30,
   "items": [
+    {
+      "id": "ai-intel-daily-20261206",
+      "title": "AI商业情报日报 2026-12-06｜最值得研究（78分）：卖「编码 Agent 企业落地实施」服务给中型企业",
+      "summary": "【今日 3 条关键结论】1、钱在从「模型叙事」流向「已验证收入的 Agent 与基建」：Cognition 7 个月内三连跳（5 月 260 亿→9 月 480 亿→12 月 780 亿美元估值），ARR 跑道从约 9 亿涨到超 14 亿美元；Baseten 同日以 300 亿美元估值拿下 30 亿美元；同一周 OpenAI 却被曝收入停滞、融资只募到 110 亿美元、内部 memo 要求优先短期收入。资本不再为「更大的模型」买单，只为「已装进客户工作流」的 Agent 买单。 2、模型能力的定义正在改写：Anthropic 公开披露，2026 年多数 Claude 模型训练量低于 1e26 FLOPs——低于加州 SB 53 与纽约 RAISE 法案划定的「前沿」线；Mistral 同日拿出第一款物理基础模型 Crashtral，把正面碰撞仿真从数小时压到数秒。能力不再只由算力规模定义，后训练与垂直物理建模正在成为新的护城河，写进法律的算力阈值可能量错了东西。 3、机构落地从试点变编制：花旗 14,000 名工程师全员用 Devin、加州政府拿 ChatGPT Enterprise 免座位费——AI 采购的决策单位从「一个团队」变成「整个组织」。对 1–5 人团队：卖实施与落地服务的需求方已经是银行与政府，窗口在「帮机构把 Agent 装进现有流程」，不在做新模型。 【最值得研究的机会（78分）】卖「编码 Agent 企业落地实施」服务给中型企业——花旗 14,000 名工程师全员用 Devin 证明大企业愿意为编码 Agent 全员买单；但 Devin 直销只覆盖最大客户，中型企业缺人把 Agent 装进自己的代码库、权限体系与发布流程 【赚钱案例】Cognition（编码 Agent Devin）：ARR 跑道超 14 亿美元、估值 780 亿美元 【今日行动】今晚花 30 分钟做一件事：打开 Mistral 官网的 Crashtral 公开 demo，再读 arXiv 论文 2612.04257 的 limitations 一节，记下它明确说「不是生产工具」的三处边界（仅正面碰撞、仅 56 km/h 撞刚性墙、训练数据来自开源求解器），再写下 3 个你所在行业里「一次仿真或计算要等几小时」的环节。物理基础模型的第一波红利不在做模型，在「等 2027 年… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-06.html",
+      "link": "https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-06.html",
+      "source_url": "",
+      "category": "AI商业情报日报",
+      "source": "ai-intel-daily",
+      "score": 78,
+      "verdict": null,
+      "published_at": "2026-12-06T05:30:00+08:00",
+      "date": "2026-12-06"
+    },
     {
       "id": "ai-intel-daily-20261205",
       "title": "AI商业情报日报 2026-12-05｜最值得研究（76分）：卖「AI 落地实施（FDE）」服务给中型企业",
@@ -380,19 +393,6 @@
       "verdict": null,
       "published_at": "2026-11-07T08:30:00+08:00",
       "date": "2026-11-07"
-    },
-    {
-      "id": "ai-intel-daily-20261106",
-      "title": "AI商业情报日报 2026-11-06｜最值得研究（72分）：销售 Agent 的垂直切片",
-      "summary": "【今日 3 条关键结论】1、销售 Agent 正在变成可收费的产品，而不是演示。Nooks 11 月 5 日拿到 General Catalyst 5 亿美元增长资本，同时推出 Revenue Agent Platform 和销售助手 Node，称同比增长 3 倍、净收入留存率 135%、服务 2,000 多家公司。 2、AI 信用计费正在成为 SaaS 的新定价层，但头部公司在自己贴推理成本。Figma Q3 收入 3.914 亿美元，同比增长 43%，付费客户每周用 AI credits 的人数在 7 月至 10 月增长近 50%，同时 CFO 承认公司承担了 Figma Agent 的推理成本，毛利率承压。 3、头部厂商争夺的已不是模型本身，而是编码 Agent 的工具链入口。OpenAI 11 月 5 日收购 Pierre，Meta 同日收购 Conductor，两起收购都围绕代码存放、编排和多 Agent 并行工作流。 【最值得研究的机会（72分）】销售 Agent 的垂直切片——把线索跟进、会议记录、报价跟进自动化，而不是再买一个 CRM 【赚钱案例】Figma 【今日行动】用 Dify 或 RAGFlow 搭一个你自己的行业知识库模板，先只做一个场景：把你每天看的 AI 商业新闻按公司、收入信号、定价变化自动归档，并能按日期检索与对比。这个模板本身就是可卖的产品雏形，也是日报的长期数据库。第一步只做 3 天：每天花 1 小时，把 10 条新闻人工归档一次，验证检索与对比是否真的省时间，再决定是否做成产品。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-06.html",
-      "link": "https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-06.html",
-      "source_url": "",
-      "category": "AI商业情报日报",
-      "source": "ai-intel-daily",
-      "score": 72,
-      "verdict": null,
-      "published_at": "2026-11-06T11:05:00+08:00",
-      "date": "2026-11-06"
     }
   ]
 }
