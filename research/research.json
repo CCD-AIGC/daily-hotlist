@@ -401,8 +401,18 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-07",
+   "file": "research/2026-12-07-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-01 至 2026-12-07，39 条唯一 URL（引擎标 recent 35 条），状态 partial；Vibe-coding 第一波退潮有了具名案例——Anything 关闭 AI 应用构建器（估值曾达 1 亿美元一年后），用户迁往 Replit；本轮唯一带硬数字的赚钱案例是 AI 短剧——Gamehaus 2660 万美元收购 Anamana 56% 股权，半月流水破 100 万美元，单剧成本不到 2900 美元（关联交易，数字需打折），小微经营 AI 落地率仅 6%；Agent 正在变成层与壳——ADE 实测不丝滑、抖音 CLI 上线一天就被腰斩，icm-architect 一日 +2,810 星（7,196 星已核实）是池内今日唯一新面孔；AI 检测信任账收紧——Pangram CEO 自认检测器并非绝对可靠；风险：百度 4 条全部 unknown 且全是“什么是 AI”定义页，本周窗口内 dated 中文一人公司讨论仍为零，知乎 / 抖音 / 微博 / 小红书引擎全部 error 或 0 返回；B站热门 6 条 AI 命中全是 AI 创作 / 赛事，抖音两端 0 命中；小红书发现页失败、TikTok 2 条仅 1 条关键词误触。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
- "updated": "2026-12-05"
+ "updated": "2026-12-07"
 }
