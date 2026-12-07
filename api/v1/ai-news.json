@@ -1,129 +1,69 @@
 {
-  "date": "2026-12-06",
-  "fetched_at_cst": "2026-12-06 06:45",
+  "date": "2026-12-07",
+  "fetched_at_cst": "2026-12-07 06:33",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
-  "count": 20,
+  "count": 10,
   "items": [
     {
-      "title": "Copilot 使用指标 API 新增用户拉取请求活动数据",
-      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-      "category": "开发者工具",
-      "source": "GitHub Changelog"
-    },
-    {
-      "title": "Ash：专为边缘端打造的前沿 Physical AI 模型",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "category": "模型/产品",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "扩大加州公务员的 AI 使用权限",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "category": "企业变现",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "VS Code 中的 GitHub Copilot：2026 年 11 月版本更新",
-      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-      "category": "开发者工具",
-      "source": "GitHub Changelog"
-    },
-    {
-      "title": "账单联系人邮箱验证现已可用",
-      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-      "category": "开发者工具",
-      "source": "GitHub Changelog"
-    },
-    {
-      "title": "新的 GitHub Apps 和 OAuth apps 要求使用会过期的用户令牌",
-      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
+      "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
       "category": "风险/合规",
-      "source": "GitHub Changelog"
+      "source": "ghollbeck.github.io"
     },
     {
-      "title": "仓库代码覆盖率视图现已开放公开预览",
-      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-      "category": "开发者工具",
-      "source": "GitHub Changelog"
-    },
-    {
-      "title": "ROOTKey MCP —— 让任意 AI 助手接入 ROOTKey，权限由你掌控",
-      "url": "https://www.producthunt.com/products/rootkey-mcp",
-      "category": "创业方向",
-      "source": "Product Hunt"
-    },
-    {
-      "title": "free-claude-code：免费使用 Claude Code、Codex 等 12 款 AI 编程助手（13 亿+ 免费 token）",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "category": "开发者工具",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "figma/mcp-server-guide — 一份 Figma MCP 服务器使用指南",
-      "url": "https://github.com/figma/mcp-server-guide",
-      "category": "开发者工具",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "Claude 仍会被旧的越狱漏洞骗过",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "category": "风险/合规",
-      "source": "spectrum.ieee.org"
-    },
-    {
-      "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "category": "模型/产品",
-      "source": "github.com"
-    },
-    {
-      "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
-      "category": "模型/产品",
-      "source": "www.newscientist.com"
-    },
-    {
-      "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
-      "url": "https://echo.ls/dots-cwc",
-      "category": "模型/产品",
-      "source": "echo.ls"
-    },
-    {
-      "title": "抛弃 FFN——为 TinyStories 打造的列注意力 Transformer",
-      "url": "https://github.com/jiaminres/drop-the-ffn",
-      "category": "模型/产品",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
-      "url": "https://an.dywa.ng/ecc.html",
-      "category": "风险/合规",
-      "source": "an.dywa.ng"
-    },
-    {
-      "title": "衡量模型能力以把握前沿发展节奏",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "category": "模型/产品",
       "source": "www.anthropic.com"
     },
     {
-      "title": "由 LLM 用汇编语言编写的 C64 3D 第一人称游戏",
-      "url": "https://github.com/needlestack/lest-c64",
+      "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
       "category": "模型/产品",
-      "source": "github.com"
+      "source": "oleksgorpynich.com"
     },
     {
-      "title": "Show HN：通过 WebGPU 在浏览器里直接运行的 AI 工具，无需上传",
-      "url": "https://offlaneai.com",
-      "category": "创业方向",
+      "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "category": "风险/合规",
+      "source": "latinamericanpost.com"
+    },
+    {
+      "title": "Anthropic 未能践行其理想",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "category": "风险/合规",
+      "source": "www.lesswrong.com"
+    },
+    {
+      "title": "MAI Transcribe 2.5：语音识别的新前沿",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "category": "模型/产品",
+      "source": "microsoft.ai"
+    },
+    {
+      "title": "Plato's Key——一个旋转加一个全局缩放，让LLM能用上别人的表示",
+      "url": "https://news.ycombinator.com/item?id=50780294",
+      "category": "模型/产品",
+      "source": "hackernews"
+    },
+    {
+      "title": "我比你更懂”：评测 15 款模型的静默指令覆盖行为",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "category": "模型/产品",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN：D20 Bench——用代码评分、衡量 LLM 担任 5E 游戏主持人的基准测试",
+      "url": "https://d20bench.com",
+      "category": "开发者工具",
       "source": "Hacker News · 24h最热"
     },
     {
-      "title": "谁该为 AI 系统的行为负责？",
-      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-      "category": "风险/合规",
-      "source": "Hacker News"
+      "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+      "url": "https://mistral.ai/products/vibe",
+      "category": "模型/产品",
+      "source": "mistral.ai"
     }
   ]
 }
