@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 创业与内容起号调研 · 2026-12-08 · Research Hub</title>
+<style>body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:900px;margin:0 auto;padding:24px;line-height:1.7;color:#222}h1{font-size:24px}h2{font-size:20px;margin-top:32px;border-bottom:2px solid #eee;padding-bottom:6px}h3{font-size:17px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #ddd;padding:8px;vertical-align:top}th{background:#f5f5f5;text-align:left}.card{margin:12px 0}.src{color:#666;font-size:13px}a{color:#0b5fff}</style>
+</head><body>
+<h1>AI 创业与内容起号调研 · 2026-12-08</h1>
+<p>来源：Research Hub v1.1.0（CCD-AIGC/research-hub-skill，严格使用，未改用 muse-global-research，未登录任何平台，未用 --allow-browser）· 窗口：2026-12-02 至 2026-12-08（北京时间，7 天）· 证据包状态：partial · 唯一 URL 57 条（引擎标 recent 41 条，unknown 日期 16 条只作背景线索）· 与昨日证据包重叠 12 条 URL，本版新增 45 条 · 生成时间：2026-12-08 上午（共享快照 bilibili-popular-morning.json 06:21 与 github-pool-snapshot.json 06:10 均在 90 分钟内，已复用；抖音快照今日缺失，抖音榜单用免费层直取的 data/2026-12-08.json 与抖音官方接口实时 50 条补位）</p>
+<p class="src">方法：RSS 订阅词含泛词“AI”是为了让订阅先出数（本轮 RSS 14 个订阅共返回 333 项、保留 41 条，另有百度 7 条 unknown、抖音 9 条 unknown），分析时按创业 / 起号相关性逐条筛选，不把 RSS 命中总数当证据数。筛选结果：核心 30 条（主题直接相关：标题含 M4 / Pangram / Matiks / 抖音兴趣卡 / DramaBuddy / Agent 集成 / Skill / vibe-coding / AI 检测 / AI 音乐标签等关键词，或为 Product Hunt 新品、V2EX 创造类分享、人人都是产品经理创业与 AI 栏目文章、GitHub 池内已核实仓库）、背景 11 条（AI 行业大背景：观点文、产品经理生存指南、FSD 落地、推广帖、机器人出行等）。人人都是产品经理本轮 8 条全部 recent 且全部新增，是本轮中文创业讨论的主力。抖音引擎本轮首次返回 9 条一人公司相关内容，但全部 unknown 日期，只作背景线索，不能计作近期发文。百度本轮 7 条全部 unknown 日期且全是“什么是 AI”通用定义页，已剔除出核心证据。互动数为空表示未提供，不是零；不同平台互动数不相加；热度、讨论量不等于付费意愿或市场规模。转载、同源报道不构成独立验证。浏览器直访抄录的标题与数字只作线索，不核实。本轮中文引擎：微博 / 小红书 / 知乎 error（搜索需登录态），抖音 partial（9 条 unknown），B站 / 头条 / 微信 0 返回；全球 grounding unreachable、Reddit 403、HN 引擎 6 条返回 0 条保留（Ask HN 一条来自 HN RSS）。</p>
+<h2>结论先行</h2>
+<div class="card">
+<h3>结论 1：MiniMax M4：国产大模型第一次把“自救”讲成了一笔可复核的账——2.74 万亿参数、五个月、ARR 8 亿美元、港股次日一度涨超 44%</h3>
+<p><strong>观察：</strong>人人都是产品经理 12-07《M4 诞生幕后，一家大模型公司的五个月自救与重构》（<a href="https://www.woshipm.com/ai/6506351.html">人人都是产品经理</a>，recent，全文已读）：M3 总参数 4280 亿，6 月遭摩根大通下调评级；五个月后 M4 总参数 2.74 万亿、单次激活 660 亿、100 万上下文，12 月 6 日开放日发布；到今年 8 月公司 ARR 突破 8 亿美元，海外收入占比超六成；API 收入占比从三成攀升至 63.4%，毛利率 17.9%；M4 发布次日港股盘中一度大涨超 44%。GitHub 官方仓 MiniMax-AI/MiniMax-M4 经连接器 2026-12-08 核实：1,181 星，创建 2026-12-03，最近更新 2026-12-07。</p>
+<p><strong>解释：</strong>三笔账——组织（全公司押注语言模型，推倒部门墙）、算力（MSA2 稀疏注意力只取约千分之二关键数据、M-FlashKV 让 SSD 参与实时计算、昇腾 950 单芯片 1589 Token/s 解码吞吐）、商业模式（B 端 API 按调用量付费，智力上限决定溢价）。强化学习系统 Forge V2.0 吞吐提升 5 倍，但目前只消耗总算力 20%，下一版拉到 50%——增长曲线远未见顶，是闫俊杰自评 50 分的底气。</p>
+<p><strong>假设：</strong>对一人公司，M4 的意义不在参数，在“推理成本下降→后训练规模上升→模型变聪明”的乘数账。最小验证：用 M4 API 跑一次真实长链任务，记下耗时与账单，再决定是否换基座。</p>
+<p><strong>边界 / 反例：</strong>开发者已反馈复杂任务仍贵；Analog Design Bench 88.7 分（M3 时 6 分）不等于进产线——概伦电子余备指出芯片流片容错率几乎为零，大模型目前擅长读规格书、生成测试激励；H3 视频模型四个月下载破 2 亿次等数字均为文章转述，未读官方公告。</p>
+</div>
+<div class="card">
+<h3>结论 2：AI 内容的“真实性”正在变成一门生意——Pangram 拿 a16z 5000 万美元 A 轮，Suno 自己给音乐贴“人类参与”标签</h3>
+<p><strong>观察：</strong>人人都是产品经理 12-07《a16z领投Pangram五千万美元A轮融资，专门帮内容平台识别AI批量生成的答案》（<a href="https://www.woshipm.com/chuangye/6506455.html">人人都是产品经理</a>，recent）：Pangram 完成 5000 万美元 A 轮，a16z 领投；经独立核实：Business Wire 2026-12-03 通稿（<a href="https://www.businesswire.com/news/home/20261203980692/en/Pangram-Raises-%2450-Million-Series-A-Led-by-Andreessen-Horowitz">Business Wire</a>）与 Pangram 官方博客（<a href="https://www.pangram.com/blog/series-a">Pangram</a>）同日确认——5000 万美元 A 轮，a16z 领投，FirstMark、Menlo Ventures、Haystack、ScOp Venture Capital 跟投，资金用于把检测从文本、图像推进到视频。TechCrunch 12-07《Suno wants to redefine what counts as AI-generated music with new label》（<a href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/">TechCrunch</a>，recent，全文已读）：Suno 将推出新标签，区分“纯 AI 生成”与“有人类参与”的音乐——用多个 prompt 制作即算有人类参与；平台 80% 以上曲目用 custom mode；Suno 认同 YouTube 对纯 AI 曲目取消 Premium 分成的决定；还将推出 Linear Notes 功能，但平台是否接受该标签作证据未定。</p>
+<p><strong>解释：</strong>检测方拿钱 + 生成方自我标注，两头都在给“AI 生成”定价；与昨日 Pangram CEO 自认检测器并非绝对可靠、YouTube 切断分成同一条线——“人类参与”正在从一句口号变成可验证、可收费的属性。反例：Suno 自己承认“多 prompt 即算人类参与”的标准很松——一个长 prompt 与两个短 prompt 的边界没有答案；Tidal 下架 AI 音乐，其中 94% 来自 Suno，说明平台并不等 Suno 的标签。</p>
+<p><strong>假设：</strong>起号者可测“人工核查 + 标注”当作信任卖点（与昨日结论 4 一致，本轮有融资佐证）。</p>
+<p><strong>边界：</strong>welcome.ai 等二手汇总称本轮估值 2.5 亿美元，官方通稿未披露估值，不采用；检测准确率等产品数字未独立核实。</p>
+</div>
+<div class="card">
+<h3>结论 3：平台互动内容三足鼎立成型——抖音 AI 兴趣卡 12 月 2 日全面开放，小红书小工具累计 4.54 亿次使用，B站 Toy 单品破 900 万次游玩</h3>
+<p><strong>观察：</strong>人人都是产品经理 12-07《抖音AI兴趣卡来了，体验边刷边玩的互动内容》（<a href="https://www.woshipm.com/ai/6506451.html">人人都是产品经理</a>，recent，全文已读）：抖音 AI 兴趣卡 12 月 2 日向创作者全面开放，18 岁以上实名账号可做，在 AI 工坊里用自然语言生成卡面和落地页，支持接入自己的第三方模型服务（作者接入 DeepSeek Flash，主模型要求上下文至少 256K）；12 月 3 日开放三类 CLI，兴趣卡 CLI 让第三方 Agent 连接抖音创作体系。同一文章给出对照数字：小红书小工具 8 月 18 日开放，11 月初累计作品近 6 万个、创作者 1.2 万人、累计使用 4.54 亿次，12 月 4 日开发文档新增云存储、排行榜、AI 文本生成；B站 Toy：大狗大狗叫叫叫游玩超 900 万次，SBTI 人格测试超 800 万次。</p>
+<p><strong>解释：</strong>三家平台在解决同一个问题——给 AI 生成的互动作品安排分发位置；分发从“发一个链接”变成“刷到就能玩”。与昨日抖音 CLI 上线一天就被腰斩对照：平台给的入口也能收回，做在平台上的互动生意要留后路。</p>
+<p><strong>假设：</strong>对用户自己的 Toy 起号（呼噜猫咪）最值得测的是“一个脑洞 + 一个平台入口”的组合，而不是同时铺三家；先看哪个入口的游玩转化真实，再决定投入。</p>
+<p><strong>边界：</strong>小红书与 B站的数字为文章转述，未读平台官方公告；兴趣卡的审核标准与分发权限细节未核实。</p>
+</div>
+<div class="card">
+<h3>结论 4：本轮唯一带硬数字的赚钱案例换了主角——印度 Matiks 把数学题做成竞技游戏，9 月月活 220 万、单月 4800 万局，10 月拿 1000 万美元融资</h3>
+<p><strong>观察：</strong>人人都是产品经理 12-07《220万人一个月玩了4800万局，这家印度公司把数学题做成了竞技游戏》（<a href="https://www.woshipm.com/chuangye/6506444.html">人人都是产品经理</a>，recent，全文已读）：Matiks（<a href="https://matiks.com/">https://matiks.com/</a>），9 月月活 220 万、单月完成 4800 万局，日活从年初 2.2 万涨到 30 多万；10 月 26 日宣布获得 1000 万美元融资，累计融资超 1350 万美元；10 月推出实验性产品 Jelo，允许用户通过 AI 创建自己的小游戏并分享给其他玩家。</p>
+<p><strong>解释：</strong>反叙事——AI 帮人省思考，Matiks 让人享受思考；护城河是竞技积分 + 社交关系（6 月底以来用户间消息量增至 2.5 倍、非实时挑战邀请增至 2.9 倍），不是题目本身；Jelo 把创作权交给用户，与腾讯 DramaBuddy“一人成团”的思路同构，都是让用户 / 创作者自己生产内容。</p>
+<p><strong>假设：</strong>可抄的不是“数学游戏”，而是“把已有能力变成可展示、可比较的竞技能力”这条产品公式——先找一个已有小圈子在较劲的能力，再给它积分与对手。</p>
+<p><strong>边界：</strong>数字为文章转述，未读融资公告原文；DAU / MAU 口径未核对；Matiks 本身不依赖生成式 AI，放在 AI 背景下讨论是作者视角。</p>
+</div>
+<div class="card">
+<h3>结论 5：Agent 的“壳”继续加厚，但“Skill”本身成了争论点——微软 FreeHand 一日 +2,355 星，HN 在问 AI Skill 是不是无关紧要</h3>
+<p><strong>观察：</strong>GitHub 池 12-08（已核实）：microsoft/FreeHand 5,766 星（连接器核实，创建 2026-11-17，最近更新 2026-12-07），一日 +2,355 星——Agent harness：一个 bash 工具 + 约 200 词 prompt + 模型自管上下文，作者称对前沿模型比主流 harness 更好、更便宜、更快；RinDig/icm-architect 8,656 星（连接器核实，创建 2026-07-18，最近更新 2026-12-07），一日 +1,456 星；wrong-nebula/sculta 12,633 星（连接器核实，创建 2026-12-02，最近更新 2026-12-07），一日 +1,501 星——1.2MB 纯 Rust 重写无头 Blender，给 AI agent 用，3D B-rep 建模引擎 + CLI + MCP 服务器；luka0x12/Lyra 1,810 星（连接器核实，创建 2026-12-02），326M 参数解码器 Transformer，单块 RTX 3060 Ti 从零训练，6.4B tokens，含完整预训练、SFT 与推理管线。Hacker News RSS recent《Ask HN: Is AI "Skill" Irrelevant?》（<a href="https://news.ycombinator.com/item?id=50796504">Hacker News</a>）：社区公开质疑 Skill 是否多余抽象。腾讯 DramaBuddy（人人 12-07《腾讯Buddy家族再添丁，DramaBuddy上线，一个漫剧创作Agent》，<a href="https://www.woshipm.com/ai/6506440.html">人人都是产品经理</a>，recent，全文已读）：阅文 AI 漫剧创作 Agent，原「漫剧助手」更名升级，小说改剧本、批量剧集、自由画布，生态市场提供剧本交易与接单广场，定位 OPC 创作一站式平台；腾讯以 Buddy 命名的 Agent 至少 10 个。</p>
+<p><strong>解释：</strong>Agent 竞争继续向“工作台 / 壳 / 权限”集中（与昨日 ADE 结论延续）；同时 Skill 的价值本身被公开质疑——涨星的是“把流程写成 Skill”，被问的是“Skill 是不是多余抽象”。DramaBuddy 与 Matiks 的 Jelo 说明同一件事：平台与产品都在把创作权往下放，让一个人干成一个团队。池内其他快涨：larp +3,319/22h 是游戏兼容层（GTA6 相关），非 AI，已排除；BaaRai/ARTEX 24h +719——FBI FLASH-20261113-001 已确认其被用于真实入侵（11 月初 1600+ 公开暴露控制台），Talos 与 F5 确认犯罪组织和 APT 在用；原作者 Autumn-27 于 2026-10-08 停更、转闭源（仓库变私有），BaaRai/ARTEX 是同日出现的英文翻译版、非 GitHub fork。不给评分、不写“值得试”类推荐口径。</p>
+<p><strong>假设：</strong>对独立开发者，Skill 包装仍是便宜起势方式，但要准备回答“为什么不用 prompt 直写”（见选题表第 5 条）。</p>
+<p><strong>低星补充标注：</strong>datawhalechina/how-agentic 776 星（《从零开始设计智能体》，+539/16h，中文教程，未满 1000 星，只作补充，不作主要推荐）；google-deepmind/formal-papers 1,259 星（Lean 4 形式化论文集，DeepMind 官方，研究向，补充）。</p>
+</div>
+<h2>商业验证：条件判断</h2>
+<table>
+<tr><th>判断</th><th>证据与反例</th><th>置信边界</th><th>最小验证</th></tr>
+<tr><td>用户与情境</td><td>证据：本轮 recent 核心 30 条中，人人都是产品经理 8 条（M4、Pangram、Matiks、抖音兴趣卡、DramaBuddy，另 3 条为背景）、V2EX 7 条（邮箱提取、Bone 2D、千里策、ESP32、期刊阅读室、Claude 封号、阅读助手）、TechCrunch 2 条（Nvidia、Suno）、Lenny's 2 条（篮球教练 AI 助教）、HubSpot 2 条（Agent 集成、关键词 vs prompt）、HN 1 条（Skill 之问）、Product Hunt 8 条、Buffer 1 条；GitHub 池内 5 个新面孔（sculta、MiniMax-M4、formal-papers、how-agentic、Lyra）。反例：中文 dated 一人公司讨论本轮仍为零——抖音 9 条一人公司内容全部 unknown 日期、百度 7 条全部 unknown 且全是定义页；知乎 / 微博 / 小红书引擎全部 error；PH 与 V2EX 的新供给全部只有发布帖。提问量不等于付费意愿。</td><td>讨论热度不等于需求；媒体案例不代表可复制；抖音 9 条 unknown 不能证明“抖音一人公司讨论回来了”，只证明检索池里有相关内容。</td><td>找到一个最近 7 天内真实尝试过 AI 副业的人，复述他最近一次为 AI 工具或服务付钱（或收钱）的完整经过。</td></tr>
+<tr><td>需求与替代</td><td>证据：M4（替代：海外前沿模型 API、国产其他基座）、Pangram 检测（替代：人工审核、平台自带检测）、Suno 标签（替代：平台一刀切下架）、抖音兴趣卡 / 小红书小工具 / B站 Toy（替代：发 H5 链接、抖音小游戏）、Matiks（替代：刷短视频、单机数独）、DramaBuddy（替代：人工漫剧制作流程）、FreeHand / icm-architect（替代：主流 harness、多开订阅逐个唤起 Agent）。反例：M4 复杂任务仍贵；Suno 标签标准松、平台未必接受；兴趣卡审核与分发权限细节未核实；Matiks 数字未读融资公告；DramaBuddy 试稿→授权的门槛未实测。</td><td>“更便宜 / 更自动化”不等于“有人愿换方案”；发布口径不等于交付口径；单次自述不能直接推导为可复现的效率。</td><td>观察一次真实任务：让目标用户用现有办法完成一次 AI 内容出片 / 一次外包任务的内部消化并计时，再看他是否愿意为省下的时间或费用付一笔明确的钱。</td></tr>
+<tr><td>付费可能</td><td>证据：本轮最接近付费的数字是企业与平台侧——Pangram 5000 万美元 A 轮（已独立核实）、Matiks 1000 万美元融资（文章转述）、MiniMax ARR 8 亿美元（文章转述）、M4 发布次日港股一度涨超 44%（文章转述）；个人侧仍无新的带金额 dated 案例——抖音 9 条一人公司内容全部 unknown 日期、V2EX 与 PH 的新供给全部免费 / 开源 / 无标价。反例：融资与 ARR 均不等于个人付费意愿；Anamana 的关联交易提醒仍在窗口内（昨日结论）；Suno 标签未被平台接受则变现口继续收窄。</td><td>热度、融资、估值、平台级用户数都不代表个人付费意愿；文章转述的收入数字未经核实，不能当作行业基准；收购金额不等于经常性收入。</td><td>用一个具体报价测试：给一个真实工具 / 服务标一个明确价格（如一次性 29 元 / 月付 9 元），观察 7 天内是否有人真的付款或预约。</td></tr>
+<tr><td>机会与风险</td><td>证据：机会在“M4 推理成本账”（SSD 参与实时计算、RL 只占算力 20%）、“平台互动内容入口”（抖音兴趣卡开放、小红书 4.54 亿次使用、B站 Toy 单品 900 万次）、“AI 检测 / 真实性生意”（Pangram 融资）、“Skill 包装”（sculta 一日 +1,501 星、FreeHand 一日 +2,355 星）、“反 AI 叙事产品”（Matiks）；风险在“vibe-coding 单点工具退潮”（Anything 关停仍在窗口内）、“平台随时收权限”（抖音 CLI 一日腰斩仍在窗口内）、“中文 dated 一人公司讨论连续为零”、“检测标准松 + 平台未必认账”（Suno 标签）。反例：机会判断依赖“M4 成本账真实”与“平台入口持续开放”两个条件，任一条件变化结论即变；Matiks 不依赖生成式 AI，不能直接证明 AI 产品需求。</td><td>机会判断依赖 M4 成本账真实与平台入口持续开放两个条件；合规与授权风险是硬约束，不是可选项；百度单轮波动不能单独支撑“趋势回暖”或“趋势消失”。</td><td>写出继续 / 调整 / 停止的触发条件：如 2 周内无一人为测试报价付款即停止该方向；如有 3 人以上真实付款即扩大到下一个痛点；如触及合规红线或目标应用拒绝授权立即停止。</td></tr>
+</table>
+<p class="src">最脆弱的一条商业假设：“普通人能把 AI 工具变成稳定副业收入。”本轮证据只证明了“检测 / 真实性有人愿付大钱（Pangram 5000 万美元）”“平台互动内容入口真实存在（抖音兴趣卡开放、小红书 4.54 亿次使用）”“反 AI 叙事产品有人玩（Matiks 220 万月活）”“Skill 包装能涨星（sculta、FreeHand）”，没证明“普通人靠这些稳定付费”——个人侧仍无新的带金额 dated 案例，V2EX 与 PH 的新供给全部免费 / 开源 / 无标价，Matiks 与 Pangram 的数字一个是融资、一个是文章转述。推翻它的证据：连续两周的报价测试无人付款；或 M4 成本账被证实不可复现；或抖音兴趣卡被证实分发权限极难拿到。</p>
+<h2>内容起号选题表</h2>
+<table>
+<tr><th>选题</th><th>目标受众与情境</th><th>来源依据</th><th>承诺与差异角度</th><th>测试信号</th><th>待验证假设</th></tr>
+<tr><td>1. M4 成本账拆解：2.74 万亿参数是怎么在“缺 HBM”的约束下跑出来的——SSD、稀疏注意力与 20% 的 RL 算力</td><td>想换基座 / 关心推理成本的开发者</td><td>人人 12-07 全文（M4 诞生幕后）+ GitHub MiniMax-M4 1,181 星已核实</td><td>只算公开数字，不承诺“照抄能省”；差异在“成本账”而非“参数榜”</td><td>成本表转发数；评论区“我算过”的有效评论</td><td>单次推理成本下降能直接换成后训练规模</td></tr>
+<tr><td>2. 抖音 AI 兴趣卡实测：从一句话到一张能上推荐流的卡，全程录屏</td><td>想在抖音做互动内容的创作者</td><td>人人 12-07 全文：12-02 全面开放、AI 工坊、12-03 开放 CLI</td><td>只讲公开流程与实测结果，不猜审核标准；差异在“全程实测”而非“功能介绍”</td><td>收藏数；评论区“我也做了”的有效评论</td><td>一张兴趣卡从生成到上推荐流能在一天内走完</td></tr>
+<tr><td>3. Pangram 融资拆解：AI 检测凭什么值 5000 万美元——把“人类参与”做成生意</td><td>关心 AI 内容变现的创作者</td><td>人人 12-07 + Business Wire 12-03 独立核实</td><td>只讲已核实数字，不写估值（官方未披露）；差异在“融资拆解”而非“工具推荐”</td><td>收藏数；评论区“我的内容也被判过”的有效评论</td><td>创作者愿为“人类参与”证明付费</td></tr>
+<tr><td>4. Matiks 反叙事：AI 帮人省思考，为什么还有 220 万人每月玩 4800 万局数学题</td><td>想做消费级 AI 产品的创业者</td><td>人人 12-07 全文：9 月月活 220 万、单月 4800 万局、10 月 1000 万美元融资</td><td>只算公开数字，不承诺“照抄能火”；差异在“反叙事”而非“AI 提效”</td><td>转发数；评论区“我也愿意为思考付费”的有效评论</td><td>用户愿为“亲自完成”的成就感持续打开一个 App</td></tr>
+<tr><td>5. Skill 到底有没有用：照着 FreeHand / icm-architect 的结构发一个 Skill，回答 HN 的质疑</td><td>有固定工作流、想低成本起势的独立开发者</td><td>GitHub 池 12-08 已核实：FreeHand 5,766 星一日 +2,355、icm-architect 8,656 星一日 +1,456；HN Ask HN: Is AI "Skill" Irrelevant?</td><td>公开从写到发的全过程与星数变化；差异在“回答质疑”而非“模型多强”</td><td>7 天星数；V2EX / GitHub 评论数</td><td>一个聚焦的 Skill 比一个通用 Agent 更容易涨星（与昨日选题 3 延续，本轮有 HN 反方质疑作对照）</td></tr>
+</table>
+<p class="src">内容承担的业务角色：本版选题先做“建立信任 + 获客线索”（有效评论与咨询），不做直接变现承诺；每条只测一个假设，发布后与账号自己的基线比较，记录样本量和观察时间。</p>
+
+<h2>全部证据清单</h2>
+<p class="src">共 57 条唯一 URL（57 条出现）。引擎标 recent 41 条（33 条本版新增，8 条窗口内昨日已报）；unknown 日期 16 条（百度 7 条，全是“什么是 AI”通用定义页；抖音 9 条，一人公司相关内容，日期未知，只作背景线索）。核心 30 条（主题直接相关）、背景 11 条。互动数为空表示未提供，不是零。RSS 日期为订阅返回的 published_at，未逐条打开正文核验。百度本轮 7 条全部 unknown 日期且与主题无关；抖音 9 条一人公司内容全部 unknown 日期，只作背景线索。</p>
+<h3>近期证据（引擎标 recent，41 条；其中 33 条为本版新增，8 条为窗口内昨日已报）</h3>
+<ul>
+<li>TechCrunch recent [新增] 《Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up》— <a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</a></li>
+<li>V2EX recent [新增] 《[分享创造] 用 Antigravity + Cloudflare 让 AI 上线了一个纯本地邮箱提取工具》— <a href="https://www.v2ex.com/t/1262917#reply0">https://www.v2ex.com/t/1262917#reply0</a></li>
+<li>TechCrunch recent [新增] 《Suno wants to redefine what counts as AI-generated music with new label》— <a href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/">https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</a></li>
+<li>V2EX recent [新增] 《[分享创造] Bone 2D Cloud —— 网页版 2D 骨骼动画编辑器（Spine 替代，MIT 开源）》— <a href="https://www.v2ex.com/t/1262912#reply1">https://www.v2ex.com/t/1262912#reply1</a></li>
+<li>V2EX recent [新增] 《[分享创造] 做了个开源求职工具千里策，简历放本机，想请大家帮忙挑远程岗位筛选里的漏洞》— <a href="https://www.v2ex.com/t/1262909#reply0">https://www.v2ex.com/t/1262909#reply0</a></li>
+<li>V2EX recent [新增] 《[分享创造] 实现 iOS 隔空投送文件到 Windows--使用 ESP32-C5》— <a href="https://www.v2ex.com/t/1262907#reply0">https://www.v2ex.com/t/1262907#reply0</a></li>
+<li>Lenny’s Newsletter recent [新增] 《🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice》— <a href="https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches">https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches</a></li>
+<li>HubSpot Marketing recent [新增] 《AI agent integrations: How to connect, sync, and monitor》— <a href="https://blog.hubspot.com/marketing/ai-agent-integrations">https://blog.hubspot.com/marketing/ai-agent-integrations</a></li>
+<li>V2EX recent [新增] 《[推广] CDN3900U/P Ai 模型最低至 4 折 阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折 接入快捷》— <a href="https://www.v2ex.com/t/1262905#reply0">https://www.v2ex.com/t/1262905#reply0</a></li>
+<li>Hacker News recent [新增] 《Ask HN: Is AI "Skill" Irrelevant?》— <a href="https://news.ycombinator.com/item?id=50796504">https://news.ycombinator.com/item?id=50796504</a></li>
+<li>HubSpot Marketing recent [新增] 《Keywords vs. prompts: Why they measure different things》— <a href="https://blog.hubspot.com/marketing/keywords-vs-prompts">https://blog.hubspot.com/marketing/keywords-vs-prompts</a></li>
+<li>V2EX recent [新增] 《[分享创造] 最近想看海外的期刊了，比如《经济学人》，于是做了一个网站：期刊阅读室，并开源了》— <a href="https://www.v2ex.com/t/1262900#reply3">https://www.v2ex.com/t/1262900#reply3</a></li>
+<li>V2EX recent [新增] 《[Claude] 从小机场老板的角度看 Claude 封号的理解，以及注册，养号，日常使用的最佳实践》— <a href="https://www.v2ex.com/t/1262899#reply5">https://www.v2ex.com/t/1262899#reply5</a></li>
+<li>V2EX recent [新增] 《[分享创造] 读了一堆文章书籍还是不成体系？我做了个笔记 + 脑图 + AI 的阅读助手》— <a href="https://www.v2ex.com/t/1262896#reply0">https://www.v2ex.com/t/1262896#reply0</a></li>
+<li>Lenny’s Newsletter recent [新增] 《How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)》— <a href="https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built">https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built</a></li>
+<li>人人都是产品经理 recent [新增] 《大 Bench 时代的皇帝新衣》— <a href="https://www.woshipm.com/ai/6506607.html">https://www.woshipm.com/ai/6506607.html</a></li>
+<li>人人都是产品经理 recent [新增] 《829 篇人类论文被 AI 挑出反例，图灵奖得主也没躲过》— <a href="https://www.woshipm.com/ai/6506596.html">https://www.woshipm.com/ai/6506596.html</a></li>
+<li>人人都是产品经理 recent [新增] 《220万人一个月玩了4800万局，这家印度公司把数学题做成了竞技游戏》— <a href="https://www.woshipm.com/chuangye/6506444.html">https://www.woshipm.com/chuangye/6506444.html</a></li>
+<li>人人都是产品经理 recent [新增] 《a16z领投Pangram五千万美元A轮融资，专门帮内容平台识别AI批量生成的答案》— <a href="https://www.woshipm.com/chuangye/6506455.html">https://www.woshipm.com/chuangye/6506455.html</a></li>
+<li>人人都是产品经理 recent [新增] 《抖音AI兴趣卡来了，体验边刷边玩的互动内容》— <a href="https://www.woshipm.com/ai/6506451.html">https://www.woshipm.com/ai/6506451.html</a></li>
+<li>人人都是产品经理 recent [新增] 《2026 产品经理生存指南：OpenAI、谷歌等顶级大厂如何做产品？》— <a href="https://www.woshipm.com/ai/6505973.html">https://www.woshipm.com/ai/6505973.html</a></li>
+<li>人人都是产品经理 recent [新增] 《M4 诞生幕后，一家大模型公司的五个月自救与重构》— <a href="https://www.woshipm.com/ai/6506351.html">https://www.woshipm.com/ai/6506351.html</a></li>
+<li>人人都是产品经理 recent [新增] 《腾讯Buddy家族再添丁，DramaBuddy上线，一个漫剧创作Agent》— <a href="https://www.woshipm.com/ai/6506440.html">https://www.woshipm.com/ai/6506440.html</a></li>
+<li>Product Hunt recent [新增] 《Centaur Video》— <a href="https://www.producthunt.com/products/centaur-video">https://www.producthunt.com/products/centaur-video</a></li>
+<li>Product Hunt recent [新增] 《Ante》— <a href="https://www.producthunt.com/products/ante-3">https://www.producthunt.com/products/ante-3</a></li>
+<li>Product Hunt recent [新增] 《HippO》— <a href="https://www.producthunt.com/products/hippo-3">https://www.producthunt.com/products/hippo-3</a></li>
+<li>Buffer Resources recent [新增] 《How AI Central Media Earned More Than 8 Million Impressions With Buffer》— <a href="https://buffer.com/resources/ai-central-case-study/">https://buffer.com/resources/ai-central-case-study/</a></li>
+<li>少数派 recent [新增] 《派早报：特斯拉 FSD 在中国落地》— <a href="https://sspai.com/post/120108">https://sspai.com/post/120108</a></li>
+<li>Product Hunt recent [新增] 《OpenBase by Afterfault》— <a href="https://www.producthunt.com/products/openbase-by-afterfault">https://www.producthunt.com/products/openbase-by-afterfault</a></li>
+<li>Product Hunt recent [新增] 《FirstRun》— <a href="https://www.producthunt.com/products/firstrun">https://www.producthunt.com/products/firstrun</a></li>
+<li>Product Hunt recent [新增] 《Morrow - Company Brain / Company OS》— <a href="https://www.producthunt.com/products/morrow-5">https://www.producthunt.com/products/morrow-5</a></li>
+<li>Product Hunt recent [新增] 《HelpRange》— <a href="https://www.producthunt.com/products/helprange">https://www.producthunt.com/products/helprange</a></li>
+<li>Product Hunt recent [新增] 《numen》— <a href="https://www.producthunt.com/products/numen-2">https://www.producthunt.com/products/numen-2</a></li>
+<li>TechCrunch recent [窗口内已报] 《Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation》— <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</a></li>
+<li>TechCrunch recent [窗口内已报] 《TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis》— <a href="https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/">https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/</a></li>
+<li>Lenny’s Newsletter recent [窗口内已报] 《🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more》— <a href="https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy">https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy</a></li>
+<li>阮一峰的网络日志 recent [窗口内已报] 《科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI》— <a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html">http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</a></li>
+<li>HubSpot Marketing recent [窗口内已报] 《How to improve brand visibility in AI search: 8 data-backed content changes to try》— <a href="https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search">https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search</a></li>
+<li>Social Media Examiner recent [窗口内已报] 《AI Skills Management, Grok Bot Chief of Staff Agents, and Industry News》— <a href="https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/">https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/</a></li>
+<li>HubSpot Marketing recent [窗口内已报] 《Conversational ads: What they are and how they work》— <a href="https://blog.hubspot.com/marketing/conversational-ads">https://blog.hubspot.com/marketing/conversational-ads</a></li>
+<li>HubSpot Marketing recent [窗口内已报] 《How to plan a marketing campaign with AI: Step by step》— <a href="https://blog.hubspot.com/marketing/ai-campaign-planning">https://blog.hubspot.com/marketing/ai-campaign-planning</a></li>
+</ul>
+<h3>未知日期（16 条，只作背景线索，已剔除出核心证据）</h3>
+<ul>
+<li>baidu unknown 《Artificial Intelligence (AI): What it is and why it matters | SAS》— <a href="https://www.sas.com/en_us/insights/analytics/what-is-artificial-intelligence.html">https://www.sas.com/en_us/insights/analytics/what-is-artificial-intelligence.html</a></li>
+<li>baidu unknown 《Artificial intelligence (AI) | Definition, Examples, Types ...》— <a href="https://www.britannica.com/technology/artificial-intelligence">https://www.britannica.com/technology/artificial-intelligence</a></li>
+<li>baidu unknown 《Gemini – Your AI assistant from Google》— <a href="https://gemini.google/us/about/?hl=en">https://gemini.google/us/about/?hl=en</a></li>
+<li>baidu unknown 《What is AI? - Artificial Intelligence Explained - AWS》— <a href="https://aws.amazon.com/what-is/artificial-intelligence/">https://aws.amazon.com/what-is/artificial-intelligence/</a></li>
+<li>baidu unknown 《What is Artificial Intelligence (AI)? | Google Cloud》— <a href="https://cloud.google.com/learn/what-is-artificial-intelligence">https://cloud.google.com/learn/what-is-artificial-intelligence</a></li>
+<li>baidu unknown 《What is Artificial intelligence (AI)? - Michigan Technological University》— <a href="https://www.mtu.edu/data-science/undergraduate/ai/what-is/">https://www.mtu.edu/data-science/undergraduate/ai/what-is/</a></li>
+<li>baidu unknown 《‎Google Gemini》— <a href="https://gemini.google.com/">https://gemini.google.com/</a></li>
+<li>douyin unknown 《2026一人公司，最新零门槛落地指南 一人+5个ai，撑起一家 ... 2026一人公司，最新零门槛落地指南 一人+5个AI，撑起一家赚钱公司 #AI #一人公司 #超级个体#副业项目 #小金ethan - 小金Ethan于20260319发布在抖音，已经收获了10.1万个喜欢，来抖音，记录美好生活!》— <a href="https://www.douyin.com/video/7618963040440044863">https://www.douyin.com/video/7618963040440044863</a></li>
+<li>douyin unknown 《2026可落地一人公司项目盘点 #Ai#自媒体#一人公司#副业 - 抖音 2026可落地一人公司项目盘点 #AI#自媒体#一人公司#副业 - 米冰AI（主页自取）于20260720发布在抖音，已经收获了17.5万个喜欢，来抖音，记录美好生活!》— <a href="https://www.douyin.com/video/7664516056370662694">https://www.douyin.com/video/7664516056370662694</a></li>
+<li>douyin unknown 《一人公司的ai工具包｜悄悄把效率拉满 别觉得一人公 - 抖音 整理了分部门适配的AI工具清单：记录用Notion、飞书，市场调研靠Perplexity，内容产出选GPT、豆包，设计用Midjourney、即梦，剪辑用剪映、Runway，执行用Zapier，财务记账随手记，数据分析用Tableau。》— <a href="https://www.douyin.com/note/7715384281531646054">https://www.douyin.com/note/7715384281531646054</a></li>
+<li>douyin unknown 《大环境不需你时，普通人用ai做一人公司 #自媒体 #自媒体赚钱 ... 大环境不需你时，普通人用AI做一人公司 #自媒体 #自媒体赚钱 #副业 #新手做自媒体 #自媒体教程 - 李可可硬核思维于20260611发布在抖音，已经收获了3.2万个喜欢，来抖音，记录美好生活!》— <a href="https://www.douyin.com/video/7648240931002518818">https://www.douyin.com/video/7648240931002518818</a></li>
+<li>douyin unknown 《想做副业、搞轻创业的朋友，别错过这本《一人公司》!Ai ... 想做副业、搞轻创业的朋友，别错过这本《一人公司》! AI时代低风险商业变现实操指南，拆解2500+普通人赚钱案例，教你7天验证想法、30天见收益、365天打造复利系统，把本事变成生意。》— <a href="https://www.douyin.com/video/7633759460310150650">https://www.douyin.com/video/7633759460310150650</a></li>
+<li>douyin unknown 《Ai时代，什么人适合做一人公司？ #Ai #一人公司# - 抖音 AI时代，什么人适合做一人公司？ #AI #一人公司# - 小猫说AI商业于20261122发布在抖音，已经收获了186.8万个喜欢，来抖音，记录美好生活!》— <a href="https://www.douyin.com/video/7710796431841398066">https://www.douyin.com/video/7710796431841398066</a></li>
+<li>douyin unknown 《️ 一个人开公司？这些ai工具直接当员工用! 想做一 - 抖音 🤖️💼一个人开公司？ 这些AI工具直接当员工用! 💬想做一人公司却愁没人干活？ 聊天部的AI员工包了! 豆包、通义千问、ChatGPT，甩问题秒出精准方向，找资料、捋思路全搞定，不用自己瞎折腾。 ️文案、设计、剪辑全不用招人!》— <a href="https://www.douyin.com/note/7714256629936105186">https://www.douyin.com/note/7714256629936105186</a></li>
+<li>douyin unknown 《【2026 AI副业实录】 #ai - 抖音 关于AI智能眼镜的三大利好消息，你期待吗 12月18号，我所在的AI眼镜中国行项目团队，会带来三大和AI智能眼镜、传统眼镜相关的利好消息： 📍 第一大消息 AI眼镜中国行深圳总部基地正式挂牌剪彩 从一路推进走到落地深圳总部基地，后续会持续深度 ...》— <a href="https://www.douyin.com/video/7703152910196100393">https://www.douyin.com/video/7703152910196100393</a></li>
+<li>douyin unknown 《想靠ai赚副业收入？这本《用ai做副业赚钱》全是干货!拆解 ... 这本《用AI做副业赚钱》全是干货! 拆解8个低门槛变现路径，附实操教程+工具清单，零基础也能快速上手，轻松解锁额外收入～ #AI副业 #搞钱干货 #副业赚钱 #AI变现 #零基础搞钱 - 暖秋书苑于20251031发布在抖音，已经收获了8.2万个喜欢，来抖音，记录 ...》— <a href="https://www.douyin.com/video/7567392902331094117">https://www.douyin.com/video/7567392902331094117</a></li>
+</ul>
+<h2>来源覆盖：本轮实际跑通了什么</h2>
+<table>
+<tr><th>渠道</th><th>来源</th><th>状态</th><th>保留 / 返回</th><th>说明</th></tr>
+<tr><td>cn</td><td>百度</td><td>ok</td><td>7 / 7</td><td>全部 unknown 日期，全是“什么是 AI”通用定义页，已剔除出核心证据</td></tr>
+<tr><td>cn</td><td>B站</td><td>no-results</td><td>0 / 0</td><td>引擎 0 返回；榜单观察见免费层</td></tr>
+<tr><td>cn</td><td>抖音</td><td>partial</td><td>9 / 9</td><td>本轮首次返回一人公司相关内容，但全部 unknown 日期，只作背景线索</td></tr>
+<tr><td>cn</td><td>头条</td><td>no-results</td><td>0 / 0</td><td>so.toutiao 0 返回</td></tr>
+<tr><td>cn</td><td>微信公众号</td><td>no-results</td><td>0 / 0</td><td>引擎 0 返回</td></tr>
+<tr><td>cn</td><td>微博</td><td>error</td><td>0 / 0</td><td>搜索需登录态</td></tr>
+<tr><td>cn</td><td>小红书</td><td>error</td><td>0 / 0</td><td>搜索需登录态；公开搜索兜底无可验证链接</td></tr>
+<tr><td>cn</td><td>知乎</td><td>error</td><td>0 / 0</td><td>搜索需登录；公开搜索兜底无可验证链接</td></tr>
+<tr><td>global</td><td>grounding</td><td>unreachable</td><td>0 / 0</td><td>Keyless web search unavailable</td></tr>
+<tr><td>global</td><td>Hacker News</td><td>ok</td><td>0 / 6</td><td>6 条返回，相关性筛选后 0 条保留</td></tr>
+<tr><td>global</td><td>Reddit</td><td>auth-failed</td><td>0 / 0</td><td>HTTP 403: Blocked</td></tr>
+<tr><td>rss</td><td>少数派</td><td>ok</td><td>1 / 10</td><td>rss/atom</td></tr>
+<tr><td>rss</td><td>人人都是产品经理</td><td>ok</td><td>8 / 15</td><td>8 条全部 recent 且全部新增，本轮中文创业讨论主力</td></tr>
+<tr><td>rss</td><td>阮一峰的网络日志</td><td>ok</td><td>1 / 3</td><td>科技爱好者周刊第 422 期，窗口内已报</td></tr>
+<tr><td>rss</td><td>V2EX</td><td>ok</td><td>8 / 50</td><td>8 条全部 recent 且全部新增</td></tr>
+<tr><td>rss</td><td>TechCrunch</td><td>ok</td><td>4 / 20</td><td>4 条全部 recent；Nvidia 与 Suno 为本版新增</td></tr>
+<tr><td>rss</td><td>Steve Blank</td><td>no-results</td><td>0 / 20</td><td>rss/atom</td></tr>
+<tr><td>rss</td><td>Lenny’s Newsletter</td><td>ok</td><td>3 / 20</td><td>3 条全部 recent；篮球教练 AI 助教 2 条为本版新增</td></tr>
+<tr><td>rss</td><td>Hacker News</td><td>ok</td><td>1 / 30</td><td>Ask HN: Is AI "Skill" Irrelevant?，本版新增</td></tr>
+<tr><td>rss</td><td>Product Hunt</td><td>ok</td><td>8 / 50</td><td>8 条全部 recent 且全部新增</td></tr>
+<tr><td>rss</td><td>Seth Godin</td><td>no-results</td><td>0 / 10</td><td>rss/atom</td></tr>
+<tr><td>rss</td><td>Buffer Resources</td><td>ok</td><td>1 / 15</td><td>AI Central Media 800 万曝光案例，本版新增</td></tr>
+<tr><td>rss</td><td>Social Media Examiner</td><td>ok</td><td>1 / 25</td><td>窗口内已报</td></tr>
+<tr><td>rss</td><td>HubSpot Marketing</td><td>ok</td><td>5 / 50</td><td>5 条全部 recent；Agent 集成与关键词 vs prompt 为本版新增</td></tr>
+<tr><td>rss</td><td>Creator Science</td><td>no-results</td><td>0 / 15</td><td>rss/atom</td></tr>
+</table>
+<h2>免费层补充观察（与 research-hub 证据包分开计数，不混入引擎证据）</h2>
+<ul>
+<li>B站 · B站官方热门接口 api.bilibili.com/x/web-interface/popular · 状态 ok · 总数 50 · 主题过滤命中 0</li>
+<li>B站 · 每日榜单数据 CCD-AIGC/daily-hotlist data/2026-12-08.json（源站见该文件 sources 一节） · 状态 ok · 总数 50 · 主题过滤命中 5：#4 在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】；#7 带着2026年的AI穿越回2008，它能帮我抓到凶手吗；#14 【AI娘在大学】5~8集合集篇；#15 【本家投稿】幽灵列车 (Ghost Train) / 初音ミク・重音テト；#28 【胀相无伤宿傩】看好了，这就是你们的大哥！【B站AI创造公开赛】</li>
+<li>抖音 · 每日榜单数据 CCD-AIGC/daily-hotlist data/2026-12-08.json（源站见该文件 sources 一节） · 状态 ok · 总数 50 · 主题过滤命中 0</li>
+<li>抖音 · 抖音官方热榜接口 www.douyin.com/aweme/v1/web/hot/search/list（实时，无 Key、无登录） · 状态 ok · 总数 50 · 主题过滤命中 0</li>
+<li>小红书 · 小红书发现页 Scrapling Fetcher 免登录抓取（服务端渲染 __INITIAL_STATE__，guest 浏览） · 状态 ok · 总数 31 · 主题过滤命中 0</li>
+<li>TikTok · TikTok 首页推荐 Scrapling Fetcher 免登录抓取（rehydration JSON，仅少量视频） · 状态 failed · 总数 0 · 主题过滤命中 0</li>
+</ul>
+<p class="src">免费层结论：B站 5 条 AI 命中全是 AI 创作 / 赛事 / 整活（AI 创造公开赛、AI 全民制作人），无一条讲副业变现；抖音两端 0 命中；小红书 31 条 0 命中、TikTok 失败。</p>
+<h2>未核实 / 未拿到清单</h2>
+<ul>
+<li>M4 的 ARR 8 亿美元、API 收入占比 63.4%、毛利率 17.9%、港股一度涨超 44%、H3 下载破 2 亿次、Analog Design Bench 88.7 分均为人人文章转述，未读 MiniMax 官方公告或财报。</li>
+<li>Matiks 的月活、日活、融资额均为人人文章转述，未读融资公告原文；Jelo 的具体使用数据未披露。</li>
+<li>Pangram 估值 2.5 亿美元仅见于 welcome.ai 二手汇总，官方通稿未披露，不采用；检测准确率等产品数字未独立核实。</li>
+<li>Suno 新标签的具体上线时间、Linear Notes 是否被平台接受未定；Tidal 下架 AI 音乐中 94% 来自 Suno 为 TC 转述 Billboard 数据。</li>
+<li>Nvidia 与北京监管部门的非公开协议细节来自 TC 报道，CBS News 最先报道其中关联；Nvidia 未回应 TC 置评请求；DeepSeek V3 训练成本“just under $6M”为 TC 转述。</li>
+<li>抖音兴趣卡的审核标准与分发权限细节未核实；小红书小工具 4.54 亿次使用、B站 Toy 单品游玩次数为文章转述，未读平台官方公告。</li>
+<li>sculta / FreeHand / icm-architect / Lyra / MiniMax-M4 / formal-papers 星数与更新时间经 GitHub 连接器核实（2026-12-08）；how-agentic 776 星来自共享快照，未经本轮连接器逐项复核；orca、larp、ARTEX 数字来自共享快照 repo-radar-db，未经本轮连接器逐项复核。</li>
+<li>V2EX 7 个新创作均为个人发布帖，未核实星数与作者背景，只作补充，不作主要推荐；CDN 推广帖为广告，已排除出核心证据。</li>
+<li>Lenny's、HubSpot、Social Media Examiner、Buffer 文章均未读正文，只取 RSS 摘要；Product Hunt 8 款只取产品页一句话描述，未读讨论区；阮一峰周刊未逐条核验。</li>
+<li>中文引擎：微博 / 小红书 / 知乎 error（搜索需登录态）；B站 / 头条 / 微信 0 返回；抖音 partial——9 条一人公司内容全部 unknown 日期，只作背景线索。失败不代表该平台无人讨论。</li>
+<li>全球 grounding unreachable（无 keyless 搜索）；Reddit 403；HN 引擎 6 条返回 0 条保留，Ask HN 一条来自 HN RSS。</li>
+<li>本轮仍没有一个新的经核实的带金额 dated 个人创业案例；V2EX 与 PH 的新供给全部免费 / 开源 / 无标价。</li>
+<li>未给市场规模、转化率、成功概率；未承诺涨粉或收入；未贴猜测链接。</li>
+</ul>
+<p class="src">证据包：~/workspace/research-hub-runs/2026-12-08-ai-startup-creator/evidence.json（57 条唯一 URL，状态 partial）· 免费层：同一目录 free_layer.json / free_layer.md · 方法与口径：CCD-AIGC/research-hub-skill v1.1.0，business-content-workflow.md</p>
+</body></html>

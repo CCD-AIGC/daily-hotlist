@@ -411,8 +411,18 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-08",
+   "file": "research/2026-12-08-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-02 至 2026-12-08，57 条唯一 URL（引擎标 recent 41 条），状态 partial；MiniMax M4 交卷——2.74 万亿参数、五个月自救，ARR 8 亿美元、港股次日一度涨超 44%（文章转述），官方仓 1,181 星已核实；AI 内容的“真实性”变成生意——Pangram 5000 万美元 A 轮（a16z 领投，已独立核实）、Suno 自己给音乐贴“人类参与”标签；平台互动内容三足鼎立——抖音 AI 兴趣卡 12 月 2 日全面开放，小红书小工具累计 4.54 亿次使用，B站 Toy 单品破 900 万次游玩；本轮唯一带硬数字的赚钱案例是印度 Matiks——9 月月活 220 万、单月 4800 万局，10 月拿 1000 万美元融资（文章转述）；Agent 的壳继续加厚——微软 FreeHand 一日 +2,355 星（5,766 星已核实）、sculta 一日 +1,501 星（12,633 星已核实），HN 在问 Skill 是不是无关紧要；风险：百度 7 条全部 unknown 且全是“什么是 AI”定义页，抖音 9 条一人公司内容全部 unknown 日期只作线索，本周窗口内 dated 中文一人公司讨论仍为零，知乎 / 微博 / 小红书引擎全部 error；B站热门 5 条 AI 命中全是 AI 创作 / 赛事，抖音两端 0 命中；小红书发现页 31 条 0 命中、TikTok 失败。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }
