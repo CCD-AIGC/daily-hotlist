@@ -1,69 +1,129 @@
 {
-  "date": "2026-12-07",
-  "fetched_at_cst": "2026-12-07 06:33",
+  "date": "2026-12-08",
+  "fetched_at_cst": "2026-12-08 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
-  "count": 10,
+  "count": 20,
   "items": [
     {
-      "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
-      "url": "https://ghollbeck.github.io/claude-coke-blog",
-      "category": "风险/合规",
-      "source": "ghollbeck.github.io"
+      "title": "现在，人人都能用上 Harness 适配器了！",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "category": "开发者工具",
+      "source": "huggingface.co"
     },
     {
-      "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "category": "风险/合规",
-      "source": "www.anthropic.com"
-    },
-    {
-      "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "title": "AI 大模型周榜：Gemini 4 Carbon 居首，GLM 5.4 与 Kling 4.0 亮眼",
+      "url": "https://www.aibase.com/news/32744",
       "category": "模型/产品",
-      "source": "oleksgorpynich.com"
+      "source": "AIbase"
     },
     {
-      "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "title": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-06-ai-deep-signals-weekly-2026-w49",
+      "category": "创业方向",
+      "source": "hex2077.dev"
+    },
+    {
+      "title": "AI 新云厂商支出预期砍四成，数据中心扩建遇融资审批重压",
+      "url": "https://www.aibase.com/news/32746",
+      "category": "资本/财报",
+      "source": "AIbase"
+    },
+    {
+      "title": "OpenAI 首尔圣水洞开快闪店，AI 代理 Dots 切入韩流购物日常",
+      "url": "https://www.aibase.com/news/32738",
+      "category": "企业变现",
+      "source": "AIbase"
+    },
+    {
+      "title": "eBay宣布全球范围内全面禁售儿童AI聊天机器人玩具",
+      "url": "https://www.aibase.com/news/32739",
       "category": "风险/合规",
-      "source": "latinamericanpost.com"
+      "source": "AIbase"
     },
     {
-      "title": "Anthropic 未能践行其理想",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "url": "https://www.aibase.com/news/32745",
+      "category": "模型/产品",
+      "source": "AIbase"
+    },
+    {
+      "title": "不应单方面叫停!Anthropic CEO 提出全球暂停 AI 发展设想",
+      "url": "https://www.aibase.com/news/32735",
       "category": "风险/合规",
-      "source": "www.lesswrong.com"
+      "source": "AIbase"
     },
     {
-      "title": "MAI Transcribe 2.5：语音识别的新前沿",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "title": "Gemini 4 Live 与 Live Translate——更快的实时语音 AI，支持 70 多种语言的语音翻译",
+      "url": "https://www.producthunt.com/products/gemini-6",
       "category": "模型/产品",
-      "source": "microsoft.ai"
+      "source": "Product Hunt"
     },
     {
-      "title": "Plato's Key——一个旋转加一个全局缩放，让LLM能用上别人的表示",
-      "url": "https://news.ycombinator.com/item?id=50780294",
+      "title": "全新小米 AI 眼镜 Pro 定档 12 月 10 日，影像大底与 4K 录制迎全面升级",
+      "url": "https://www.aibase.com/news/32737",
       "category": "模型/产品",
-      "source": "hackernews"
+      "source": "AIbase"
     },
     {
-      "title": "我比你更懂”：评测 15 款模型的静默指令覆盖行为",
-      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "title": "Human Context MCP — 为每个联系人提供洞察与破冰话题，来自 Socialprofiler",
+      "url": "https://www.producthunt.com/products/socialprofiler",
+      "category": "开发者工具",
+      "source": "Product Hunt"
+    },
+    {
+      "title": "AI 数学是什么样的：一窥次 n log n 乘法算法",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "category": "模型/产品",
+      "source": "vitalik.eth.limo"
+    },
+    {
+      "title": "运行 LLM 蜜罐网络的经验总结",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "category": "开发者工具",
+      "source": "vectoral.com"
+    },
+    {
+      "title": "剪映插件上线豆包工作一周，使用次数破千万",
+      "url": "https://www.aibase.com/news/32734",
+      "category": "企业变现",
+      "source": "AIbase"
+    },
+    {
+      "title": "文化扁平化进入 A.I. 时代",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "category": "创业方向",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN：D20 Bench——用代码评分、衡量 LLM 担任 5E 游戏主持人的基准测试",
-      "url": "https://d20bench.com",
+      "title": "NSA正在考虑限制人工智能驱动的密码学研究",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "category": "风险/合规",
+      "source": "www.reuters.com"
+    },
+    {
+      "title": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "category": "模型/产品",
+      "source": "twitter.com"
+    },
+    {
+      "title": "Xtensio 进驻 Claude 和 ChatGPT — AI 负责调研、写作、设计，团队负责编辑，客户点头说好。",
+      "url": "https://www.producthunt.com/products/xtensio",
       "category": "开发者工具",
+      "source": "Product Hunt"
+    },
+    {
+      "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上跑得比同规格 GB300 更快",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "category": "模型/产品",
       "source": "Hacker News · 24h最热"
     },
     {
-      "title": "Mistral Vibe：面向庞大代码库的编程智能体",
-      "url": "https://mistral.ai/products/vibe",
-      "category": "模型/产品",
-      "source": "mistral.ai"
+      "title": "微信 11 月更新 10 项功能，视频号内测“AI 文转视频”",
+      "url": "https://www.aibase.com/news/32741",
+      "category": "企业变现",
+      "source": "AIbase"
     }
   ]
 }

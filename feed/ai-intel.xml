@@ -6,7 +6,87 @@
 <description>每天 08:30 的 AI 商业情报 TOP7 与机会。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sun, 06 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>特斯拉 × SpaceX：史上最大并购谈判告吹，估值没谈拢：特斯拉与 SpaceX 12 月 7 日双双向 SEC 提交…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html</link>
+<guid isPermaLink="false">ai-intel-20261208-00</guid>
+<pubDate>Mon, 07 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>马斯克「统一商业帝国」的叙事破了：两家公司 2026 年前 9 个月已有 6.26 亿美元 Megapack 关联交易（特斯拉财报口径），不合并也能做生意；但 3.4 万亿美元的协同估值故事没了，TSLA 当天开盘后跌 10% 至 367 美元。并购是今年 AI 基础设施整合的主线之一，这次谈崩等于给「天价合并」的定价划了上限。</description>
+</item>
+<item>
+<title>AI 股周一普跌：ANT -8.19%、NVDA -5.72%，七连涨终结：ANT 12 月 7 日收 115.68 美…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html</link>
+<guid isPermaLink="false">ai-intel-20261208-01</guid>
+<pubDate>Mon, 07 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>两只 AI 龙头同日大跌，但原因不同：ANT 是政策言论触发的获利回吐（较发行价仍 +39%），NVDA 是治理与财报可信度问题（10-Q 逾期 + 内控失效 + 标普 CreditWatch Negative）。前者是情绪，后者是定价锚——财报逾期的公司，估值要打折。</description>
+</item>
+<item>
+<title>OpenAI 广告年化 30 亿美元：拿网购星期一单日×365，CFO 自己提醒别当真：OpenAI CFO Sarah…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html</link>
+<guid isPermaLink="false">ai-intel-20261208-02</guid>
+<pubDate>Mon, 07 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>广告是 OpenAI 给免费层变现的答案，但 30 亿美元这个数是峰值日算法，不是稳态收入——稳态更接近 20 亿美元。真正的信号在另一边：核心收入停滞（WSJ 口径约 500 亿美元年化），OpenAI 12 月 4 日扩大与加州政府合作、12 月 2 日 Dots 下放 Plus，都在找增量收入。</description>
+</item>
+<item>
+<title>QIZ Security：1900 万美元 A 轮，PQC 迁移 5 天内从政策变成付费产品：以色列 QIZ Secur…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html</link>
+<guid isPermaLink="false">ai-intel-20261208-03</guid>
+<pubDate>Mon, 07 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>昨天本版机会 1（PQC 迁移服务）的验证在 48 小时内就来了：QIZ 证明「加密盘点」这个品类已经有付费客户与联邦授权，资本愿意为「合规刚需」付钱。NIST 2030 年弃用经典公钥算法、2035 年禁用，特朗普 6 月行政令要求联邦机构及承包商 2030 年底前迁移——时间表是写死的，需求不是意愿问题。</description>
+</item>
+<item>
+<title>DatologyAI：1 亿美元 B 轮、估值 10 亿美元，年初经常性收入不到 300 万美元：DatologyAI …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html</link>
+<guid isPermaLink="false">ai-intel-20261208-04</guid>
+<pubDate>Mon, 07 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>不到 300 万美元经常性收入、10 亿美元估值，约 333 倍——这是今年数据层最极端的定价。买的是「企业都要训自己的专有模型」这个判断，不是当期收入。micro1（10 亿美元毛跑道，见昨日赚钱案例）与 DatologyAI 说明同一件事：Agent 时代最先收到钱的是数据生意，其次才是模型。</description>
+</item>
+<item>
+<title>Viktor：1 亿美元 B 轮、估值 20 亿美元，AI 员工 10 个月从 0 到 5000 万美元年化收入：波兰 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html</link>
+<guid isPermaLink="false">ai-intel-20261208-05</guid>
+<pubDate>Mon, 07 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>Viktor 是今年 Agent 变现最干净的案例之一：按工作区收费、不按人头，定价与「省了多少人力」挂钩；5000 万美元年化收入（公司口径）对应 40 倍估值，在 Agent 赛道里算有收入支撑的定价。DST 的论点是「AI 从副驾驶变成同事」，Viktor Jobs 把单次任务升级成多日目标，是 Agent 从工具变员工的关键一步。</description>
+</item>
+<item>
+<title>Chainalysis 约 1 亿美元收购 Gen Labs：Agent 支付从概念进入并购：Chainalysis 1…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html</link>
+<guid isPermaLink="false">ai-intel-20261208-06</guid>
+<pubDate>Mon, 07 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>Agent 要能花钱，才算真正干活：AWS 11 月已让 Agent 用美元按次购买 x402 产品、结算进 AWS 账单，Chainalysis 现在买下 Agent 加密支付的入口。两条线指向同一个结论——2027 年 Agent 经济的第一批基础设施并购已经开始，支付是其中最先被定价的一环。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 78分] 卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261208-00</guid>
+<pubDate>Mon, 07 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>QIZ 12 月 7 日拿 1900 万美元 A 轮（累计 3600 万美元）、25+ 企业客户、FedRAMP Moderate 已获批——「加密盘点」这个品类 5 天内从政策变成付费产品；NSA 12 月 2 日迁移令、8 家科技公司 12 月 3 日联合背书、NIST 2030/2035 时间表写死，企业不知道自己的系统里哪里还在用 RSA/ECC，也没人帮它们排优先级</description>
+</item>
+<item>
+<title>[AI商业情报 机会 72分] 做「AI 员工」的垂直行业版：不做通用同事，做一个行业的熟手</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261208-01</guid>
+<pubDate>Mon, 07 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>Viktor 证明通用 AI 员工能收到钱（5000 万美元年化收入、8 万+ 团队、20 亿美元估值），但它住在 Slack/Teams 里、做的是通用任务；垂直行业的任务（报税季的凭证整理、律所的证据开示、电商的退换货全流程）需要行业知识与合规口径，通用 Agent 做不好</description>
+</item>
+<item>
+<title>[AI商业情报 机会 66分] 做「Agent 可读的支付与结算」服务：帮商家接住 Agent 的订单</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261208-02</guid>
+<pubDate>Mon, 07 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>Agent 正在获得花钱的能力：Chainalysis 12 月 7 日约 1 亿美元收购 Gen Labs（Agent 加密支付），AWS 11 月让 Agent 用美元按次购买 x402 产品、结算进 AWS 账单（Tavily 首批卖家）；但绝大多数商家的结账流程是给人设计的，Agent 多耗 45 倍 token 也未必能完成一次购买（Ora 的数据）</description>
+</item>
 <item>
 <title>Anthropic × OpenAI：未发布模型发现已部署密码学弱点，PQC 迁移提前至 2027 上半年：Anthro…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-07.html</link>
@@ -326,86 +406,6 @@
 <pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
 <category>AI商业情报</category>
 <description>Agent 安全审计从咨询报告变成了可下载的工具：NightFalcon 开源意味着中小企业第一次有了现成的跨服务审计底座；同一周 Anthropic 推出 Terraform provider、Claude Security 进 CI，「Agent 怎么管」正在产品化。对创业者：用 NightFalcon 给中小企业做「安全审计即服务」，工具成本为零，卖的是审计报告与修复实施（见机会 1）。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 78分] 卖「Agent 安全审计」给中小企业</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261204-00</guid>
-<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>AI 写的代码越来越多，跨服务的授权漏洞靠人工审不过来；一次授权缺口就可能导致数据泄露</description>
-</item>
-<item>
-<title>[AI商业情报 机会 72分] 做「云端浏览器 Agent 应用」：把重复网页操作打包成服务</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261204-01</guid>
-<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>Agent 要替人操作网页，但自己搭浏览器集群贵且不稳定；企业想要的是结果，不是浏览器</description>
-</item>
-<item>
-<title>[AI商业情报 机会 70分] 做「开源模型推理迁移与降本」咨询</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-04.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261204-02</guid>
-<pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>把部分 workload 从闭源 API 迁到开源模型推理平台，降成本；但企业缺人手做效果评估与切换</description>
-</item>
-<item>
-<title>OpenAI×Salesforce：CRM 工作流进 ChatGPT，Dots 代办销售任务：OpenAI 与 Sale…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
-<guid isPermaLink="false">ai-intel-20261203-00</guid>
-<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>企业 AI 最大的分发入口之一成型：ChatGPT 12 亿周活 × Salesforce CRM 数据，Agent 第一次直接长在客户关系系统里；对创业者：围绕 Salesforce+ChatGPT 的「工作流打包」服务（报价、跟进、客户简报）有了现成买单方——Salesforce 客户本来就在为 CRM 付费；但注意插件权限仍受 Salesforce 原有审批流约束，Agent 能做的事边界清晰。</description>
-</item>
-<item>
-<title>AWS 首次让 Claude 进企业自有数据中心：Nitro v7 隔离，模型厂商也拿不到数据：AWS 在 re:Inv…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
-<guid isPermaLink="false">ai-intel-20261203-01</guid>
-<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>闭源旗舰模型第一次进入最受监管的企业地盘：银行、政府、医疗等「数据不能出门」的客户此前只能用开源权重，现在有了闭源选项；对创业者：私有化部署咨询、合规审计与「AI Factories 落地」服务出现新需求；与亚马逊 Ergo 开源路线形成两条腿：开源权重抢部署、闭源旗舰抢合规。</description>
-</item>
-<item>
-<title>OpenAI Dots 下放 Plus：入口价从 $100 降到 $20，降 $80/月：OpenAI 12 月 2 日…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
-<guid isPermaLink="false">ai-intel-20261203-02</guid>
-<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>个人 Agent 的价格锚一夜掉了 80 美元：1 亿+付费用户突然有了常驻 Agent，Agent 从「高价尝鲜」变成 Plus 标配；对创业者：给 Dots 写任务包、配插件、做「代办服务」的生意有了 1 亿人的潜在市场——但注意 Dots 仍在逐步放量，部分 Plus 用户暂未看到入口；美国以外 Wallet 代付未开放。</description>
-</item>
-<item>
-<title>谷歌 Gemini 4 Live：语音首字 0.39 秒，翻译提速近半：谷歌发布实时语音模型 Gemini 4 Live…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
-<guid isPermaLink="false">ai-intel-20261203-03</guid>
-<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>语音 Agent 的体验门槛被延迟数字重新定义：0.39 秒首字 + 主动开口，让「电话客服、实时翻译、语音助手」这类场景从「能用」变「好用」；定价不变意味着现有语音 Agent 产品可直接升级模型、不加成本；对创业者：电话客服、预约、实时翻译是中小企业付得起钱的场景，1–2 人团队可用 API 快速搭；但注意谷歌未称全双工，仍是「很快的轮流说话」，打断体验与真人仍有差距。</description>
-</item>
-<item>
-<title>Jio×Accenture 4.8 亿美元合资：印度巨头攻美国企业 AI 市场：印度首富 Mukesh Ambani 旗…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
-<guid isPermaLink="false">ai-intel-20261203-04</guid>
-<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>「先在自家大企业里跑通、再卖给别人」的模式又添一个 4.8 亿美元的注脚：Reliance 的规模验证 + Accenture 的客户渠道，是 Aries「AI 改造存量」模式的印度版、服务商版；对创业者：直接竞争门槛极高，但「在某一个垂直行业先帮一家大企业把 AI 跑通」的服务路径被再次验证——合资公司 2027 年才运营，窗口期还有一年半。</description>
-</item>
-<item>
-<title>Ora 7500 万美元：给网站做「Agent 就绪」改造，估值 4.35 亿美元：旧金山初创 Ora 结束隐身，宣布获…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
-<guid isPermaLink="false">ai-intel-20261203-05</guid>
-<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>「Agent 流量」从概念变成可量化的生意：45 倍 token 浪费是成本账，+25% 推荐与 +270% 转化是收入账，两头都有数；对创业者：复制不了 Ora 的融资与标准制定席位，但可以复制「免费评分工具引流 + 按效果收费改造」的服务层——中小网站的 Agent 就绪改造是 1–5 人团队能吃的单；注意收入绝对数未披露，估值 4.35 亿是对「Agent 成为流量入口」的押注，不是已验证的收入。</description>
-</item>
-<item>
-<title>黄仁勋国会作证认错：承认部分芯片被转运至中国，NVDA 跌 3%：英伟达 CEO 黄仁勋 12 月 2 日在众议院外委会…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-03.html</link>
-<guid isPermaLink="false">ai-intel-20261203-06</guid>
-<pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>出口管制从「合规成本」升级为「治理风险」：CEO 在宣誓作证中承认转运，直接冲击英伟达的合规叙事与董事会信任；对创业者与投资者：芯片供应链的「灰色地带」正在收窄——英伟达已收紧芯片管控（新增合规人员与追踪要求），东南亚四国发货暂停评估中，依赖转口渠道拿卡的成本与风险同步上升；但注意作证笔录尚未公开，133 亿美元为路透口径的合同额、非已确认转运额。</description>
 </item>
 </channel>
 </rss>

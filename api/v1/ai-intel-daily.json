@@ -1,9 +1,22 @@
 {
-  "generated_at": "2026-12-07T21:28:24+08:00",
+  "generated_at": "2026-12-08T21:28:27+08:00",
   "window_days": 30,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "count": 30,
   "items": [
+    {
+      "id": "ai-intel-daily-20261208",
+      "title": "AI商业情报日报 2026-12-08｜最值得研究（78分）：卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业",
+      "summary": "【今日 3 条关键结论】1、史上最大并购谈判一天告吹：特斯拉与 SpaceX 12 月 7 日双双发 SEC 文件确认合并谈判终止，估值没谈拢——特斯拉要 475 美元/股以上才肯成交（Ives 口径），TSLA 开盘后跌 10% 至 367 美元。同日 ANT 跌 8.19%、NVDA 跌 5.72%，美联储议息在即，AI 股的估值容忍度正在收紧；但钱没离场，只是换了方向：Viktor、DatologyAI 同日各拿 1 亿美元，买的是有收入的 Agent 与数据生意。 2、PQC 从政策变成生意只用了 5 天：NSA 12 月 2 日发迁移令，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文 8 家公司 12 月 3 日联合背书，QIZ 12 月 7 日就拿了 1900 万美元 A 轮（Team8 领投，累计 3600 万美元），同日 Kora Security 2000 万美元种子轮出 stealth。合规窗口一旦打开，第一个吃到的是「能马上帮企业盘点加密资产」的产品，不是论文。 3、收入倍数分化到极端，读融资新闻先看分母：DatologyAI 年初经常性收入不到 300 万美元，估值 10 亿美元（约 333 倍）；Viktor 年化收入 5000 万美元（公司口径），估值 20 亿美元（约 40 倍）；OpenAI 的 30 亿美元广告年化则是拿网购星期一单日销售额×365 吹出来的，CFO 自己提醒别当真——同一天里，三种完全不同的「收入」算法。 【最值得研究的机会（78分）】卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业——QIZ 12 月 7 日拿 1900 万美元 A 轮（累计 3600 万美元）、25+ 企业客户、FedRAMP Moderate 已获批——「加密盘点」这个品类 5 天内从政策变成付费产品；NSA 12 月 2 日迁移令、8 家科技公司 12 月 3 日联合背书、NIST 2030/2035 时间表写死，企业不知道自己的系统里哪里还在用 RSA/ECC，也没人帮它们排优先级 【赚钱案例】Viktor（AI 员工）：10 个月从 0 到 5000 万美元年化收入、20 亿美元估值 【今日行动】今晚花 30 分钟做两件事：第一，打开 QIZ 的 Cryptographic Posture Management 产品页与 NIST 的 ML-KEM/ML-DSA 一页简介，对照你所在公司或客户的系统，列出 3 个还在用 RSA/ECC 的对外系统（TLS 证书、VPN、代码签名、备份加密里挑），再写下其中 1 个如果明天被要求迁移、第一步找谁；第二，打开 Viktor 的定价页，看一眼「按… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html",
+      "link": "https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html",
+      "source_url": "",
+      "category": "AI商业情报日报",
+      "source": "ai-intel-daily",
+      "score": 78,
+      "verdict": null,
+      "published_at": "2026-12-08T05:30:00+08:00",
+      "date": "2026-12-08"
+    },
     {
       "id": "ai-intel-daily-20261207",
       "title": "AI商业情报日报 2026-12-07｜最值得研究（76分）：卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业",
@@ -380,19 +393,6 @@
       "verdict": null,
       "published_at": "2026-11-09T08:35:00+08:00",
       "date": "2026-11-09"
-    },
-    {
-      "id": "ai-intel-daily-20261108",
-      "title": "AI商业情报日报 2026-11-08｜最值得研究（74分）：DeepSeek Harness 插件开发",
-      "summary": "【今日 3 条关键结论】1、Agent 生态的钱和风险同时到了开发者这边。DeepSeek Harness 日活 154 万、第三方插件约 3.5 万个，官方开始给插件作者发 Token 补贴并筹备插件市场，Agent 正在从工具变成平台；但同一天两起安全事件——AGENTS.md 投毒攻击 Codex 成功率超 90%、1,122 个公开仓库泄露真实密钥——说明 Agent 权限治理已是真金白银的赛道，昨天 Palo Alto 拟 5 亿美元收购 Clutch 不是孤例。 2、头部估值继续下修，但实验室内部在加速。Anthropic IPO 估值预期从 1.2–1.3 万亿美元滑向约 1 万亿美元，10 月 run rate 破 800 亿美元；METR 报告称其模型改进速度约为一年前 2 倍，员工自报用内部最强模型生产力约为无 AI 时约 12 倍——市场按放缓定价，实验室内部却在加速，IPO 定价锚还会变。 3、算力基建进入“难建、贵建、还得建”。谷歌 170 亿美元接手 Crusoe 怀俄明数据中心项目（原计划最终 10 GW），同时中期选举后数十项地方公投限制或暂停数据中心建设且几乎全部通过，华尔街也不再奖励大举建算力——新地块加新电力仍是稀缺品，旧租约与地方阻力同时收紧。 【最值得研究的机会（74分）】DeepSeek Harness 插件开发——给 Harness 扩展能力：用户要的不是聊天，而是能直接干活的插件 【赚钱案例】DeepSeek Harness 插件生态（插件作者） 【今日行动】花 30 分钟做一次 Agent 安全自查：不要在 ~/Downloads 或桌面启动 Claude Code 或 Codex；检查 ~/.codex/config.toml 与各项目 .claude/settings.json 有无陌生网关或 mcp_servers 节点；把 .claude/settings.local.json 加入 .gitignore；轮换一次曾交给 Agent 的高风险… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-08.html",
-      "link": "https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-08.html",
-      "source_url": "",
-      "category": "AI商业情报日报",
-      "source": "ai-intel-daily",
-      "score": 74,
-      "verdict": null,
-      "published_at": "2026-11-08T08:30:00+08:00",
-      "date": "2026-11-08"
     }
   ]
 }
