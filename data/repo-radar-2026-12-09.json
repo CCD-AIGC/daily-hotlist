@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-09",
+  "generated_at_cst": "2026-12-09 06:10",
+  "archive_note": "本版快照窗口约24小时（2026-12-08 06:05 → 2026-12-09 约06:05 CST）；连接器核实：本版直接核实 46 仓 + 新仓分片 1 次 + 复活分片 1 次 + 厂商轮换 1 次 + 描述补查 1 次，共 15 次连接器调用 + 浏览器 2 页（Trending、ossradar）；约24小时增量 = 本版核实 − 昨日版（2026-12-08 06:05），口径一致；AF16（2026-12-09 02:00）→ 本轮约4小时窗口用于 P1 待确认/P2 的速率裁决，折合 6h 速率已标注；agy-fast：DT08 沿用值 3,599 滞后，AF16 分片已约 4.8k，真 24h 增量无法按 DT08 算，本版不列入 24h 增速榜；pixelcore 24h 增量用分片值 1,920（与 AF16 直核 1,884 同向，差分可信），已标注；裁决：新增 P0 0 个、新增 P1 已确认 0 个、新增 P1 待确认 1 个（zword）、新增 P2 4 个（fastsh、muse4ai、Octopus-SI-OS、agy-powertools）、P1 待确认降回 P2 2 个（MFlashKV、nekodrop）；池子状态（本版后）：热池 23 个、温池 76 个、冷池 1 个，共 100 个；新入池 0 个（池满，fastsh、muse4ai、Octopus-SI-OS、agy-powertools 等线索在排队）；降级 0 个；移出 0 个；P1 已确认保持 38 个；P1 待确认 9→8 个；P2 18→23 个（口径注：AF16 明细 9 名 + 其余 10 名 = 19，与 AF16 标题 18 差 1，其余 10 名未具名、未能定位到具体仓库，本版沿标题口径算 23，差 1 待复核）；P1 待确认名册复核（AF16 注：AF15 明细合计 11，差 1 待 06:00 日报全名册复核）：AF15 名册实为 12 个（留待确认 11 个含冷池 ebti + 新立 Decepticon 1 个），AF16 注的“合计 11”是漏数了冷池 ebti，不是真实缺口，AF16 12→9 的算术成立；最高优先 watch：larpcity/larp（本轮直核 11,808，24h +2,753，速率约+115/h，全场最高，非 AI 主线，不立 P 线）、Niko1221/Strata（本轮直核 57,677，24h +1,608，ossradar 当日第 2 位 +1.9k，D档对照）、datawhalechina/how-agentic（本轮直核 1,163，约4h +2，AF16 关闭待确认已确认，留温池）。",
+  "method": {
+    "note": "本版快照窗口约24小时（2026-12-08 06:05 → 2026-12-09 约06:05 CST）；连接器核实：本版直接核实 46 仓 + 新仓分片 1 次 + 复活分片 1 次 + 厂商轮换 1 次 + 描述补查 1 次，共 15 次连接器调用 + 浏览器 2 页（Trending、ossradar）；约24小时增量 = 本版核实 − 昨日版（2026-12-08 06:05），口径一致；AF16（2026-12-09 02:00）→ 本轮约4小时窗口用于速率裁决，折合 6h 速率已标注；agy-fast 真 24h 增量无法按 DT08 算（DT08 沿用值滞后），本版不列入 24h 增速榜；pixelcore 24h 增量用分片值，已标注；ossradar 未刷新（仍为 2026-12-08 15:36 UTC 版，与 AF16 同版）；org:anthropic 轮换查询返回仅 3 条（索引异常），未见新仓，下轮复核；Star History API 本轮未调用、不编造基线。评分三维度：增速 40 / 能用度 30 / 新颖度 30。ARTEX 自 2026-12-01 版起不给评分、不写推荐口径，每次出现附 FBI 定性与作者停更标注；Decepticon 同为安全分类，不写推荐口径。",
+    "thresholds_v1_revised": [
+      "P2 早期异常：24h 新增 ≥30 且为前 24h 的 3 倍以上，且累计 ≥100；或 6h 新增 ≥15 且明显加速；或老仓库复活规则（年龄 >90 天且 pushed_at 在 7 天内且 24h 新增 ≥30 且为前 24h 的 3 倍以上）。",
+      "P1 可能即将爆红：6h 新增 ≥50 且明显加速；或 24h 新增 ≥80 且为前 24h 的 5 倍以上；或 24h 新增 ≥150 且连续两日加速。推送前须二次确认（连续两个采样周期加速，或叠加一个独立传播证据）。",
+      "P0 爆红确认：1h 新增 ≥100；或 6h 新增 ≥150；或 24h 新增 ≥500 且持续加速。",
+      "分档阈值（v3 增长池）：A 档（20–500 星）24h≥30 且为自身中位 3 倍以上 → P2；B 档（500–5k）24h≥100 且 3 倍以上 → P2，24h≥300 → P1 待确认；C 档（5k–50k）24h≥500 → P1 待确认；D 档（50k+）只作已爆红对照。",
+      "慢燃规则（v5）：7 天累计增量分档（A ≥150 / B ≥500 / C ≥5,000 / D ≥20,000）→ P2，无单日爆点也可定级。",
+      "母舰/生态快车道（v5）：P0 母舰出现后，其关键词/前缀新仓入池门槛减半；官方组织新仓/新 release 发布当天直接入池。",
+      "生态簇（v5）：48 小时内 ≥2 个同关键词仓库同时 P2 → 升级为 P1 待确认，标注“生态簇”。"
+    ]
+  },
+  "scores_note": "评分是主观判断，不是真实市场统计数字；星数只代表关注度，不代表可用性与收入。“上手”只写一句话部署门槛。",
+  "rea_backtest": {
+    "conclusion": "按日度数据，P2/P1 理论最早在 10-03（累计 540 星），P0 在 10-04（累计 2,962 星）。但候选发现未验证：没有任何证据表明系统能在 10-03 当天实际把它从候选池中捞出来——created 搜索必然漏掉（创建于 2026-04-14），Trending 到 10-07 才第 8 名（累计已 1.7 万星），最早可验证传播信号是 10-04 的 X @_vmlops 首发帖（当天已是 P0 级），HN 主帖 10-10 已是滞后信号。纯日度监测相对小时级快照监测晚约半天到 1 天。",
+    "daily": [
+      {
+        "cum": 414,
+        "date": "10-02",
+        "gain": 11
+      },
+      {
+        "cum": 540,
+        "date": "10-03",
+        "gain": 126
+      },
+      {
+        "cum": 2962,
+        "date": "10-04",
+        "gain": 2422
+      },
+      {
+        "cum": 6107,
+        "date": "10-05",
+        "gain": 3145
+      },
+      {
+        "cum": 10388,
+        "date": "10-06",
+        "gain": 4281
+      },
+      {
+        "cum": 17113,
+        "date": "10-07",
+        "gain": 6725
+      },
+      {
+        "cum": 30493,
+        "date": "10-08",
+        "gain": 13380
+      },
+      {
+        "cum": 53408,
+        "date": "10-09",
+        "gain": 22915
+      },
+      {
+        "cum": 78344,
+        "date": "10-10",
+        "gain": 24936
+      },
+      {
+        "cum": 118211,
+        "date": "10-11",
+        "gain": 39867
+      },
+      {
+        "cum": 172189,
+        "date": "10-12",
+        "gain": 53978
+      }
+    ],
+    "first_trigger": {
+      "p0": "2026-10-04（24h +2,422），小时级 1h≥100/6h≥150 规则在 10-04 白天发酵后数小时内即可触发，日度确认比真实小时级晚约 6–12 小时。",
+      "p1": "日度代理下与 P2 同日 10-03；真实小时级下很可能要到 10-04 白天（6h 新增随 @_vmlops 帖冲上 ≥50）才触发，比日度代理晚约 12–24 小时。",
+      "p2": "2026-10-03（24h +126，前 24h 11，11.45 倍），累计 540 星；真实小时级下 P2 很可能在 10-03 下午触发，比日度确认早约 6–12 小时。"
+    },
+    "source": "官方 Star History API（全量求和 434,921，与当前星数一致）+ 仓库详情 API + 公开搜索。换算：week 均为周日 00:00 UTC，days[0]=周日；UTC 日后 8 小时属北京时间次日，日度桶有约 ±1/3 天时区不确定性。",
+    "title": "REA 回测：2026-09-25 至 2026-10-12",
+    "trigger": "10-03 无明确公开引爆点，只有 3.2.0/3.2.1 发布（此前沉寂近 2 个月）；10-04 X @_vmlops 首发帖（315,000 浏览）；10-07/08 Replit CEO 帖 + Matthew Berman“Software is done”（2.8M 浏览）第二波放大。",
+    "warning": "2026-08-13 单日 +117 星后次日即衰减至 +8 星：单日峰值不等于趋势，需连续两日确认；P1 误报多来自单日峰值。"
+  },
+  "levels_today": {
+    "p0_new": "无新增P0。AI 主线最高速率：microsoft/FreeHand 约+75/h（约4h 窗口，AF16→本轮 +300）；最大真24h增量 orca +3,210、FreeHand +2,321，均未近 10,000 线；larpcity/larp 约+115/h 为全场最高但非 AI 主线，不计。P0 不升。",
+    "p1_confirmed_new": "新增P1已确认 0 个。",
+    "p1_pending": "新增P1待确认 1 个：sai2fast/zword（1,195，本版直核；AF16 1,083→本轮 +112/约4h，速率约+28/h，折合 6h 约+168 ≥ AF16 预设 +150 线；ossradar NEW TODAY 当日 +732* 为估算值，以直核为准；fork 率 136/1,195 约 11.4% 健康；创建 2026-12-07；分类 Agent/编程助手；面向 AI agent 的逆向工程引擎；下轮速率维持即确认）。P1待确认 9→8 个（MFlashKV、nekodrop 降回 P2，zword 新立）；其余 7 个保持：unslop（27,759，约4h +57，速率约+14/h；DT07 26,922→本轮 +837/约48h，pace 约+419/日 <500 线，不确认）、unslop-anything（3,407，约4h +10，不确认）、demolab（5,470，约4h +128，速率约+32/h，较上轮 +8.6/h 明显回升；DT07 4,940→本轮 +530/约48h，pace 约+265/日 <500 线，不确认，留待确认）、ffmpeg-skill（15,206，约4h +39，速率约+10/h；DT07 14,722→本轮 +484/约48h，pace 约+242/日 <500 线，不确认）、mobile-agent-testers（4,086，约4h +7，不确认）、openidea（13,536，约4h +5；24h +223 <300 线，不确认）、ebti（冷池，本轮未核实，沿用 DT06 分片值 1,162，冷池 7 天未满，暂不移出）。",
+    "p2_triggered": [
+      "新增P2 4 个：QwinkleTee/fastsh（793，首个直核；DT08 分片 501→本轮 +292/约24h ≥ B档 100 线；ossradar NEW TODAY 当日 +298* 为估算值，以直核为准；fork 率 42/793 约 5.3% 健康；创建 2026-12-06；分类 MCP/协议与工具；Windows 原生命令运行器 + 智能网页提炼 + MCP 服务器）、andrew-babo/muse4ai（1,926，首个直核；ossradar 当日第 9 位 +1k（▲430，实测值）为第二源；fork 率 102/1,926 约 5.3% 健康；创建 2026-11-03；分类 Agent/编程助手；给 Muse 账号配长期 AI 员工的桌面应用）、miuuyy/Octopus-SI-OS（1,350，首个直核；ossradar 当日第 42 位 +337 为第二源；fork 率 151/1,350 约 11.2% 健康；创建 2026-10-09；分类 Agent/编程助手；自进化 agentic OS）、WhiteBr1ck/agy-powertools（5,477，首个直核；ossradar 当日第 45 位 +321 为第二源；fork 率 287/5,477 约 5.2% 健康；创建 2026-11-16；分类 Agent/编程助手；Antigravity 2.0 增强插件）。降回 P2 2 个：MiniMax-AI/MFlashKV（2,334，AF16 2,287→本轮 +47/约4h，速率约+12/h，折合 6h 约+70 < AF16 预设降级线 +100，关闭待确认、降回 P2；24h +963 仍强，留温池 watch）、zheznanohana/nekodrop（2,925，AF16 2,910→本轮 +15/约4h，速率约+4/h，AF16 速率 +19.5/h 未维持，关闭待确认、降回 P2；ossradar 当日第 31 位 +433）。P2 保持：Vidu-S3（833，约4h +43，折合 6h 约+65 < 预设 +100，不升级）、AI-Xue（692，约4h +7，不升级）、dsh-Go（40,860，约4h +45，折合 6h 约+68 < 预设 +250，不升级）、ibelick/skills（2,775，约4h +33，折合 6h 约+50 < 预设 +100，不升级）、tela（1,338，约4h +15，不升级）、keystone（1,373，约4h +9，不升级）、blender-skills（5,265，约4h +10，不升级）、freebie-radar（5,214，约4h +8，不升级）。P2 18→23 个（新立 4、降回 2、zword 升出 1；口径注：AF16 明细 9 名 + 其余 10 名 = 19，与 AF16 标题 18 差 1，本版沿标题口径算 23，差 1 待复核）。",
+      "最高优先 watch（本轮核实，不立 P 线）：larpcity/larp（11,808，24h +2,753，速率约+115/h，全场最高；非 AI 主线，不立 P 线）、Niko1221/Strata（57,677，24h +1,608；ossradar 当日第 2 位 +1.9k；D档对照）、datawhalechina/how-agentic（1,163，约4h +2；AF16 关闭待确认已确认，留温池）、google-deepmind/formal-papers（分片 1,396，AF16 1,383→+13，watch）、atomsprout/vphone-windows（分片 1,274，AF16 1,251→+23，watch）、MiniMax-AI/MiniMax-M4（分片 1,225，AF16 1,223→+2，冷却，watch）、EL4CTEO/rust-blender-mcp（分片 990，AF16 970→+20，排队中）、nvdriver/nvdriver-windows（分片 903，AF16 873→+30，排队中）、liebridunin1973/meshmuse（分片 766，fork 率约 1.3% 仍异常偏低，列线索不入池）。"
+    ]
+  },
+  "top_potential": [
+    {
+      "basis": "P1已确认：24h +2,321，全场最大 AI 主线基线核实增量；约4h +300，速率约+75/h；ossradar 当日第 1 位 +2.9k；fork率553/8,051约6.9%健康；创建2026-11-17。",
+      "category": "Agent/编程助手",
+      "repo": "microsoft/FreeHand",
+      "score": 92,
+      "setup": "按文档部署 harness，门槛中等。",
+      "stars": 8051,
+      "what": "微软研究院 agent harness：约 200 词提示 + 一个 bash 工具，把决策留给模型；12-01 论文《Freehand: The Bitter Lesson Comes to Agent Harnesses》。"
+    },
+    {
+      "basis": "P1已确认：24h +1,318；Trending 今日第 3 位 +1,704；fork率963/9,947约9.7%健康；创建2026-07-18，老仓复活。",
+      "category": "Skills 生态",
+      "repo": "RinDig/icm-architect",
+      "score": 89,
+      "setup": "按文档装入 agent 技能目录即用，门槛较低。",
+      "stars": 9947,
+      "what": "Agent skill：把任意流程、想法或问题设计成 ICM 工作区（文件夹结构即 agent 架构），方法论源自 arXiv 论文 Interpretable Context Methodology。"
+    },
+    {
+      "basis": "P1已确认：24h +1,280；约4h +80，速率约+20/h；ossradar 当日第 3 位 +1.6k；fork率361/3,530约10.2%健康；创建2026-12-06。",
+      "category": "Agent/编程助手",
+      "repo": "HKUDS/Game-Anything",
+      "score": 88,
+      "setup": "按文档接入 coding agent 即用，门槛较低。",
+      "stars": 3530,
+      "what": "把学习目标转成可玩浏览器游戏的开源框架，对接 Copilot/Claude Code/Cursor/Gemini/OpenCode 等 coding agent，首发 16 个游戏、10 个领域。"
+    },
+    {
+      "basis": "P1已确认：24h +1,253；约4h +192，速率约+48/h；ossradar 当日第 4 位 +1.3k；fork率1,138/13,866约8.2%健康；创建2026-12-02。",
+      "category": "MCP/协议与工具",
+      "repo": "wrong-nebula/sculta",
+      "score": 90,
+      "setup": "npx即用，按文档接入MCP，门槛较低。",
+      "stars": 13866,
+      "what": "1.2MB纯Rust无头Blender重写，面向AI agent的3D B-rep建模引擎+CLI+MCP。"
+    },
+    {
+      "basis": "P1已确认：24h +1,030；ossradar 当日第 39 位 +378；fork率3,022/23,338约12.9%健康；创建2025-07-08，老仓回升。",
+      "category": "MCP/协议与工具",
+      "repo": "zhouxiaoka/autoclip",
+      "score": 87,
+      "setup": "按文档部署本地剪辑服务，门槛中等。",
+      "stars": 23338,
+      "what": "开源 OpusClip 替代品：本地优先 AI 剪辑 + MCP 服务器，零订阅。"
+    },
+    {
+      "basis": "P1已确认：24h +987；约4h +108，速率约+27/h；Trending 今日第 8 位；fork率1,681/21,464约7.8%健康；创建2024-12-02，老仓复活。",
+      "category": "MCP/协议与工具",
+      "repo": "thesysdev/openui",
+      "score": 88,
+      "setup": "按文档接入MCP或自托管，门槛中等。",
+      "stars": 21464,
+      "what": "生成式UI开放标准：把自然语言描述转成可交互界面。"
+    },
+    {
+      "basis": "P1已确认：24h +714；fork率988/6,728约14.7%健康；创建2026-11-25。",
+      "category": "其他",
+      "repo": "alesha-pro/llm.asm",
+      "score": 85,
+      "setup": "需 UEFI 裸机 + RTX 3090，门槛高，仅供研究。",
+      "stars": 6728,
+      "what": "裸机 UEFI Ring-0 自进化 AI 操作系统，单卡 RTX 3090 跑 Qwen4-35B-A3B，绕开 Linux/CUDA 与操作系统。"
+    },
+    {
+      "basis": "P1已确认：24h +699；fork率366/5,711约6.4%健康；创建2026-12-02。",
+      "category": "其他",
+      "repo": "mxhm11cr/WSM",
+      "score": 85,
+      "setup": "需Windows桌面与macOS应用文件，按文档部署，门槛中等。",
+      "stars": 5711,
+      "what": "在Windows桌面跑macOS应用。"
+    },
+    {
+      "basis": "P1已确认：24h +488（分片值 1,920，与 AF16 直核 1,884 同向，差分可信）；fork率164/1,920约8.5%健康；创建2026-12-04。",
+      "category": "Skills 生态",
+      "repo": "xikhar/pixelcore",
+      "score": 86,
+      "setup": "npx skills add 一键安装，需 Node 22+，门槛低。",
+      "stars": 1920,
+      "what": "像素画游戏与动画 agent skill。"
+    },
+    {
+      "basis": "P1已确认：24h +339；fork率475/5,578约8.5%健康；创建2026-11-23。",
+      "category": "Skills 生态",
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "score": 85,
+      "setup": "按文档装入 agent 技能目录即用，门槛较低。",
+      "stars": 5578,
+      "what": "前 Cursor 工程师的 skill：把提示词变成形式化验证过的生产级代码。"
+    }
+  ],
+  "fastest_24h": [
+    {
+      "delta": "+3,210（约24小时，基线核实）",
+      "repo": "stablyai/orca",
+      "stars": 166275,
+      "status": "D档对照；ossradar repo of the day +3.5k、5.7× 日均；约4h +208，速率约+52/h"
+    },
+    {
+      "delta": "+2,753（约24小时，基线核实）",
+      "repo": "larpcity/larp",
+      "stars": 11808,
+      "status": "最高优先 watch；约24h +2,753，速率约+115/h，全场最高；非 AI 主线（Xbox 转 Windows 兼容层），不立 P 线"
+    },
+    {
+      "delta": "+2,321（约24小时，基线核实）",
+      "repo": "microsoft/FreeHand",
+      "stars": 8051,
+      "status": "P1已确认；ossradar 当日第 1 位 +2.9k；约4h +300，速率约+75/h"
+    },
+    {
+      "delta": "+1,608（约24小时，基线核实）",
+      "repo": "Niko1221/Strata",
+      "stars": 57677,
+      "status": "D档对照；ossradar 当日第 2 位 +1.9k"
+    },
+    {
+      "delta": "+1,318（约24小时，基线核实）",
+      "repo": "RinDig/icm-architect",
+      "stars": 9947,
+      "status": "P1已确认；Trending 今日第 3 位 +1,704"
+    },
+    {
+      "delta": "+1,280（约24小时，基线核实）",
+      "repo": "HKUDS/Game-Anything",
+      "stars": 3530,
+      "status": "P1已确认；ossradar 当日第 3 位 +1.6k；约4h +80，速率约+20/h"
+    },
+    {
+      "delta": "+1,253（约24小时，基线核实）",
+      "repo": "wrong-nebula/sculta",
+      "stars": 13866,
+      "status": "P1已确认；ossradar 当日第 4 位 +1.3k；约4h +192，速率约+48/h"
+    },
+    {
+      "delta": "+1,168（约24小时，基线核实）",
+      "repo": "morluto/rea",
+      "stars": 493628,
+      "status": "D档对照；ossradar 当日第 5 位 +1.3k"
+    },
+    {
+      "delta": "+1,030（约24小时，基线核实）",
+      "repo": "zhouxiaoka/autoclip",
+      "stars": 23338,
+      "status": "P1已确认；ossradar 当日第 39 位 +378"
+    },
+    {
+      "delta": "+987（约24小时，基线核实）",
+      "repo": "thesysdev/openui",
+      "stars": 21464,
+      "status": "P1已确认；Trending 今日第 8 位；约4h +108，速率约+27/h"
+    }
+  ],
+  "new_projects": [
+    {
+      "created": "2026-12-02",
+      "repo": "wrong-nebula/sculta",
+      "score": 90,
+      "stars": 13866,
+      "what": "1.2MB纯Rust无头Blender重写，面向AI agent的3D B-rep建模引擎+CLI+MCP；P1已确认，24h +1,253。"
+    },
+    {
+      "created": "2026-12-02",
+      "repo": "mxhm11cr/WSM",
+      "score": 85,
+      "stars": 5711,
+      "what": "在Windows桌面跑macOS应用；P1已确认，24h +699。"
+    },
+    {
+      "created": "2026-12-06",
+      "repo": "HKUDS/Game-Anything",
+      "score": 88,
+      "stars": 3530,
+      "what": "把学习目标转成可玩浏览器游戏的开源框架，对接 coding agent；P1已确认，24h +1,280。"
+    },
+    {
+      "created": "2026-12-01",
+      "repo": "openai/mcpfs",
+      "score": 87,
+      "stars": 3259,
+      "what": "OpenAI 官方 MCP Filesystem Tools；P1已确认，24h +302。"
+    },
+    {
+      "created": "2026-12-07",
+      "repo": "sai2fast/zword",
+      "score": 82,
+      "stars": 1195,
+      "what": "面向 AI agent 的逆向工程引擎：数秒内反编译整个二进制，每个答案都有原始字节佐证；P1待确认新立，约4h +112、速率约+28/h；ossradar NEW TODAY +732*。"
+    }
+  ],
+  "revived": [
+    {
+      "age": "创建于 2026-03-17",
+      "repo": "stablyai/orca",
+      "stars": 166275,
+      "status": "24h +3,210；D档对照；ossradar repo of the day +3.5k、5.7× 日均"
+    },
+    {
+      "age": "创建于 2026-07-18",
+      "repo": "RinDig/icm-architect",
+      "stars": 9947,
+      "status": "24h +1,318；P1已确认；Trending 今日第 3 位 +1,704"
+    },
+    {
+      "age": "创建于 2024-12-02",
+      "repo": "thesysdev/openui",
+      "stars": 21464,
+      "status": "24h +987；P1已确认；Trending 今日第 8 位"
+    },
+    {
+      "age": "创建于 2026-04-14",
+      "repo": "morluto/rea",
+      "stars": 493628,
+      "status": "24h +1,168；D档对照；ossradar 当日第 5 位 +1.3k"
+    },
+    {
+      "age": "创建于 2026-07-20",
+      "repo": "andrewyng/openworker",
+      "stars": 22135,
+      "status": "24h +240；P1已确认；速率回落（约4h +48，约+12/h）"
+    }
+  ],
+  "trending_major": [
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "stars": 62197,
+      "today_gain": "第 1 位（本轮直核 62,197，D档对照）",
+      "what": "Chrome 官方组织出品：给 coding agent 用的 Chrome DevTools；重大项目新面孔。"
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "stars": 9947,
+      "today_gain": "第 3 位（今日 +1,704；页面总星 9,947 与直核一致）",
+      "what": "Agent skill 方法论；P1已确认。"
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "stars": 83183,
+      "today_gain": "第 4 位（AF15 值 83,183 星，本轮未直核）",
+      "what": "D档对照；agent harness，多人 swarm。"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "stars": 21464,
+      "today_gain": "第 8 位（页面总星与直核一致）",
+      "what": "生成式UI开放标准；P1已确认。"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "stars": 12818,
+      "today_gain": "第 11 位（本轮未直核，沿用 AF16 值 12,818）",
+      "what": "Rust 推理引擎；P1已确认。"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "stars": 9151,
+      "today_gain": "第 12 位",
+      "what": "自主黑客 agent；P1已确认；安全，不写推荐口径。"
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "stars": 4500,
+      "today_gain": "第 17 位（本轮未直核，沿用 AF16 值 4,500）",
+      "what": "本地推理引擎（NVIDIA Blackwell 优化）；P1已确认。"
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "stars": 22135,
+      "today_gain": "第 21 位",
+      "what": "本地优先桌面 AI 协作者；P1已确认。"
+    }
+  ],
+  "yesterday_alerts": [
+    {
+      "follow": "P1已确认；24h +1,253；约4h +192，速率约+48/h；ossradar 当日第 4 位 +1.3k",
+      "repo": "wrong-nebula/sculta",
+      "stars": 13866
+    },
+    {
+      "follow": "P1已确认；24h +699",
+      "repo": "mxhm11cr/WSM",
+      "stars": 5711
+    },
+    {
+      "follow": "P1已确认；24h +713；ossradar 当日第 11 位 +807。FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork。",
+      "repo": "BaaRai/ARTEX",
+      "stars": 34832
+    },
+    {
+      "follow": "P1已确认；24h +226",
+      "repo": "janestreet/agent_skills",
+      "stars": 17807
+    },
+    {
+      "follow": "P1已确认；24h +987；Trending 今日第 8 位",
+      "repo": "thesysdev/openui",
+      "stars": 21464
+    },
+    {
+      "follow": "P1已确认；24h +302",
+      "repo": "openai/mcpfs",
+      "stars": 3259
+    },
+    {
+      "follow": "P1已确认；24h +329",
+      "repo": "Infisical/infisical",
+      "stars": 33360
+    },
+    {
+      "follow": "P1已确认；24h +2,321；ossradar 当日第 1 位 +2.9k；约4h +300，速率约+75/h",
+      "repo": "microsoft/FreeHand",
+      "stars": 8051
+    },
+    {
+      "follow": "P1已确认；24h +404",
+      "repo": "nvdriver/nvdriver",
+      "stars": 7725
+    },
+    {
+      "follow": "P1已确认；24h +339",
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "stars": 5578
+    },
+    {
+      "follow": "P1已确认；24h +1,318；Trending 今日第 3 位 +1,704",
+      "repo": "RinDig/icm-architect",
+      "stars": 9947
+    },
+    {
+      "follow": "P1已确认；24h +1,280；ossradar 当日第 3 位 +1.6k",
+      "repo": "HKUDS/Game-Anything",
+      "stars": 3530
+    },
+    {
+      "follow": "P1已确认；24h +1,030；ossradar 当日第 39 位 +378",
+      "repo": "zhouxiaoka/autoclip",
+      "stars": 23338
+    },
+    {
+      "follow": "P1已确认；24h +125",
+      "repo": "4lwayz/portwatch-vi",
+      "stars": 8937
+    },
+    {
+      "follow": "P1已确认；24h +368",
+      "repo": "n8n-io/nod",
+      "stars": 7196
+    },
+    {
+      "follow": "P1已确认；24h +714",
+      "repo": "alesha-pro/llm.asm",
+      "stars": 6728
+    },
+    {
+      "follow": "P1已确认；24h +692；约4h +83，速率约+21/h 维持；Trending 今日第 12 位",
+      "repo": "BitterSecurity/Decepticon",
+      "stars": 9151
+    },
+    {
+      "follow": "P1已确认；24h +488（分片值 1,920，与 AF16 直核 1,884 同向）",
+      "repo": "xikhar/pixelcore",
+      "stars": 1920
+    },
+    {
+      "follow": "P1已确认；DT08 沿用值 3,599 滞后，AF16 分片已约 4.8k，本轮直核 4,876；真 24h 增量无法按 DT08 算；ossradar 当日第 46 位 +304",
+      "repo": "INK-Q/agy-fast",
+      "stars": 4876
+    },
+    {
+      "follow": "P1已确认；24h +240，速率回落；Trending 今日第 21 位",
+      "repo": "andrewyng/openworker",
+      "stars": 22135
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 AF16 值 4,500；Trending 今日第 17 位",
+      "repo": "jesdga95/basalt",
+      "stars": 4500
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 AF16 值 12,818；Trending 今日第 11 位",
+      "repo": "magnitudedev/magnitude",
+      "stars": 12818
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 AF15 值 3,442",
+      "repo": "flectar/mail",
+      "stars": 3442
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 14,376",
+      "repo": "erkamyaman/rust-anything",
+      "stars": 14376
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 35,567",
+      "repo": "elementalsouls/Claude-BugHunter",
+      "stars": 35567
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 25,895",
+      "repo": "lemomo-ai/lemo-opuscar",
+      "stars": 25895
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 12,420",
+      "repo": "ersinkoc/phonebox",
+      "stars": 12420
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 49,117",
+      "repo": "storytold/craft-anything",
+      "stars": 49117
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 45,731",
+      "repo": "yetone/magpie",
+      "stars": 45731
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 5,211",
+      "repo": "nexu-io/opengame",
+      "stars": 5211
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 4,626",
+      "repo": "Reukix/Reloc",
+      "stars": 4626
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 2,022",
+      "repo": "Nwflower/Reims-Go",
+      "stars": 2022
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 4,370",
+      "repo": "gary23w/f-ck_data_brokers",
+      "stars": 4370
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 4,265",
+      "repo": "RMvdesi/obsidian-prism",
+      "stars": 4265
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 5,704",
+      "repo": "EL4CTEO/fast-anything",
+      "stars": 5704
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 1,155",
+      "repo": "gokayfem/glsl-studies",
+      "stars": 1155
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 5,646",
+      "repo": "shinyobjectz/raea",
+      "stars": 5646
+    },
+    {
+      "follow": "P1已确认；本轮未核实，沿用 DT08 值 5,024",
+      "repo": "XinaTian/MROffice",
+      "stars": 5024
+    }
+  ],
+  "entrepreneur_top3": [
+    {
+      "basis": "P1已确认：24h +2,321，全场最大 AI 主线基线核实增量；约4h +300，速率约+75/h；ossradar 当日第 1 位 +2.9k；今天就能装上试 agent harness。",
+      "category": "Agent/编程助手",
+      "repo": "microsoft/FreeHand",
+      "score": 92,
+      "setup": "按文档部署 harness，门槛中等。",
+      "stars": 8051,
+      "what": "微软研究院 agent harness：约 200 词提示 + 一个 bash 工具，把决策留给模型；12-01 论文《Freehand: The Bitter Lesson Comes to Agent Harnesses》。"
+    },
+    {
+      "basis": "P1已确认：24h +1,253；约4h +192，速率约+48/h；ossradar 当日第 4 位 +1.3k；今天就能装上试 3D 建模。",
+      "category": "MCP/协议与工具",
+      "repo": "wrong-nebula/sculta",
+      "score": 90,
+      "setup": "npx即用，按文档接入MCP，门槛较低。",
+      "stars": 13866,
+      "what": "1.2MB纯Rust无头Blender重写，面向AI agent的3D B-rep建模引擎+CLI+MCP。"
+    },
+    {
+      "basis": "P1已确认：24h +1,318；Trending 今日第 3 位 +1,704；agent skill 方法论，今天就能装上用。",
+      "category": "Skills 生态",
+      "repo": "RinDig/icm-architect",
+      "score": 89,
+      "setup": "按文档装入 agent 技能目录即用，门槛较低。",
+      "stars": 9947,
+      "what": "Agent skill：把任意流程、想法或问题设计成 ICM 工作区（文件夹结构即 agent 架构），方法论源自 arXiv 论文 Interpretable Context Methodology。"
+    }
+  ],
+  "spam_note": "反刷星：本轮直接核实 46 仓的 fork 率：FreeHand 553/8,051 约 6.9%、icm-architect 963/9,947 约 9.7%、Game-Anything 361/3,530 约 10.2%、sculta 1,138/13,866 约 8.2%、openui 1,681/21,464 约 7.8%、autoclip 3,022/23,338 约 12.9%、llm.asm 988/6,728 约 14.7%、WSM 366/5,711 约 6.4%、Decepticon 1,824/9,151 约 19.9% 偏高、zword 136/1,195 约 11.4%、MFlashKV 200/2,334 约 8.6%、nekodrop 196/2,925 约 6.7%、fastsh 42/793 约 5.3%、muse4ai 102/1,926 约 5.3%、Octopus-SI-OS 151/1,350 约 11.2%、agy-powertools 287/5,477 约 5.2%、Vidu-S3 117/833 约 14.0%、AI-Xue 80/692 约 11.6%、orca 10,691/166,275 约 6.4%、chrome-devtools-mcp 5,247/62,197 约 8.4%、larp 1,983/11,808 约 16.8% 但非 AI 主线、ARTEX fork 率约 36.2%——续作仓 fork 网络膨胀、该口径失真，沿用 DT08 注；疑似异常排除：Covex-Code/covex-neuron 1,259（fork 率 648/1,259 约 51.5% 异常，排除）、四仓批量模板仓（patchmind 632、biomewright 625、quadsmith 621、commonvault 610）仍约 600 星，排除、RX-003/g1-multiline-research 1,183（fork 率 474/1,183 约 40.1% 偏高，排除）、viante-ai/free-face-recognition 455（fork 率 353/455 约 77.6% 异常，排除）、sarvarbekabdupattoyev/dictator-win 818（fork 率 5/818 约 0.6% 异常，列线索不入池）、liebridunin1973/meshmuse 766（fork 率 10/766 约 1.3% 异常偏低，列线索不入池）。",
+  "channel_health": {
+    "cross_system": "无新 B 站快照（最新仍为 12-08 05:00 热榜，DT08 已读，AI 创造公开赛相关 4 条，GitHub/REA/开源关键词 0 条），无新跨系统信号；VI-Patch 留温池，不升档（portwatch-vi 本轮直核 8,937，24h +125，P1 已确认）。",
+    "github_search": "本轮新仓分片 total 48（查询 created>2026-12-02 stars>300，与 AF16 的 2,129 口径不同，不可比）；分片前 30：已知 watch 续涨（分片值）：HKUDS/Game-Anything 3,531（直核一致）、MiniMax-AI/MFlashKV 2,334（直核一致）、xikhar/pixelcore 1,920（AF16 直核 1,884→+36）、google-deepmind/formal-papers 1,396（AF16 1,383→+13）、atomsprout/vphone-windows 1,274（AF16 1,251→+23）、MiniMax-AI/MiniMax-M4 1,225（AF16 1,223→+2，冷却）、sai2fast/zword 1,195（直核一致）、datawhalechina/how-agentic 1,163（直核一致）、EL4CTEO/rust-blender-mcp 990（AF16 970→+20）、nvdriver/nvdriver-windows 903（AF16 873→+30）、DimitriFourny/vibeOS 902（AF16 895→+7，冷却）、shengshu-ai/Vidu-S3 833（直核一致）、QwinkleTee/fastsh 793（直核一致）、liebridunin1973/meshmuse 766（AF16 746→+20，fork 率仍约 1.3% 异常，不入池）、aporiafox/AI-Xue 692（直核一致）、vercel-labs/tui 677（AF16 668→+9）；新面孔单快照（分片值，列线索）：Aditya1404Sal/wasmdroid 521（创建 2026-12-06）、NVlabs/nanolize 434（创建 2026-12-04，NVIDIA 官方组织新仓）；疑似异常排除：Covex-Code/covex-neuron 1,259（fork 率约 51.5% 异常）、四仓批量模板仓（patchmind 632、biomewright 625、quadsmith 621、commonvault 610）仍约 600 星、RX-003/g1-multiline-research 1,183（fork 率约 40.1% 偏高）、sarvarbekabdupattoyev/dictator-win 818（fork 率约 0.6% 异常，列线索不入池）、viante-ai/free-face-recognition 455（fork 率约 77.6% 异常）；复活分片 total 2,331（AF16 的 2,489，索引波动；前 15 均为约 9.9k 星老仓，无新面孔；NVlabs/Sana 10,000 破万、modem-dev/hunk 9,975 为已知线索；pushed_at 仍未返回——minimal_output 不含该字段，口径未修复）。",
+    "hacker_news": "本版未做新的 HN/X 引爆点搜索；无新增确认需查（zword 升级依据为双源直核差分 + ossradar，与引爆点无关）。",
+    "ossradar": "未刷新（仍为 2026-12-08 15:36 UTC 版，与 AF16 同版，读取时约 14 小时前）；repo of the day orca +3.5k/24h、5.7× 日均；当日榜：FreeHand 第 1 位 +2.9k、Strata 第 2 位 +1.9k、Game-Anything 第 3 位 +1.6k、sculta 第 4 位 +1.3k、rea 第 5 位 +1.3k、muse4ai 第 9 位 +1k、zword NEW TODAY 第 13 位 +732*、nekodrop 第 31 位 +433、AI-Xue 第 34 位 +424、Octopus-SI-OS 第 42 位 +337、agy-powertools 第 45 位 +321、agy-fast 第 46 位 +304、fastsh NEW TODAY 第 48 位 +298*；7d 值本页未显示，慢燃复核沿用 AF16 结论，无新慢燃 P2。",
+    "star_history": "Star History API 本轮未调用（沿用既往口径，不编造基线）。",
+    "trending": "本版已滚动（2026-12-08 21:58 UTC 抓取）：新面孔 chrome-devtools-mcp（第 1 位，Chrome 官方组织）；icm-architect 第 3 位今日 +1,704（页面总星 9,947 与直核一致）；ruflo 第 4 位（D档对照，AF15 值 83,183 星）；openui 第 8 位、magnitude 第 11 位、Decepticon 第 12 位、basalt 第 17 位、openworker 第 21 位；FreeHand、Game-Anything、sculta 未进本版日榜（UTC 日窗口滚动）；helm、prettier、flux2、elasticsearch、node、rancher、harbor、meshoptimizer、prometheus、loki、unsloth、ai-engineering-from-scratch、OpenCLI 均为大 infra/非 AI 主线或 D档对照。",
+    "vendor_release": "org:anthropic 轮换查询返回仅 3 条（索引异常：仅 angular-schema-form 相关旧仓），未见新仓，下轮复核；自 2026-11-01 起官方组织新仓监测：NVIDIA（AF16，无新仓）、google（AF15，无新仓）、openai（AF14，无新仓）。"
+  }
+}
