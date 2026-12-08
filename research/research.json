@@ -421,6 +421,16 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-09",
+   "file": "research/2026-12-09-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-03 至 2026-12-09，53 条唯一 URL（引擎标 recent 45 条），状态 partial；AI 陪伴的账本被按量付费翻过来了——Tipsy Chat 日活不到 50 万、MRR 1700 万美元已盈利（文章转述），订阅加宝石三档定价、记忆容量自选，对照是 Character.AI 约 1200 万月活却在 10 月申请破产保护，Tipsy 与 PolyBuzz 同月从苹果应用商店多个海外市场下架；按结果分账第一次有人跑通——K2 Lab 的 Moras 公测四个多月 ARR 1000 万美元、累计 GMV 3000 万美元，11 月单月 GMV 1500 万美元，达人次月出单留存超 90%（文章转述）；Agent 的同事化与安全化同一天拿钱——Concept 1800 万美元种子轮（a16z 领投，入职式 onboarding）、Formal 3500 万美元 A 轮（a16z 与 Thrive，网络层最小权限，客户含 Cursor、Notion、Lovable），Bites 600 万美元；GitHub 池继续涨 Agent 基建——orca 一日加 3210 星（166,303 星已核实）、FreeHand 一日加 2321 星（8,090 星已核实）、dsh-our-free-model 连接器现核 96,056 星，新面孔是生数 Vidu-S3（838 星，官方仓，只作补充）与逆向引擎 zword（1,215 星）；办公 Agent 三分天下但三方数据先打一架——QuestMobile 称千问办公 10 月月活超 4600 万反超 WorkBuddy 的 3600 万，作者质疑多端未去重、口径没拉齐，官方日活 WorkBuddy 超 1000 万、豆包工作超 800 万；风险：百度 8 条全部 unknown 且全是定义页或产品页，抖音引擎本轮 error，中文 dated 一人公司讨论仍为零，知乎 / 微博 / 小红书引擎全部 error；B站热门 5 条 AI 命中全是 AI 创作 / 赛事 / 整活，抖音两端 0 命中；小红书发现页失败、TikTok 2 条 0 命中。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
