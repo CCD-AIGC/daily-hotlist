@@ -431,6 +431,16 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-10",
+   "file": "research/2026-12-10-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-04 至 2026-12-10，60 条唯一 URL（引擎标 recent 48 条），状态 partial；搜索的钱被 Agent 赚走了——Exa 5 亿美元 D 轮、70 亿美元估值、7 个月 3 倍，ARR 破 1 亿美元，100 万开发者、8000 家公司客户；中国模型全部跌出 Artificial Analysis 前 10——MiniMax-M4 47 分排第 12、与榜首 Claude Fable 5.2 差 18 分，连价格优势也没保住，但 MiniMax Code 开源与 Claude Code 得分打平、token 少 57%（2,663 星已核实）；阿里新设企业 AI 事业部，Qoder 非编程任务已过半、超三成用户非专业开发者；Vibe coding 进企业——Hercules 4100 万美元 A 轮（Fig 卖给 Amazon 的创始人），ARR 从 1 月约 100 万美元跑到 11 月数千万美元量级，对照是 Anything 与 Rocket 关停；年前 AI 零工四档台阶——年会片个人价 500–2000 元、述职 PPT 200–1600 元、年货商品图 50–500 元、老照片 10–50 元，闲鱼上半年 AI PPT 与办公类订单同比 +264%；GitHub 池继续涨 Agent harness——orca 一日 +2,970 星（169,267 星已核实）、sculta 一日 +1,861 星（15,762 星已核实），新面孔是 Blender MCP meshmuse（1,416 星）与蓝队防御 bla（8,587 星）；风险：百度本轮 0 返回，中文 dated 一人公司讨论仍为零，知乎 10 条全部 unknown 日期只作线索，微博 / 小红书引擎 error，抖音引擎只剩热榜 1 条；B站热门 7 条 AI 命中全是 AI 创作 / 赛事 / 整活，抖音两端 1 条 AI 聊斋；小红书发现页 25 条 0 命中、TikTok 2 条 0 命中。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
