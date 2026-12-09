@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Mon, 07 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-09｜最值得研究（78分）：卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-09.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261209</guid>
+<pubDate>Tue, 08 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、12 月 8 日单日宣布的 AI 相关融资约 9.7 亿美元，主题高度集中：Physical AI（Overland 3.6 亿、Burro 3000 万）与量子（Atom 3.55 亿）拿走大头，Agent 控制层（Formal 3500 万、LiteLLM 2470 万、Obin 2800 万、Concept 1800 万、Zo 2000 万）拿走笔数——资本在为「Agent 进生产环境」和「物理世界落地」同时下注，不再是只买模型。 2、收入口径之争进入白热化：OpenAI CFO 说 Q3 销售额约 100 亿美元、同比 +140–150%，随即澄清、修正后与 WSJ 的约 500 亿美元年化基本一致；LiteLLM 同日用 ARR 超 2500 万美元、12 个月 6 倍、零销售团队的硬数字说话——读融资新闻先看分母，LiteLLM 这类「开源工具→企业网关→支出控制层」的路径是小团队最可复制的变现模型。 3、市场在等两个硬节点：美联储今日 14:00（美东）议息（25bp 加息已基本定价，焦点是 2027 年点阵图）与英伟达 10-Q（宽限期截止今日）；ANT 收 116.80 美元（+0.97%）、NVDA 再跌 0.77% 至 129.86 美元——AI 股的定价锚正在从「增长故事」转向「财报与合规能不能按时交卷」。 【最值得研究的机会（78分）】卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业——QIZ 12 月 7 日拿 1900 万美元 A 轮（累计 3600 万美元）、25+ 企业客户、FedRAMP Moderate 已获批——「加密盘点」这个品类 5 天内从政策变成付费产品；NSA 12 月 2 日迁移令、8 家科技公司 12 月 3 日联合背书、NIST 2030/2035 时间表写死，企业不知道自己的系统里哪里还在用 RSA/ECC，也没人帮它们排优先级；Atom Compu… 【赚钱案例】LiteLLM（开源 AI 网关）：ARR 超 2500 万美元，12 个月增长 6 倍，零销售团队 【今日行动】今晚花 30 分钟做两件事：第一，打开 LiteLLM 的 GitHub 仓库与定价页，看一眼它的「一个 API 接 140+ 厂商 + 按团队/应用/模型分账」是怎么做的——如果你在做多模型 Agent 产品，抄它的「支出控制层」定位比抄它的网关代码更重要；第二，打开 Formal 的产品页，看一眼「可编程代理 + 最小权限」的网络层做法，对照你自己的 Agent 产品列出 3 个 Agent … 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-09.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-08｜最值得研究（78分）：卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-08.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Tue, 10 Nov 2026 00:35:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、模型价格战打到任务计价：Fable 5.2 降价且任务成本约减半、Meta Ember 输入每百万 tokens 只要 0.10 美元、按任务约 0.14 美元——前沿模型降价、轻量模型论任务卖，编码 Agent 的单位成本正在快速下移，拼的已不是谁更聪明，而是谁的单任务成本更低。 2、英伟达风波从公司治理升级为法律与商业风险：空头半年前已预警、诉讼潮开始、CEO 退出行业峰会，叠加数据中心抗议本质是电价问题——AI 基础设施的瓶颈从芯片转向电力与政治，Anthropic 34 亿美元买燃气轮机就是同一逻辑的另一面。 3、Agent 治理从“建议”变成“刚需证据”：高盛收回 Claude Code 之后，Apiiro 又发现 10 万多个设置文件公开、约 1,100 个含真实秘密——企业为 Agent 买单的前提是先证明它不会泄密，审计与权限工具是这轮最确定的付费点。 【最值得研究的机会（72分）】AI Agent 权限与安全治理（垂直工具）——Claude Code 泄密：超 10 万个设置文件被公开上传到 GitHub，约 1,100 个含真实秘密；高盛已把 Claude Code 收回给工程师；Agent 能读写运行代码，权限必须可管、可审计、可收回 【赚钱案例】LobeHub（AI 协作平台） 【今日行动】今天花 30 分钟做一次 Claude Code 泄密自查：检查自己的公开仓库与团队仓库是否含有 .claude/settings.local.json 或同类含密钥的文件，并试用 cloudflare/security-audit-skill 扫一次 Agent 写的代码——这是今天治理机会的最低成本验证；若发现泄露，先轮换密钥再谈工具选型。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-10.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-09｜最值得研究（70分）：AI Agent 权限与安全治理（垂直工具）</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-09.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261109</guid>
-<pubDate>Mon, 09 Nov 2026 00:35:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、英伟达董事会启动对黄仁勋的独立调查（涉外国情报行动报道），叠加 Anthropic 估值下修与本周 IPO 路演，AI 头部公司的治理与定价同时进入敏感期——市场正在按“能力加速、估值下修、治理承压”三条线重新定价。 2、资本正在撤离“世界模型”这个概念本身，但大厂在真金白银买单：AMD 拟 82 亿美元收购 World Labs、亚马逊洽谈约 70 亿美元收购 Decart，钱从“讲故事的模型公司”流向“有技术证据或应用的标的”，分化本身就是机会。 3、企业级 AI 落地出现刹车信号：高盛把 Claude Code 收回给工程师，理由是未审查代码、信息屏障与 Token 成本；同一天 Agent 安全审计技能继续涨星——治理与审计是这轮企业 AI 的付费点，不是附带品。 【最值得研究的机会（70分）】AI Agent 权限与安全治理（垂直工具）——高盛把 Claude Code 收回给工程师，理由是未审查代码、信息屏障与 Token 成本；Agent 能读写运行代码，权限必须可管、可审计、可收回 【赚钱案例】《持械入宋》（AI 仿真人短剧） 【今日行动】用 1 小时验证一个降本项：把 billion-context（上下文压缩插件，号称把长会话 Token 用量降至约五分之一）在你自己的长会话 Agent 项目上跑一次，记录真实的 Token 节省比例与回答质量变化——如果属实，它就是长会话产品的直接降本项，也是你能对外提供的第一个可量化服务；如果不属实，1 小时就排除了一个伪机会。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-09.html</description>
 </item>
 </channel>
 </rss>

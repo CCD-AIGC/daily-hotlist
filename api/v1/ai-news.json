@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-08",
-  "fetched_at_cst": "2026-12-08 06:30",
+  "date": "2026-12-09",
+  "fetched_at_cst": "2026-12-09 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 20,
   "items": [
     {
-      "title": "现在，人人都能用上 Harness 适配器了！",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "Hub 上线后量子 SSH",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
       "category": "开发者工具",
       "source": "huggingface.co"
     },
     {
-      "title": "AI 大模型周榜：Gemini 4 Carbon 居首，GLM 5.4 与 Kling 4.0 亮眼",
-      "url": "https://www.aibase.com/news/32744",
+      "title": "加入 Google 和 Kaggle 全新推出的 AI 评测集训营",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "category": "开发者工具",
+      "source": "blog.google"
+    },
+    {
+      "title": "Copilot Fusion：编码 Agent 中排名第一，成本仅三分之一",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
       "category": "模型/产品",
-      "source": "AIbase"
+      "source": "blog.github.com"
     },
     {
-      "title": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
-      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-06-ai-deep-signals-weekly-2026-w49",
-      "category": "创业方向",
-      "source": "hex2077.dev"
-    },
-    {
-      "title": "AI 新云厂商支出预期砍四成，数据中心扩建遇融资审批重压",
-      "url": "https://www.aibase.com/news/32746",
+      "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+      "url": "https://www.aibase.com/news/32777",
       "category": "资本/财报",
       "source": "AIbase"
     },
     {
-      "title": "OpenAI 首尔圣水洞开快闪店，AI 代理 Dots 切入韩流购物日常",
-      "url": "https://www.aibase.com/news/32738",
+      "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+      "url": "https://www.aibase.com/news/32776",
+      "category": "模型/产品",
+      "source": "AIbase"
+    },
+    {
+      "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+      "url": "https://www.aibase.com/news/32775",
+      "category": "模型/产品",
+      "source": "AIbase"
+    },
+    {
+      "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+      "url": "https://www.aibase.com/news/32768",
+      "category": "模型/产品",
+      "source": "AIbase"
+    },
+    {
+      "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
+      "url": "https://www.aibase.com/news/32766",
       "category": "企业变现",
       "source": "AIbase"
     },
     {
-      "title": "eBay宣布全球范围内全面禁售儿童AI聊天机器人玩具",
-      "url": "https://www.aibase.com/news/32739",
-      "category": "风险/合规",
-      "source": "AIbase"
-    },
-    {
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "url": "https://www.aibase.com/news/32745",
+      "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+      "url": "https://www.aibase.com/news/32772",
       "category": "模型/产品",
       "source": "AIbase"
     },
     {
-      "title": "不应单方面叫停!Anthropic CEO 提出全球暂停 AI 发展设想",
-      "url": "https://www.aibase.com/news/32735",
-      "category": "风险/合规",
-      "source": "AIbase"
-    },
-    {
-      "title": "Gemini 4 Live 与 Live Translate——更快的实时语音 AI，支持 70 多种语言的语音翻译",
-      "url": "https://www.producthunt.com/products/gemini-6",
-      "category": "模型/产品",
-      "source": "Product Hunt"
-    },
-    {
-      "title": "全新小米 AI 眼镜 Pro 定档 12 月 10 日，影像大底与 4K 录制迎全面升级",
-      "url": "https://www.aibase.com/news/32737",
-      "category": "模型/产品",
-      "source": "AIbase"
+      "title": "rohitg00/ai-engineering-from-scratch — 从零开始学 AI 工程！学会它，动手做，再交付给别人用。",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "category": "开发者工具",
+      "source": "GitHub Trending"
     },
     {
       "title": "Human Context MCP — 为每个联系人提供洞察与破冰话题，来自 Socialprofiler",
@@ -72,40 +72,46 @@
       "source": "Product Hunt"
     },
     {
-      "title": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "category": "模型/产品",
-      "source": "vitalik.eth.limo"
-    },
-    {
-      "title": "运行 LLM 蜜罐网络的经验总结",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "category": "开发者工具",
-      "source": "vectoral.com"
-    },
-    {
-      "title": "剪映插件上线豆包工作一周，使用次数破千万",
-      "url": "https://www.aibase.com/news/32734",
-      "category": "企业变现",
+      "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+      "url": "https://www.aibase.com/news/32770",
+      "category": "风险/合规",
       "source": "AIbase"
     },
     {
-      "title": "文化扁平化进入 A.I. 时代",
+      "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "category": "开发者工具",
+      "source": "GitHub Trending"
+    },
+    {
+      "title": "Gemini 4 Live 与 Live Translate——更快的实时语音 AI，支持 70 多种语言的语音翻译",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "category": "模型/产品",
+      "source": "Product Hunt"
+    },
+    {
+      "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+      "url": "https://www.aibase.com/news/32773",
+      "category": "模型/产品",
+      "source": "AIbase"
+    },
+    {
+      "title": "Zeit AI（YC S24）正在伦敦招聘产品工程师",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "category": "创业方向",
+      "source": "Hacker News"
+    },
+    {
+      "title": "文化扁平化进入人工智能时代",
       "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
       "category": "创业方向",
       "source": "Hacker News"
     },
     {
-      "title": "NSA正在考虑限制人工智能驱动的密码学研究",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-      "category": "风险/合规",
-      "source": "www.reuters.com"
-    },
-    {
-      "title": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+      "url": "https://www.aibase.com/news/32769",
       "category": "模型/产品",
-      "source": "twitter.com"
+      "source": "AIbase"
     },
     {
       "title": "Xtensio 进驻 Claude 和 ChatGPT — AI 负责调研、写作、设计，团队负责编辑，客户点头说好。",
@@ -114,16 +120,10 @@
       "source": "Product Hunt"
     },
     {
-      "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上跑得比同规格 GB300 更快",
-      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-      "category": "模型/产品",
-      "source": "Hacker News · 24h最热"
-    },
-    {
-      "title": "微信 11 月更新 10 项功能，视频号内测“AI 文转视频”",
-      "url": "https://www.aibase.com/news/32741",
-      "category": "企业变现",
-      "source": "AIbase"
+      "title": "Ask HN: AI“技能”是否无关紧要？",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "category": "创业方向",
+      "source": "Hacker News"
     }
   ]
 }

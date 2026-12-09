@@ -6,7 +6,39 @@
 <description>每天约 09:31：段永平、雷军、马斯克、俞敏洪、董明珠、黄仁勋、刘强东、何小鹏、朱啸虎 9 位高管的公开言论、公司动作与投资动作。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/executives.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 08 Dec 2026 01:31:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 01:31:00 +0000</lastBuildDate>
+<item>
+<title>马斯克（SpaceX / SpaceX Super Intelligence）：《纽约时报》起诉SpaceX Super Intelligence，指控Grok未经许可使用数百万篇…</title>
+<link>https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/</link>
+<guid isPermaLink="false">executives-20261209-00</guid>
+<pubDate>Wed, 09 Dec 2026 01:31:00 +0000</pubDate>
+<category>上市公司高管</category>
+<description>【公司动作】《纽约时报》12月7日向加州北区联邦法院起诉SpaceX旗下AI子公司SpaceX Super Intelligence（SpaceXSI，曾名xAI），指控其未经许可使用数百万篇时报文章训练聊天机器人Grok，Grok能逐字复述、密切概括时报内容并分流网站流量；时报要求数十亿美元赔偿、永久禁令，并要求销毁所有纳入时报作品的Grok及其他大模型与训练数据集。SpaceX尚未回应。这是美国新闻机构首次就训练数据问题起诉SpaceXSI，Grok是SpaceX今年2月收购xAI后整合的核心AI资产。（来源：TechCrunch）</description>
+</item>
+<item>
+<title>雷军（小米）：小米18预热公布核心配置，卢伟冰称4999元起售价做不到</title>
+<link>https://newshot.cc/article/20261208/lu-weibing-on-xiaomi-18-pricing-the-4-999-yuan-starting-price-netizens</link>
+<guid isPermaLink="false">executives-20261209-01</guid>
+<pubDate>Wed, 09 Dec 2026 01:31:00 +0000</pubDate>
+<category>上市公司高管</category>
+<description>【公司动作】小米官方微博12月8日上午公布小米18标准版核心配置：骁龙8 Elite Gen 6（2nm旗舰工艺）、徕卡双2亿像素双大底影像、Super Pixel超像素屏（M11新一代发光体系）、7250mAh大电池（硅含量28%），主打“项项都是Pro级”，12月10日19:00发布后立即开售。小米总裁卢伟冰同日在微博回应定价：网友猜测的4999元起售价“确实做不到”，目前行业2nm旗舰补贴前最低基本都是5699元，最终定价仍在讨论；内存等成本明年还会继续上涨，有需求不必一直等。（来源：IT之家）</description>
+</item>
+<item>
+<title>黄仁勋（英伟达）：英伟达股东起诉董事会，指控未完成调查即恢复黄仁勋职务</title>
+<link>http://www.gamersky.com/news/202612/2262524.shtml</link>
+<guid isPermaLink="false">executives-20261209-02</guid>
+<pubDate>Wed, 09 Dec 2026 01:31:00 +0000</pubDate>
+<category>上市公司高管</category>
+<description>【公司动作】英伟达投资者罗布·詹尼斯以受托人身份在美国特拉华州衡平法院起诉英伟达董事会，指控董事会在内部调查尚未结束前就恢复黄仁勋总裁、CEO与董事职务，违反受托责任、损害公司利益；诉状称董事会至少一半成员无法独立于黄仁勋行事，并质疑其隐瞒与客户方高管的关系导致股价被人为垫高、董事会高价回购股票造成损失，要求追讨赔偿。诉讼于12月5日提起，12月8日见诸报道；法院尚未裁决。英伟达11月23日宣布黄仁勋复职时称独立董事调查委员会将继续完成调查。（来源：游民星空）</description>
+</item>
+<item>
+<title>黄仁勋（英伟达）：英伟达股价四连跌16.3%，四天市值蒸发超6200亿美元</title>
+<link>https://news.mydrivers.com/1/1171/1171596.htm</link>
+<guid isPermaLink="false">executives-20261209-03</guid>
+<pubDate>Wed, 09 Dec 2026 01:31:00 +0000</pubDate>
+<category>上市公司高管</category>
+<description>【公司动作】美股12月7日收盘，英伟达跌5.72%报130.87美元，连续第4个交易日下跌，4天累计跌16.3%，市值4天蒸发6217亿美元至3.15万亿美元，已逼近11月20日的年内低点。下跌与上周五提交的文件有关：英伟达推迟递交10-Q季报并承认管理层未能维持有效内控，须在5个自然日内补齐，最迟当地时间12月9日提交；另有韩国云服务商NHN Cloud披露攻击者利用英伟达GPU驱动漏洞侵入其数据中心。黄仁勋12月7日身家单日缩水约77亿美元至约1140亿美元，富豪榜排名跌至第17位，被比尔·盖茨等人反超；预测市场押注其2027年底前卸任CEO的概率已升至51%至56%。（来源：快科技）</description>
+</item>
 <item>
 <title>马斯克（特斯拉 / SpaceX）：特斯拉与SpaceX终止合并谈判，估值谈不拢</title>
 <link>https://bitcoinmagazine.com/news/tesla-tsla-calls-off-spacex-spcx-merger</link>
