@@ -1,9 +1,22 @@
 {
-  "generated_at": "2026-12-09T21:28:34+08:00",
+  "generated_at": "2026-12-10T21:28:25+08:00",
   "window_days": 30,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "count": 30,
   "items": [
+    {
+      "id": "ai-intel-daily-20261210",
+      "title": "AI商业情报日报 2026-12-10｜最值得研究（78分）：卖“后量子迁移（PQC）咨询与加密盘点”服务给中型企业",
+      "summary": "【今日 3 条关键结论】1、12 月 9 日单日宣布的 AI 相关融资超 8 亿美元：Exa 5 亿美元（D 轮、70 亿美元估值）、Valkai 超 2.5 亿美元（15 亿美元估值）、Hercules 4100 万美元、Curium 900 万美元——钱的主题从“模型”转向“Agent 的基础设施”：给 Agent 用的搜索（Exa）、给 Agent 造的业务软件（Hercules）、让品牌出现在 AI 答案里（Curium）。 2、谷歌把对手请进自己家：Gemini 企业 Agent 全球上线，Claude Opus 5.5/Sonnet 5.5 今日可用、OpenAI 模型下周进预览，“minis”同事型 Agent 自带 Workspace 账号——分发渠道比模型更值钱，谷歌卖的是“企业 AI 的统一入口”，不是 Gemini 本身。 3、美联储加息 25bp 至 4.00–4.25%（12–0 全票），但点阵图才是意外：2027 年 median 4.6%，暗示明年再加两次、8 人预计三次，美股应声下跌；英伟达 10-Q 截至本版发稿（美东 16:30）仍未在 EDGAR 出现，截止时间为当日 17:30——ANT（+1.43%）与 NVDA（+2.28%）却双双收涨，市场先消化了加息，真正的考验在 17:30 的 EDGAR。 【最值得研究的机会（78分）】卖“后量子迁移（PQC）咨询与加密盘点”服务给中型企业——QIZ 12 月 7 日拿 1900 万美元 A 轮（累计 3600 万美元）、25+ 企业客户、FedRAMP Moderate 已获批——“加密盘点”这个品类 5 天内从政策变成付费产品；NSA 12 月 2 日迁移令、8 家科技公司 12 月 3 日联合背书、NIST 2030/2035 时间表写死，企业不知道自己的系统里哪里还在用 RSA/ECC，也没人帮它们排优先级；12 月 8 日 A… 【赚钱案例】Exa（AI 搜索，专为 Agent 设计）：ARR 破 1 亿美元，D 轮 5 亿美元、估值 70 亿美元 【今日行动】今晚花 30 分钟做两件事：第一，打开 Exa 的官网与定价页，看一眼它的搜索 API 按什么计费、返回什么结构——如果你在做 Agent 产品，算一笔账：自建检索层 vs 直接调 Exa，哪个先收到钱；第二，美东时间 17:30 后查一次 SEC EDGAR，看英伟达 10-Q 到底交没交——这决定明天 NVDA 是“松口气”还是“纳斯达克发 deficiency notice”。成本 0 元。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-10.html",
+      "link": "https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-10.html",
+      "source_url": "",
+      "category": "AI商业情报日报",
+      "source": "ai-intel-daily",
+      "score": 78,
+      "verdict": null,
+      "published_at": "2026-12-10T05:30:00+08:00",
+      "date": "2026-12-10"
+    },
     {
       "id": "ai-intel-daily-20261209",
       "title": "AI商业情报日报 2026-12-09｜最值得研究（78分）：卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业",
@@ -380,19 +393,6 @@
       "verdict": null,
       "published_at": "2026-11-11T08:40:00+08:00",
       "date": "2026-11-11"
-    },
-    {
-      "id": "ai-intel-daily-20261110",
-      "title": "AI商业情报日报 2026-11-10｜最值得研究（72分）：AI Agent 权限与安全治理（垂直工具）",
-      "summary": "【今日 3 条关键结论】1、模型价格战打到任务计价：Fable 5.2 降价且任务成本约减半、Meta Ember 输入每百万 tokens 只要 0.10 美元、按任务约 0.14 美元——前沿模型降价、轻量模型论任务卖，编码 Agent 的单位成本正在快速下移，拼的已不是谁更聪明，而是谁的单任务成本更低。 2、英伟达风波从公司治理升级为法律与商业风险：空头半年前已预警、诉讼潮开始、CEO 退出行业峰会，叠加数据中心抗议本质是电价问题——AI 基础设施的瓶颈从芯片转向电力与政治，Anthropic 34 亿美元买燃气轮机就是同一逻辑的另一面。 3、Agent 治理从“建议”变成“刚需证据”：高盛收回 Claude Code 之后，Apiiro 又发现 10 万多个设置文件公开、约 1,100 个含真实秘密——企业为 Agent 买单的前提是先证明它不会泄密，审计与权限工具是这轮最确定的付费点。 【最值得研究的机会（72分）】AI Agent 权限与安全治理（垂直工具）——Claude Code 泄密：超 10 万个设置文件被公开上传到 GitHub，约 1,100 个含真实秘密；高盛已把 Claude Code 收回给工程师；Agent 能读写运行代码，权限必须可管、可审计、可收回 【赚钱案例】LobeHub（AI 协作平台） 【今日行动】今天花 30 分钟做一次 Claude Code 泄密自查：检查自己的公开仓库与团队仓库是否含有 .claude/settings.local.json 或同类含密钥的文件，并试用 cloudflare/security-audit-skill 扫一次 Agent 写的代码——这是今天治理机会的最低成本验证；若发现泄露，先轮换密钥再谈工具选型。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-10.html",
-      "link": "https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-10.html",
-      "source_url": "",
-      "category": "AI商业情报日报",
-      "source": "ai-intel-daily",
-      "score": 72,
-      "verdict": null,
-      "published_at": "2026-11-10T08:35:00+08:00",
-      "date": "2026-11-10"
     }
   ]
 }

@@ -6,7 +6,23 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 08 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] Solid（solid.tech）— 给 AI agent 配自己的电脑、账号与预算：接活后自己选机器、注册账号、付费采购，把长任务端到端做完；面向中小企业，按预算…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-10.html</link>
+<guid isPermaLink="false">indie-20261210-00</guid>
+<pubDate>Wed, 09 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 1；agent 自己搞定机器、账号与采购是真痛点，预算与审批规则是明确卖点；注意 9 月已首发并拿过当日第 1，本次为面向中小企业的 hands-on 服务上新，非全新首发；已融 $600 万（厂商自述）。</description>
+</item>
+<item>
+<title>[新站 跟进] Lenz（lenz.io）— AI 文本事实核查：核对报告、论文与备忘录里的事实、数字与引用是否属实，逐条给证据与修改建议；接 ChatGPT 与 Claude 官…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-10.html</link>
+<guid isPermaLink="false">indie-20261210-01</guid>
+<pubDate>Wed, 09 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 2；AI 写作普及后“引用是否属实”是真痛点，多模型交叉核查 + 准确率 warranty 是明确卖点；注意 4 月与 8 月已两次上榜，本次为 ChatGPT / Claude 官方应用上新，非全新首发。</description>
+</item>
 <item>
 <title>[新站 跟进] Evals by Agnost AI（agnost.ai）— Agent 生产监控 + 自维护评估：把线上失败对话自动转成测试用例，起草评审器并预演检出率，模拟工具…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-09.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Thu, 26 Nov 2026 04:15:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 2；“它先发消息找你”反转了助手被动等问的模式，WhatsApp 内审批是亮点；注意 Airspeed 是已有公司、Airbot 是其新产品，SOC 2 / GDPR / HIPAA 合规为公司自述，未独立核实。</description>
-</item>
-<item>
-<title>[新站 跟进] Hiring Right Now（hiringrightnow.com）— 粘贴 LinkedIn 链接，3 分钟看到最匹配的 10 家成长期初创、该找哪位创始人、…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-26.html</link>
-<guid isPermaLink="false">indie-20261126-02</guid>
-<pubDate>Thu, 26 Nov 2026 04:15:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 3；免费工具本身不收费、靠后续外联服务变现，模式干净可复制（LinkedIn → 匹配 → 草稿）；注意 26,000+ 用户等数字为公司自述，且求职匹配与内容创作者直接关系弱，看的是模式。</description>
-</item>
-<item>
-<title>[新站 跟进] Clam AI（useclam.ai）— 给 AI agent 的 Gmail 权限层：用自然语言写规则，agent 只能看到规则允许的邮件、其余一律拒绝，敏感操作…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-25.html</link>
-<guid isPermaLink="false">indie-20261125-00</guid>
-<pubDate>Wed, 25 Nov 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 3；“信任不该交给 agent，而该被强制执行”是新切口——MCP 时代的权限层，Gmail 只是起点，之后扩展到所有工具；与本雷达读者的 agent 工作流直接相关。注意：仍在封测（capped beta），14 天试用后定价未公布，留存未验证。</description>
 </item>
 </channel>
 </rss>

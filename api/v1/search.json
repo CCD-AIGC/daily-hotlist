@@ -1,7 +1,245 @@
 {
-  "generated_at": "2026-12-09T21:28:34+08:00",
-  "count": 1063,
+  "generated_at": "2026-12-10T21:28:25+08:00",
+  "count": 1097,
   "items": [
+    {
+      "id": "content-radar-20261210-00",
+      "title": "[内容雷达 89分] 彩虹呼吸 / Rainbow Breath — 值得低成本试",
+      "summary": "新登顶：新上榜即登顶第 1，24 小时内 34 个账号、AI 占比 93%，为本期榜首。本土化切口：换成“彩虹呼吸”：自己的照片 + 吹出彩虹光晕，配中文文案“把彩虹吹给你”；光效类在国内短视频认知通用。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "content-radar-20261210-01",
+      "title": "[内容雷达 88分] 玩具车变真车 / Toy Car to Real Car — 值得低成本试",
+      "summary": "新进前三：24 小时内 26 个账号、210 万播放为本期最高，最火一支 420 万播放；但 AI 占比 77%，四分之一为真人翻拍。本土化切口：换成“玩具变真车”：自己的车窗照 + 玩具车，配中文文案“小时候的玩具车，真的开上了高速”；汽车题材在国内短视频常青。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "content-radar-20261210-02",
+      "title": "[内容雷达 87分] 冰蓝雪花人像 / Icy Blue Snowflake AI — 值得低成本试",
+      "summary": "升至第 2：24 小时内 29 个账号、AI 占比 97%。本土化切口：换成“掌心吹雪”：自己的照片 + 冰蓝毛衣、掌心吹出闪光雪花，配中文文案“冬天，把雪捧在手心”；抖音今日热搜已有初雪与圣诞出片刷屏，冬季氛围正当时。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "content-radar-20261210-03",
+      "title": "[内容雷达 86分] 亨利·丹杰兜帽变身 / Henry Danger Hood — 值得低成本试",
+      "summary": "回榜第 4：昨日跌至第 23、今日回升，24 小时内 26 个账号、AI 占比 88%。本土化切口：换成“兜帽变身”：自己的照片 + 兜帽造型，配中文文案“戴上兜帽，我就是主角”；变身梗在国内短视频常青。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "content-radar-20261210-04",
+      "title": "[内容雷达 85分] 2026 再见，2027 你好 / Goodbye 2026 Welcome 2027 AI — 值得低成本试",
+      "summary": "留榜第 5：24 小时内 25 个账号、最火一支 120 万播放；与 videosi 的 2026 vs 2027 AI Photo 同题，年终跨年限定。本土化切口：换成“2026 vs 2027”：自己的两张照片拼成跨年同框，配中文文案“2026 再见，2027 你好”；只剩三周窗口，宜本周内试。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "content-radar-20261210-05",
+      "title": "[内容雷达 84分] 超模 SZA 叠加 / Supermodel Sza Overlay — 值得低成本试",
+      "summary": "留榜第 6：24 小时内 21 个账号、最火一支 15.4 万播放；注意 AI 占比仅 78%，五分之一为真人翻拍，AI 版证据弱于榜首。本土化切口：换成“超模大片”：自己的照片 + 杂志封面感造型，配中文文案“走秀这块，我也行”；别用 SZA 本人肖像，换自己的照片。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "content-radar-20261210-06",
+      "title": "[内容雷达 82分] 精灵玩偶动起来 / Elf On The Shelf Moving — 值得低成本试",
+      "summary": "新格式：新上榜第 7，24 小时内 18 个账号；但 AI 占比仅 37%，过半为真人实拍，AI 版证据弱于榜首。本土化切口：换成“精灵动起来”：家里的玩偶照片 + 圣诞场景，配中文文案“家里的精灵半夜动了”；圣诞限定，宜本周内试。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "content-radar-20261210-07",
+      "title": "[内容雷达 84分] 宠物报复摔手机 / Pet Revenge Smash Phone AI — 值得低成本试",
+      "summary": "留榜第 11：24 小时内 17 个账号、AI 占比 100%，最火一支 49.9 万播放。本土化切口：换成“宠物报复”：自家宠物的照片 + 抢肉/摔手机桥段，配中文文案“不给我吃，我就摔你手机”；宠物是国内短视频常青题材，喜剧感为主。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "indie-20261210-00",
+      "title": "[新站 跟进] Solid（solid.tech）— 给 AI agent 配自己的电脑、账号与预算：接活后自己选机器、注册账号、付费采购，把长任务端到端做完；面向中小企业，按预算…",
+      "summary": "PH 日榜第 1；agent 自己搞定机器、账号与采购是真痛点，预算与审批规则是明确卖点；注意 9 月已首发并拿过当日第 1，本次为面向中小企业的 hands-on 服务上新，非全新首发；已融 $600 万（厂商自述）。",
+      "category": "AI独立站",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "indie-20261210-01",
+      "title": "[新站 跟进] Lenz（lenz.io）— AI 文本事实核查：核对报告、论文与备忘录里的事实、数字与引用是否属实，逐条给证据与修改建议；接 ChatGPT 与 Claude 官…",
+      "summary": "PH 日榜第 2；AI 写作普及后“引用是否属实”是真痛点，多模型交叉核查 + 准确率 warranty 是明确卖点；注意 4 月与 8 月已两次上榜，本次为 ChatGPT / Claude 官方应用上新，非全新首发。",
+      "category": "AI独立站",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-20261210-00",
+      "title": "[GitHub雷达 90分] wrong-nebula/sculta — 1.2 MB 纯 Rust 3D 建模引擎，供 AI agent 调用：B-rep 建模 + CLI + …",
+      "summary": "15727★ · 24h +1,861（基线核实），C档最大增量；ossradar 当日第 2 位 +1.4k；创建 2026-12-02 · 上手：cargo 安装或下载预编译包，MCP 一键接入 agent，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-20261210-01",
+      "title": "[GitHub雷达 92分] microsoft/FreeHand — 微软官方 agent harness：一个 bash 工具 + 约 200 词提示词，决策权交给模型自己管理…",
+      "summary": "9232★ · 24h +1,181（基线核实）；ossradar 当日第 1 位 +1.5k；创建 2026-11-17 · 上手：克隆即用，Python 环境，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-20261210-02",
+      "title": "[GitHub雷达 88分] HKUDS/Game-Anything — 边玩游戏边学任何东西：游戏化学习 + agentic 强化学习环境",
+      "summary": "4595★ · 24h +1,065（基线核实）；ossradar 当日第 5 位 +828；创建 2026-12-06 · 上手：JavaScript，npm 安装，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-20261210-03",
+      "title": "[GitHub雷达 85分] mxhm11cr/WSM — 在 Windows 桌面上跑 macOS 应用",
+      "summary": "6488★ · 24h +777（基线核实）；创建 2026-12-02 · 上手：下载安装包，Windows 上一键运行，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-20261210-04",
+      "title": "[GitHub雷达 89分] RinDig/icm-architect — Agent skill：把任何流程、想法或问题设计成可解释的上下文方法论",
+      "summary": "10546★ · 24h +599（基线核实），破 10,000 总星；创建 2026-07-18，老仓复活 · 上手：技能文件复制进 agent 配置即用，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-20261210-05",
+      "title": "[GitHub雷达 88分] thesysdev/openui — 生成式 UI 开放标准：让 agent 直接生成可用界面",
+      "summary": "22041★ · 24h +577（基线核实）；创建 2024-12-02，老仓复活 · 上手：npm 安装，文档齐全，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-20261210-06",
+      "title": "[GitHub雷达 87分] ersinkoc/phonebox — 把旧 Android 手机变成 Windows/Linux/macOS 的可定制桌面触控台",
+      "summary": "14653★ · AF19 首个直核 14,440 → 本轮 14,653，+213/约10h，pace 约 +511/日达 C档 P1 待确认线；ossradar 当日第 21 位 +458；池满暂未入池，列入池排队首位；创建 2026-11-07 · 上手：旧手机 + 桌面端安装，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-20261210-07",
+      "title": "[GitHub雷达 86分] xikhar/pixelcore — Agent Skill：用像素风做游戏与动画",
+      "summary": "2248★ · 24h +328（基线核实）；创建 2026-12-04 · 上手：技能文件接入 agent 即用，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-20261210-08",
+      "title": "[GitHub雷达 87分] zhouxiaoka/autoclip — 开源 OpusClip 替代：本地优先 AI 剪辑 + MCP 服务器，零订阅",
+      "summary": "23591★ · 24h +253（基线核实）；ossradar 当日第 45 位 +284；创建 2025-07-08，老仓复活 · 上手：Python 环境部署，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-20261210-09",
+      "title": "[GitHub雷达 85分] DeadInternetStudios/100x-engineer-skill — 前 Cursor 工程师的 skill：把 agent 变成 10…",
+      "summary": "5864★ · 24h +286（基线核实）；创建 2026-11-23 · 上手：技能文件接入即用，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-new-20261210-01",
+      "title": "[GitHub雷达 82分] sai2fast/zword — 面向 AI agent 的逆向工程引擎：秒级反编译整个二进制",
+      "summary": "面向 AI agent 的逆向工程引擎：秒级反编译整个二进制",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-new-20261210-02",
+      "title": "[GitHub雷达 84分] QwinkleTee/fastsh — Windows 原生命令运行器 + 智能网页提炼 + MCP 服务器",
+      "summary": "Windows 原生命令运行器 + 智能网页提炼 + MCP 服务器",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-new-20261210-03",
+      "title": "[GitHub雷达 82分] shengshu-ai/Vidu-S3 — 生数 S3 官方开源：实时交互视频生成",
+      "summary": "生数 S3 官方开源：实时交互视频生成",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "repo-radar-new-20261210-04",
+      "title": "[GitHub雷达 80分] Aditya1404Sal/wasmdroid — 浏览器里跑 Android 17（LineageOS 24）",
+      "summary": "浏览器里跑 Android 17（LineageOS 24）",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "ai-intel-20261210-00",
+      "title": "Exa：5 亿美元 D 轮、70 亿美元估值，Agent 搜索 7 个月翻 3 倍：AI 搜索创企 Exa Labs 1…",
+      "summary": "给 Agent 用的搜索是 Agent 经济里最干净的“卖铲子”生意：Agent 每做一次多步任务就要搜几十次，调用量随 Agent 普及线性放大；ARR 破 1 亿美元、7 个月估值翻 3 倍，说明这不是概念，是已经收到钱的基础设施。",
+      "category": "AI商业情报",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "ai-intel-20261210-01",
+      "title": "谷歌 Gemini Agent 全球上线：Claude 与 OpenAI 入内，“minis”自带企业账号：谷歌 CEO…",
+      "summary": "这是本周最有商业意味的产品发布：谷歌不跟 Claude、OpenAI 拼模型，而是把三家模型都收进自己的 Workspace 入口，收平台的钱；“minis”自带企业账号，意味着 Agent 从“工具”变成“编制”——以后裁掉一个 Agent 要走 de-provisioning 流程，这是企业软件史上第一次。",
+      "category": "AI商业情报",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "ai-intel-20261210-02",
+      "title": "美联储加息 25bp 至 4.00–4.25%，点阵图暗示明年再加两次：美联储 12 月 9 日将联邦基金利率目标区间上…",
+      "summary": "加息本身已定价（期货市场约 95%），真正的价格是点阵图：2027 年 median 从 4.1% 升到 4.6%，等于明年还要再加两次——AI 基建的资金成本又要往上走一格。Neocloud 层刚传出 Nscale 放弃 16.5 亿美元收购以缓解现金压力，紧日子先从融资最激进的环节开始。",
+      "category": "AI商业情报",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "ai-intel-20261210-03",
+      "title": "Valkai：超 2.5 亿美元融资、15 亿美元估值，AI 生命科学 20 个月速成独角兽：AI 生命科学创企 Val…",
+      "summary": "AI 生命科学的融资速度超过了纯软件 Agent：成立 20 个月、估值 15 亿美元——生命科学的付费方（药企研发预算）比通用 SaaS 更厚，AI 在这里卖的是“缩短研发周期”，不是“省几个人”。",
+      "category": "AI商业情报",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "ai-intel-20261210-04",
+      "title": "Hercules：4100 万美元 A 轮，AI 造企业业务软件：旧金山创企 Hercules 12 月 9 日宣布 4…",
+      "summary": "AI 编程的下一个战场不是“写网站”，而是“造企业天天用的业务软件”：CRM、ERP、供应链系统——这些系统单价高、替换成本高、客户付得起钱；创始人把上一家公司 Fig 卖给亚马逊，懂开发者工具的变现路径。",
+      "category": "AI商业情报",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "ai-intel-20261210-05",
+      "title": "英伟达 10-Q 截止日：发稿时 EDGAR 仍无提交，DOJ 扩大 25 亿美元转运案：英伟达延迟的 10-Q（截至 …",
+      "summary": "两个硬节点同一天落地，但市场先给了答案：NVDA 涨 2.28%、ANT 涨 1.43%——投资者赌的是“文件会交”，不是“文件没问题”。如果 17:30 截止前 EDGAR 仍无 10-Q，纳斯达克将发 deficiency notice，届时才有 60 天交合规计划、180 天补交的缓冲，真正的风险不是退市，是审计师与内控问题会不会继续扩大。",
+      "category": "AI商业情报",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "ai-intel-20261210-06",
+      "title": "Nscale 放弃 16.5 亿美元收购 Anyscale，neocloud 现金压力现形：据 Bloomberg 12…",
+      "summary": "Neocloud 模式的脆弱性第一次写进交易失败里：Nscale 宁可放弃 16.5 亿美元的收购也要保现金——算力租赁商的资产负债表经不起高利率 + 芯片价格波动两头挤。结合美联储点阵图（明年再加两次），neocloud 的并购与融资窗口正在收窄，下一批出问题的大概率是同样高杠杆的算力中间商。",
+      "category": "AI商业情报",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "ai-intel-opp-20261210-00",
+      "title": "[AI商业情报 机会 78分] 卖“后量子迁移（PQC）咨询与加密盘点”服务给中型企业",
+      "summary": "QIZ 12 月 7 日拿 1900 万美元 A 轮（累计 3600 万美元）、25+ 企业客户、FedRAMP Moderate 已获批——“加密盘点”这个品类 5 天内从政策变成付费产品；NSA 12 月 2 日迁移令、8 家科技公司 12 月 3 日联合背书、NIST 2030/2035 时间表写死，企业不知道自己的系统里哪里还在用 RSA/ECC，也没人帮它们排优先级；12 月 8 日 Anthropic 更新使用政策、禁止用 Claude 从事破解广泛使用密码学的工作——政策信号正在变成对客户的硬规则",
+      "category": "AI商业情报",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "ai-intel-opp-20261210-01",
+      "title": "[AI商业情报 机会 74分] 做“AI 员工”的垂直行业版：不做通用同事，做一个行业的熟手",
+      "summary": "Viktor 证明通用 AI 员工能收到钱（5000 万美元年化收入、8 万+ 团队、20 亿美元估值），但它住在 Slack/Teams 里、做的是通用任务；垂直行业的任务（报税季的凭证整理、律所的证据开示、电商的退换货全流程）需要行业知识与合规口径，通用 Agent 做不好；12 月 9 日两个新证据：Hercules 拿 4100 万美元 A 轮做“AI 造业务软件”（CRM/ERP/供应链），谷歌推出“minis”同事型 Agent（自带 Workspace 账号）——垂直/工作流 Agent 的付费证据从 4 个变成 6 个",
+      "category": "AI商业情报",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "ai-intel-opp-20261210-02",
+      "title": "[AI商业情报 机会 66分] 做“Agent 可读的支付与结算”服务：帮商家接住 Agent 的订单",
+      "summary": "Agent 正在获得花钱的能力：Chainalysis 12 月 7 日约 1 亿美元收购 Gen Labs（Agent 加密支付），AWS 11 月让 Agent 用美元按次购买 x402 产品、结算进 AWS 账单（Tavily 首批卖家）；但绝大多数商家的结账流程是给人设计的，Agent 多耗 45 倍 token 也未必能完成一次购买（Ora 的数据）。12 月 8 日黑五复盘给了第一个硬数字：代理完成的购买不足交易量的 0.5%（Adyen 经 CNBC），Visa 基准测试中 22 个 AI 购物助手 42.8% 的测试失败；同日 Brex 收购 Logic（Agent 可靠性），…",
+      "category": "AI商业情报",
+      "date": "2026-12-10"
+    },
     {
       "id": "content-radar-20261209-00",
       "title": "[内容雷达 89分] Migos 舞 / Migos Dance — 值得低成本试",

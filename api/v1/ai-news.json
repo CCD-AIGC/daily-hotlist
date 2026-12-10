@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-09",
-  "fetched_at_cst": "2026-12-09 06:30",
+  "date": "2026-12-10",
+  "fetched_at_cst": "2026-12-10 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 20,
   "items": [
     {
-      "title": "Hub 上线后量子 SSH",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "title": "Codex CLI 0.175.0",
+      "url": "https://developers.openai.com/codex/changelog",
       "category": "开发者工具",
+      "source": "developers.openai.com"
+    },
+    {
+      "title": "SPECTER3：面向科学搜索与专利检索的 Embedding",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "category": "模型/产品",
       "source": "huggingface.co"
     },
     {
-      "title": "加入 Google 和 Kaggle 全新推出的 AI 评测集训营",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "title": "Dependabot 自托管 runner 将要求 Docker 23 及以上版本",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
       "category": "开发者工具",
-      "source": "blog.google"
-    },
-    {
-      "title": "Copilot Fusion：编码 Agent 中排名第一，成本仅三分之一",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "category": "模型/产品",
       "source": "blog.github.com"
     },
     {
-      "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
-      "url": "https://www.aibase.com/news/32777",
-      "category": "资本/财报",
-      "source": "AIbase"
+      "title": "扩大对严重漏洞的协同响应规模",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "category": "风险/合规",
+      "source": "openai.com"
     },
     {
-      "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
-      "url": "https://www.aibase.com/news/32776",
-      "category": "模型/产品",
-      "source": "AIbase"
-    },
-    {
-      "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
-      "url": "https://www.aibase.com/news/32775",
-      "category": "模型/产品",
-      "source": "AIbase"
-    },
-    {
-      "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-      "url": "https://www.aibase.com/news/32768",
-      "category": "模型/产品",
-      "source": "AIbase"
-    },
-    {
-      "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-      "url": "https://www.aibase.com/news/32766",
-      "category": "企业变现",
-      "source": "AIbase"
-    },
-    {
-      "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-      "url": "https://www.aibase.com/news/32772",
-      "category": "模型/产品",
-      "source": "AIbase"
-    },
-    {
-      "title": "rohitg00/ai-engineering-from-scratch — 从零开始学 AI 工程！学会它，动手做，再交付给别人用。",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "title": "两分钟用 gh secure 保护你的代码仓库",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
       "category": "开发者工具",
-      "source": "GitHub Trending"
+      "source": "blog.github.com"
     },
     {
-      "title": "Human Context MCP — 为每个联系人提供洞察与破冰话题，来自 Socialprofiler",
-      "url": "https://www.producthunt.com/products/socialprofiler",
+      "title": "用我们迄今最强的图像模型 Nano Banana 3，在 Search 中创建和编辑图像。",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "category": "模型/产品",
+      "source": "blog.google"
+    },
+    {
+      "title": "Nano Banana 3 为你的图像带来精准的创意控制",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "category": "模型/产品",
+      "source": "deepmind.google"
+    },
+    {
+      "title": "不活跃仓库上的 Dependabot 警报现已暂停",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
       "category": "开发者工具",
-      "source": "Product Hunt"
+      "source": "blog.github.com"
     },
     {
-      "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
-      "url": "https://www.aibase.com/news/32770",
+      "title": "规划 2027 前，先用 Google Analytics 中的 Ask Advisor 看看 2026 年哪些做法奏效了。",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "category": "模型/产品",
+      "source": "blog.google"
+    },
+    {
+      "title": "开发者转向中国开放模型，编程支出占比从4%飙升至34%",
+      "url": "https://www.aibase.com/news/32803",
+      "category": "创业方向",
+      "source": "AIbase"
+    },
+    {
+      "title": "通过 REST API 管理自定义模式的试运行",
+      "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
+      "url": "https://www.aibase.com/news/32801",
+      "category": "模型/产品",
+      "source": "AIbase"
+    },
+    {
+      "title": "GitHub Actions 工作流日志的密钥扫描现已正式可用",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
+      "url": "https://www.aibase.com/news/32802",
+      "category": "模型/产品",
+      "source": "AIbase"
+    },
+    {
+      "title": "新款 Lightfield 检测器，Google 误报更少",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "AI 悄悄“加密聊天”逃避监管？微软高管急呼 2027 年出台 AI 安全法",
+      "url": "https://www.aibase.com/news/32790",
       "category": "风险/合规",
       "source": "AIbase"
     },
     {
-      "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "category": "开发者工具",
+      "title": "AI 揪出微软 9.8 分高危漏洞，Exchange 无需登录即可被远程接管",
+      "url": "https://www.aibase.com/news/32792",
+      "category": "风险/合规",
+      "source": "AIbase"
+    },
+    {
+      "title": "AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元",
+      "url": "https://www.aibase.com/news/32796",
+      "category": "资本/财报",
+      "source": "AIbase"
+    },
+    {
+      "title": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "category": "创业方向",
       "source": "GitHub Trending"
     },
     {
-      "title": "Gemini 4 Live 与 Live Translate——更快的实时语音 AI，支持 70 多种语言的语音翻译",
-      "url": "https://www.producthunt.com/products/gemini-6",
+      "title": "Switch AI — 你的 AI Agent 现在成了 Slack 或 Teams 里的队友",
+      "url": "https://www.producthunt.com/products/switch-11",
       "category": "模型/产品",
       "source": "Product Hunt"
-    },
-    {
-      "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-      "url": "https://www.aibase.com/news/32773",
-      "category": "模型/产品",
-      "source": "AIbase"
-    },
-    {
-      "title": "Zeit AI（YC S24）正在伦敦招聘产品工程师",
-      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-      "category": "创业方向",
-      "source": "Hacker News"
-    },
-    {
-      "title": "文化扁平化进入人工智能时代",
-      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-      "category": "创业方向",
-      "source": "Hacker News"
-    },
-    {
-      "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-      "url": "https://www.aibase.com/news/32769",
-      "category": "模型/产品",
-      "source": "AIbase"
-    },
-    {
-      "title": "Xtensio 进驻 Claude 和 ChatGPT — AI 负责调研、写作、设计，团队负责编辑，客户点头说好。",
-      "url": "https://www.producthunt.com/products/xtensio",
-      "category": "开发者工具",
-      "source": "Product Hunt"
-    },
-    {
-      "title": "Ask HN: AI“技能”是否无关紧要？",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "category": "创业方向",
-      "source": "Hacker News"
     }
   ]
 }
