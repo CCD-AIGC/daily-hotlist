@@ -441,8 +441,18 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-11",
+   "file": "research/2026-12-11-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-05 至 2026-12-11，69 条唯一 URL（引擎标 recent 60 条），状态 partial；企业 AI 的钱在“改软件之前”——Conduct 1 亿美元融资、13.5 亿美元估值（写代码只占改软件工作的 10–20%），Rogo 4 亿美元 E 轮、37.5 亿美元估值、真 ARR 破 1 亿美元（1 月以来近 6 倍）；Vercel 年度生产账本——Agent 烧掉 89% 预算、token 需求一年涨 30 倍，中国开源吃下六成流量却把 96 美分送进美国推理商口袋，模型保质期只剩一个月；个人 AI 助理 2 亿美元赌注——前豆包负责人齐俊元的 Today AI（成立 7 个月融资超 2 亿美元，9 月 24 日上线），同一天 Google 让 Gemini in Chrome 自动应用 Skills；GitHub 池继续涨 Agent harness——orca 一日 +3,298 星（172,569 星已核实）、magnitude 一日 +1,646 星（16,343 星已核实），新面孔是 NVIDIA 开源驱动 nvdriver（7,938 星）与 Qwen-SVG（1,299 星），bla 的池记 +8,319 是重新入池口径（连接器现核 8,648 星，实际约 +61）；卖故事的人比做故事的人赚钱——番茄短故事 2 万字保底 2000 元、第五期收到 2027 年 1 月 31 日，对照 AI 漫剧爆款率不足 0.1%、万播收益跌到 5–10 元，越南 AI 看手相 56 天 760 万下载；风险：百度 7 条全部 unknown 且全是定义页，抖音引擎 error，中文 dated 一人公司讨论仍为零，知乎 / 微博 / 小红书引擎全部 error；B站官方热门 50 条 1 条 AI 命中、每日榜单 50 条 5 条命中（AI 影视片场、聊斋 AI 动画等），另有 DeepSeek V4.1 Pro 与 GPT-6.3 Astra 发布传闻未核实，抖音两端 0 命中；小红书发现页 29 条 0 命中、TikTok 1 条弱信号。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
- "updated": "2026-12-08"
+ "updated": "2026-12-11"
 }
