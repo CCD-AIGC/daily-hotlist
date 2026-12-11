@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Wed, 09 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-11｜最值得研究（78分）：卖“后量子迁移（PQC）咨询与加密盘点”服务给中型企业</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-11.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261211</guid>
+<pubDate>Thu, 10 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、英伟达 10-Q 在截止前 49 分钟交上去了（美东 12 月 9 日 16:41），无重述、营收 1158.44 亿美元、数据中心 1076 亿美元，但市场没买账：12 月 10 日 NVDA 跌 5.46% 收 125.57 美元——交卷只排除了“纳斯达克发 deficiency notice”的尾部风险，内控重大缺陷未修复、台湾交付罚款“可能重大”、三起联邦调查还在，真正的考验从“交不交”变成了“罚多少”。 2、同一天，neocloud 的压力从“放弃收购”升级成“停建工地”：Nscale 暂停数据中心建设，涉及其与 Anthropic 446 亿美元的算力协议（MarketWatch）——算力租赁商的资产负债表经不起高利率 + 芯片价格波动两头挤，12 月 9 日美联储点阵图（2027 年 median 4.6%，暗示再加两次）正在变成产业链的现金流现实。 3、钱继续流向“AI 干活”而不是“新模型”：12 月 9–10 日宣布的融资——Conduct 1 亿美元（13.5 亿美元估值，半年涨 4.5 倍）、Karta 5000 万美元 B 轮（WhatsApp AI concierge，8 个月收入 run-rate 涨 7 倍）、Rive 1250 万美元种子轮（前 SAP 团队做工业 AI）、AgentPhone 450 万美元种子轮（Agent 的电话号码，日均 100 万+ 通话短信）——共同点是“AI 替人把活干完”，且都有付费客户或收入增速可查。 【最值得研究的机会（78分）】卖“后量子迁移（PQC）咨询与加密盘点”服务给中型企业——QIZ 12 月 7 日拿 1900 万美元 A 轮（累计 3600 万美元）、25+ 企业客户、FedRAMP Moderate 已获批——“加密盘点”这个品类 5 天内从政策变成付费产品；NSA 12 月 2 日迁移令、8 家科技公司 12 月 3 日联合背书、NIST 2030/2035 时间表写死，企业不知道自己的系统里哪里还在用 RSA/ECC，也没人帮它们排优先级；12 月 8 日 A… 【赚钱案例】Karta（跨境信用卡 + WhatsApp AI concierge）：8 个月收入 run-rate 涨 7 倍，B 轮 5000 万美元 【今日行动】今晚花 30 分钟做两件事：第一，打开 Karta 的官网（conkarta.com），看一眼它的 WhatsApp AI concierge 具体能订什么、$300 年费包含什么——如果你在做 Agent 商业化，算一笔账：4 个人服务 2 万持卡人，AI concierge 的人效比是多少；第二，12 月 11 日 FTSE Russell 纳入 ANT 生效，留意 ANT 开盘后的成交量变化… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-11.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-10｜最值得研究（78分）：卖“后量子迁移（PQC）咨询与加密盘点”服务给中型企业</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-10.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Thu, 12 Nov 2026 00:40:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、英伟达治理危机压过一切产品新闻：董事会据报最快周三开会决定黄仁勋去留，股价盘后跌约 8%、5 日跌约 11%——AI 繁荣核心公司的接班与治理风险首次成为市场定价因素，芯片供应叙事短期让位于人事不确定性。 2、两大实验室的收入同时破圈：OpenAI 单季收入首破 100 亿美元（年化 500 亿美元）、Anthropic 年化 810 亿美元，台积电再以 10 亿美元直接入股两家——AI 商业化进入“收入验证 + 循环融资”并存阶段，钱在变多，账也越算越细。 3、Agent 的权限墙越筑越高：Anthropic 区域风控 11 月 12 日生效（S-1 披露 5%–7% 收入来自违规客户）、美联航禁止 AI agent 代订机票、eBay 与银行跟进——Agent 创业的第一关不再是模型能力，而是合规准入与平台许可。 【最值得研究的机会（72分）】Claude 合规迁移与替代服务——Anthropic 11 月 12 日收紧区域风控（36kr/新智元口径）：不支持地区物理位置、注册地、控股关系三条红线，消费级订阅转发与转卖代理被点名封杀；S-1 披露 5%–7% 收入来自违规客户；大量国内用户面临限速、拔线、永久封号 【赚钱案例】Mercor（AI 数据公司，2026 年 11 月 10 日宣布 7.5 亿美元 D 轮、估值 200 亿美元） 【今日行动】今天花 30 分钟做两件事：第一，对照 Anthropic 支持地区政策自查自己的 Claude Code 使用链路——账号注册地、支付方式、常用 IP 属地三点是否一致，不一致的先把 prompts、skills 与对话记录备份出来；第二，在 Qwen Code 或 Gemini 上跑通一个备用编码 Agent（Qwen4-Max 预览 11 月 25 日截止，仅 Token Plan 可用），… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-12.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-11｜最值得研究（74分）：AI Agent 权限与安全治理（垂直工具）</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-11.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261111</guid>
-<pubDate>Wed, 11 Nov 2026 00:40:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、Anthropic IPO 定价出炉：每股 70–78 美元、估值最高 1.404 万亿美元、另有 260 亿美元战略私募（谷歌与英伟达各 100 亿），10 月底年化收入已达 810 亿美元——AI 实验室正式按基础设施定价，约 11 月 19 日纳斯达克上市（代码 ANT）将是今年 AI 一级市场定价的锚。 2、前沿模型与芯片两端同时压价：Gemini 4 Carbon 全面开放，2/10 美元每百万 tokens、任务成本比次优模型低 2 倍以上；谷歌同日发布 TPU 8tx（与 AMD 合作，主打机密推理）与 8i Max——Agent 产品的单位成本与毛利空间正在被重构，拼的不再只是模型能力。 3、Agent 泄密从个案变成系统性风险：Claude Code 泄密（10 万+设置文件）之后，Grok Build 又曝 3.5 万个应用公开可访问，默认公开加被动 DNS 可枚举是产品设计缺陷；叠加纽约 RAISE 法案开闸注册，安全审计与合规正在变成 Agent 采购的前置条件，是本轮最确定的付费点。 【最值得研究的机会（74分）】AI Agent 权限与安全治理（垂直工具）——Grok Build 默认分享为“Anyone with the link”，随机值放在子域名而非路径中，可被被动 DNS 枚举：Claroc 发现 43,601 个 grok.me 链接中超过 3.5 万个公开，含财富 500 强员工数据、国防承包商资料与 SpaceXSI 自家 24 个应用；Meta 的 Muse 此前已因类似泄漏暂停链接分享 【赚钱案例】OpenAI × Upwork《The Rebundling of Freelance Work in the AI Age》报告（2026-11-10） 【今日行动】今天花 30 分钟做两件事：第一，在 ChatGPT Business Hub（beta）上为自己的产品或服务创建一个商家资料，写好 5 条客户最高频问题的问答并提交认证，抢第一波 ChatGPT 内商家曝光；第二，在 Upwork 上筛 10 个 AI 相关招聘（移动开发、视频与动画类优先），记录客户实际预算区间与任务组合，验证“AI 生成视频+剪辑+动效”打包服务的需求是否真实——这是今日机会… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-11.html</description>
 </item>
 </channel>
 </rss>

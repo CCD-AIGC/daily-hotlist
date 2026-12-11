@@ -1,6 +1,6 @@
 {
   "title": "CCD-AIGC daily-hotlist API 目录",
-  "updated_at": "2026-12-10T21:28:25+08:00",
+  "updated_at": "2026-12-11T21:28:22+08:00",
   "base": "https://ccd-aigc.github.io/daily-hotlist",
   "endpoints": {
     "feed": "feed.xml",
@@ -24,39 +24,39 @@
   },
   "series": {
     "ai-intel": {
-      "latest_data": "data/ai-intel-2026-12-10.json",
-      "latest_archive": "archive/ai-intel-2026-12-10.html",
-      "latest_date": "2026-12-10"
+      "latest_data": "data/ai-intel-2026-12-11.json",
+      "latest_archive": "archive/ai-intel-2026-12-11.html",
+      "latest_date": "2026-12-11"
     },
     "repo-radar": {
-      "latest_data": "data/repo-radar-2026-12-10.json",
-      "latest_archive": "archive/repo-radar-2026-12-10.html",
-      "latest_date": "2026-12-10"
+      "latest_data": "data/repo-radar-2026-12-11.json",
+      "latest_archive": "archive/repo-radar-2026-12-11.html",
+      "latest_date": "2026-12-11"
     },
     "content-radar": {
-      "latest_data": "data/content-radar-2026-12-10.json",
-      "latest_archive": "archive/content-radar-2026-12-10.html",
-      "latest_date": "2026-12-10"
+      "latest_data": "data/content-radar-2026-12-11.json",
+      "latest_archive": "archive/content-radar-2026-12-11.html",
+      "latest_date": "2026-12-11"
     },
     "ai-news": {
-      "latest_data": "data/ai-2026-12-10.json",
-      "latest_archive": "archive/ai-2026-12-10.html",
-      "latest_date": "2026-12-10"
+      "latest_data": "data/ai-2026-12-11.json",
+      "latest_archive": "archive/ai-2026-12-11.html",
+      "latest_date": "2026-12-11"
     },
     "executives": {
-      "latest_data": "data/executives-2026-12-10.json",
-      "latest_archive": "data/executives-2026-12-10.json",
-      "latest_date": "2026-12-10"
+      "latest_data": "data/executives-2026-12-11.json",
+      "latest_archive": "data/executives-2026-12-11.json",
+      "latest_date": "2026-12-11"
     },
     "hotlist": {
-      "latest_data": "data/2026-12-10.json",
-      "latest_archive": "archive/2026-12-10.html",
-      "latest_date": "2026-12-10"
+      "latest_data": "data/2026-12-11.json",
+      "latest_archive": "archive/2026-12-11.html",
+      "latest_date": "2026-12-11"
     },
     "tracker": {
-      "latest_data": "data/tracker-2026-12-10.json",
+      "latest_data": "data/tracker-2026-12-11.json",
       "latest_archive": "tracker.html",
-      "latest_date": "2026-12-10"
+      "latest_date": "2026-12-11"
     }
   },
   "note": "hotlist / tracker 是原始榜单，不进主源；这里只给原始 data 文件链接，不复制其内容。"

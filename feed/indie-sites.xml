@@ -6,7 +6,23 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Wed, 09 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] Kilo Desktop（kilo.ai）— 开源桌面 AI 工作区：在一个窗口并排运行多个编码智能体，处理代码与数据，每会话独立 git worktree，可审阅…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-11.html</link>
+<guid isPermaLink="false">indie-20261211-00</guid>
+<pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 1；开源桌面 AI 工作区、一个窗口并排跑多个编码 agent、每会话独立 git worktree 是真痛点，500+ 模型无加价是明确卖点；注意 Kilo Code 本体为已有的开源 VS Code 智能体项目，本次为桌面端新产品上新，非全新首发。</description>
+</item>
+<item>
+<title>[新站 跟进] Bond（bondapp.io）— 面向高管的 AI 首席幕僚：接入 Gmail、日历、Slack 等工具后学习公司工作方式，把分散任务整理为可自行更新、自行执行的…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-11.html</link>
+<guid isPermaLink="false">indie-20261211-01</guid>
+<pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 2；面向高管的 AI 首席幕僚是真痛点，接 Gmail / 日历 / Slack 后把分散任务整理为可自行更新执行的待办清单是明确卖点；YC 背书、团队含 YC 总裁 Garry Tan，关注度有加成，但高管客群获客成本高、留存待验证。</description>
+</item>
 <item>
 <title>[新站 跟进] Solid（solid.tech）— 给 AI agent 配自己的电脑、账号与预算：接活后自己选机器、注册账号、付费采购，把长任务端到端做完；面向中小企业，按预算…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-10.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Fri, 27 Nov 2026 04:06:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 4；“AI 时代网站被怎么读懂”切中 Agent 可见性新需求，免费评分无需注册即可试；注意域名经 curl 验证可打开（200），页面为 JS 渲染、付费档未逐项核实。</description>
-</item>
-<item>
-<title>[新站 跟进] MyClaw 3.0（myclaw.ai）— 托管版 OpenClaw 团队：在云端常开电脑上跑 OpenClaw / Claude Code / Codex 等 …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-26.html</link>
-<guid isPermaLink="false">indie-20261126-00</guid>
-<pubDate>Thu, 26 Nov 2026 04:15:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 1；“把 OpenClaw 变成不用自己搭服务器的常开团队”是明确痛点，与本期 02 节 OpenClaw 信号同线；注意 3.0 是托管版、credits 消耗与留存未验证，先看口碑。</description>
-</item>
-<item>
-<title>[新站 跟进] Airbot（airbot.ai）— 住在 WhatsApp / iMessage 里的个人首席幕僚：每晚扫邮箱、日历、通话与 CRM，早上先发消息告诉你什么最重要…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-26.html</link>
-<guid isPermaLink="false">indie-20261126-01</guid>
-<pubDate>Thu, 26 Nov 2026 04:15:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 2；“它先发消息找你”反转了助手被动等问的模式，WhatsApp 内审批是亮点；注意 Airspeed 是已有公司、Airbot 是其新产品，SOC 2 / GDPR / HIPAA 合规为公司自述，未独立核实。</description>
 </item>
 </channel>
 </rss>

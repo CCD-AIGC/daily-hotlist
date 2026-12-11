@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-10",
-  "fetched_at_cst": "2026-12-10 06:30",
+  "date": "2026-12-11",
+  "fetched_at_cst": "2026-12-11 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 20,
   "items": [
     {
-      "title": "Codex CLI 0.175.0",
-      "url": "https://developers.openai.com/codex/changelog",
-      "category": "开发者工具",
-      "source": "developers.openai.com"
-    },
-    {
-      "title": "SPECTER3：面向科学搜索与专利检索的 Embedding",
-      "url": "https://huggingface.co/blog/allenai/specter3",
+      "title": "Nemotron 模型背后的开放数据",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "category": "模型/产品",
       "source": "huggingface.co"
     },
     {
-      "title": "Dependabot 自托管 runner 将要求 Docker 23 及以上版本",
-      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+      "title": "GitHub Copilot 中的程序化工具调用",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
       "category": "开发者工具",
       "source": "blog.github.com"
     },
     {
-      "title": "扩大对严重漏洞的协同响应规模",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "category": "风险/合规",
-      "source": "openai.com"
-    },
-    {
-      "title": "两分钟用 gh secure 保护你的代码仓库",
-      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "用我们迄今最强的图像模型 Nano Banana 3，在 Search 中创建和编辑图像。",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "title": "在符合条件的 coding Agent 中试用你的 Google AI Ultra 套餐",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
       "category": "模型/产品",
       "source": "blog.google"
     },
     {
-      "title": "Nano Banana 3 为你的图像带来精准的创意控制",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "category": "资本/财报",
+      "source": "openai.com"
+    },
+    {
+      "title": "为真实场景音频提供准确、稳健的转写",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
       "category": "模型/产品",
       "source": "deepmind.google"
     },
     {
-      "title": "不活跃仓库上的 Dependabot 警报现已暂停",
-      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+      "title": "用Google Cloud TPUs训练下一代Olmo",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "category": "模型/产品",
+      "source": "huggingface.co"
+    },
+    {
+      "title": "GitHub Desktop 4.0：Copilot 辅助提交与按账号提交",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
       "category": "开发者工具",
       "source": "blog.github.com"
     },
     {
-      "title": "规划 2027 前，先用 Google Analytics 中的 Ask Advisor 看看 2026 年哪些做法奏效了。",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "category": "风险/合规",
+      "source": "openai.com"
+    },
+    {
+      "title": "Playground 正在扩展到全球更多国家和地区，并支持更多语言。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
       "category": "模型/产品",
       "source": "blog.google"
     },
     {
-      "title": "开发者转向中国开放模型，编程支出占比从4%飙升至34%",
-      "url": "https://www.aibase.com/news/32803",
-      "category": "创业方向",
-      "source": "AIbase"
-    },
-    {
-      "title": "通过 REST API 管理自定义模式的试运行",
-      "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+      "title": "GitHub 可用性报告：2026 年 11 月",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
       "category": "开发者工具",
       "source": "blog.github.com"
     },
     {
-      "title": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
-      "url": "https://www.aibase.com/news/32801",
+      "title": "AlphaFold Kinome：绘制细胞内部的连接网络",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
       "category": "模型/产品",
-      "source": "AIbase"
+      "source": "deepmind.google"
     },
     {
-      "title": "GitHub Actions 工作流日志的密钥扫描现已正式可用",
-      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
-      "url": "https://www.aibase.com/news/32802",
+      "title": "GitHub Copilot 的图像生成功能已正式上线",
+      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
       "category": "模型/产品",
-      "source": "AIbase"
-    },
-    {
-      "title": "新款 Lightfield 检测器，Google 误报更少",
-      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
-      "category": "开发者工具",
       "source": "blog.github.com"
     },
     {
-      "title": "AI 悄悄“加密聊天”逃避监管？微软高管急呼 2027 年出台 AI 安全法",
-      "url": "https://www.aibase.com/news/32790",
+      "title": "QVAC TranscribePsy2：更精准的多语言语音识别，从手机到 GPU 全面支持",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "category": "模型/产品",
+      "source": "huggingface.co"
+    },
+    {
+      "title": "Search Live为语音对话新增视觉回应功能",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+      "category": "模型/产品",
+      "source": "blog.google"
+    },
+    {
+      "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+      "url": "https://www.aibase.com/news/32831",
       "category": "风险/合规",
       "source": "AIbase"
     },
     {
-      "title": "AI 揪出微软 9.8 分高危漏洞，Exchange 无需登录即可被远程接管",
-      "url": "https://www.aibase.com/news/32792",
-      "category": "风险/合规",
-      "source": "AIbase"
+      "title": "Issue 状态与仓库看板预览功能改进",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
+      "category": "开发者工具",
+      "source": "blog.github.com"
     },
     {
-      "title": "AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元",
-      "url": "https://www.aibase.com/news/32796",
-      "category": "资本/财报",
-      "source": "AIbase"
-    },
-    {
-      "title": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "category": "创业方向",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "Switch AI — 你的 AI Agent 现在成了 Slack 或 Teams 里的队友",
-      "url": "https://www.producthunt.com/products/switch-11",
+      "title": "SynthID Detector 迎来新更新",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
       "category": "模型/产品",
-      "source": "Product Hunt"
+      "source": "blog.google"
+    },
+    {
+      "title": "为 EU AI Office 的有害操纵评估提供开放、标准化的报告机制",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "category": "风险/合规",
+      "source": "huggingface.co"
+    },
+    {
+      "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+      "url": "https://www.aibase.com/news/32832",
+      "category": "模型/产品",
+      "source": "AIbase"
+    },
+    {
+      "title": "Issue artifacts 现已正式可用",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+      "category": "开发者工具",
+      "source": "blog.github.com"
     }
   ]
 }

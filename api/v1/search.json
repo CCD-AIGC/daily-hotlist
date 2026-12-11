@@ -1,7 +1,231 @@
 {
-  "generated_at": "2026-12-10T21:28:25+08:00",
-  "count": 1097,
+  "generated_at": "2026-12-11T21:28:22+08:00",
+  "count": 1129,
   "items": [
+    {
+      "id": "content-radar-20261211-00",
+      "title": "[内容雷达 88分] 六人复联 / Eravamo In 6 Avengers — 值得低成本试",
+      "summary": "新登顶：新上榜即登顶第 1，24 小时内 43 个账号、AI 占比 88%，为本期榜首；但最火一支仅约 4.2 万播放，说明刚起势、尚未跑出大爆款。本土化切口：换成“六人复联”：六人合影 + 复联造型，配中文文案“我们六个，就是复仇者”；梗源为意大利语“Eravamo in 6”（我们六个人），别照搬原文。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "content-radar-20261211-01",
+      "title": "[内容雷达 88分] 冰蓝雪花人像 / Icy Blue Snowflake AI — 值得低成本试",
+      "summary": "升至第 2：24 小时内 32 个账号、AI 占比 93%。本土化切口：换成“掌心吹雪”：自己的照片 + 冰蓝毛衣、掌心吹出闪光雪花，配中文文案“冬天，把雪捧在手心”；抖音今日热搜已有圣诞出片刷屏，冬季氛围正当时。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "content-radar-20261211-02",
+      "title": "[内容雷达 88分] 卡车掉箱 / Box Falling Off Truck — 值得低成本试",
+      "summary": "升至第 7：24 小时内 28 个账号、AI 占比 98%，最火一支 380 万播放。本土化切口：换成“卡车掉箱”：卡车照片 + 掉落的箱子，配中文文案“箱子自己跳车了”；路上突发状况梗在国内短视频常青。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "content-radar-20261211-03",
+      "title": "[内容雷达 87分] 街区版我 / Mi Version Barrio — 值得低成本试",
+      "summary": "新进第 6：24 小时内 29 个账号、AI 占比 95%，最火一支 260 万播放为本期最火一支。本土化切口：换成“街区版我”：自己的照片 + 街头造型，配中文文案“街区版的我，也挺能打”；梗源为西语“Mi versión barrio”，别照搬原文。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "content-radar-20261211-04",
+      "title": "[内容雷达 85分] 雪地蹦床弹飞 / Snow Trampoline — 值得低成本试",
+      "summary": "新格式：新上榜第 8，24 小时内 27 个账号、AI 占比 88%。本土化切口：换成“雪地蹦床”：自己的照片 + 雪地蹦床场景，配中文文案“弹一下，冬天就飞起来了”；抖音今日热搜已有冬季出片刷屏，雪景正当时。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "content-radar-20261211-05",
+      "title": "[内容雷达 84分] 地铁拉巴姆巴 / La Bamba Subway — 值得低成本试",
+      "summary": "新进第 4：24 小时内 30 个账号；但 AI 占比仅 56%，近半为真人实拍，AI 版证据弱于榜首。本土化切口：换成“地铁热舞”：自己的照片 + 地铁场景，配中文文案“地铁一响，舞王登场”；公共场合热舞梗在国内短视频常青。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "content-radar-20261211-06",
+      "title": "[内容雷达 84分] 把旧我留在 2026 / Leaving My Old Self In 2026 — 值得低成本试",
+      "summary": "新格式：新上榜第 5，24 小时内 30 个账号；与“2026 再见，2027 你好”同题簇、不同切口（告别旧我 vs 跨年同框）。本土化切口：换成“把旧我留在 2026”：自己的两张照片拼成告别与走向，配中文文案“旧我留在 2026，新我走向 2027”；年终限定，宜本周内试。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "indie-20261211-00",
+      "title": "[新站 跟进] Kilo Desktop（kilo.ai）— 开源桌面 AI 工作区：在一个窗口并排运行多个编码智能体，处理代码与数据，每会话独立 git worktree，可审阅…",
+      "summary": "PH 日榜第 1；开源桌面 AI 工作区、一个窗口并排跑多个编码 agent、每会话独立 git worktree 是真痛点，500+ 模型无加价是明确卖点；注意 Kilo Code 本体为已有的开源 VS Code 智能体项目，本次为桌面端新产品上新，非全新首发。",
+      "category": "AI独立站",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "indie-20261211-01",
+      "title": "[新站 跟进] Bond（bondapp.io）— 面向高管的 AI 首席幕僚：接入 Gmail、日历、Slack 等工具后学习公司工作方式，把分散任务整理为可自行更新、自行执行的…",
+      "summary": "PH 日榜第 2；面向高管的 AI 首席幕僚是真痛点，接 Gmail / 日历 / Slack 后把分散任务整理为可自行更新执行的待办清单是明确卖点；YC 背书、团队含 YC 总裁 Garry Tan，关注度有加成，但高管客群获客成本高、留存待验证。",
+      "category": "AI独立站",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-20261211-00",
+      "title": "[GitHub雷达 78分] tiann/iDroid — 在安卓手机上原生跑未修改的 iOS 用户空间，直达主屏幕，无需 root 与 CPU 模拟",
+      "summary": "4602★ · AF22 分片 2,205 → 本轮 4,602，约16h +2,397；AF24 4,267 → 本轮 +335/约4h，速率回落（+145/h → +84/h）；P1已确认；创建 2026-12-09 · 上手：需 8GB 内存 + 50GB 空间，仅特定机型/固件，WIP，门槛高",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-20261211-01",
+      "title": "[GitHub雷达 89分] ccch1mneyyy/dsh-Go — DeepSeek Harness 装进口袋：手机本机运行 dsh，也能遥控电脑",
+      "summary": "44009★ · AF21 41,819 → 本轮 44,009，约22h +2,190（约 +100/h）；DT07 39,600 → 本轮 +4,409，pace 约 +1,080/日；P1已确认；ossradar 当日第 3 位 +923 · 上手：手机安装 APK 或 Go 编译，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-20261211-02",
+      "title": "[GitHub雷达 89分] magnitudedev/magnitude — 开源推理引擎：模型分摊到 GPU/RAM/SSD，跑在日常 Mac/PC",
+      "summary": "16310★ · 24h +1,646（基线核实）；Trending 本版第 2 位；P1已确认；创建 2026-06-12，老仓复活 · 上手：下载安装，文档齐全，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-20261211-03",
+      "title": "[GitHub雷达 90分] wrong-nebula/sculta — 1.2 MB 纯 Rust 3D 建模引擎，供 AI agent 调用：B-rep 建模 + CLI + …",
+      "summary": "17345★ · 24h +1,618（基线核实）；ossradar 当日第 1 位 +1.2k；P1已确认；创建 2026-12-02 · 上手：cargo 安装或下载预编译包，MCP 一键接入 agent，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-20261211-04",
+      "title": "[GitHub雷达 88分] HKUDS/Game-Anything — 边玩游戏边学任何东西：游戏化学习 + agentic 强化学习环境",
+      "summary": "5743★ · 24h +1,148（基线核实），破 5,000 总星；ossradar 当日第 4 位 +897；P1已确认；创建 2026-12-06 · 上手：JavaScript，npm 安装，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-20261211-05",
+      "title": "[GitHub雷达 87分] langbot-app/LangBot — 生产级多平台智能机器人开发平台：AI 在聊天软件里干活",
+      "summary": "21642★ · 24h +1,088（基线核实）；Trending 本版第 1 位；创建 2022-12-07，老仓复活 · 上手：多平台部署配置，文档齐全，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-20261211-06",
+      "title": "[GitHub雷达 86分] PurpleDoubleD/locally-uncensored — 桌面一体本地 AI 工作室：聊天、图片与视频生成、编码 agent，全本地运行",
+      "summary": "7249★ · 24h +1,012（基线核实）；Trending 本版第 12 位；ossradar 当日第 5 位 +647；创建 2026-03-24 · 上手：下载安装包，Windows/Linux 一键运行，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-20261211-07",
+      "title": "[GitHub雷达 92分] microsoft/FreeHand — 微软官方 agent harness：一个 bash 工具 + 约 200 词提示词，决策权交给模型自己管理…",
+      "summary": "9764★ · 24h +532（基线核实）；ossradar 当日第 16 位 +353；P1已确认；创建 2026-11-17 · 上手：克隆即用，Python 环境，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-20261211-08",
+      "title": "[GitHub雷达 85分] mxhm11cr/WSM — 在 Windows 桌面上跑 macOS 应用",
+      "summary": "6925★ · 24h +437（基线核实）；AF24 6,786 → 本轮 +139/约4h ≈ +35/h，加速；P1已确认；创建 2026-12-02 · 上手：下载安装包，Windows 上一键运行，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-20261211-09",
+      "title": "[GitHub雷达 89分] RinDig/icm-architect — Agent skill：把任何流程、想法或问题设计成可解释的上下文方法论",
+      "summary": "10941★ · 24h +395（基线核实）；P1已确认；创建 2026-07-18，老仓复活 · 上手：技能文件复制进 agent 配置即用，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-new-20261211-02",
+      "title": "[GitHub雷达 82分] sai2fast/zword — 面向 AI agent 的逆向工程引擎：秒级反编译整个二进制",
+      "summary": "面向 AI agent 的逆向工程引擎：秒级反编译整个二进制",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-new-20261211-03",
+      "title": "[GitHub雷达 84分] QwinkleTee/fastsh — Windows 原生命令运行器 + 智能网页提炼 + MCP 服务器",
+      "summary": "Windows 原生命令运行器 + 智能网页提炼 + MCP 服务器",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "repo-radar-new-20261211-04",
+      "title": "[GitHub雷达 82分] shengshu-ai/Vidu-S3 — 生数 S3 官方开源：实时交互视频生成",
+      "summary": "生数 S3 官方开源：实时交互视频生成",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ai-intel-20261211-00",
+      "title": "英伟达 10-Q 在截止前 49 分钟提交，无重述；第二天 NVDA 跌 5.46%：英伟达于美东 12 月 9 日 1…",
+      "summary": "交卷排除了最坏的结局（纳斯达克 deficiency notice），但没解决任何实质问题：内控重大缺陷未修复、台湾交付罚款“可能重大”、三起联邦调查并行——市场第二天用 -5.46% 投了票，说明投资者认为“交上卷子”只是第一关。",
+      "category": "AI商业情报",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ai-intel-20261211-01",
+      "title": "Nscale 暂停数据中心建设，与 Anthropic 446 亿美元协议生变：据 MarketWatch 12 月 1…",
+      "summary": "neocloud 模式的脆弱性第二次写进交易失败里：12 月 9 日 Nscale 宁可放弃 16.5 亿美元的收购也要保现金，12 月 10 日直接停建工地——算力租赁的商业模式在“高利率 + 芯片跌价”面前比想象中脆弱。紧接着要看的是 CoreWeave、Nebius 等同行是否也收缩。",
+      "category": "AI商业情报",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ai-intel-20261211-02",
+      "title": "Conduct：1 亿美元融资、13.5 亿美元估值，半年涨 4.5 倍：前 Palantir 高管创办的 Conduc…",
+      "summary": "“AI 帮大企业理解自己的代码”是 AI 编程的下一个战场：写代码的工具在卷价格，但大企业真正的痛点是“几十年的老代码谁都不敢动”——这个场客单价高、替换成本高，客户付得起钱。",
+      "category": "AI商业情报",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ai-intel-20261211-03",
+      "title": "Karta：5000 万美元 B 轮，WhatsApp AI concierge + 跨境信用卡：迈阿密金融科技公司 K…",
+      "summary": "AI concierge 第一次有了人效比数字：4 人团队服务约 2 万持卡人，传统发卡行做同样的事要 50–80 名客服代表——“AI 客服先行”的打法把服务成本压到传统模式的零头，再把省下的钱变成获客优势。",
+      "category": "AI商业情报",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ai-intel-20261211-04",
+      "title": "AgentPhone：450 万美元种子轮，给 AI Agent 办电话号码：AgentPhone 12 月 9 日宣布…",
+      "summary": "Agent 正在获得“打电话的能力”：以前 Agent 只能在应用里干活，现在可以直接给人打电话、发短信——通信是 Agent 与现实世界的最后一公里，也是“Agent 能可靠花钱”的前置条件。",
+      "category": "AI商业情报",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ai-intel-20261211-05",
+      "title": "Rive：1250 万美元种子轮，前 SAP 团队做工业 AI：工业 AI 公司 Rive 12 月 10 日宣布完成 …",
+      "summary": "工业 AI 的付费方是“停一天就损失几千万”的工厂与数据中心——这种客户不计较价格，只计较停机时间。前 SAP 团队的背景意味着他们懂企业软件的付费逻辑，不只懂模型。",
+      "category": "AI商业情报",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ai-intel-20261211-06",
+      "title": "World Mechanics：3000 万美元 pre-seed，a16z 领投做物理 AI 可解释性：World M…",
+      "summary": "机器人与物理 AI 的下一个卡点不是算力，而是“出事后谁负责”：一台机器人把东西撞坏了，保险公司、监管与客户都要一个解释——可解释性工具是这个问题的前置条件。a16z 在 pre-seed 阶段下注 3000 万美元，说明这个卡点已经被看到。",
+      "category": "AI商业情报",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ai-intel-opp-20261211-00",
+      "title": "[AI商业情报 机会 78分] 卖“后量子迁移（PQC）咨询与加密盘点”服务给中型企业",
+      "summary": "QIZ 12 月 7 日拿 1900 万美元 A 轮（累计 3600 万美元）、25+ 企业客户、FedRAMP Moderate 已获批——“加密盘点”这个品类 5 天内从政策变成付费产品；NSA 12 月 2 日迁移令、8 家科技公司 12 月 3 日联合背书、NIST 2030/2035 时间表写死，企业不知道自己的系统里哪里还在用 RSA/ECC，也没人帮它们排优先级；12 月 8 日 Anthropic 更新使用政策、禁止用 Claude 从事破解广泛使用密码学的工作——政策信号正在变成对客户的硬规则",
+      "category": "AI商业情报",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ai-intel-opp-20261211-01",
+      "title": "[AI商业情报 机会 75分] 做“AI 员工”的垂直行业版：不做通用同事，做一个行业的熟手",
+      "summary": "Viktor 证明通用 AI 员工能收到钱（5000 万美元年化收入、8 万+ 团队、20 亿美元估值），但它住在 Slack/Teams 里、做的是通用任务；垂直行业的任务（报税季的凭证整理、律所的证据开示、电商的退换货全流程）需要行业知识与合规口径，通用 Agent 做不好；12 月 9 日两个新证据：Hercules 拿 4100 万美元 A 轮做“AI 造业务软件”（CRM/ERP/供应链），谷歌推出“minis”同事型 Agent（自带 Workspace 账号）——垂直/工作流 Agent 的付费证据从 4 个变成 6 个。12 月 10 日两个新证据：Conduct 拿 1 亿美…",
+      "category": "AI商业情报",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ai-intel-opp-20261211-02",
+      "title": "[AI商业情报 机会 66分] 做“Agent 可读的支付与结算”服务：帮商家接住 Agent 的订单",
+      "summary": "Agent 正在获得花钱的能力：Chainalysis 12 月 7 日约 1 亿美元收购 Gen Labs（Agent 加密支付），AWS 11 月让 Agent 用美元按次购买 x402 产品、结算进 AWS 账单（Tavily 首批卖家）；但绝大多数商家的结账流程是给人设计的，Agent 多耗 45 倍 token 也未必能完成一次购买（Ora 的数据）。12 月 8 日黑五复盘给了第一个硬数字：代理完成的购买不足交易量的 0.5%（Adyen 经 CNBC），Visa 基准测试中 22 个 AI 购物助手 42.8% 的测试失败；同日 Brex 收购 Logic（Agent 可靠性），…",
+      "category": "AI商业情报",
+      "date": "2026-12-11"
+    },
     {
       "id": "content-radar-20261210-00",
       "title": "[内容雷达 89分] 彩虹呼吸 / Rainbow Breath — 值得低成本试",
