@@ -451,8 +451,18 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-12",
+   "file": "research/2026-12-12-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-06 至 2026-12-12，87 条唯一 URL（引擎标 recent 62 条，本版新增 59 条），状态 partial；不做大公司也是一门生意——杭州 7 人无办公室的 Grow 健康 App 年收入上千万元、10 万订阅用户（2025 年 6 月报道口径，文章转述），只拿过 50 万元个人投资、拒绝扩团队，98 元年费乘 10 万订阅就是账本；管 Agent 成为新品类——Product Hunt 日榜第一的 Mira 一个订阅打通所有模型、Agent 指挥 Agent（十来人团队 60 天 792 个构建版本，文章转述），V2EX 同日有人把 Claude/Codex/DeepSeek 额度做成 iOS 仪表盘；卖 MCP 是薄生意——连接器与调用量定价权蒸发，值钱的是专有数据授权、工作流治理与保留运营记录（Bloomberg / ServiceNow 为样板）；平台说关就关——Meta 12 月 14 日起把 Instinct、Twin 等第三方个人 Agent 移出 WhatsApp（欧洲/巴西/土耳其因监管例外），Instinct 转 RCS 与自有 App，Meta 自家 Muse 已 3500 万下载、690 万日活（Sensor Tower）；GitHub 池继续涨 Agent 基建——morluto/rea 池记一日 +1,031 星（496,625 星现核）、dsh-our-free-model 现核 97,251 星（池记 83,096 明显滞后）、pingdotgg/t3code 现核 96,990 星、NVIDIA/auto-ontology 现核 19,943 星；风险：头条本轮 10 条 recent 全是一人公司泛指南（98 年小伙月入 30 万等数字未经核实、不采信），百度 7 条与知乎 10 条全部 unknown 只作背景，微博引擎 error、抖音/小红书引擎 partial；B站官方热门 50 条 3 条 AI 命中、每日榜 50 条 5 条 AI 命中（全是 AI 影视/动画/整活），抖音 49 条 1 条 AI续写炎帝，小红书发现页 30 条 0 命中、TikTok 2 条 0 命中。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }
