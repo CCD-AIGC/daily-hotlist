@@ -1,0 +1,426 @@
+{
+ "aihot_signals": [
+  {
+   "date": "2026-12-12",
+   "item": "OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音",
+   "signal": "新模型信号：GPT-6.3 Astra 首次可直接感知动态画面与声音，能将语气变化或画外音与屏幕内容关联，视频和动画生成与编辑有大幅提升（OpenAI 自述）；Plus/Pro/Business 用量较 GPT-6.2 Astra 增至 3 倍。视频理解与编辑门槛可能下降，配方待实测；视频生成仍以 Veo 3.1 / Kling 3.0 / Seedance 2.5 为主。",
+   "source": "https://aihot.news/items/mnypfsrt66aj617to4qwafaxz"
+  },
+  {
+   "date": "2026-12-12",
+   "item": "Midjourney 发布 V9 图像模型并开放老用户试用",
+   "signal": "新模型信号：Midjourney V9 图像模型发布、老用户可试用（当前热点第 8，12-12 03:43 最新进展）；生图环节的质量与一致性可能抬高“一图流”与人像滤镜类格式的出图质量，配方待实测。",
+   "source": "https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi"
+  },
+  {
+   "date": "2026-12-11",
+   "item": "Thinking Machines Lab 开源 Inkling 2 Mini Base 基础模型",
+   "signal": "新模型信号：Inkling 2 Mini 的预训练基础检查点以 Apache 2.0 开放，可在 Tinker 上采样或做 LoRA 微调；角色训练与后训练实验的门槛下降，与视频格式无直接关系，记为工具侧观察。",
+   "source": "https://aihot.news/items/cbntyjcnhbjj5174qxir719by"
+  }
+ ],
+ "backtest": {
+  "conclusion": "按格式级滞后约 4–5 周算，10 月初海外起势的 CCTV 历史 / 灵异版，本应在 11 月初就进入国内观察池；本雷达若当时已运行，武松打虎可提前约 1 个月进入“值得低成本试”名单，而不是等国内报道后再追。",
+  "note": "用户原说法“一个多月前在海外就开始火了”在格式层面成立：AI CCTV 格式 2025 年 7 月动物版已火，2026 年 10 月初历史 / 灵异版在海外起势；但武松打虎这一条本身海外出现（11-07）只比国内报道（11-09）早约 2 天。机会不在跟拍同一条，而在格式刚在海外起势时就搬运与本土化。",
+  "timeline": [
+   {
+    "date": "2025-07",
+    "event": "AI CCTV 动物版（兔子蹦床）TikTok 爆火，格式起源（KreatorFlow 指南）"
+   },
+   {
+    "date": "2026-10-07",
+    "event": "“CCTV AI Trend”教学贴发布（IG @naise_ai，Seedance 2.5 / Flow 工作流）"
+   },
+   {
+    "date": "2026-10-13",
+    "event": "特朗普与老虎 AI 视频（Truth Social @realDonaldTrump）"
+   },
+   {
+    "date": "2026-10-19",
+    "event": "约克郡老虎袭击疑似 AI 造假事件发酵"
+   },
+   {
+    "date": "2026-10-21",
+    "event": "多机位深夜 CCTV 灵异合集（IG，画面时间戳 10-21）"
+   },
+   {
+    "date": "2026-11-07",
+    "event": "武松打虎“CAM 05 景阳冈”剪辑出现在海外 FB / IG（检索到的最早海外帖）"
+   },
+   {
+    "date": "2026-11-09",
+    "event": "半月谈、新京报集中报道“古早监控”走红，国内出圈"
+   },
+   {
+    "date": "2026-11-10",
+    "event": "封面评论等持续跟进，讨论真假边界"
+   }
+  ],
+  "title": "武松打虎回测：格式级滞后约 4–5 周，单条滞后约 2 天"
+ },
+ "channel_health": {
+  "Bilibili / 抖音热榜（repo data）": "正常：data/2026-12-12.json（Bilibili 50，05:00 快照；抖音 49 条，官方公开 API）；06:15 晨间快照 100 条复核，AI 条目一致（#2/#8/#10/#16/#18/#22/#24，晨间另见 #63/#71/#99）",
+  "Bilibili 晨间快照（shared-snapshots）": "采用：bilibili-popular-morning.json（06:15 CST 快照，100 条）；与 repo 05:00 快照 AI 条目一致",
+  "GitHub 共享快照（shared-snapshots）": "正常：github-pool-snapshot.json 抓取于 06:10 CST，出刊时 <90 分钟；池内 319 仓今日新入池 5 个（maobao-ai/banana3-25d-parallax、google/anneal、KKKKhazix/khazix-skills、weave-os/router、skuza-oss/vodka，均为代码仓库、无独立站域名，未入表）",
+  "Hacker News 前页": "正常：前页 ≥300 分条目中无 AI 独立站（OpenFace 804 分为开源模型档案站、GPT-6.3 Astra 800 分为 OpenAI 产品、DeepSeek IPO 436 分为新闻），未入表",
+  "Product Hunt 日榜": "正常（browser.open 读取）：12-11 日榜；第 1 Altertable.ai、第 3 Nico；第 2 Claude Duet 与第 4 Claude Explore 为 Anthropic 产品、第 5 Qwen-SVG 为阿里模型，均未入表；入表 2 站；票数未在读取页显示，未写票数",
+  "V2EX 分享创造": "失败：/go/creative curl 返回 200 但未解析出帖子列表（20KB 正文，0 个 topic-link），连续第十七日未从 V2EX 猎取",
+  "videosi.io/trending": "正常（browser.open 读取）：/trending/（12-11 版）：新收录 Forgot Where I Put the Meat AI、Funny AI Dance、AI Baby Chaos Video、I'm Rich, You're Poor AI；其一入选本期格式，其余记入观察池",
+  "TrendTemplate": "正常（browser.open 读取）：2026-12-11 版已定榜；Fullychop Takis 由第 16 升至榜首第 1、Soy Adicto Al Peligro 新上榜第 3、Lefty Gunplay 新上榜第 10；Eravamo In 6 Avengers、Middle Finger Jumping 跌入降温榜",
+  "日报 REST（/api/v1/agent*）": "正常：/api/v1/agent/latest 200（过去 24 小时 20 条，以 GPT-6.3 Astra 发布、Claude 后台 computer use、Inkling 2 Mini Base 开源为主；与视频直接相关的为 GPT-6.3 Astra 动态画面与声音感知）；精选·产品 24 小时 6 条；当前热点 Top 10：GPT-6.3 Astra 第 1、Gemini 语音转写模型第 2、Google AI Ultra 试点第 3、Midjourney V9 第 8；curl 需加 --compressed，否则 406 compression required",
+  "日报 RSS（feed.xml / feed/daily.xml）": "未拉取：本期以 REST 为准"
+ },
+ "date": "2026-12-12",
+ "domestic_today": {
+  "bilibili_ai": "Bilibili 今日前 50（05:00 快照，06:15 晨间快照复核）：#2《日月双轮弹指改，“扎啤”二字逐家寻》（3,610,378 播放，昨日 #4 升 2 位）；#7《被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】》（2,160,341 播放，昨日 #3 降 4 位）；#9《【自制ai动画】聊斋系列之《陆判》（上）》（3,944,631 播放，昨日 #10 升 1 位）；#16《灭霸：我会找到完美时间线 - 《扎啤者联盟》【AI全民制作人】》、#17《MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】》、#22《《无礼治无理》1-4合集【AI月月抢位赛】》新进前 50。晨间快照 100 条内同一批 AI 条目（#2/#8/#10/#16/#18/#22/#24），另见 #63《灭悟空三陪白骨精【AI整活放映厅】》、#71《no ordinary life • 合集【AI全民制作人】》、#99《躲雨。然后遇到两个丈母娘。《春物》AI动画》。昨日 8 个格式今日均未进前 50。",
+  "douyin_ai": "抖音今日热搜（49 条，官方公开 API）：#9 AI续写炎帝在大千世界的故事为今日唯一 AI 条目；#27 一张照片回到小时候为怀旧照片刷屏，未标明 AI；其余以时政、航展、四六级与电竞为主。",
+  "note": "与昨日对比：今日新格式 7 个（Soy Adicto Al Peligro，12-11 首现、新上榜第 3、24 小时内 27 个账号、AI 占比 91%；Lefty Gunplay，12-11 首现、新上榜第 10、20 个账号、AI 占比仅 43%、最火一支 190 万播放；One Day I Will Be Just a Memory，12-11 首现、新上榜第 14、18 个账号、最火一支 140 万播放；Studio Backlight Filter AI Photo，12-11 首现、新上榜第 16、15 个账号、最火一支 120 万播放；Chiclona，12-11 首现、新上榜第 18、11 个账号、AI 占比 69%；Henry Danger Hood，12-01 首现、新上榜第 20、10 个账号、状态 Cooling；Home Alone New York Prank，12-01 首现、新上榜第 25、5 个账号）；Fullychop Takis 由昨日观察池（第 16）升至榜首第 1（28 个账号、AI 占比 86%）；La Bamba Subway 第 2（27 个账号、AI 占比 81%）；Leaving My Old Self In 2026 第 4（26 个账号）；The Box 第 5（26 个账号、AI 占比 100%）；Snow Trampoline 第 6（26 个账号）；Mi Version Barrio 第 7（25 个账号、AI 占比 100%、最火一支 290 万播放）；Icy Blue Snowflake 第 8（24 个账号、AI 占比 98%）；Rainbow Breath 第 9（23 个账号）；Box Falling Off Truck 第 12（20 个账号、最火一支 410 万播放）；Goodbye 2026 Welcome 2027 第 13（19 个账号、最火一支 150 万播放）；跌入降温榜：Eravamo In 6 Avengers（昨日第 1，今日降温榜仍有 28 个账号）、Middle Finger Jumping（昨日第 3，降温榜 31 个账号）、Elf on the Shelf Moving（降温榜 3 个账号）；轮换出本期 7 个（六人复联、冰蓝雪花人像、卡车掉箱、街区版我、雪地蹦床弹飞、地铁拉巴姆巴、把旧我留在 2026、中指跳跃中除彩虹呼吸与告别 2026 外的昨日格式，见上）。观察池另记：Chiclona（见上）、Happywan（第 11，20 个账号）、Couple Umbrella（第 15，16 个账号、AI 占比 96%）、Supermodel SZA Overlay（第 17，14 个账号）、Najha Hop（第 19，11 个账号）、Hugging A Person In Heaven（第 21，10 个账号）、Toy Car to Real Car（第 22，9 个账号、最火一支 620 万播放、状态 Cooling）、Arrest Filter（第 23，8 个账号、AI 占比 100%）、Baki Prisoners（第 24，7 个账号）、Forgot Where I Put the Meat AI（videosi 12-11 新收录第 1；11-08 起势，Just starting）、Funny AI Dance（videosi 12-11 新收录第 2；12-01 起势，Just starting）、AI Baby Chaos Video（videosi 12-11 新收录第 3；2026-05-20 起势，Past its peak）、I'm Rich, You're Poor AI（videosi 12-11 新收录第 4；12-02 起势，Just starting）、Ebrio de Amor AI（videosi 第 5；11-26 起势）、观察池其余格式与昨日相同：Shake It Off AI（11-25 首现，Just starting；三人地铁厅舞蹈，Taylor Swift《Shake It Off》）、Teach Me How to Dougie Dog AI（11-12 首现，Just starting；宠物版）、Drunk Santa AI（11-21 首现，Just starting；圣诞簇）、Banana Leaf Flying AI（11-21 首现，Just starting；香蕉叶飞行喜剧）、Baile de Rod y Odette AI（11-16 首现，Spreading；双人舞）、Bassa Sababa AI（11-20 首现，Spreading；动漫风）、2011 木星事件（11-22 首现，Just starting；伪纪录片 lore 梗）、哇，你跳得真好（AI 版 11-21 首现，Spreading；双人斗舞）、TXT Angel Bite AI（11-19 首现，Just starting；TXT 官方双人版 11-19 发布，截至 12-01 约 900 万播放，但翻拍多为真人实拍、截至 12-01 未见 AI 模板，AI 版证据不足）、DJ Cooking AI（11-24 首现，Just starting；猫版 11-28 约 23.5 万播放，人版均不足 5000 播放，证据弱）、Migos Avalanche AI（11-30 首现，Just starting；暂无播放量实证）、You're Gonna Work AI（05-27 首现，Just starting；《亢奋》台词梗，AI 版证据弱）、Two Shots of Vodka AI（11-11 首现，Just starting；2008 年烹饪梗回潮，证据弱）、Bubble Spotify Story（11-28 首现，Just starting；IG 动态贴纸类，非视频格式主线）。观察池其余格式与昨日相同：Hotel Lobby Dance AI（AI 版 11-29 才有新翻拍，待后续）、功夫火鸡（感恩节已过，本土化可迁至年夜饭整活）、爪机宠物（11 月宠物版回潮）、雪人舞（圣诞簇现剩雪人闺蜜一席）、WWE 摔角入场、乡村蝙蝠侠 / Desi Batman、Anone Daisuki、Villain AI、Tricycle Crash AI、Claw Machine AI、GTA 6 洗车任务、You Met Me at a Very Chinese Time、Come and Get It、Snowman Bestie、Cat Taekwondo、AI Letter Cutting ASMR、Big Guy AI、Hanukkah AI、Cold Feet Couple AI、Candle Reveal AI、Touch My Body、X 战警集结、上帝之手、November Rain、拳套敲脸、英雄放克点头舞、墨西哥翼龙、GTA 5 告别、LOVE 倒立、私人飞机下机、If I Was ChatGPT、Whoville、Your Next Opponent Is You、Reverse Hurdle、Tiger Transition、Clone Dance、8 Mile Rap Battle、火烈鸟漂浮、AI 被捕回眸、Hit the Road Dude、AI wall run、会说话的动物 / AI 宝宝、AI 精灵舞、AI 监控画面（已传入，模板可迁移到新题材）、巨浪、厄齐尔进球换脸、捉弄 AI 面试官、AI 雪花球、AI 歌曲变 MV、Guzarishon Pe AI、ATM Glitch AI、You Are Nice You Are Pretty AI、Airport Transition AI、Desi Batman 关联 Kirana Store AI / Sheru AI、Polska 跳舞、圣诞灯妻、奶牛妆、彩纸雨庆祝、感恩节火鸡舞、Deck the Halls 圣诞舞。",
+  "source": "repo data/2026-12-12.json（Bilibili 50，05:00 快照；抖音 49 条，官方公开 API；B站 06:15 晨间快照 100 条复核，AI 条目一致，晨间另见 #63/#71/#99）"
+ },
+ "formats": [
+  {
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-12.json 为准，06:15 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "domestic_first_seen": "未见",
+   "domestic_status": "未传入",
+   "format_en": "Fullychop Takis",
+   "lag": "升至榜首：海外 AI 版 11-23 起势、12-11 登顶第 1，国内热榜暂未出现；货架间反差换脸梗通用，窗口正开",
+   "name": "零食货架说唱舞 / Fullychop Takis",
+   "overseas_first_seen": "2026-11-26（TikTok；TrendTemplate；原片 2026-10-12）",
+   "overseas_heat": "TrendTemplate 2026-12-11：第 1 名（昨日第 16 升至榜首），24 小时内 28 个账号发 AI 版，AI 占比 86%，状态 Rising；最火一支约 68.9 万播放。指南页记原片为芝加哥说唱歌手 FullyChop 在便利店薯片货架间跳《Takis》的 15 秒片段（2026-10-12 发布，约 148 万播放），AI 版 11-23 起势。",
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "recipe": {
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片；手势与货架透视易变形，需重抽）",
+    "effect": "把自己的脸换进便利店零食货架间的说唱舞片段：一张照片生成",
+    "length": "9–15 秒",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站"
+   },
+   "score": 89,
+   "scores": {
+    "ease": 28,
+    "heat": 38,
+    "novelty": 23
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "升至榜首：昨日第 16、今日第 1，24 小时内 28 个账号、AI 占比 86%。本土化切口：换成“零食货架说唱舞”：自己的照片 + 便利店货架场景，配中文文案“最不像会说唱的人，在货架间说唱”；反差感是梗芯，选越不搭的人物越好。标注 AI 生成。"
+  },
+  {
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-12.json 为准，06:15 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "domestic_first_seen": "未见",
+   "domestic_status": "未传入",
+   "format_en": "Soy Adicto Al Peligro",
+   "lag": "新进前三：海外 12-11 首现即进第 3，国内热榜暂未出现；客厅民谣合唱梗可迁移，窗口刚开",
+   "name": "我对危险上瘾 / Soy Adicto Al Peligro",
+   "overseas_first_seen": "2026-12-11（TikTok；TrendTemplate；原片 2026-08）",
+   "overseas_heat": "TrendTemplate 2026-12-11：新上榜第 3 名，24 小时内 27 个账号发 AI 版，AI 占比 91%，状态 New；最火一支约 74.3 万播放。模板站记原片为客厅里手风琴伴奏唱 corrido《Me Dicen Ponchito》的手机片段，11 月 AI 版出现、12 月爆发。",
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "recipe": {
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片；口型与手风琴易变形，需重抽）",
+    "effect": "把自己的脸换进客厅手风琴伴奏的民谣演唱片段：一张照片生成",
+    "length": "6–10 秒",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站"
+   },
+   "score": 88,
+   "scores": {
+    "ease": 28,
+    "heat": 37,
+    "novelty": 23
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "新进第 3：24 小时内 27 个账号、AI 占比 91%。本土化切口：别照搬西语歌词，换成“客厅民谣合唱”：自己的照片 + 客厅 + 手风琴/二胡伴奏，配中文文案“我对热闹上瘾”；结构（客厅、伴奏者、主唱换脸）才是可搬的部分。标注 AI 生成。"
+  },
+  {
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-12.json 为准，06:15 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "domestic_first_seen": "未见",
+   "domestic_status": "未传入",
+   "format_en": "Rainbow Breath",
+   "lag": "留榜第 9：海外 12-11 首现（表内日期），国内热榜暂未出现；呼气出彩虹的人像特效通用",
+   "name": "彩虹呼吸 / Rainbow Breath",
+   "overseas_first_seen": "2026-12-11（TikTok；TrendTemplate）",
+   "overseas_heat": "TrendTemplate 2026-12-11：第 9 名，24 小时内 23 个账号发 AI 版，AI 占比 87%，状态 Peaking；主音效每天新增约 3.2 万条视频，最火一支约 71 万播放。",
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "recipe": {
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片；气息粒子易糊，需重抽）",
+    "effect": "人像呼出彩虹色气息的特效短片：一张照片生成",
+    "length": "6–8 秒",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站"
+   },
+   "score": 87,
+   "scores": {
+    "ease": 28,
+    "heat": 36,
+    "novelty": 23
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "第 9：24 小时内 23 个账号、AI 占比 87%，主音效日增约 3.2 万条，音效侧热度明显高于账号数。本土化切口：换成“彩虹呼吸”：自己的照片 + 呼出彩虹，配中文文案“把冬天呼成彩虹”；冬季出片氛围正当时。标注 AI 生成。"
+  },
+  {
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-12.json 为准，06:15 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "domestic_first_seen": "未见",
+   "domestic_status": "未传入",
+   "format_en": "One Day I Will Be Just a Memory",
+   "lag": "新上榜：海外 12-11 首现，国内热榜暂未出现；照片里的人碎成光点的年终怀旧梗，窗口与跨年重叠",
+   "name": "总有一天我只剩回忆 / One Day I Will Be Just a Memory",
+   "overseas_first_seen": "2026-12-11（TikTok；TrendTemplate）",
+   "overseas_heat": "TrendTemplate 2026-12-11：新上榜第 14 名，24 小时内 18 个账号发 AI 版，AI 占比 76%，状态 Peaking；最火一支约 140 万播放（本期新格式中最火一支最高）。",
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "recipe": {
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片；光点消散轨迹易糊，需重抽）",
+    "effect": "照片里的人碎裂成发光光点消散：一张照片生成",
+    "length": "6–8 秒",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站"
+   },
+   "score": 87,
+   "scores": {
+    "ease": 28,
+    "heat": 36,
+    "novelty": 23
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "新上榜第 14：账号数不高（18 个），但最火一支约 140 万播放，单支爆发力强。本土化切口：换成“总有一天我只剩回忆”：自己的旧照片 + 碎成光点，配中文文案“总有一天，我也只剩回忆”；与抖音今日 #27“一张照片回到小时候”的怀旧情绪同频，年终限定宜本周试。标注 AI 生成。"
+  },
+  {
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-12.json 为准，06:15 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "domestic_first_seen": "未见",
+   "domestic_status": "未传入",
+   "format_en": "Studio Backlight Filter AI Photo",
+   "lag": "新上榜：海外 12-11 首现，国内热榜暂未出现；影棚逆光人像滤镜通用，小红书出片向",
+   "name": "影棚逆光人像 / Studio Backlight Filter AI Photo",
+   "overseas_first_seen": "2026-12-11（TikTok；TrendTemplate）",
+   "overseas_heat": "TrendTemplate 2026-12-11：新上榜第 16 名，24 小时内 15 个账号发 AI 版，AI 占比 77%，状态 New；最火一支约 120 万播放。",
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "platforms_overseas": [
+    "TikTok",
+    "Instagram"
+   ],
+   "recipe": {
+    "cost": "低：生图约几元",
+    "difficulty": "低（一张照片；逆光边缘易糊，需重抽）",
+    "effect": "影棚逆光滤镜感的人像照片/短片：一张照片生成",
+    "length": "图片或 6 秒",
+    "tool": "FLUX 3.1 / Nano Banana 3（生图）+ Seedance 2.5；或模板站"
+   },
+   "score": 86,
+   "scores": {
+    "ease": 28,
+    "heat": 35,
+    "novelty": 23
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "新上榜第 16：15 个账号、最火一支约 120 万播放，单支爆发力强于账号数。本土化切口：换成“影棚逆光人像”：自己的照片 + 影棚逆光，配中文文案“一束光，把人拍成海报”；小红书出片向，图片版成本最低。标注 AI 生成。"
+  },
+  {
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-12.json 为准，06:15 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "domestic_first_seen": "未见",
+   "domestic_status": "未传入",
+   "format_en": "Forgot Where I Put the Meat AI",
+   "lag": "新收录：海外 11-08 起势、videosi 12-11 才收录，国内热榜暂未出现；厨房找物喜剧梗通用",
+   "name": "肉放哪了 / Forgot Where I Put the Meat AI",
+   "overseas_first_seen": "2026-11-08 起势（TikTok / CapCut；videosi 2026-12-11 新收录）",
+   "overseas_heat": "videosi 2026-12-11 新收录第 1：2026-11-08 起势，状态 Just starting，1 张照片。格式为厨房喜剧：用毛巾擦脸时顺手把生肉搭上肩当毛巾，然后满厨房找肉、始终没发现肉就在脸边。",
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "recipe": {
+    "cost": "低：模板站约十余元",
+    "difficulty": "中（一张照片；生肉与毛巾的道具一致性易穿帮，需重抽）",
+    "effect": "厨房里把生肉搭上肩当毛巾、满屋找肉：一张照片生成",
+    "length": "6–10 秒",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站"
+   },
+   "score": 85,
+   "scores": {
+    "ease": 28,
+    "heat": 34,
+    "novelty": 23
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "videosi 新收录第 1：无账号数与播放量数据，热度证据弱于 TrendTemplate 榜内格式，故评分靠后；但梗本身（找半天就在身上）国内常青。本土化切口：换成“肉放哪了”：自己的照片 + 厨房场景，配中文文案“找了半天，肉在肩上”；可迁移到找手机、找眼镜。标注 AI 生成。"
+  },
+  {
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-12.json 为准，06:15 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "domestic_first_seen": "未见",
+   "domestic_status": "未传入",
+   "format_en": "Goodbye 2026 Welcome 2027",
+   "lag": "留榜第 13：海外 11-05 首现已月余，国内跨年同题簇已在热（抖音怀旧/跨年情绪），窗口收窄",
+   "name": "告别 2026 迎接 2027 / Goodbye 2026 Welcome 2027",
+   "overseas_first_seen": "2026-11-05（TikTok；TrendTemplate）",
+   "overseas_heat": "TrendTemplate 2026-12-11：第 13 名，24 小时内 19 个账号发 AI 版，AI 占比 91%，状态 Peaking；24 小时内新增播放约 44.8 万，最火一支约 150 万播放。",
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "recipe": {
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片；火焰与数字易变形，需重抽）",
+    "effect": "点燃 2026 数字、走进 2027：一张照片生成",
+    "length": "6–8 秒",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站"
+   },
+   "score": 82,
+   "scores": {
+    "ease": 28,
+    "heat": 35,
+    "novelty": 19
+   },
+   "verdict": "观望",
+   "verdict_note": "第 13：19 个账号、AI 占比 91%、最火一支约 150 万播放，海外热度是实的；但首现已月余，且与昨日“把旧我留在 2026”同题簇、国内跨年情绪已起，新颖度打折。真要试只剩跨年前两周，且须换切口（如点燃旧工牌/旧课表），别照搬数字火焰。标注 AI 生成。"
+  },
+  {
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-12.json 为准，06:15 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "domestic_first_seen": "未见",
+   "domestic_status": "未传入",
+   "format_en": "Lefty Gunplay",
+   "lag": "新进前十：海外 12-11 首现，国内热榜暂未出现；但枪械说唱梗本土化风险大",
+   "name": "左手枪火 / Lefty Gunplay",
+   "overseas_first_seen": "2026-12-11（TikTok；TrendTemplate）",
+   "overseas_heat": "TrendTemplate 2026-12-11：新上榜第 10 名，24 小时内 20 个账号发 AI 版，AI 占比仅 43%，状态 New；24 小时内新增播放约 33.6 万，最火一支约 190 万播放。",
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "recipe": {
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片；手势易变形，需重抽）",
+    "effect": "说唱歌手式持枪手势表演片段换脸：一张照片生成",
+    "length": "6–8 秒",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站"
+   },
+   "score": 78,
+   "scores": {
+    "ease": 28,
+    "heat": 34,
+    "novelty": 16
+   },
+   "verdict": "观望",
+   "verdict_note": "新进第 10：最火一支约 190 万播放，但 AI 占比仅 43%，近六成为真人实拍，AI 版证据弱；且枪械手势在国内平台有被限流或下架的风险，不建议直接搬运。可迁移为无枪的“说唱手势秀”，但梗味大减，先观望。标注 AI 生成。"
+  }
+ ],
+ "generated_at_cst": "2026-12-12 06:30",
+ "indie_seed": [],
+ "indie_sites": [
+  {
+   "category": "开发工具与基础设施",
+   "domain": "altertable.ai",
+   "first_seen": "2026-12-12",
+   "industry": "办公效率",
+   "maker": "Altertable 团队（20VC、Drysdale、Kima Ventures 等支持，官网自述）",
+   "model": "免费增值",
+   "name": "Altertable.ai",
+   "pricing": "免费 Developer 计划起步；存储与计算分开计费，AI token 按用量计费，On-Demand 按量付费、预留容量有折扣（2026-12-12 核实，具体单价未在读取页显示）",
+   "sources": [
+    "https://www.producthunt.com/leaderboard/daily/2026/12/11",
+    "https://www.producthunt.com/products/altertable",
+    "https://altertable.ai/"
+   ],
+   "traction": "PH 12-11 日榜第 1（2026-12-12 读取；票数未在读取页显示，未写票数）",
+   "url": "https://altertable.ai",
+   "verdict": "跟进",
+   "verdict_note": "PH 日榜第 1；基于 DuckDB 的 AI 原生数据平台，把业务记录、产品事件与系统日志汇入一个 lakehouse 供 agent 查询，联邦查询不搬数据、MCP 接入是明确卖点；数据基础设施赛道巨头林立，留存与付费转化待验证。",
+   "verification": "已核实",
+   "viral_channel": "Product Hunt 日榜第 1",
+   "viral_date": "2026-12-11",
+   "what": "AI 原生数据平台：基于 DuckDB，把业务记录、产品事件与日志汇入一个 lakehouse，联邦 SQL 跨库查询不搬数据，经 MCP 供 agent 与人共用同一套指标定义与权限；面向数据与工程团队"
+  },
+  {
+   "category": "AI 伴侣与虚拟人",
+   "domain": "nico.app",
+   "first_seen": "2026-12-12",
+   "industry": "办公效率",
+   "maker": "Nico 团队（项目负责人 Jimmy；NativeMind / Supermind）",
+   "model": "免费增值",
+   "name": "Nico",
+   "pricing": "免费下载；BYOK 用自己的 AI 订阅或 API key、无需 Nico 订阅（文字回复）；Plus $25/月或 $240/年（含 AI 与语音回复），新账号 7 天 Plus 免费（2026-12-12 核实）",
+   "sources": [
+    "https://www.producthunt.com/leaderboard/daily/2026/12/11",
+    "https://www.producthunt.com/products/nico-2",
+    "https://nico.app/"
+   ],
+   "traction": "PH 12-11 日榜第 3（2026-12-12 读取；票数未在读取页显示，未写票数）",
+   "url": "https://nico.app",
+   "verdict": "跟进",
+   "verdict_note": "PH 日榜第 3；Mac 桌面 AI 伙伴，共享屏幕、按住按键说话、圈选指认、拖文件处理，BYOK 免费层是明确获客楔子；仅限 Apple silicon Mac（macOS 15.4+），平台覆盖与留存待验证。注：Plus 价格此前有 $15/月 的记录，官网与 PH 现价 $25/月，以现价为准。",
+   "verification": "已核实",
+   "viral_channel": "Product Hunt 日榜第 3",
+   "viral_date": "2026-12-11",
+   "what": "Mac 桌面 AI 伙伴：住在屏幕角落，共享屏幕后按住按键即可提问，圈选屏幕内容她会指认回复，可拖入文件处理并记住提及的人与计划；面向 Mac 用户"
+  }
+ ],
+ "method": {
+  "domestic_check": "国内状态以当日 repo 热榜 data/<date>.json 快照为准；“未见”指当日热榜前 50 未见，不等于国内从未出现过。",
+  "overseas_check": "海外热度来自公开指南、检索结果与平台公开帖的二手汇总；未直接读取 TikTok / Instagram 趋势页（需登录或地区限制），未编造任何播放量。本期工具侧更正（沿用 11-25）：多家 11 月指南一致转述 OpenAI 帮助中心——Sora 网页与 App 已于 2026-04-26 停服，API 于 2026-09-24 关闭；各格式配方以 Veo 3.1 / Kling 3.0 / Seedance 2.5 为主。",
+  "scoring": "三维度：海外热度 40 / 复刻容易度 30 / 新颖度 30；评分是主观判断，依据写在每条理由里，不是真实市场统计数字。",
+  "verdicts": [
+   "值得低成本试：海外已验证、国内热榜未见、单条成本低",
+   "观望：已传入正热但成本高，或本土化风险大",
+   "已传入别追了：国内已爆，跟拍同一条无窗口（模板可迁移）"
+  ]
+ },
+ "sources": [
+  "日报最新 24 小时（/api/v1/agent/latest，2026-12-12 核实；20 条，以 GPT-6.3 Astra 发布、Claude 后台 computer use、Inkling 2 Mini Base 开源为主）",
+  "当前热点（/api/v1/agent/hot，2026-12-12 核实：GPT-6.3 Astra 第 1、Gemini 语音转写模型第 2、Google AI Ultra 试点接入 7 款第三方编码工具第 3、Midjourney V9 第 8）",
+  "精选·产品 24 小时（/api/v1/agent/latest?category=ai-products，2026-12-12 核实：6 条，以 GPT-6.3 Astra、Claude 后台 computer use、Kimi Work 办公插件为主）",
+  "OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音（AIHOT item 页，2026-12-12 核实）",
+  "Midjourney 发布 V9 图像模型并开放老用户试用（AIHOT item 页，2026-12-12 核实：当前热点第 8）",
+  "Thinking Machines Lab 开源 Inkling 2 Mini Base 基础模型（AIHOT item 页，2026-12-12 核实：Apache 2.0）",
+  "repo data/2026-12-12.json（Bilibili 50，05:00 快照；抖音 49 条，官方公开 API；B站 06:15 晨间快照 100 条复核，AI 条目一致，晨间另见 #63/#71/#99）",
+  "trendtemplate.com/tiktok-ai-trends（2026-12-11 核实：Fullychop Takis 由第 16 升至榜首第 1、Soy Adicto Al Peligro 新上榜第 3、Lefty Gunplay 新上榜第 10、Eravamo In 6 Avengers 与 Middle Finger Jumping 跌入降温榜）",
+  "videosi.io/trending/（12-11 版，2026-12-12 核实：新收录 Forgot Where I Put the Meat AI、Funny AI Dance、AI Baby Chaos Video、I'm Rich, You're Poor AI）",
+  "FullyChop AI Trend 指南页（makeviral.ai，2026-12-12 核实：原片 2026-10-12、约 148 万播放、AI 版 11-23 起势）",
+  "Soy Adicto al Peligro AI 指南页（makememe.video，2026-12-12 核实：原片 2026-08、11 月 AI 版出现、12 月爆发）",
+  "Product Hunt 日榜 2026-12-11（Altertable.ai 第 1、Nico 第 3；2026-12-12 读取；入表 2 站）",
+  "Hacker News 前页（2026-12-12 读取：无 ≥300 分的 AI 独立站新条目；OpenFace 804 分为开源模型档案站、GPT-6.3 Astra 800 分为 OpenAI 产品）",
+  "V2EX /go/creative（2026-12-12 读取：curl 返回 200 但未解析出帖子列表，连续第十七日未从 V2EX 猎取）",
+  "GitHub 共享快照（shared-snapshots/2026-12-12/github-pool-snapshot.json，抓取于 06:10 CST；池内 319 仓今日新入池 5 个，均为代码仓库、无独立站域名，未入表）"
+ ],
+ "tagline": "海外先火的 AI 视频格式，国内还没火之前先看到：每天找一个值得低成本试的拍法。",
+ "title": "AI 内容雷达"
+}
