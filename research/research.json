@@ -461,8 +461,18 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-13",
+   "file": "research/2026-12-13-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-07 至 2026-12-13，78 条唯一 URL（引擎标 recent 74 条，本版新增 49 条），状态 partial；24 个 AI 产品 MRR 同窗口追踪——合计 93.5 万→93.7 万美元（+0.23%）但 13 个在跌，Boothie +31.8%、Kolbo.AI +19.5%、Vid.AI +9.1%，SEO 与固定内容交付类跌最狠（SEOBOT -12.2%、White Glove Content -17.3%、PHOTO AI STUDIO -25.0%，Stripe/TrustMRR 快照口径，原文已读）；AI 宠物视频副业月入超 10 万元——90 后 Nicole 每天 3–4 小时做 AI 橘猫，全网近 40 万粉，收入以品牌商单为主、流量收益每月仅两三千元，一条视频成本约 400–500 元（广州日报报道转述，未独立审计），对照贝壳财经同赛道账：中腰部商单报价经平台费/投流/返点后砍掉近半；365 美元的 AI 占卜水晶球——前飞书 CMO 孙峰的 Ora-Orb 第二年再付 99 美元，今年累计完成数千万元融资、下一轮目标投后估值 2 亿元（文章转述）；同一天微信小微全面开放、财报口径日活超 3000 万，平台助理免费进场；给 Agent 造训练场和推理层——Delightful AI 1250 万美元种子轮做模拟实验室/诊所（未发表科研与临床记录转训练环境，二手报道转述），a16z 判断工业软件控制层被巨头垄断、AI 接管异常推理层，3Chat.ai 千万元 Pre-A 卖结果分成；GitHub 池继续涨 Agent 基建——morluto/rea 现核 497,419 星（池记 +786）、mattpocock/skills 现核 345,608 星、pingdotgg/t3code 现核 98,108 星、dsh-our-free-model 现核 97,646 星、D4Vinci/Scrapling 现核 109,176 星，池记星数对后几仓明显滞后；风险：百度 9 条 recent 为 med 置信日期、只作线索，头条 7 条 recent 多为一人公司案例文（年赚 59 万、流水 232 万等数字未经核实、不采信），微博/小红书/知乎引擎 error，抖音引擎 4 条 unknown，Reddit auth-failed；B站官方热门 50 条 3 条 AI 命中、每日榜 50 条 6 条 AI 命中（AI 创造公开赛、AI 影视/动画），抖音两端各 50 条仅 1 条泛词命中、0 条 AI 命中，小红书发现页 24 条 0 命中、TikTok 2 条 0 命中。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }
