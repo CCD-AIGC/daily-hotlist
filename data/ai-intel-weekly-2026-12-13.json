@@ -1,0 +1,846 @@
+{
+ "date": "2026-12-13",
+ "fetched_at_cst": "2026-12-13 07:10",
+ "week_window": "2026-12-07 至 2026-12-13",
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-13",
+ "coverage": "本周报基于 2026-12-07 至 2026-12-13 的 7 期日报（均为 05:30 早版）。日报证据实际覆盖 2026-12-06 美西至 12-13 亚洲上午，含近 7 天未收录的收入证据项，均已在日报中标注实际日期。GitHub 星数以 12-06 日报核实值为基线、12-13 日报公开 API 实测值为终值；12-06 未上榜者以本周首次出现日为基线，已注明。机会评分为主观判断，不是市场统计；公司口径与媒体转述数字均已标注，未经独立验证者写明未核实。",
+ "daily_editions": [
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-13"
+ ],
+ "conclusions": [
+  "旗舰实验室的减速第一次有了可量化数字，资本开始按收入分胜负：WSJ 称 OpenAI 11 月企业销售较目标低 42%、环比仅增 1%，年化收入停在约 500 亿美元（媒体转述、未经公司确认），200 亿美元融资仍未关账；同一周 GPT-6.3 Astra 同价（$8/$40 每百万 token）、Plus 额度涨 3 倍上线——降价换量边际效用存疑。同周钱流向有收入跑道的一方：Rogo 合同 ARR 破 1 亿美元拿 4 亿美元 E 轮、Exa ARR 破 1 亿美元拿 5 亿美元 D 轮、LiteLLM ARR 破 2500 万美元一年 6 倍。读融资新闻先看分母，是这一周最硬的教训。",
+  "「Agent 治理层」从概念变成过路费生意，本周最高分机会（82 分）就在这条线上：LiteLLM 开源网关 ARR 破 2500 万美元、零销售团队；Runlayer 做 MCP 安全治理拿 9000 万美元 B 轮（估值 8.5 亿美元）；Formal 做 Agent 最小权限拿 3500 万美元 A 轮；F5 约 7 亿美元收购 Zenity。Agent 进生产环境之后，「谁能调什么、花了多少钱、出了事谁负责」成了必须付费的一层，1–5 人团队可从网关之上的行业治理包切入。",
+  "两条合规与基建的硬约束同时收紧：密码学战场上，Anthropic 与 OpenAI 12 月 5 日联合承认未发布模型发现已部署密码学弱点，NSA 12 月 2 日已发后量子迁移令，QIZ 5 天内拿下 1900 万美元 A 轮——PQC 迁移窗口提前到 2027 上半年；基建一侧，美联储 12 月 9 日加息 25bp 至 4.00–4.25%、点阵图暗示 2027 年再加两次，Nscale 同周放弃 16.5 亿美元收购 Anyscale 并暂停数据中心建设（涉 Anthropic 446 亿美元算力协议）。模型调用在降价，资金与合规在涨价。"
+ ],
+ "cost_trend": {
+  "verdict": "入口价继续下降（同价给更多、$20 档含常驻 Agent），但资金成本与合规成本在涨价，净成本分化。",
+  "evidence": [
+   "GPT-6.3 Astra 12 月 11 日发布：API 价格与上一代完全相同（$8/$40 每百万 token），Plus 等计划额度涨到 3 倍（i10x 12 月 12 日日报口径）。",
+   "Claude Duet 结束研究预览，打包进 Pro 20 美元/月档，覆盖 153 个国家（Anthropic 官方页面口径，第三方 12 月 11 日核对转述）；三大实验室个人 Agent 全部变成订阅功能。",
+   "谷歌 Nano Banana 3 API 定价与上代持平：1K 图像约 0.0336 美元/张（Google 官方博客 12 月 8 日）。",
+   "LiteLLM 称 AT&T 部分任务成本最高降 56%（公司口径，PR Newswire 12 月 8 日）；网关层把模型成本变成可审计、可分摊的账目。",
+   "反向证据：美联储 12 月 9 日加息 25bp 至 4.00–4.25%（12–0 全票），2027 年点阵图 median 4.6%，暗示明年再加两次；Hut 8 租约每兆瓦约 200 万美元、18 年、总额 72 亿美元，比此前租约贵约 49%（i10x 口径）。",
+   "Nscale 放弃 16.5 亿美元收购 Anyscale 并暂停数据中心建设（Bloomberg/MarketWatch 口径）——算力基建的融资成本正在变成停工现实。"
+  ]
+ },
+ "competition": [
+  {
+   "company": "OpenAI",
+   "action": "11 月企业销售较目标低 42%、环比 +1%，年化收入约 500 亿美元（WSJ 口径，未经公司确认）；200 亿美元融资仍未关账（FT 口径，首关约 110 亿、总额约 150 亿美元）；12 月 11 日发布 GPT-6.3 Astra，同价 $8/$40、Plus 额度 3 倍；广告年化 30 亿美元为网购星期一单日×365，CFO 提醒别当真。",
+   "impact": "降价换量未换来企业收入，保续费成为主线；企业客户预算审查变严是所有卖 API 与 Agent 公司的共同变量。",
+   "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+  },
+  {
+   "company": "Anthropic",
+   "action": "与 OpenAI 12 月 5 日联合声明未发布模型发现已部署密码学弱点，自身 PQC 迁移目标 2027 上半年；Claude Duet 打包进 Pro 20 美元/月；ANT 12 月 11 日收 121.64 美元（+4.68%），纳斯达克 100 纳入、12 月 21 日生效，12 月 15 日至多 3.03 亿股解禁。",
+   "impact": "指数买盘（估计约 127 亿美元，摩根大通口径、媒体转述）与解禁抛压同周对冲，下周是定价锚验证周；$20 档常驻 Agent 挤压独立 Agent 产品定价空间。",
+   "source_url": "https://tickdb.ai/blog/ipo-news/nasdaq-100-reshuffle-dec-12-anthropic-in-coreweave-out-ipo-map-mxjs5c9q"
+  },
+  {
+   "company": "Google",
+   "action": "Gemini 企业 Agent 全球上线，Claude Opus 5.5/Sonnet 5.5 可用、OpenAI 模型下周进预览，「minis」同事型 Agent 自带 Workspace 账号；Nano Banana 3 同价发布；据报暂停与数据标注商 Mercor 的合作（Forbes 转述）。",
+   "impact": "分发渠道比模型更值钱，谷歌卖的是企业 AI 统一入口；数据标注商与实验室的利益绑定成为客户流失风险。",
+   "source_url": "https://www.tradingview.com/news/seekingalpha:ad9eae97a094b:0-google-s-new-enterprise-ai-agent-allows-users-to-tap-into-anthropic-openai-models/"
+  },
+  {
+   "company": "NVIDIA",
+   "action": "10-Q 在截止前 49 分钟提交（美东 12 月 9 日 16:41），无重述、营收 1158.44 亿美元、数据中心 1076 亿美元；12 月 10 日 NVDA 跌 5.46% 收 125.57 美元，12 月 11 日反弹至 127.53 美元（+1.56%）。",
+   "impact": "交卷只排除退市尾部风险，内控重大缺陷未修复、台湾交付罚款「可能重大」、三起联邦调查还在，考验从「交不交」变成「罚多少」。",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+  },
+  {
+   "company": "Databricks",
+   "action": "发布 Genie 金融服务版：5 个只读 Context Engine，2000+ 金融客户、系统重要性银行 9/10（公司口径）；定价未公布，DBU 消耗计费。",
+   "impact": "平台亲自下场做行业 Agent 包，只读口径与权限边界成为卖点；垂直包的窗口在平台补齐行业前。",
+   "source_url": "https://community.databricks.com/t5/announcements/announcement-genie-for-financial-services-proven-ai-grounded-in/td-p/179754"
+  },
+  {
+   "company": "F5 / Zenity",
+   "action": "F5 约 7 亿美元收购 Zenity，15 个月内第三笔 AI 安全收购；指引 Zenity 2027 财年贡献约 2000 万美元收入，预计 2027 财年 Q2 交割。",
+   "impact": "Agent 安全从咨询变成并购标的，治理层估值有了锚。",
+   "source_url": "https://www.softwr.com/news/f5-acquires-zenity-2026"
+  },
+  {
+   "company": "Chainalysis / Gen Labs",
+   "action": "约 1 亿美元全股票收购 Agent 支付创业公司 Gen Labs（CTech 口径）；Gen Labs 此前融资 3400 万美元。",
+   "impact": "Agent 支付从概念进入并购，但 eBay 黑五代理订单不足 0.5%（12-09 日报观察清单口径），真实交易量未验证。",
+   "source_url": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal"
+  },
+  {
+   "company": "特斯拉 / SpaceX",
+   "action": "12 月 7 日双双发 SEC 文件确认合并谈判终止，估值没谈拢（特斯拉需 475 美元/股以上，Ives 口径）；TSLA 开盘后跌 10% 至 367 美元。",
+   "impact": "史上最大并购谈判告吹，AI 股估值容忍度收紧的标志性事件；同日 ANT -8.19%、NVDA -5.72%。",
+   "source_url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
+  },
+  {
+   "company": "Nscale",
+   "action": "放弃 16.5 亿美元收购 Anyscale（缓解现金压力，Bloomberg 口径），并暂停数据中心建设，涉及与 Anthropic 446 亿美元算力协议（MarketWatch 口径）。",
+   "impact": "neocloud 资产负债表经不起高利率与芯片价格两头挤，基建融资叙事出现裂缝；CoreWeave 同周被纳斯达克 100 剔除。",
+   "source_url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1"
+  },
+  {
+   "company": "YouTube / Tidal",
+   "action": "YouTube 把完全 AI 生成音乐踢出订阅分成池（12 月 4 日宣布）；Tidal 12 月 9 日起下架 2700 万+ 首 AI 曲目。",
+   "impact": "AI 音乐「量产—分发—分账」套利闭环断裂，合规与检测成为剩下的付费点。",
+   "source_url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+  }
+ ],
+ "trends_accelerating": [
+  {
+   "theme": "Agent 治理与网关：从工具变过路费",
+   "evidence": "LiteLLM ARR 破 2500 万美元、12 个月 6 倍、零销售团队（领投方口径）；Runlayer 9000 万美元 B 轮、估值 8.5 亿美元做 MCP 治理；Formal 3500 万美元 A 轮做最小权限；F5 约 7 亿美元收购 Zenity。",
+   "source": "PR Newswire 12 月 8 日 / TechCrunch 12 月 8、10 日"
+  },
+  {
+   "theme": "PQC 后量子迁移：政策变付费窗口",
+   "evidence": "NSA 12 月 2 日发迁移令，8 家公司 12 月 3 日联合背书，Anthropic 与 OpenAI 12 月 5 日联合声明，QIZ 12 月 7 日拿 1900 万美元 A 轮（25+ 企业客户、FedRAMP Moderate 已获批）。",
+   "source": "TechXplore 12 月 6 日 / TechCrunch 12 月 7 日"
+  },
+  {
+   "theme": "垂直行业 AI 员工：收入跑道可查",
+   "evidence": "Viktor 10 个月 0 到 5000 万美元年化收入（公司口径）、估值 20 亿美元；Rogo 合同 ARR 破 1 亿美元、500+ 金融机构付费；Karta 收入 run-rate 8 个月涨 7 倍（公司口径）；Zoomlogi 自主解决 70% 告警（公司平台数据口径）。",
+   "source": "Tech.eu 12 月 7 日 / TechCrunch 12 月 9、10 日"
+  },
+  {
+   "theme": "Agent 基础设施：搜索、电话、支付",
+   "evidence": "Exa 5 亿美元 D 轮、估值 70 亿美元、ARR 破 1 亿美元（Menlo 博客口径）；AgentPhone 450 万美元种子轮、日均 100 万+ 通话短信（公司口径）；Chainalysis 约 1 亿美元收购 Gen Labs。",
+   "source": "TechCrunch 12 月 9 日 / CoinDesk 12 月 7 日"
+  },
+  {
+   "theme": "物理 AI 与机器人施工：卖结果不卖设备",
+   "evidence": "TerraFirma 2.9 亿美元 B 轮、估值 29 亿美元，2026 年收入预期超 9000 万美元；Overland AI 3.6 亿美元 B 轮、已赢得合同超 2.3 亿美元；2026 年 AI 生物融资约 150 亿美元、Isomorphic 一家占一半（Crunchbase tally 口径）。",
+   "source": "BusinessWire 12 月 1 日 / GeekWire 12 月 8 日"
+  },
+  {
+   "theme": "平台做行业包：只读口径与权限边界成卖点",
+   "evidence": "Databricks Genie 金融版 5 个只读 Context Engine、2000+ 金融客户（公司口径）；谷歌 Gemini Agent 把 Claude 与 OpenAI 模型请进 Workspace。",
+   "source": "Databricks 社区公告 12 月 12 日 / TradingView 12 月 9 日"
+  },
+  {
+   "theme": "信号驱动获客：先卖结果再卖软件",
+   "evidence": "Gojiberry 用自家销售 Agent 做到 500 万美元 ARR、4000+ 客户（公司口径），客单价约 1250 美元/年（按披露数字计算）；合格回复率最高 5 倍为公司口径，未独立验证。",
+   "source": "GlobeNewswire 经 Technology Magazine 12 月 12 日"
+  }
+ ],
+ "trends_decelerating": [
+  {
+   "theme": "旗舰实验室收入叙事：降价换量失效",
+   "evidence": "OpenAI 11 月企业销售较目标低 42%、环比 +1%（WSJ 口径，未经公司确认）；200 亿美元融资未关账（FT 口径）；广告年化 30 亿美元为单日×365，CFO 自己提醒别当真。",
+   "source": "TechCrunch 12 月 12 日转述 WSJ / CoinDesk 12 月 1 日转述 FT"
+  },
+  {
+   "theme": "neocloud 基建融资：从放弃收购到停建工地",
+   "evidence": "Nscale 放弃 16.5 亿美元收购 Anyscale 并暂停数据中心建设（涉 Anthropic 446 亿美元协议）；CoreWeave 被纳斯达克 100 剔除，12 月 11 日 -7.24% 至 40.75 美元。",
+   "source": "MarketWatch 12 月 10 日 / 12-13 日报"
+  },
+  {
+   "theme": "AI 音乐量产套利：分账闭环断裂",
+   "evidence": "YouTube 完全 AI 生成音乐踢出订阅分成；Tidal 12 月 9 日下架 2700 万+ 首。",
+   "source": "YouTube 官方博客 12 月 4 日 / 12-07 日报"
+  },
+  {
+   "theme": "通用 AI 员工与独立 Agent 产品：被 $20 档订阅挤压",
+   "evidence": "Claude Duet 打包进 Pro 20 美元/月；GPT-6.3 Plus 额度 3 倍；Dots 上周已下放 Plus。独立产品的定价空间只剩垂直场景。",
+   "source": "12-12 日报（Anthropic 官方页面口径转述）"
+  },
+  {
+   "theme": "数据标注的利益绑定风险",
+   "evidence": "谷歌据报暂停与 Mercor 合作（Forbes 转述）；Scale AI 此前因 Meta 143 亿美元投资失去部分客户关系，为同类先例。",
+   "source": "TechCrunch 12 月 12 日"
+  },
+  {
+   "theme": "Agent 代购真实交易量未验证",
+   "evidence": "eBay 黑五代理订单不足 0.5%（12-09 日报观察清单口径）；Agent 支付并购先行，交易量证据缺席。",
+   "source": "12-09 日报观察清单"
+  }
+ ],
+ "github_weekly": {
+  "hot": [
+   {
+    "project": "stablyai/orca",
+    "repo_url": "https://github.com/stablyai/orca",
+    "change_2d": "12-06 158,116 → 12-13 177,611，七日 +19,495，本周绝对增量最大",
+    "solves": "Agent IDE 内的 bot 舰队：用自己的订阅（Claude Code、Grok、Codex 等）跑多 bot 并行，桌面/移动/远程运行时",
+    "verdict": "一份订阅、多 bot 并行的算力复用需求继续放量，编码 Agent 入口之争的主战场"
+   },
+   {
+    "project": "wrong-nebula/sculta",
+    "repo_url": "https://github.com/wrong-nebula/sculta",
+    "change_2d": "12-06 9,547（原名 forma，本周改名 sculta）→ 12-13 19,379，七日 +9,832（+103%），创建仅 11 天（2026-12-02）",
+    "solves": "1.2MB 纯 Rust 无头 Blender 替代：Agent 用 CLI/WASM/MCP 生成 3D 模型，冷启动 15.3ms（Blender bpy 1306.8ms）",
+    "verdict": "Agent 原生工具（为 Agent 而非人设计的接口）是本周相对涨幅最大的方向"
+   },
+   {
+    "project": "morluto/rea",
+    "repo_url": "https://github.com/morluto/rea",
+    "change_2d": "12-06 490,426 → 12-13 497,383，七日 +6,957",
+    "solves": "逆向工程 Agent 工具链（仓库描述口径）",
+    "verdict": "49 万星量级仍周增近 7000，Agent 逆向工程需求基本盘稳固"
+   },
+   {
+    "project": "BaaRai/ARTEX",
+    "repo_url": "https://github.com/BaaRai/ARTEX",
+    "change_2d": "12-06 32,801 → 12-13 39,042，七日 +6,241",
+    "solves": "AI 自主渗透测试系统：Agent 自主发现并利用漏洞",
+    "verdict": "FBI FLASH-20261113-001 已确认其被用于真实入侵（11 月初 1600+ 公开暴露控制台），Talos 与 F5 确认犯罪组织和 APT 在用；原作者 Autumn-27 于 2026-10-08 停更、转闭源，本仓库是同日出现的英文翻译版、非 GitHub fork。不给评分、不作推荐，仅作安全事件记录"
+   },
+   {
+    "project": "pingdotgg/t3code",
+    "repo_url": "https://github.com/pingdotgg/t3code",
+    "change_2d": "12-08 92,276（本周首次记录）→ 12-13 98,055，五日 +5,779",
+    "solves": "从任何电脑或手机控制 Claude Code、Codex 等 Agent 的工具（仓库描述口径）",
+    "verdict": "远程控制编码 Agent 的入口需求与 orca 同向放量"
+   },
+   {
+    "project": "mattpocock/skills",
+    "repo_url": "https://github.com/mattpocock/skills",
+    "change_2d": "12-06 340,402 → 12-13 345,589，七日 +5,187",
+    "solves": "给真实工程师的 Agent 技能包，直接取自作者自己的 .agents 目录（仓库描述口径）",
+    "verdict": "技能包仍是低成本可复制的资产形态，34 万星量级周增 5000+"
+   },
+   {
+    "project": "HKUDS/Game-Anything",
+    "repo_url": "https://github.com/HKUDS/Game-Anything",
+    "change_2d": "12-08 2,250 → 12-13 6,464，五日 +4,214，创建仅 7 天（2026-12-06）",
+    "solves": "港大团队的游戏生成与强化学习环境：用 Agent 生成可玩的浏览器游戏、边玩边学（仓库描述口径）",
+    "verdict": "新仓一周近 6500 星，生成式游戏环境是本周新出现的热点"
+   },
+   {
+    "project": "storytold/craft-anything",
+    "repo_url": "https://github.com/storytold/craft-anything",
+    "change_2d": "12-06 49,111 → 12-13 52,082，七日 +2,971",
+    "solves": "Agent 驱动的 3D 内容生成工具链（仓库描述口径）",
+    "verdict": "与 sculta 同向：Agent 生成 3D 内容的工具链持续放量"
+   },
+   {
+    "project": "jesdga95/basalt",
+    "repo_url": "https://github.com/jesdga95/basalt",
+    "change_2d": "12-08 3,975（本周首次记录）→ 12-13 6,415，五日 +2,440",
+    "solves": "本地推理引擎，针对 NVIDIA Blackwell 优化（仓库描述口径）",
+    "verdict": "本地推理仍是小团队可切入的工具层，增速待观察"
+   }
+  ],
+  "monitored": [
+   {
+    "project": "morluto/rea",
+    "repo_url": "https://github.com/morluto/rea",
+    "change_2d": "12-06 490,426 → 12-13 497,383（+6,957）"
+   },
+   {
+    "project": "mattpocock/skills",
+    "repo_url": "https://github.com/mattpocock/skills",
+    "change_2d": "12-06 340,402 → 12-13 345,589（+5,187）"
+   },
+   {
+    "project": "storytold/craft-anything",
+    "repo_url": "https://github.com/storytold/craft-anything",
+    "change_2d": "12-06 49,111 → 12-13 52,082（+2,971）"
+   },
+   {
+    "project": "elementalsouls/Claude-BugHunter",
+    "repo_url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "change_2d": "12-06 35,565 → 12-10 37,000（+1,435，四日；12-11 至 12-13 日报未再记录，未核实）"
+   },
+   {
+    "project": "Ebony-Vinyl/dsh-our-free-model",
+    "repo_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+    "change_2d": "12-06 94,780 → 12-08 95,641（+861，两日；之后日报未再记录，未核实）"
+   },
+   {
+    "project": "NVIDIA/auto-ontology",
+    "repo_url": "https://github.com/NVIDIA/auto-ontology",
+    "change_2d": "12-06 12,243 → 12-08 19,569（+7,326，两日；12-07 单日 +7,220 激增原因未核实，12-08 仅 +106，之后未再记录）"
+   },
+   {
+    "project": "janestreet/agent_skills",
+    "repo_url": "https://github.com/janestreet/agent_skills",
+    "change_2d": "12-06 16,593 → 12-08 17,576（+983，两日；之后日报未再记录，未核实）"
+   },
+   {
+    "project": "andrewyng/openworker",
+    "repo_url": "https://github.com/andrewyng/openworker",
+    "change_2d": "12-10 22,506 → 12-13 23,324（+818，三日）"
+   }
+  ],
+  "note": "星数以日报 GitHub 连接器/公开 API 实测为准：基线 12-06 日报核实值，终值 12-13 日报公开 API 实测值（约 05:30）；12-06 未上榜者以本周首次记录日为基线，已注明。sculta 原名 forma，本周改名，旧路径 301 跳转。auto-ontology 12-07 单日 +7,220 激增原因未核实，不作定性解读。ARTEX 每次出现均加 FBI 定性与作者停更标注，不给评分、不作推荐。",
+  "releases": [
+   "openai/mcpfs：OpenAI 12 月 5 日开源，把 MCP 服务器挂载为本地文件系统；12-07 日报记录 2,495 星，12-08 2,956 星（+461），之后日报未再记录。",
+   "wrong-nebula/sculta v0.4.5 发布于 2026-12-04（12-07 日报口径），本周改名并一周翻倍。",
+   "HKUDS/Game-Anything 2026-12-06 创建，7 天 6,464 星。"
+  ]
+ },
+ "re_ratings": [
+  {
+   "title": "做 AI 网关之上的行业治理包（本周新出现）",
+   "prev_score": 0,
+   "new_score": 82,
+   "change": "新入榜，本周最高分",
+   "reason": "LiteLLM ARR 与增速为领投方公开口径，Runlayer/Formal/F5 收购同周验证治理层付费意愿",
+   "evidence": "LiteLLM ARR 破 2500 万美元、一年 6 倍（领投方口径）；Runlayer 9000 万美元 B 轮估值 8.5 亿美元"
+  },
+  {
+   "title": "卖「后量子迁移（PQC）咨询与加密盘点」服务",
+   "prev_score": 76,
+   "new_score": 78,
+   "change": "上调",
+   "reason": "12-07 首评 76，QIZ 融资与 8 家公司联合背书后 12-08 起连评 78，窗口明确到 2027 上半年",
+   "evidence": "QIZ 1900 万美元 A 轮、25+ 企业客户、FedRAMP Moderate 已获批；NSA 12 月 2 日迁移令"
+  },
+  {
+   "title": "卖「Agent 治理与审计」服务（上周「Agent 安全审计」78 分的延续）",
+   "prev_score": 78,
+   "new_score": 78,
+   "change": "维持",
+   "reason": "F5 收购 Zenity、Formal、Runlayer 三重验证，但与网关治理包（82 分）部分重叠，独立评分维持",
+   "evidence": "F5 约 7 亿美元收购 Zenity；Formal 3500 万美元 A 轮；Runlayer 1.8 万+ MCP 连接器（公司口径）"
+  },
+  {
+   "title": "做「AI 员工」的垂直行业版",
+   "prev_score": 72,
+   "new_score": 75,
+   "change": "上调",
+   "reason": "12-08 首评 72，Viktor/Rogo/Karta 收入证据累积，12-11 升至 75；扣分项是通用版被 $20 档订阅挤压",
+   "evidence": "Viktor 年化收入 5000 万美元（公司口径）；Rogo 合同 ARR 破 1 亿美元、500+ 金融机构"
+  },
+  {
+   "title": "做「Agent 可读的支付与结算」服务",
+   "prev_score": 66,
+   "new_score": 66,
+   "change": "维持",
+   "reason": "Chainalysis 并购验证方向，但 eBay 代理订单不足 0.5%，真实交易量未验证",
+   "evidence": "Chainalysis 约 1 亿美元收购 Gen Labs（CTech 口径）；eBay 黑五代理订单不足 0.5%（12-09 日报口径）"
+  },
+  {
+   "title": "做「机器人施工」服务",
+   "prev_score": 70,
+   "new_score": 70,
+   "change": "维持",
+   "reason": "TerraFirma/Overland 证明卖结果模式，但重资产与资质门槛对 1–5 人团队不友好",
+   "evidence": "TerraFirma 2026 年收入预期超 9000 万美元；Overland 已赢得合同超 2.3 亿美元"
+  },
+  {
+   "title": "做「AI 音乐合规与检测」服务",
+   "prev_score": 64,
+   "new_score": 64,
+   "change": "维持",
+   "reason": "YouTube/Tidal 禁令打开检测需求，但付费方与定价未验证",
+   "evidence": "Tidal 12 月 9 日下架 2700 万+ 首；YouTube 完全 AI 生成音乐退出订阅分成"
+  }
+ ],
+ "new_opportunities": [
+  {
+   "title": "卖「Agent 治理与审计」服务给中型企业：MCP 权限盘点 + 调用日志审计",
+   "score": 78,
+   "need": "企业把应用经 MCP 打开给 Agent 后，普遍不知道员工私自接了哪些影子 Agent、Agent 能调哪些数据；Runlayer 一年三轮融资说明 CIO 预算已打开，中型企业买不起整套平台、但需要有人先盘点。",
+   "who_pays": "已部署 Agent 的中型企业 IT/安全负责人；先卖盘点与整改，再卖季度审计订阅。",
+   "customer": "50–500 人、已在用 Claude/ChatGPT 企业版或自建 Agent 的公司，尤其是金融、医疗、法务等强合规行业。",
+   "mvp": "两周内交付一份“Agent 资产盘点”：列出全部 MCP 连接、Agent 身份与权限、近 30 天高风险调用，给出整改清单与报价；用开源日志工具 + 人工访谈即可起步。",
+   "cost": "工具成本低（开源审计与日志工具）；主要成本是人工，每单约 1–2 周。",
+   "acquisition_pricing": "首单盘点费 1–3 万元，季度审计订阅按月收费；获客靠 Runlayer 类新闻转介绍与合规社群。",
+   "competitors": "Runlayer 等治理平台、传统安全厂商、云厂商原生功能；小团队避开平台战，只做垂直行业服务层。",
+   "big_company_threat": "微软等大厂会把基础治理打包进企业版订阅；服务层的空间在“跨厂商盘点 + 整改落地”，大厂不做脏活。",
+   "china_vs_overseas": "海外预算先行（CIO 驱动）；国内企业 Agent 部署较慢，可先服务出海企业与外资在华团队。",
+   "solo_entry": "能进入：不做平台，做盘点、整改与审计报告，站在 MCP 开放标准之上。",
+   "evidence_strength": "强",
+   "basis": "市场需求 40% 给高分：Runlayer 9000 万美元 B 轮、8.5 亿美元估值且客户含财富 500 强，证明治理层有真实预算；盈利潜力 30% 中上：服务费 + 年审订阅可复购；执行难度 30% 扣分：需懂 MCP 与企业权限体系，但不需自研平台。综合 78 分。"
+  },
+  {
+   "title": "做细分行业的只读口径包：指标定义 + 验收测试 + 权限边界",
+   "score": 76,
+   "need": "受监管行业不敢让 Agent 写操作，但需要它按统一口径回答经营问题；口径不一致是落地第一障碍",
+   "who_pays": "银行、保险、地方金融等机构的数据与风控部门；Databricks 称金融客户超 2000 家",
+   "customer": "平台厂商未覆盖的细分机构：农商行、保险中介、供应链金融、园区运营",
+   "mvp": "一个细分行业的 30 个核心指标口径库 + 验收问题集 + 只读权限方案，交付可复跑的测试报告",
+   "cost": "行业专家访谈与人力为主；具体金额未核实",
+   "acquisition_pricing": "项目试点费加年度口径维护费；价格需与首批机构验证",
+   "competitors": "Databricks Genie 行业包、Palantir、国内数据平台厂商",
+   "big_company_threat": "高：平台厂商行业包会逐个行业推进，靠细分与本地化抢窗口",
+   "china_vs_overseas": "海外平台先做大行业；国内细分机构数量多、口径本地化强，适合小团队切入",
+   "solo_entry": "能：卖口径与验收，不卖平台；需一名懂行业的人搭档",
+   "evidence_strength": "中：客户数为公司口径，定价未公布",
+   "basis": "市场需求 31/40（Databricks 金融包上线、2000+ 金融客户，公司口径）；盈利潜力 22/30（项目制加年费，客单价高于通用工具）；执行难度 23/30（需要行业口径积累，技术本身不重）"
+  },
+  {
+   "title": "做金融垂直 AI 工作流的国内版：投研/信贷材料自动化，先过合规关",
+   "score": 74,
+   "need": "投行与资管的研究、尽调、材料整理仍大量靠人工；Rogo 证明该需求可规模化付费，国内券商/基金/银行的同类流程尚无强势本土产品完成合规背书。",
+   "who_pays": "券商研究所、基金公司、银行对公部门的数字化预算；按席位或按部门年费。",
+   "customer": "先切一个窄流程：如上市公司财报点评初稿、信贷尽调材料核查、债券募集说明书信息提取。",
+   "mvp": "选 1 个流程做私有化部署的半自动工具，人工复核兜底，找 1 家机构试点 3 个月，用节省工时换续约。",
+   "cost": "模型调用 + 私有化部署成本；主要成本是行业专家标注与合规对接时间。",
+   "acquisition_pricing": "试点免费或低价，正式年费按部门计；获客靠行业会议与校友/从业者转介绍，不靠广告。",
+   "competitors": "Wind、同花顺 iFinD 等数据商的 AI 功能、通用大模型厂商的金融方案、机构自研团队。",
+   "big_company_threat": "数据商与大模型厂商都会下场；窄流程 + 私有化 + 深度贴合内部模板是小团队的生存缝。",
+   "china_vs_overseas": "海外已被 Rogo 等验证；国内机会在合规与本土数据（中文财报、监管口径）的适配层。",
+   "solo_entry": "勉强能进入：需有金融从业背景或合伙人补位，纯技术背景单干难度高。",
+   "evidence_strength": "强",
+   "basis": "市场需求 40% 高：Rogo 合同 ARR 破 1 亿美元、500+ 金融机构付费；盈利潜力 30% 高：金融机构客单价与续约率居各行业前列；执行难度 30% 扣分多：合规、数据隔离、销售周期长。综合 74 分。"
+  },
+  {
+   "title": "做「机器人施工」服务：不卖机器人，卖已完成的工程",
+   "score": 70,
+   "customer": "缺施工人手的中小型开发商、学校与市政项目业主、厂房与变电站建设方",
+   "need": "建筑业长期缺人，TerraFirma 与 Bedrock 证明机器人施工队能接真实工程；但中小业主买不起机器人、也养不起机手团队，需要有人把「机器人施工」当成服务卖给他们",
+   "who_pays": "TerraFirma 2026 年收入预期超 9000 万美元、5 个月内估值从 A 轮到 B 轮翻近 3 倍；Bedrock 10 月 6 亿美元、估值 41 亿美元；建筑自动化赛道 2026 年前 10 个月融资约 16 亿美元（Dealroom）——有人为「干完的活」付费",
+   "competitors": "TerraFirma（自营施工队）、Bedrock Robotics（卖改装套件）、Built Robotics；传统土方承包商",
+   "china_vs_overseas": "海外是 TerraFirma/Bedrock 的模式验证期，国内机器人施工仍以演示为主；但国内建筑人力成本上升更快，服务模式的窗口可能先在海外打开",
+   "big_company_threat": "TerraFirma 与 Bedrock 会拿走大项目，但区域性小项目（学校、厂房、变电站）单子小，大公司看不上；服务层仍有空间",
+   "solo_entry": "能进入：不造机器人，只做「机器人施工队」的本地化服务——设备租赁 + 远程机手 + 项目管理，站在改装设备厂商肩膀上",
+   "mvp": "找 1 家本地土方承包商合作：租 1–2 台改装设备，接 1 个小型平整/开挖项目，全程记录人工、工时与成本，与传统施工队做一次公开对比，出 1 份可量化的效率报告",
+   "cost": "设备租赁与改装是主要成本（单台改装约数万美元起，须核实租赁价）；人工为远程机手 1–2 人；先以合作分成模式降低前期投入",
+   "acquisition_pricing": "按项目收工程款，比传统报价低 5–10% 切入；或按节省工时分成；获客靠 1 个标杆项目的效率对比报告转介绍",
+   "evidence_strength": "中强",
+   "basis": "供给与需求双验证：TerraFirma 收入预期超 9000 万美元、CEO 称已盈利；建筑自动化赛道融资 4 倍增长；扣分项：重资产属性强，1–5 人团队前期投入大，且安全责任与保险成本未验证"
+  },
+  {
+   "title": "用原生音视频模型做「看视频干活」的质检/客服产品",
+   "score": 70,
+   "need": "工厂质检、门店巡检、客服通话质检仍靠抽检与人工看回放；原生视频理解让“全量看、全量记”第一次在成本上成立，但行业客户需要的是结论与工单，不是模型演示。",
+   "who_pays": "连锁门店、物流仓储、客服中心运营负责人；按门店/坐席月费。",
+   "customer": "先切一个场景：如门店陈列合规巡检、仓库操作规范抽查、客服通话违规话术检测。",
+   "mvp": "用 GPT-6.3 Astra 视频理解 API + 规则模板，2 周做出“上传视频出质检报告”的工具，找 3 家门店免费试用换数据。",
+   "cost": "API 调用费为主要变动成本（$8/$40 每百万 token 口径需实测单视频成本）；其余为人工标注与客户成功。",
+   "acquisition_pricing": "按门店月费 200–500 元起步验证；获客靠行业社群与线下门店拜访。",
+   "competitors": "传统机器视觉厂商、云厂商视频 AI、客户自建脚本；差异化在“开箱即用的行业报告”而非模型本身。",
+   "big_company_threat": "OpenAI/谷歌会把通用视频理解做得越来越便宜；护城河只能建在行业规则库与客户流程集成上。",
+   "china_vs_overseas": "海外模型先行；国内可用国产多模态模型平替，关键是场景与渠道而非模型独占。",
+   "solo_entry": "能进入：API 拼装 + 行业规则，单人可做 MVP，先验证付费再谈规模。",
+   "evidence_strength": "中",
+   "basis": "市场需求 40% 中上：GPT-6.3 Astra 原生音视频 + 同价开放，供给侧刚就位，需求待验证；盈利潜力 30% 中：质检与客服有明确人力成本对照；执行难度 30% 中：API 拼装即可起步，难在行业数据与准确率。综合 70 分。"
+  },
+  {
+   "title": "做「Agent 可读的支付与结算」服务：帮商家接住 Agent 的订单",
+   "score": 66,
+   "customer": "有线上交易的中小商家与 SaaS：电商、票务、订阅服务、API 卖家——它们的网站是给人看的，Agent 读不懂、付不了款",
+   "need": "Agent 正在获得花钱的能力：Chainalysis 12 月 7 日约 1 亿美元收购 Gen Labs（Agent 加密支付），AWS 11 月让 Agent 用美元按次购买 x402 产品、结算进 AWS 账单（Tavily 首批卖家）；但绝大多数商家的结账流程是给人设计的，Agent 多耗 45 倍 token 也未必能完成一次购买（Ora 的数据）",
+   "who_pays": "Chainalysis 的收购是最直接的付费信号；商家付费的动力是「别丢掉 Agent 带来的订单」——Agent 下单量上来后，不接 Agent 支付等于关店",
+   "competitors": "Gen Labs（被 Chainalysis 收购）、Stripe/Shopify 的 Agent 结账、AWS AgentCore 支付、Ora（Agent 可读网站改造）",
+   "china_vs_overseas": "海外先行（x402、加密支付），国内对应的是微信支付/支付宝的 Agent 场景，豆包购物已在灰度；但国内 Agent 支付的合规（谁为 Agent 的付款负责）比海外更严，窗口可能先在海外打开",
+   "big_company_threat": "Stripe、Shopify、AWS 会拿走大商家，但中小商家的网站千奇百怪，标准化结账覆盖不到；服务层（帮一家商家把网站改造成 Agent 可读、可支付）仍有空间",
+   "solo_entry": "能进入：不碰支付牌照，只做「Agent 可读改造」服务——给商家网站加一份机器可读的商品与结账接口（x402 或托管结账页），按单收费",
+   "mvp": "找 2 家中小电商做一次免费「Agent 可读审计」：用 Claude 或 GPT 实际跑一次 Agent 下单全流程，记录卡住的步骤与多耗的 token，出 1 份改造清单与报价，1 周内交付",
+   "cost": "工具成本约 0 元（公开模型 + x402 开源协议）；主要成本是人工时间，每次审计约 3–5 天",
+   "acquisition_pricing": "一次性审计费 5,000–20,000 元 + 按 Agent 订单抽成；获客靠 Chainalysis 收购与 AWS 支付的新闻转介绍",
+   "evidence_strength": "中",
+   "basis": "供给与需求双验证：Chainalysis 约 1 亿美元收购 Gen Labs、AWS AgentCore 支付上线、Ora 7500 万美元融资称 Agent 浏览人类网站多耗 45 倍 token；扣分项：Agent 下单量本身尚未验证（多为演示与试点），「谁为 Agent 的错误付款负责」无答案，付费意愿在商家侧仍待验证"
+  },
+  {
+   "title": "做「AI 音乐合规与检测」服务",
+   "score": 64,
+   "customer": "独立厂牌、音乐分发商、MCN 与 AI 音乐工具开发者",
+   "need": "YouTube 12 月 4 日把完全 AI 生成音乐踢出订阅分成、Tidal 12 月 9 日直接下架 2700 万首；厂牌与分发商需要知道自己的曲库里哪些算 fully AI、哪些算 partly AI，否则分成与下架风险不可控",
+   "who_pays": "YouTube 与 Tidal 的规则变化直接影响分成收入；UMG 公开欢迎 YouTube 的决定；检测与标注是平台规则倒逼出来的刚需，但付费方是厂牌与分发商，不是平台",
+   "competitors": "YouTube 自有检测工具、Deezer、Audible Magic、AI 音乐生成商自带的标注（如 Suno、ACE Music）",
+   "china_vs_overseas": "海外流媒体先动手（YouTube、Tidal），国内平台尚未出同等规则；但国内 AI 音乐分发同样依赖海外平台分成，合规需求会传导",
+   "big_company_threat": "平台自有检测是大威胁，但厂牌需要独立于平台的第三方判定（申诉与举证用），服务层仍有空间",
+   "solo_entry": "能进入：不做检测模型，只做「曲库合规审计」服务——用现有检测工具 + 人工复核，出分成风险报告",
+   "mvp": "给 2 家独立厂牌做一次免费「曲库 AI 含量审计」：抽查 50 首曲目，标注 fully/partly/no Gen AI 三档，算出若被踢出分成池的收入影响，出 1 份报告，1 周内交付",
+   "cost": "工具成本约 0 元（公开检测工具 + 人工听辨）；主要成本是人工时间，每次审计约 3–5 天",
+   "acquisition_pricing": "一次性审计费 5,000–20,000 元 + 每季度复审；获客靠 YouTube 新政与 Tidal 下架日的新闻转介绍",
+   "evidence_strength": "中强",
+   "basis": "规则变化已验证：YouTube 12 月 4 日新政、Tidal 12 月 9 日下架 2700 万首；扣分项：判定标准掌握在平台手里（YouTube 未公开 fully AI 的判定方法），第三方审计的权威性待验证，且 AI 音乐农场本身付费意愿低"
+  }
+ ],
+ "top3": [
+  {
+   "title": "做 AI 网关之上的行业治理包：路由策略 + 成本分摊 + 审计报表",
+   "score": 82,
+   "need": "企业 AI 支出失控后，平台团队需要按部门/项目分摊成本、按数据等级路由模型、留审计日志；通用网关只给管道，不给行业策略",
+   "who_pays": "已在用 LiteLLM 等网关的中大型企业平台团队；LiteLLM 领投方称其 ARR 超 2500 万美元（2026-12-08）",
+   "customer": "金融、医疗、政企等强合规行业的信息化与平台团队",
+   "mvp": "一个行业的路由策略模板 + 月度成本分摊与异常调用报表，先以咨询+工具包形式交付",
+   "cost": "初期主要是人力与云服务器，模型调用由客户自有网关承担；具体金额未核实，按 1-5 人团队自有时间投入估算",
+   "acquisition_pricing": "从开源网关社区与行业信息化圈获客；定价建议试点费加年费，具体价格需与首批客户验证，未核实",
+   "competitors": "LiteLLM 企业版、Runlayer 等治理平台、云厂商自带网关",
+   "big_company_threat": "高：网关厂商会把报表与策略逐步做进企业版，窗口在行业纵深",
+   "china_vs_overseas": "海外治理层已融资扎堆；国内政企对数据不出域、模型国产化路由有刚需，行业包更适配",
+   "solo_entry": "能：不碰模型与网关本体，只做策略、报表与审计交付",
+   "evidence_strength": "强：LiteLLM ARR 与增速为领投方公开口径",
+   "basis": "市场需求 34/40（LiteLLM ARR 破 2500 万美元、一年 6 倍，治理层已被付费验证）；盈利潜力 24/30（卖给已部署网关的平台团队，年费制）；执行难度 24/30（不造网关，只做策略与报表层，1-5 人可做；难度分越高越容易）"
+  },
+  {
+   "title": "卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业",
+   "score": 78,
+   "customer": "有合规压力的中型企业：区域银行、保险、医疗 SaaS、政府承包商、上市公司子公司",
+   "need": "QIZ 12 月 7 日拿 1900 万美元 A 轮（累计 3600 万美元）、25+ 企业客户、FedRAMP Moderate 已获批——「加密盘点」这个品类 5 天内从政策变成付费产品；NSA 12 月 2 日迁移令、8 家科技公司 12 月 3 日联合背书、NIST 2030/2035 时间表写死，企业不知道自己的系统里哪里还在用 RSA/ECC，也没人帮它们排优先级",
+   "who_pays": "NSA 的迁移令覆盖国家安全系统，但银行、医疗与上市公司的审计与合规预算会跟进；QIZ 的融资是最直接的付费信号：资本已经为这个品类下注；谷歌、Anthropic、OpenAI 自身迁移就是付费信号；NIST 后量子标准（ML-KEM/ML-DSA）已发布，实施缺人不是缺标准",
+   "competitors": "QIZ Security（产品，1900 万美元 A 轮）、四大会计师事务所、Palo Alto、PQShield、SandboxAQ、QuSecure；开源工具（Open Quantum Safe）",
+   "china_vs_overseas": "海外是监管驱动（NSA/CISA 令 + 上市公司审计），国内尚无同等时间表；先做海外合规口径的服务，再看国内跟进节奏",
+   "big_company_threat": "四大与安全大厂会拿走最大客户，QIZ 会拿走「产品化盘点」；但中型企业单子小、等不起大厂排期，服务层仍有空间；标准是公开的，护城河在「懂客户系统」不在「懂密码学」",
+   "solo_entry": "能进入：不碰密码学研发，只做盘点、排期与迁移实施，站在 NIST 标准与开源工具肩膀上",
+   "mvp": "选 1 个垂直行业（如区域银行或医疗 SaaS），给 2 家企业做一次免费「加密资产盘点」：列出全部用 RSA/ECC 的系统（TLS 证书、VPN、代码签名、备份加密），按暴露面排序，出 1 份迁移路线图与报价，2 周内交付",
+   "cost": "工具成本约 0 元（NIST 标准文档与 Open Quantum Safe 开源工具）；主要成本是人工时间，每次盘点约 1 周",
+   "acquisition_pricing": "一次性盘点费 2–5 万元 + 按系统迁移收实施费；获客靠 NSA 迁移令与联合声明的新闻转介绍，审计季是天然获客窗口",
+   "evidence_strength": "强",
+   "basis": "昨日 76 分，今日上调至 78 分：QIZ 的 A 轮与 25+ 付费客户在 48 小时内验证了需求真实存在，且 FedRAMP 授权证明联邦客户已在采购；扣分项不变：中型企业付费意愿仍待验证，QIZ 等产品公司会挤压纯盘点服务的空间，服务商须往「迁移实施」走，不能只卖盘点报告"
+  },
+  {
+   "title": "做垂直行业的信号驱动获客 Agent：先卖结果，再卖软件",
+   "score": 78,
+   "need": "小 B2B 销售团队买不起大而全的销售栈，需要按购买信号找对人、并自动完成首轮触达",
+   "who_pays": "小销售团队与出海 B2B 企业；Gojiberry 客单价约 1250 美元/年（按披露数字计算）",
+   "customer": "出海制造、跨境服务、本地生活招商等一个垂直行业的销售团队",
+   "mvp": "一个行业的信号源清单 + 触达话术与合规审核流程，先人工跑通 10 家客户再自动化",
+   "cost": "信号数据采购与触达通道费用为主要成本；具体金额未核实",
+   "acquisition_pricing": "用自家 Agent 获客自证；定价可按年费或合格线索收费，需首批客户验证",
+   "competitors": "Gojiberry、Apollo、Clay 及国内销售线索平台",
+   "big_company_threat": "中：CRM 与办公平台会内置外呼功能，但垂直信号源仍是缝隙",
+   "china_vs_overseas": "海外邮件外呼成熟；国内要适配微信生态与个人信息保护要求，合规先行",
+   "solo_entry": "能：先服务一个行业、人工兜底，验证回复率后再产品化",
+   "evidence_strength": "中强：ARR 与客户数为公司披露，回复率未经独立验证",
+   "basis": "市场需求 32/40（Gojiberry 4000+ 客户、500 万美元 ARR，公司口径）；盈利潜力 23/30（低客单价高量或按线索收费）；执行难度 23/30（信号源与触达合规是主要门槛）"
+  }
+ ],
+ "avoid": {
+  "title": "暂缓：新做通用 AI 员工 / 通用 Agent 产品",
+  "reason": "三大实验室的个人 Agent 本周全部变成 $20 档订阅功能：Claude Duet 打包进 Pro 20 美元/月、GPT-6.3 Plus 额度涨 3 倍、Dots 上周已下放 Plus。通用同事的定价空间被平台直接清零；Viktor 能做到 5000 万美元年化收入靠的是垂直场景与既有分发，不是通用功能。OpenAI 企业销售较目标低 42%（WSJ 口径）也说明企业预算审查变严，通用产品最先被砍。",
+  "alternative": "改做垂直行业版（本周 75 分）：选一个你熟悉的行业，把 Agent 做成那个行业的熟手，先卖结果再卖软件；或做网关之上的行业治理包（82 分），站在 LiteLLM 等开源网关肩膀上卖路由策略、成本分摊与审计报表——平台越普及，治理层越值钱。"
+ },
+ "action": "本周做两件小事（共约 2 小时）：第一，把 LiteLLM 在本地或一台小服务器上跑起来，接上你自己的两个模型 API，导出一周的调用日志，按项目做一张成本分摊表——这张表就是治理包（82 分）的第一个可卖报表，先在自己的支出上验证「没有归属的调用」有多少；第二，盘点你自己或团队在用的加密资产（证书、密钥、签名算法清单），按 NIST 2030 年弃用、2035 年禁用的时间表标出哪些要迁移——PQC 盘点（78 分）的交付物长什么样，自己先做一份样品，比读十篇分析都有用。",
+ "watchlist": [
+  "OpenAI 收入与融资：11 月企业销售较目标低 42%（WSJ 口径）后，GPT-6.3 能否扭转；200 亿美元融资关账与 2027 年 IPO 时间表",
+  "ANT 12 月 15 日至多 3.03 亿股解禁 vs 纳斯达克 100 纳入买盘（估计约 127 亿美元，媒体转述），12 月 21 日调整生效",
+  "NVDA 内控重大缺陷修复、台湾交付罚款金额与三起联邦调查进展",
+  "Nscale 停建后与 Anthropic 446 亿美元算力协议的处置；neocloud 现金压力是否扩散",
+  "PQC 迁移：QIZ 等厂商的企业客户增速，2027 上半年实验室自身迁移目标",
+  "LiteLLM 企业版定价与客户数（ARR 破 2500 万美元为领投方口径，估值未披露）",
+  "Databricks Genie 行业包扩张（制造/零售/医疗计划 2027 年 1 月）与定价公布",
+  "Mercor 与谷歌暂停合作的后续（Forbes 转述，未经公司确认）",
+  "Agent 支付真实交易量：eBay 代理订单占比能否突破 0.5%",
+  "stablyai/orca 与 pingdotgg/t3code 的周增量能否维持（本周 +19,495 / 五日 +5,779）",
+  "wrong-nebula/sculta 改名后增速与商业化动作",
+  "美联储 2027 年点阵图（median 4.6%）对 AI 基建融资的传导"
+ ],
+ "sources_quality": {
+  "anomaly": "本周 7 期日报未记录 RSS 源检查数（12-07 至 12-10 日报有来源质量说明，12-11 至 12-13 日报无此字段），RSS 可用/失效数未核实，不沿用上周数字。上周报告的 36氪官方 RSS 失效状态本周无新记录，未核实。",
+  "notes": [
+   "OpenAI 收入数字（企业销售较目标低 42%、年化约 500 亿美元）为 WSJ 口径经 TechCrunch 转述，未经公司确认；融资数字为 FT 消息人士口径。",
+   "Viktor 年化收入 5000 万美元、Rogo 合同 ARR 破 1 亿美元、Karta run-rate 涨 7 倍、Gojiberry ARR 500 万美元与回复率 5 倍、Zoomlogi 自主解决 70% 告警均为公司口径，未独立验证。",
+   "LiteLLM ARR 破 2500 万美元、一年 6 倍为领投方 Kleiner Perkins 口径；Exa ARR 破 1 亿美元为 Menlo 博客口径经 TechCrunch 转述；Databricks 2000+ 金融客户为公司口径。",
+   "Chainalysis 收购 Gen Labs 约 1 亿美元为 CTech 口径；Nscale 停建与 446 亿美元协议为 MarketWatch 口径；谷歌暂停 Mercor 合作为 Forbes 转述。",
+   "GitHub 星数以日报连接器/公开 API 实测为准，基线与终值日期已逐项注明；未再记录的项目写明未核实，不外推。",
+   "机会评分 0–100 为主观判断依据，不是真实市场统计数字；本周 TOP 10 按周内最高分排序，同分按证据强度与出现顺序。",
+   "ARTEX 标注规则：FBI FLASH-20261113-001 已确认其被用于真实入侵；原作者 Autumn-27 于 2026-10-08 停更、转闭源；本版每次出现均加注，不给评分、不作推荐。"
+  ],
+  "gaps": [
+   "本周日报未记录 RSS 检查数，来源覆盖的量化口径缺失一周，已在异常报告中明说。",
+   "LiteLLM 估值、Databricks Genie 定价、Zoomlogi 客户数与收入、Gojiberry 定价均未公开，不编造。",
+   "AI 教育、B2B/B2G 政府采购本周无新的可核实收入证据；1–5 人团队收入案例仍无新的可核实项。",
+   "auto-ontology 12-07 单日 +7,220 星激增原因未核实；Claude-BugHunter、dsh-our-free-model、janestreet/agent_skills 周后段星数未再记录。"
+  ],
+  "rss_checks": {}
+ },
+ "top_opportunities": [
+  {
+   "title": "做 AI 网关之上的行业治理包：路由策略 + 成本分摊 + 审计报表",
+   "score": 82,
+   "need": "企业 AI 支出失控后，平台团队需要按部门/项目分摊成本、按数据等级路由模型、留审计日志；通用网关只给管道，不给行业策略",
+   "who_pays": "已在用 LiteLLM 等网关的中大型企业平台团队；LiteLLM 领投方称其 ARR 超 2500 万美元（2026-12-08）",
+   "customer": "金融、医疗、政企等强合规行业的信息化与平台团队",
+   "mvp": "一个行业的路由策略模板 + 月度成本分摊与异常调用报表，先以咨询+工具包形式交付",
+   "cost": "初期主要是人力与云服务器，模型调用由客户自有网关承担；具体金额未核实，按 1-5 人团队自有时间投入估算",
+   "acquisition_pricing": "从开源网关社区与行业信息化圈获客；定价建议试点费加年费，具体价格需与首批客户验证，未核实",
+   "competitors": "LiteLLM 企业版、Runlayer 等治理平台、云厂商自带网关",
+   "big_company_threat": "高：网关厂商会把报表与策略逐步做进企业版，窗口在行业纵深",
+   "china_vs_overseas": "海外治理层已融资扎堆；国内政企对数据不出域、模型国产化路由有刚需，行业包更适配",
+   "solo_entry": "能：不碰模型与网关本体，只做策略、报表与审计交付",
+   "evidence_strength": "强：LiteLLM ARR 与增速为领投方公开口径",
+   "basis": "市场需求 34/40（LiteLLM ARR 破 2500 万美元、一年 6 倍，治理层已被付费验证）；盈利潜力 24/30（卖给已部署网关的平台团队，年费制）；执行难度 24/30（不造网关，只做策略与报表层，1-5 人可做；难度分越高越容易）"
+  },
+  {
+   "title": "卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业",
+   "score": 78,
+   "customer": "有合规压力的中型企业：区域银行、保险、医疗 SaaS、政府承包商、上市公司子公司",
+   "need": "QIZ 12 月 7 日拿 1900 万美元 A 轮（累计 3600 万美元）、25+ 企业客户、FedRAMP Moderate 已获批——「加密盘点」这个品类 5 天内从政策变成付费产品；NSA 12 月 2 日迁移令、8 家科技公司 12 月 3 日联合背书、NIST 2030/2035 时间表写死，企业不知道自己的系统里哪里还在用 RSA/ECC，也没人帮它们排优先级",
+   "who_pays": "NSA 的迁移令覆盖国家安全系统，但银行、医疗与上市公司的审计与合规预算会跟进；QIZ 的融资是最直接的付费信号：资本已经为这个品类下注；谷歌、Anthropic、OpenAI 自身迁移就是付费信号；NIST 后量子标准（ML-KEM/ML-DSA）已发布，实施缺人不是缺标准",
+   "competitors": "QIZ Security（产品，1900 万美元 A 轮）、四大会计师事务所、Palo Alto、PQShield、SandboxAQ、QuSecure；开源工具（Open Quantum Safe）",
+   "china_vs_overseas": "海外是监管驱动（NSA/CISA 令 + 上市公司审计），国内尚无同等时间表；先做海外合规口径的服务，再看国内跟进节奏",
+   "big_company_threat": "四大与安全大厂会拿走最大客户，QIZ 会拿走「产品化盘点」；但中型企业单子小、等不起大厂排期，服务层仍有空间；标准是公开的，护城河在「懂客户系统」不在「懂密码学」",
+   "solo_entry": "能进入：不碰密码学研发，只做盘点、排期与迁移实施，站在 NIST 标准与开源工具肩膀上",
+   "mvp": "选 1 个垂直行业（如区域银行或医疗 SaaS），给 2 家企业做一次免费「加密资产盘点」：列出全部用 RSA/ECC 的系统（TLS 证书、VPN、代码签名、备份加密），按暴露面排序，出 1 份迁移路线图与报价，2 周内交付",
+   "cost": "工具成本约 0 元（NIST 标准文档与 Open Quantum Safe 开源工具）；主要成本是人工时间，每次盘点约 1 周",
+   "acquisition_pricing": "一次性盘点费 2–5 万元 + 按系统迁移收实施费；获客靠 NSA 迁移令与联合声明的新闻转介绍，审计季是天然获客窗口",
+   "evidence_strength": "强",
+   "basis": "昨日 76 分，今日上调至 78 分：QIZ 的 A 轮与 25+ 付费客户在 48 小时内验证了需求真实存在，且 FedRAMP 授权证明联邦客户已在采购；扣分项不变：中型企业付费意愿仍待验证，QIZ 等产品公司会挤压纯盘点服务的空间，服务商须往「迁移实施」走，不能只卖盘点报告"
+  },
+  {
+   "title": "卖「Agent 治理与审计」服务给中型企业：MCP 权限盘点 + 调用日志审计",
+   "score": 78,
+   "need": "企业把应用经 MCP 打开给 Agent 后，普遍不知道员工私自接了哪些影子 Agent、Agent 能调哪些数据；Runlayer 一年三轮融资说明 CIO 预算已打开，中型企业买不起整套平台、但需要有人先盘点。",
+   "who_pays": "已部署 Agent 的中型企业 IT/安全负责人；先卖盘点与整改，再卖季度审计订阅。",
+   "customer": "50–500 人、已在用 Claude/ChatGPT 企业版或自建 Agent 的公司，尤其是金融、医疗、法务等强合规行业。",
+   "mvp": "两周内交付一份“Agent 资产盘点”：列出全部 MCP 连接、Agent 身份与权限、近 30 天高风险调用，给出整改清单与报价；用开源日志工具 + 人工访谈即可起步。",
+   "cost": "工具成本低（开源审计与日志工具）；主要成本是人工，每单约 1–2 周。",
+   "acquisition_pricing": "首单盘点费 1–3 万元，季度审计订阅按月收费；获客靠 Runlayer 类新闻转介绍与合规社群。",
+   "competitors": "Runlayer 等治理平台、传统安全厂商、云厂商原生功能；小团队避开平台战，只做垂直行业服务层。",
+   "big_company_threat": "微软等大厂会把基础治理打包进企业版订阅；服务层的空间在“跨厂商盘点 + 整改落地”，大厂不做脏活。",
+   "china_vs_overseas": "海外预算先行（CIO 驱动）；国内企业 Agent 部署较慢，可先服务出海企业与外资在华团队。",
+   "solo_entry": "能进入：不做平台，做盘点、整改与审计报告，站在 MCP 开放标准之上。",
+   "evidence_strength": "强",
+   "basis": "市场需求 40% 给高分：Runlayer 9000 万美元 B 轮、8.5 亿美元估值且客户含财富 500 强，证明治理层有真实预算；盈利潜力 30% 中上：服务费 + 年审订阅可复购；执行难度 30% 扣分：需懂 MCP 与企业权限体系，但不需自研平台。综合 78 分。"
+  },
+  {
+   "title": "做垂直行业的信号驱动获客 Agent：先卖结果，再卖软件",
+   "score": 78,
+   "need": "小 B2B 销售团队买不起大而全的销售栈，需要按购买信号找对人、并自动完成首轮触达",
+   "who_pays": "小销售团队与出海 B2B 企业；Gojiberry 客单价约 1250 美元/年（按披露数字计算）",
+   "customer": "出海制造、跨境服务、本地生活招商等一个垂直行业的销售团队",
+   "mvp": "一个行业的信号源清单 + 触达话术与合规审核流程，先人工跑通 10 家客户再自动化",
+   "cost": "信号数据采购与触达通道费用为主要成本；具体金额未核实",
+   "acquisition_pricing": "用自家 Agent 获客自证；定价可按年费或合格线索收费，需首批客户验证",
+   "competitors": "Gojiberry、Apollo、Clay 及国内销售线索平台",
+   "big_company_threat": "中：CRM 与办公平台会内置外呼功能，但垂直信号源仍是缝隙",
+   "china_vs_overseas": "海外邮件外呼成熟；国内要适配微信生态与个人信息保护要求，合规先行",
+   "solo_entry": "能：先服务一个行业、人工兜底，验证回复率后再产品化",
+   "evidence_strength": "中强：ARR 与客户数为公司披露，回复率未经独立验证",
+   "basis": "市场需求 32/40（Gojiberry 4000+ 客户、500 万美元 ARR，公司口径）；盈利潜力 23/30（低客单价高量或按线索收费）；执行难度 23/30（信号源与触达合规是主要门槛）"
+  },
+  {
+   "title": "做细分行业的只读口径包：指标定义 + 验收测试 + 权限边界",
+   "score": 76,
+   "need": "受监管行业不敢让 Agent 写操作，但需要它按统一口径回答经营问题；口径不一致是落地第一障碍",
+   "who_pays": "银行、保险、地方金融等机构的数据与风控部门；Databricks 称金融客户超 2000 家",
+   "customer": "平台厂商未覆盖的细分机构：农商行、保险中介、供应链金融、园区运营",
+   "mvp": "一个细分行业的 30 个核心指标口径库 + 验收问题集 + 只读权限方案，交付可复跑的测试报告",
+   "cost": "行业专家访谈与人力为主；具体金额未核实",
+   "acquisition_pricing": "项目试点费加年度口径维护费；价格需与首批机构验证",
+   "competitors": "Databricks Genie 行业包、Palantir、国内数据平台厂商",
+   "big_company_threat": "高：平台厂商行业包会逐个行业推进，靠细分与本地化抢窗口",
+   "china_vs_overseas": "海外平台先做大行业；国内细分机构数量多、口径本地化强，适合小团队切入",
+   "solo_entry": "能：卖口径与验收，不卖平台；需一名懂行业的人搭档",
+   "evidence_strength": "中：客户数为公司口径，定价未公布",
+   "basis": "市场需求 31/40（Databricks 金融包上线、2000+ 金融客户，公司口径）；盈利潜力 22/30（项目制加年费，客单价高于通用工具）；执行难度 23/30（需要行业口径积累，技术本身不重）"
+  },
+  {
+   "acquisition_pricing": "按工作区收 100–300 美元/月，或按省下的人时分成；获客靠 1 个标杆行业的效率对比报告转介绍",
+   "big_company_threat": "Viktor 与微软、Salesforce 的 Agent 会向下覆盖垂直场景，但行业 know-how（税法、诉讼流程、平台规则）不是大模型自带的，垂直团队的护城河在“懂行”不在“懂模型”",
+   "china_vs_overseas": "海外是 Viktor 的模式验证期（Slack/Teams 生态），国内对应的是飞书/钉钉/企业微信生态；豆包工作伙伴已进飞书通讯录，国内的入口争夺刚开始，垂直 Agent 可以搭这趟车",
+   "competitors": "Viktor（通用 AI 员工）、Concept（Operator）、Obin（金融 Agent）、Zo（多 Agent 协作）、Devin（编码）、Sierra（客服）、各行业的 SaaS + 外包公司",
+   "cost": "模型调用按量计费（Viktor 的 credits 模式可参考：4 万 credits/100 美元/月）；主要成本是行业专家的时间，先以合作分成模式降低前期投入",
+   "customer": "缺人手的中小企业团队：会计师事务所、律所、电商运营、房产中介、诊所前台——有重复性案头工作、但请不起专职员工的团队",
+   "evidence_strength": "中强",
+   "mvp": "选 1 个行业（如电商退换货或会计师事务所的月结），找 2 家小团队免费试点：把它们最耗时的 1 个流程（退换货全流程 / 月结对账）做成 Agent 可端到端跑通的工作流，记录省下的人时，出 1 份可量化的效率报告，2 周内交付",
+   "need": "Viktor 证明通用 AI 员工能收到钱（5000 万美元年化收入、8 万+ 团队、20 亿美元估值），但它住在 Slack/Teams 里、做的是通用任务；垂直行业的任务（报税季的凭证整理、律所的证据开示、电商的退换货全流程）需要行业知识与合规口径，通用 Agent 做不好；12 月 9 日两个新证据：Hercules 拿 4100 万美元 A 轮做“AI 造业务软件”（CRM/ERP/供应链），谷歌推出“minis”同事型 Agent（自带 Workspace 账号）——垂直/工作流 Agent 的付费证据从 4 个变成 6 个。12 月 10 日两个新证据：Conduct 拿 1 亿美元（Iconiq 领投）做“AI 理解并更新企业软件”，Rive 拿 1250 万美元种子轮做工业 AI 运营决策——垂直/工作流 Agent 的付费证据从 6 个变成 8 个",
+   "score": 75,
+   "solo_entry": "能进入：不训模型，只做“一个行业的 Agent 技能包 + 工作流”——站在 Viktor 这类通用 Agent 或 Claude Code 的肩膀上，卖行业 know-how",
+   "title": "做「AI 员工」的垂直行业版：不做通用同事，做一个行业的熟手",
+   "who_pays": "Viktor 按工作区 100 美元/月收费、DST 领投 1 亿美元，说明团队预算里已经有“AI 员工”这一行；垂直版本能收更高的钱，因为它替代的是外包与兼职，不是软件订阅；Obin 的客户是管理资产超 1 万亿美元的金融机构，付费能力已验证",
+   "basis": "昨日 74 分，今日上调至 75 分：12 月 10 日 Conduct 拿 1 亿美元做“AI 分析与更新企业软件”、Rive 拿 1250 万美元种子轮做工业 AI 运营决策，垂直/工作流 Agent 的付费证据再加两个；扣分项不变：通用 Agent 会向下挤压垂直空间，垂直版须在 6–12 个月内建立行业壁垒"
+  },
+  {
+   "title": "做金融垂直 AI 工作流的国内版：投研/信贷材料自动化，先过合规关",
+   "score": 74,
+   "need": "投行与资管的研究、尽调、材料整理仍大量靠人工；Rogo 证明该需求可规模化付费，国内券商/基金/银行的同类流程尚无强势本土产品完成合规背书。",
+   "who_pays": "券商研究所、基金公司、银行对公部门的数字化预算；按席位或按部门年费。",
+   "customer": "先切一个窄流程：如上市公司财报点评初稿、信贷尽调材料核查、债券募集说明书信息提取。",
+   "mvp": "选 1 个流程做私有化部署的半自动工具，人工复核兜底，找 1 家机构试点 3 个月，用节省工时换续约。",
+   "cost": "模型调用 + 私有化部署成本；主要成本是行业专家标注与合规对接时间。",
+   "acquisition_pricing": "试点免费或低价，正式年费按部门计；获客靠行业会议与校友/从业者转介绍，不靠广告。",
+   "competitors": "Wind、同花顺 iFinD 等数据商的 AI 功能、通用大模型厂商的金融方案、机构自研团队。",
+   "big_company_threat": "数据商与大模型厂商都会下场；窄流程 + 私有化 + 深度贴合内部模板是小团队的生存缝。",
+   "china_vs_overseas": "海外已被 Rogo 等验证；国内机会在合规与本土数据（中文财报、监管口径）的适配层。",
+   "solo_entry": "勉强能进入：需有金融从业背景或合伙人补位，纯技术背景单干难度高。",
+   "evidence_strength": "强",
+   "basis": "市场需求 40% 高：Rogo 合同 ARR 破 1 亿美元、500+ 金融机构付费；盈利潜力 30% 高：金融机构客单价与续约率居各行业前列；执行难度 30% 扣分多：合规、数据隔离、销售周期长。综合 74 分。"
+  },
+  {
+   "title": "做「机器人施工」服务：不卖机器人，卖已完成的工程",
+   "score": 70,
+   "customer": "缺施工人手的中小型开发商、学校与市政项目业主、厂房与变电站建设方",
+   "need": "建筑业长期缺人，TerraFirma 与 Bedrock 证明机器人施工队能接真实工程；但中小业主买不起机器人、也养不起机手团队，需要有人把「机器人施工」当成服务卖给他们",
+   "who_pays": "TerraFirma 2026 年收入预期超 9000 万美元、5 个月内估值从 A 轮到 B 轮翻近 3 倍；Bedrock 10 月 6 亿美元、估值 41 亿美元；建筑自动化赛道 2026 年前 10 个月融资约 16 亿美元（Dealroom）——有人为「干完的活」付费",
+   "competitors": "TerraFirma（自营施工队）、Bedrock Robotics（卖改装套件）、Built Robotics；传统土方承包商",
+   "china_vs_overseas": "海外是 TerraFirma/Bedrock 的模式验证期，国内机器人施工仍以演示为主；但国内建筑人力成本上升更快，服务模式的窗口可能先在海外打开",
+   "big_company_threat": "TerraFirma 与 Bedrock 会拿走大项目，但区域性小项目（学校、厂房、变电站）单子小，大公司看不上；服务层仍有空间",
+   "solo_entry": "能进入：不造机器人，只做「机器人施工队」的本地化服务——设备租赁 + 远程机手 + 项目管理，站在改装设备厂商肩膀上",
+   "mvp": "找 1 家本地土方承包商合作：租 1–2 台改装设备，接 1 个小型平整/开挖项目，全程记录人工、工时与成本，与传统施工队做一次公开对比，出 1 份可量化的效率报告",
+   "cost": "设备租赁与改装是主要成本（单台改装约数万美元起，须核实租赁价）；人工为远程机手 1–2 人；先以合作分成模式降低前期投入",
+   "acquisition_pricing": "按项目收工程款，比传统报价低 5–10% 切入；或按节省工时分成；获客靠 1 个标杆项目的效率对比报告转介绍",
+   "evidence_strength": "中强",
+   "basis": "供给与需求双验证：TerraFirma 收入预期超 9000 万美元、CEO 称已盈利；建筑自动化赛道融资 4 倍增长；扣分项：重资产属性强，1–5 人团队前期投入大，且安全责任与保险成本未验证"
+  },
+  {
+   "title": "用原生音视频模型做「看视频干活」的质检/客服产品",
+   "score": 70,
+   "need": "工厂质检、门店巡检、客服通话质检仍靠抽检与人工看回放；原生视频理解让“全量看、全量记”第一次在成本上成立，但行业客户需要的是结论与工单，不是模型演示。",
+   "who_pays": "连锁门店、物流仓储、客服中心运营负责人；按门店/坐席月费。",
+   "customer": "先切一个场景：如门店陈列合规巡检、仓库操作规范抽查、客服通话违规话术检测。",
+   "mvp": "用 GPT-6.3 Astra 视频理解 API + 规则模板，2 周做出“上传视频出质检报告”的工具，找 3 家门店免费试用换数据。",
+   "cost": "API 调用费为主要变动成本（$8/$40 每百万 token 口径需实测单视频成本）；其余为人工标注与客户成功。",
+   "acquisition_pricing": "按门店月费 200–500 元起步验证；获客靠行业社群与线下门店拜访。",
+   "competitors": "传统机器视觉厂商、云厂商视频 AI、客户自建脚本；差异化在“开箱即用的行业报告”而非模型本身。",
+   "big_company_threat": "OpenAI/谷歌会把通用视频理解做得越来越便宜；护城河只能建在行业规则库与客户流程集成上。",
+   "china_vs_overseas": "海外模型先行；国内可用国产多模态模型平替，关键是场景与渠道而非模型独占。",
+   "solo_entry": "能进入：API 拼装 + 行业规则，单人可做 MVP，先验证付费再谈规模。",
+   "evidence_strength": "中",
+   "basis": "市场需求 40% 中上：GPT-6.3 Astra 原生音视频 + 同价开放，供给侧刚就位，需求待验证；盈利潜力 30% 中：质检与客服有明确人力成本对照；执行难度 30% 中：API 拼装即可起步，难在行业数据与准确率。综合 70 分。"
+  },
+  {
+   "title": "做「Agent 可读的支付与结算」服务：帮商家接住 Agent 的订单",
+   "score": 66,
+   "customer": "有线上交易的中小商家与 SaaS：电商、票务、订阅服务、API 卖家——它们的网站是给人看的，Agent 读不懂、付不了款",
+   "need": "Agent 正在获得花钱的能力：Chainalysis 12 月 7 日约 1 亿美元收购 Gen Labs（Agent 加密支付），AWS 11 月让 Agent 用美元按次购买 x402 产品、结算进 AWS 账单（Tavily 首批卖家）；但绝大多数商家的结账流程是给人设计的，Agent 多耗 45 倍 token 也未必能完成一次购买（Ora 的数据）",
+   "who_pays": "Chainalysis 的收购是最直接的付费信号；商家付费的动力是「别丢掉 Agent 带来的订单」——Agent 下单量上来后，不接 Agent 支付等于关店",
+   "competitors": "Gen Labs（被 Chainalysis 收购）、Stripe/Shopify 的 Agent 结账、AWS AgentCore 支付、Ora（Agent 可读网站改造）",
+   "china_vs_overseas": "海外先行（x402、加密支付），国内对应的是微信支付/支付宝的 Agent 场景，豆包购物已在灰度；但国内 Agent 支付的合规（谁为 Agent 的付款负责）比海外更严，窗口可能先在海外打开",
+   "big_company_threat": "Stripe、Shopify、AWS 会拿走大商家，但中小商家的网站千奇百怪，标准化结账覆盖不到；服务层（帮一家商家把网站改造成 Agent 可读、可支付）仍有空间",
+   "solo_entry": "能进入：不碰支付牌照，只做「Agent 可读改造」服务——给商家网站加一份机器可读的商品与结账接口（x402 或托管结账页），按单收费",
+   "mvp": "找 2 家中小电商做一次免费「Agent 可读审计」：用 Claude 或 GPT 实际跑一次 Agent 下单全流程，记录卡住的步骤与多耗的 token，出 1 份改造清单与报价，1 周内交付",
+   "cost": "工具成本约 0 元（公开模型 + x402 开源协议）；主要成本是人工时间，每次审计约 3–5 天",
+   "acquisition_pricing": "一次性审计费 5,000–20,000 元 + 按 Agent 订单抽成；获客靠 Chainalysis 收购与 AWS 支付的新闻转介绍",
+   "evidence_strength": "中",
+   "basis": "供给与需求双验证：Chainalysis 约 1 亿美元收购 Gen Labs、AWS AgentCore 支付上线、Ora 7500 万美元融资称 Agent 浏览人类网站多耗 45 倍 token；扣分项：Agent 下单量本身尚未验证（多为演示与试点），「谁为 Agent 的错误付款负责」无答案，付费意愿在商家侧仍待验证"
+  }
+ ],
+ "trends": [
+  {
+   "direction": "加速",
+   "theme": "Agent 治理与网关：从工具变过路费",
+   "evidence": "LiteLLM ARR 破 2500 万美元、12 个月 6 倍、零销售团队（领投方口径）；Runlayer 9000 万美元 B 轮、估值 8.5 亿美元做 MCP 治理；Formal 3500 万美元 A 轮做最小权限；F5 约 7 亿美元收购 Zenity。",
+   "source": "PR Newswire 12 月 8 日 / TechCrunch 12 月 8、10 日"
+  },
+  {
+   "direction": "加速",
+   "theme": "PQC 后量子迁移：政策变付费窗口",
+   "evidence": "NSA 12 月 2 日发迁移令，8 家公司 12 月 3 日联合背书，Anthropic 与 OpenAI 12 月 5 日联合声明，QIZ 12 月 7 日拿 1900 万美元 A 轮（25+ 企业客户、FedRAMP Moderate 已获批）。",
+   "source": "TechXplore 12 月 6 日 / TechCrunch 12 月 7 日"
+  },
+  {
+   "direction": "加速",
+   "theme": "垂直行业 AI 员工：收入跑道可查",
+   "evidence": "Viktor 10 个月 0 到 5000 万美元年化收入（公司口径）、估值 20 亿美元；Rogo 合同 ARR 破 1 亿美元、500+ 金融机构付费；Karta 收入 run-rate 8 个月涨 7 倍（公司口径）；Zoomlogi 自主解决 70% 告警（公司平台数据口径）。",
+   "source": "Tech.eu 12 月 7 日 / TechCrunch 12 月 9、10 日"
+  },
+  {
+   "direction": "加速",
+   "theme": "Agent 基础设施：搜索、电话、支付",
+   "evidence": "Exa 5 亿美元 D 轮、估值 70 亿美元、ARR 破 1 亿美元（Menlo 博客口径）；AgentPhone 450 万美元种子轮、日均 100 万+ 通话短信（公司口径）；Chainalysis 约 1 亿美元收购 Gen Labs。",
+   "source": "TechCrunch 12 月 9 日 / CoinDesk 12 月 7 日"
+  },
+  {
+   "direction": "加速",
+   "theme": "物理 AI 与机器人施工：卖结果不卖设备",
+   "evidence": "TerraFirma 2.9 亿美元 B 轮、估值 29 亿美元，2026 年收入预期超 9000 万美元；Overland AI 3.6 亿美元 B 轮、已赢得合同超 2.3 亿美元；2026 年 AI 生物融资约 150 亿美元、Isomorphic 一家占一半（Crunchbase tally 口径）。",
+   "source": "BusinessWire 12 月 1 日 / GeekWire 12 月 8 日"
+  },
+  {
+   "direction": "加速",
+   "theme": "平台做行业包：只读口径与权限边界成卖点",
+   "evidence": "Databricks Genie 金融版 5 个只读 Context Engine、2000+ 金融客户（公司口径）；谷歌 Gemini Agent 把 Claude 与 OpenAI 模型请进 Workspace。",
+   "source": "Databricks 社区公告 12 月 12 日 / TradingView 12 月 9 日"
+  },
+  {
+   "direction": "加速",
+   "theme": "信号驱动获客：先卖结果再卖软件",
+   "evidence": "Gojiberry 用自家销售 Agent 做到 500 万美元 ARR、4000+ 客户（公司口径），客单价约 1250 美元/年（按披露数字计算）；合格回复率最高 5 倍为公司口径，未独立验证。",
+   "source": "GlobeNewswire 经 Technology Magazine 12 月 12 日"
+  },
+  {
+   "direction": "减速",
+   "theme": "旗舰实验室收入叙事：降价换量失效",
+   "evidence": "OpenAI 11 月企业销售较目标低 42%、环比 +1%（WSJ 口径，未经公司确认）；200 亿美元融资未关账（FT 口径）；广告年化 30 亿美元为单日×365，CFO 自己提醒别当真。",
+   "source": "TechCrunch 12 月 12 日转述 WSJ / CoinDesk 12 月 1 日转述 FT"
+  },
+  {
+   "direction": "减速",
+   "theme": "neocloud 基建融资：从放弃收购到停建工地",
+   "evidence": "Nscale 放弃 16.5 亿美元收购 Anyscale 并暂停数据中心建设（涉 Anthropic 446 亿美元协议）；CoreWeave 被纳斯达克 100 剔除，12 月 11 日 -7.24% 至 40.75 美元。",
+   "source": "MarketWatch 12 月 10 日 / 12-13 日报"
+  },
+  {
+   "direction": "减速",
+   "theme": "AI 音乐量产套利：分账闭环断裂",
+   "evidence": "YouTube 完全 AI 生成音乐踢出订阅分成；Tidal 12 月 9 日下架 2700 万+ 首。",
+   "source": "YouTube 官方博客 12 月 4 日 / 12-07 日报"
+  },
+  {
+   "direction": "减速",
+   "theme": "通用 AI 员工与独立 Agent 产品：被 $20 档订阅挤压",
+   "evidence": "Claude Duet 打包进 Pro 20 美元/月；GPT-6.3 Plus 额度 3 倍；Dots 上周已下放 Plus。独立产品的定价空间只剩垂直场景。",
+   "source": "12-12 日报（Anthropic 官方页面口径转述）"
+  },
+  {
+   "direction": "减速",
+   "theme": "数据标注的利益绑定风险",
+   "evidence": "谷歌据报暂停与 Mercor 合作（Forbes 转述）；Scale AI 此前因 Meta 143 亿美元投资失去部分客户关系，为同类先例。",
+   "source": "TechCrunch 12 月 12 日"
+  },
+  {
+   "direction": "减速",
+   "theme": "Agent 代购真实交易量未验证",
+   "evidence": "eBay 黑五代理订单不足 0.5%（12-09 日报观察清单口径）；Agent 支付并购先行，交易量证据缺席。",
+   "source": "12-09 日报观察清单"
+  }
+ ],
+ "new_tracks": [
+  "做 AI 网关之上的行业治理包：路由策略 + 成本分摊 + 审计报表（82 分，本周新出现）",
+  "卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业（78 分）",
+  "卖「Agent 治理与审计」服务：MCP 权限盘点 + 调用日志审计（78 分）",
+  "做垂直行业的信号驱动获客 Agent：先卖结果，再卖软件（78 分）",
+  "做细分行业的只读口径包：指标定义 + 验收测试 + 权限边界（76 分）",
+  "做「AI 员工」的垂直行业版（75 分）",
+  "做金融垂直 AI 工作流的国内版（74 分）",
+  "做「机器人施工」服务：卖已完成的工程（70 分）",
+  "用原生音视频模型做质检/客服产品（70 分）",
+  "做「AI 音乐合规与检测」服务（64 分）"
+ ],
+ "failures": [
+  {
+   "title": "特斯拉 × SpaceX 合并谈判终止（12 月 7 日双双发 SEC 文件）",
+   "reason": "估值没谈拢（特斯拉需 475 美元/股以上，Ives 口径）；史上最大并购告吹，AI 股估值容忍度收紧。"
+  },
+  {
+   "title": "Nscale 放弃 16.5 亿美元收购 Anyscale 并暂停数据中心建设",
+   "reason": "缓解现金压力（Bloomberg 口径）；高利率 + 芯片价格波动两头挤，neocloud 资产负债表先撑不住。"
+  },
+  {
+   "title": "OpenAI 11 月收入目标大面积未达、200 亿美元融资未关账",
+   "reason": "企业销售较目标低 42%、环比 +1%（WSJ 口径，未经公司确认）；降价换量边际效用存疑。"
+  },
+  {
+   "title": "AI 音乐量产套利闭环断裂：YouTube 退出订阅分成、Tidal 下架 2700 万+ 首",
+   "reason": "平台规则收紧后，量产—分发—分账模式失效，只剩合规检测的付费点。"
+  },
+  {
+   "title": "谷歌据报暂停与数据标注商 Mercor 的合作",
+   "reason": "Forbes 转述，未经公司确认；数据供应商与实验室的利益绑定成为客户流失风险（Scale AI 先例）。"
+  },
+  {
+   "title": "eBay 黑五 Agent 代理订单不足 0.5%",
+   "reason": "12-09 日报观察清单口径；Agent 代购的真实交易量远未验证，并购先行于需求。"
+  }
+ ],
+ "sources": [
+  "https://techxplore.com/news/2026-12-ai-anthropic-openai-weaknesses-ways.html",
+  "https://www.softwr.com/news/f5-acquires-zenity-2026",
+  "https://www.businesswire.com/news/home/20261201217174/en/TerraFirma-Raises-%24290-Million-Series-B-Led-by-Felicis-to-Grow-Its-Robotic-Construction-Operations",
+  "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+  "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+  "https://www.at-pulse.com/startups/",
+  "https://i10x.ai/news/ai-funding-deals-this-week-cognition-baseten-discovery-loop-dec-6-2026",
+  "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/",
+  "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12072026-12351382",
+  "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+  "https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/",
+  "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/",
+  "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
+  "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/",
+  "https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/",
+  "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates/card/openai-cfo-reportedly-rebuts-rumors-of-sales-growth-slowdown-A3nimUm1sPGr5ZQe2ySs",
+  "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+  "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "https://foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key",
+  "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+  "https://www.tradingview.com/news/seekingalpha:ad9eae97a094b:0-google-s-new-enterprise-ai-agent-allows-users-to-tap-into-anthropic-openai-models/",
+  "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+ ]
+}
