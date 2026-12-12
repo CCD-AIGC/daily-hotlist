@@ -6,7 +6,87 @@
 <description>每天 08:30 的 AI 商业情报 TOP7 与机会。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Thu, 10 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>OpenAI 发布 GPT-6.3 Astra：API 价格不变 $8/$40，Plus 额度涨 3 倍：OpenAI …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</link>
+<guid isPermaLink="false">ai-intel-20261212-00</guid>
+<pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>旗舰模型竞争从“涨价”转到“同价给更多”：价格不动、额度 3 倍、加音视频——OpenAI 在用单位成本下降换订阅留存；对开发者，换模型名即可升级，迁移成本接近零，存量 API 客户的续费理由被直接续上。</description>
+</item>
+<item>
+<title>Rogo：4 亿美元 E 轮、估值 37.5 亿美元，合同 ARR 破 1 亿美元：金融 AI 平台 Rogo 12 月…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</link>
+<guid isPermaLink="false">ai-intel-20261212-01</guid>
+<pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>这是“垂直行业 AI 员工”最硬的付费证据之一：不是 run-rate 外推，是合同 ARR；第一个 1000 万 ARR 用了近 4 年，后面 9000 万只用 14 个月——金融行业的付费意愿一旦打开，扩张速度远超通用工具。</description>
+</item>
+<item>
+<title>Runlayer：9000 万美元 B 轮、估值 8.5 亿美元，做 Agent 的安全与治理层：企业 Agent 安全…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</link>
+<guid isPermaLink="false">ai-intel-20261212-02</guid>
+<pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>MCP 把企业应用打开给 Agent 之后，“谁能调什么、调了什么”成了 CIO 的刚需——治理层是 Agent 落地的过路费生意，且客户名单里已有上市公司与财富 500 强，付费证据强于多数 Agent 应用本身。</description>
+</item>
+<item>
+<title>Claude Duet 结束研究预览：Pro 20 美元/月起含，覆盖 153 个国家：Anthropic 的主动型 A…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</link>
+<guid isPermaLink="false">ai-intel-20261212-03</guid>
+<pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>三大实验室的个人 Agent（OpenAI Dots、Grok Bot、Claude Duet）全部就位，且都打包进 20 美元档订阅——Agent 不再是单独产品，而是订阅的留存功能；独立 Agent 创业公司的定价空间被压到“垂直场景 + 深度集成”。</description>
+</item>
+<item>
+<title>NVDA 与 ANT 12 月 11 日反弹；ANT 盘后纳入 FTSE Russell：12 月 11 日美股收盘：N…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</link>
+<guid isPermaLink="false">ai-intel-20261212-04</guid>
+<pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>前一天的暴跌（NVDA -5.46%）后出现技术性反弹，但解禁与指数纳入的供需对冲才是下周的主线：指数买盘对冲解禁抛压，结果决定 ANT 的短期定价锚。</description>
+</item>
+<item>
+<title>Bitwise 推出 AI 基础设施信贷 ETF（JBAI），管理费 0.59%：Bitwise 与 Janus Hen…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</link>
+<guid isPermaLink="false">ai-intel-20261212-05</guid>
+<pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>AI 基建的融资从股权扩散到信贷、再打包成零售 ETF——这是基建周期进入“金融产品化”阶段的标志；Nscale 停建工地的同一周，信贷产品上架，说明资金在找出口、项目在找资金，两边还没对上。</description>
+</item>
+<item>
+<title>Delightful AI：1250 万美元种子轮，把未发表科研与临床记录做成强化学习环境：旧金山公司 Delightf…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</link>
+<guid isPermaLink="false">ai-intel-20261212-06</guid>
+<pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>“失败数据”是公开语料的结构性盲区，数据供给方（机构）与需求方（实验室）双边收费的模式若跑通，是数据层的新品类；但目前只有融资是硬事实，业务数字全部未核实。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 78分] 卖“Agent 治理与审计”服务给中型企业：MCP 权限盘点 + 调用日志审计</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261212-00</guid>
+<pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>企业把应用经 MCP 打开给 Agent 后，普遍不知道员工私自接了哪些影子 Agent、Agent 能调哪些数据；Runlayer 一年三轮融资说明 CIO 预算已打开，中型企业买不起整套平台、但需要有人先盘点。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 74分] 做金融垂直 AI 工作流的国内版：投研/信贷材料自动化，先过合规关</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261212-01</guid>
+<pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>投行与资管的研究、尽调、材料整理仍大量靠人工；Rogo 证明该需求可规模化付费，国内券商/基金/银行的同类流程尚无强势本土产品完成合规背书。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 70分] 用原生音视频模型做“看视频干活”的质检/客服产品</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261212-02</guid>
+<pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>工厂质检、门店巡检、客服通话质检仍靠抽检与人工看回放；原生视频理解让“全量看、全量记”第一次在成本上成立，但行业客户需要的是结论与工单，不是模型演示。</description>
+</item>
 <item>
 <title>英伟达 10-Q 在截止前 49 分钟提交，无重述；第二天 NVDA 跌 5.46%：英伟达于美东 12 月 9 日 1…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-11.html</link>
@@ -326,86 +406,6 @@
 <pubDate>Mon, 07 Dec 2026 21:30:00 +0000</pubDate>
 <category>AI商业情报</category>
 <description>Agent 正在获得花钱的能力：Chainalysis 12 月 7 日约 1 亿美元收购 Gen Labs（Agent 加密支付），AWS 11 月让 Agent 用美元按次购买 x402 产品、结算进 AWS 账单（Tavily 首批卖家）；但绝大多数商家的结账流程是给人设计的，Agent 多耗 45 倍 token 也未必能完成一次购买（Ora 的数据）</description>
-</item>
-<item>
-<title>Anthropic × OpenAI：未发布模型发现已部署密码学弱点，PQC 迁移提前至 2027 上半年：Anthro…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-07.html</link>
-<guid isPermaLink="false">ai-intel-20261207-00</guid>
-<pubDate>Sun, 06 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>PQC 迁移从「几年后的事」变成「2027 上半年」：所有用 TLS、VPN、代码签名、备份加密的企业都要做加密资产盘点与迁移，合规与迁移服务出现明确的付费窗口；密码敏捷性（crypto-agility）工具与咨询是第一波受益者。</description>
-</item>
-<item>
-<title>F5 收购 Zenity：约 7 亿美元，15 个月内第三笔 AI 安全收购：F5 12 月 3 日宣布拟以约 7 亿美…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-07.html</link>
-<guid isPermaLink="false">ai-intel-20261207-01</guid>
-<pubDate>Sun, 06 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>Agent 安全赛道进入整合期：Palo Alto 45 亿美元收 Applied Compute、CrowdStrike 439 亿美元收 Zscaler 之后，F5 也用并购补 Agent 治理能力；独立 Agent 安全公司的退出路径是「被安全大厂收购」，而不是独立 IPO。</description>
-</item>
-<item>
-<title>TerraFirma：2.9 亿美元 B 轮、估值 29 亿美元，卖土方工程不卖机器人：奥斯汀机器人施工公司 Terra…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-07.html</link>
-<guid isPermaLink="false">ai-intel-20261207-02</guid>
-<pubDate>Sun, 06 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>物理 AI 的商业模式分叉：Bedrock（10 月 6 亿美元、估值 41 亿美元）卖改装套件给承包商，TerraFirma 自己当承包商、按工程收钱；后者的收入是真实交付，不是设备销售。建筑自动化赛道 2026 年前 10 个月融资约 16 亿美元，超 2025 年全年 4 倍（Dealroom）。</description>
-</item>
-<item>
-<title>OpenAI 融资仍未关账：200 亿美元目标只募到约 150 亿美元：FT 12 月 1 日称 OpenAI 仍在为最…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-07.html</link>
-<guid isPermaLink="false">ai-intel-20261207-03</guid>
-<pubDate>Sun, 06 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>一级市场对「最大模型公司」的定价出现裂口：Anthropic 上市后市值约 1.7 万亿美元、投资者拿它当锚，OpenAI 1.25 万亿美元的要价显得贵；烧钱速度（约 450 亿美元/年）让缺口等于 6–10 周的现金消耗——融资窗口与上市时间表直接挂钩。</description>
-</item>
-<item>
-<title>YouTube：完全 AI 生成音乐踢出订阅分成池，Tidal 12 月 9 日直接下架：YouTube 12 月 4 …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-07.html</link>
-<guid isPermaLink="false">ai-intel-20261207-04</guid>
-<pubDate>Sun, 06 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>AI 音乐「量产—分发—分账」的套利闭环断了：订阅分成曾是 AI 音乐农场最稳定的收入，踢出分成池等于直接砍掉商业模式；检测、标注与合规工具成为新的付费需求——平台要的是「能分清 fully / partly / no Gen AI」的判定能力。</description>
-</item>
-<item>
-<title>2026 AI 生物融资约 150 亿美元、超 2025 年一倍，Isomorphic 一家占一半：Crunchbase…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-07.html</link>
-<guid isPermaLink="false">ai-intel-20261207-05</guid>
-<pubDate>Sun, 06 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>AI 制药的钱极度集中：头部一家拿走一半，说明资本买的是「平台期权」不是管线——没有人体试验数据之前，估值锚是药企的合作意愿，不是收入。</description>
-</item>
-<item>
-<title>Hut 8 租约：前沿 AI 开发商每兆瓦约 200 万美元、租 18 年：i10x 12 月 6 日每周融资复盘：Hu…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-07.html</link>
-<guid isPermaLink="false">ai-intel-20261207-06</guid>
-<pubDate>Sun, 06 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>算力租金仍在涨：长期租约价格锚上移，利好有电、有地、有已建成机房的算力出租方；反过来，neocloud 靠转租赚差价的空间被压缩，融资会更挑剔（英伟达 Kress 已澄清担保只在客户拿到融资并装机后生效）。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 76分] 卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-07.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261207-00</guid>
-<pubDate>Sun, 06 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>NSA 12 月 2 日发迁移令、Anthropic 与 OpenAI 12 月 5 日联合声明确认未发布模型发现密码学弱点、谷歌抢先换密钥——迁移从「几年后」变成「2027 上半年」；企业不知道自己的系统里哪里还在用 RSA/ECC，也没人帮它们排优先级</description>
-</item>
-<item>
-<title>[AI商业情报 机会 70分] 做「机器人施工」服务：不卖机器人，卖已完成的工程</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-07.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261207-01</guid>
-<pubDate>Sun, 06 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>建筑业长期缺人，TerraFirma 与 Bedrock 证明机器人施工队能接真实工程；但中小业主买不起机器人、也养不起机手团队，需要有人把「机器人施工」当成服务卖给他们</description>
-</item>
-<item>
-<title>[AI商业情报 机会 64分] 做「AI 音乐合规与检测」服务</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-07.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261207-02</guid>
-<pubDate>Sun, 06 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>YouTube 12 月 4 日把完全 AI 生成音乐踢出订阅分成、Tidal 12 月 9 日直接下架 2700 万首；厂牌与分发商需要知道自己的曲库里哪些算 fully AI、哪些算 partly AI，否则分成与下架风险不可控</description>
 </item>
 </channel>
 </rss>

@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Thu, 10 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-12｜最值得研究（78分）：卖“Agent 治理与审计”服务给中型企业：MCP 权限盘点 + 调用日志审计</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261212</guid>
+<pubDate>Fri, 11 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、旗舰模型的价格战换了打法：OpenAI 12 月 11 日发布 GPT-6.3 Astra，API 价格与上一代完全相同（$8/$40 每百万 token），但 Plus 等计划额度涨到 3 倍、加上原生音视频与 24 小时 persistent mode——同价给更多，竞争从标价转到单位成本与订阅留存；同一周 Claude Duet 取消候补、打包进 20 美元档，三大实验室的个人 Agent 全部变成订阅功能，独立 Agent 产品的定价空间只剩垂直场景。 2、钱继续流向“AI 干活 + 治理”：Rogo 4 亿美元 E 轮（估值 37.5 亿美元，合同 ARR 破 1 亿美元、500+ 金融机构付费）与 Runlayer 9000 万美元 B 轮（估值 8.5 亿美元，做 MCP Agent 的安全治理）同日宣布——一个证明垂直行业 AI 能收到真金白银，一个证明 Agent 落地后“谁能调什么”的治理层是过路费生意。 3、基建融资的另一面：Nscale 停建工地的同一周，Bitwise 把 AI 基础设施信贷打包成 ETF（JBAI，管理费 0.59%）卖给零售投资者；NVDA 与 ANT 12 月 11 日反弹（+1.56% / +4.68%），但 ANT 12 月 15 日至多 3.03 亿股解禁在即，指数纳入的买盘与解禁抛压的对冲结果才是下周定价锚。 【最值得研究的机会（78分）】卖“Agent 治理与审计”服务给中型企业：MCP 权限盘点 + 调用日志审计——企业把应用经 MCP 打开给 Agent 后，普遍不知道员工私自接了哪些影子 Agent、Agent 能调哪些数据；Runlayer 一年三轮融资说明 CIO 预算已打开，中型企业买不起整套平台、但需要有人先盘点。 【赚钱案例】Rogo（金融 AI 平台）：合同 ARR 破 1 亿美元，E 轮 4 亿美元、估值 37.5 亿美元 【今日行动】今天花 30 分钟做两件事：第一，把一个在用的工作流切到 GPT-6.3 Astra 试原生视频理解——找一段 5 分钟的录屏或会议视频让它出结构化纪要，记录单次成本与准确率，判断“看视频干活”在你的场景里是否成立；第二，盘点自己接过的 MCP/Agent 权限：列出每个 Agent 能读什么、能写什么，删掉用不上的授权。成本 0 元（用现有订阅额度）。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-11｜最值得研究（78分）：卖“后量子迁移（PQC）咨询与加密盘点”服务给中型企业</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-11.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Fri, 13 Nov 2026 00:40:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、黄仁勋正式辞职，英伟达 33 年时代一日终结：董事会 11 月 11 日晚接受辞呈，CFO Colette Kress 临时代理、Harvey Jones 出任首任董事长；股价盘中一度跌 14.3%，收盘跌 4.34% 至 166.19 美元，成交量 7.34 亿股为 3 个月均值 4 倍多；市值一个月蒸发超 1 万亿美元；11 月 17 日 Q3 财报是下一个验证点。 2、Anthropic IPO 正式路演但估值大缩水：发行价 70–78 美元、8.25 亿股、募资上限约 643.5 亿美元，完全摊薄估值约 1.4 万亿美元，较此前市场讨论的 2 万亿美元缩水约三成；另有 260 亿美元战略私募（谷歌、英伟达各 100 亿）同步进入；11 月 19 日纳斯达克上市（ANT）将是 AI 繁荣的第一次公开市场定价检验。 3、效率模型与开源生图同时压低成本：谷歌 Gemini 4 Hydrogen 上线（1.50/7.50 美元每百万 tokens，Terminal-Bench 4.1 得分 57%，对 3.8 Flash 的 18.2%），MiniMax 开源 33B 的 H3-Image（原生 4K、6 步出图，API 价为竞品 50%–70%）；与此同时 Mirendil 以 10 亿美元 A 轮证明“一人训出前沿模型”仍能拿到大钱——资本在收紧，但效率叙事仍在拿钱。 【最值得研究的机会（76分）】H3-Image 低成本视觉资产服务——MiniMax H3-Image 开源：33B 模型、原生 4K、6 步出图，支持 CAD 拆解与爆炸图、复杂文本排版；API 价仅为竞品 50%–70%，首周 16MP 请求五折；高精度生图从“玩具”变成可交付的商业资产 【赚钱案例】Gondola（创作者撮合平台，OpenAI 官方客户案例 2026-11-12） 【今日行动】今天花 30 分钟做两件事：第一，对照 MiniMax H3-Image 的 API 定价（竞品的 50%–70%，首周 16MP 请求五折）给自己一个在用的生图工作流算一次单张 4K 图成本，看能否压到 0.2 元量级；第二，按 Fireworks 事件自查自己产品的上游模型 API 依赖：列出所有第三方模型服务商，确认各家的数据留存与泄露通知条款，关键客户数据不要只经过一道上游。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-13.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-12｜最值得研究（72分）：Claude 合规迁移与替代服务</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-12.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261112</guid>
-<pubDate>Thu, 12 Nov 2026 00:40:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、英伟达治理危机压过一切产品新闻：董事会据报最快周三开会决定黄仁勋去留，股价盘后跌约 8%、5 日跌约 11%——AI 繁荣核心公司的接班与治理风险首次成为市场定价因素，芯片供应叙事短期让位于人事不确定性。 2、两大实验室的收入同时破圈：OpenAI 单季收入首破 100 亿美元（年化 500 亿美元）、Anthropic 年化 810 亿美元，台积电再以 10 亿美元直接入股两家——AI 商业化进入“收入验证 + 循环融资”并存阶段，钱在变多，账也越算越细。 3、Agent 的权限墙越筑越高：Anthropic 区域风控 11 月 12 日生效（S-1 披露 5%–7% 收入来自违规客户）、美联航禁止 AI agent 代订机票、eBay 与银行跟进——Agent 创业的第一关不再是模型能力，而是合规准入与平台许可。 【最值得研究的机会（72分）】Claude 合规迁移与替代服务——Anthropic 11 月 12 日收紧区域风控（36kr/新智元口径）：不支持地区物理位置、注册地、控股关系三条红线，消费级订阅转发与转卖代理被点名封杀；S-1 披露 5%–7% 收入来自违规客户；大量国内用户面临限速、拔线、永久封号 【赚钱案例】Mercor（AI 数据公司，2026 年 11 月 10 日宣布 7.5 亿美元 D 轮、估值 200 亿美元） 【今日行动】今天花 30 分钟做两件事：第一，对照 Anthropic 支持地区政策自查自己的 Claude Code 使用链路——账号注册地、支付方式、常用 IP 属地三点是否一致，不一致的先把 prompts、skills 与对话记录备份出来；第二，在 Qwen Code 或 Gemini 上跑通一个备用编码 Agent（Qwen4-Max 预览 11 月 25 日截止，仅 Token Plan 可用），… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-12.html</description>
 </item>
 </channel>
 </rss>

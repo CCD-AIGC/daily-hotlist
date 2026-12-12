@@ -6,7 +6,23 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Thu, 10 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] Altertable.ai（altertable.ai）— AI 原生数据平台：基于 DuckDB，把业务记录、产品事件与日志汇入一个 lakehouse，联邦 S…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-12.html</link>
+<guid isPermaLink="false">indie-20261212-00</guid>
+<pubDate>Fri, 11 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 1；基于 DuckDB 的 AI 原生数据平台，把业务记录、产品事件与系统日志汇入一个 lakehouse 供 agent 查询，联邦查询不搬数据、MCP 接入是明确卖点；数据基础设施赛道巨头林立，留存与付费转化待验证。</description>
+</item>
+<item>
+<title>[新站 跟进] Nico（nico.app）— Mac 桌面 AI 伙伴：住在屏幕角落，共享屏幕后按住按键即可提问，圈选屏幕内容她会指认回复，可拖入文件处理并记住提及的人与计划；面…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-12.html</link>
+<guid isPermaLink="false">indie-20261212-01</guid>
+<pubDate>Fri, 11 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 3；Mac 桌面 AI 伙伴，共享屏幕、按住按键说话、圈选指认、拖文件处理，BYOK 免费层是明确获客楔子；仅限 Apple silicon Mac（macOS 15.4+），平台覆盖与留存待验证。注：Plus 价格此前有 $15/月 的记录，官网与 PH 现价 $25/月，以现价为准。</description>
+</item>
 <item>
 <title>[新站 跟进] Kilo Desktop（kilo.ai）— 开源桌面 AI 工作区：在一个窗口并排运行多个编码智能体，处理代码与数据，每会话独立 git worktree，可审阅…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-11.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Fri, 27 Nov 2026 04:06:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 1；“100 个会话当 5 个管”是多 Agent 协作的明确痛点，开源免费可自托管；注意 546 个 MR 与医院落地案例为发帖自述，未独立核实，且作者自承是实验品、Agent 不经许可直接执行，先在隔离环境试。</description>
-</item>
-<item>
-<title>[新站 跟进] ExtraOrbital（extraorbital.dev）— 给 AI 编程 Agent 用的基础设施供应器：一条命令 npx extraorbital prov…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-27.html</link>
-<guid isPermaLink="false">indie-20261127-01</guid>
-<pubDate>Fri, 27 Nov 2026 04:06:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 3；“Agent 自己开通它要用的基础设施”是 Agent 编码工作流的明确缺口，免费起步、无需注册即可试；注意产品页发布日期为 11-03、登上 11-26 日榜为更新后重推，留存与账单模式未验证。</description>
-</item>
-<item>
-<title>[新站 跟进] Bifura（bifura.com）— 按 AI 爬虫视角抓取你的网站，告诉你 AI 助手实际读到了什么、读错了什么，改完可在沙盒里先测再上线</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-27.html</link>
-<guid isPermaLink="false">indie-20261127-02</guid>
-<pubDate>Fri, 27 Nov 2026 04:06:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 4；“AI 时代网站被怎么读懂”切中 Agent 可见性新需求，免费评分无需注册即可试；注意域名经 curl 验证可打开（200），页面为 JS 渲染、付费档未逐项核实。</description>
 </item>
 </channel>
 </rss>
