@@ -6,7 +6,23 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 11 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] Weaver（weaver.app）— 主动式邮件/消息 AI 助理：把相关邮件聚成事项、盯待办与截止、按你的风格起草回复，发送前必须经你批准；面向收件箱过载的知识…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-13.html</link>
+<guid isPermaLink="false">indie-20261213-00</guid>
+<pubDate>Sat, 12 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 1；“发送前必须批准 + 加密保险库 + 随时断开邮箱”的信任设计是明确楔子，Gmail/Outlook/日历全接入；Beta 免费、正式定价与留存待验证，邮件助理赛道竞品极多（Nicheloom 记同类 472 个发布）。</description>
+</item>
+<item>
+<title>[新站 跟进] Tabifai（tabifai.com）— 一句话描述想要的数据集，AI 代理自己找源、写爬虫、沙箱测试填行，网站改版时自动修复爬虫重跑；面向需要长尾数据（价格监控…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-13.html</link>
+<guid isPermaLink="false">indie-20261213-01</guid>
+<pubDate>Sat, 12 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>PH 日榜第 3；“自愈爬虫”是明确付费点，credit 计价已上线；自愈效果为厂商主张、未经独立实测，credit 消耗难预估，留存待验证。分类按付费点定 Agent 与自动化（代理建/修爬虫），行业按服务对象定营销与获客（线索与市场数据）。</description>
+</item>
 <item>
 <title>[新站 跟进] Altertable.ai（altertable.ai）— AI 原生数据平台：基于 DuckDB，把业务记录、产品事件与日志汇入一个 lakehouse，联邦 S…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-12.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Sat, 28 Nov 2026 04:10:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 2；2 人小团队、“按你自己的均值打分”切中 LinkedIn 创作者“不知道哪篇有效”的痛点，免费工具无需账号即可试；注意 Anthony Rose 推荐与 7.7K 粉丝均为发帖自述，未独立核实，且产品 1 月已发布、本次为更新重推。</description>
-</item>
-<item>
-<title>[新站 跟进] Contral（contral.ai）— 给 AI 编程 Agent 加的教学层：自带 Agent 在你现有编辑器里跑，每轮检查改动与需求是否相符、错了自动纠正、一…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-28.html</link>
-<guid isPermaLink="false">indie-20261128-02</guid>
-<pubDate>Sat, 28 Nov 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 3；“Agent 写代码比人读得快、说 Done 其实没做完”是真实痛点，检查 + 教学卡片是差异化，免费每天 30 条可试；注意产品 3 月已发布、本次为出 beta 更新，非全新上线。</description>
-</item>
-<item>
-<title>[新站 跟进] Hub（usehub.dev）— 开源调度器：浏览器或 Telegram 里写一句话目标，协调器把任务分给多个 Claude Code / Codex 会话，只把需…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-27.html</link>
-<guid isPermaLink="false">indie-20261127-00</guid>
-<pubDate>Fri, 27 Nov 2026 04:06:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 1；“100 个会话当 5 个管”是多 Agent 协作的明确痛点，开源免费可自托管；注意 546 个 MR 与医院落地案例为发帖自述，未独立核实，且作者自承是实验品、Agent 不经许可直接执行，先在隔离环境试。</description>
 </item>
 </channel>
 </rss>

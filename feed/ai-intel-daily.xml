@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 11 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-13｜最值得研究（82分）：做 AI 网关之上的行业治理包：路由策略 + 成本分摊 + 审计报表</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-13.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261213</guid>
+<pubDate>Sat, 12 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、旗舰实验室的减速信号第一次有了数字：WSJ 称 OpenAI 11 月企业销售较目标低 42%、环比仅增 1%，年化收入停在约 500 亿美元（媒体转述、未经公司确认）；同一周 GPT-6.3 同价、额度 3 倍上线，降价换量边际效用存疑，企业客户预算审查变严是所有卖 API 与 Agent 公司的共同变量。 2、钱在往可计量的层迁移：LiteLLM 开源网关 ARR 破 2500 万美元（领投方口径）、Gojiberry 用自家销售 Agent 做到 500 万美元 ARR 与 4000+ 客户、Zoomlogi 以自主解决 70% 告警拿到 2800 万美元——治理、获客、运营异常处理这三层都能把省的钱或赚的钱算给客户看。 3、平台与指数同时重新定价：Databricks 亲自下场做金融行业 Agent 包（2000+ 金融客户，公司口径），纳斯达克 100 纳入 ANT、剔除 CoreWeave（12 月 21 日生效），12 月 15 日 ANT 至多 3.03 亿股解禁与约 127 亿美元指数买盘估计同周对冲，下周是定价锚验证周。 【最值得研究的机会（82分）】做 AI 网关之上的行业治理包：路由策略 + 成本分摊 + 审计报表——企业 AI 支出失控后，平台团队需要按部门/项目分摊成本、按数据等级路由模型、留审计日志；通用网关只给管道，不给行业策略 【赚钱案例】Gojiberry（AI 销售 Agent）：12 个月 500 万美元 ARR、4000+ 客户，种子轮 400 万美元 【今日行动】今天花 30 分钟做两件事：第一，盘点自己或团队的 AI 支出——按项目列出上月模型调用费用与调用方，找出没有归属的调用，这就是治理包的第一个可卖报表；第二，选一个你熟悉的垂直行业，列出 10 个可公开获取的购买信号源，评估能否做信号驱动获客的最小验证。成本 0 元。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-13.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-12｜最值得研究（78分）：卖“Agent 治理与审计”服务给中型企业：MCP 权限盘点 + 调用日志审计</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-12.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Sat, 14 Nov 2026 00:40:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、英伟达余震从股价蔓延到创投资金链：11 月 13 日再跌 2.01% 收 162.85 美元，市值跌破 4 万亿美元（7 月以来首次），本周跌 12.7%、连续第六周下跌；VC 称黄仁勋一年参与 105 轮的投资机器一旦停摆，是 AI 创业公司的直接融资风险；11 月 17 日 Q3 财报是下一个验证点。 2、Agent 开始真正收钱、管钱：LangChain 3 亿美元 C 轮估值 30 亿美元（7,000 家 LangSmith 客户）、ChatGPT Wallet 让 Agent 代付落地、DeepSeek 把联网工具调用成本压到 GPT-4o 的约 12%——Agent 的商业化从“演示”进入“结算与成本”阶段。 3、巨头在收缩与合并中重新排位：Anthropic IPO 认购约 6 倍但估值已较 2 万亿美元讨论价缩水三成；特斯拉与 SpaceX 谈判史上最大合并（合计约 3.4 万亿美元）；马斯克砍掉 Grok 视频团队转向编码 Agent；出口禁令芯片的权重指纹争议让“谁在用什么芯片训练”成为新的合规与竞争变量。 【最值得研究的机会（74分）】Agent 电商代付接入服务——ChatGPT Wallet 上线：Agent 可以代用户完成购买，但大量网站会无意中拦截 Agent 请求、风控会拒掉令牌支付；商家需要有人帮它把“能被搜到”变成“能被买到” 【赚钱案例】Shield（IT 服务商平台 Forge，OpenAI 官方客户案例 2026-11-13） 【今日行动】对照 ChatGPT Wallet 的 Commerce Partner Playbook，给自己在用的一个产品或独立站做一次“Agent 可买”检查：商品信息能否被 ChatGPT 认领并上传 feed、网站防火墙是否会误拦 Agent 请求（配置 Web Bot Auth）、支付风控是否会拒掉令牌支付；30 分钟列出 3 项要改的地方，先改最便宜的那一项。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-14.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-13｜最值得研究（76分）：H3-Image 低成本视觉资产服务</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-13.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261113</guid>
-<pubDate>Fri, 13 Nov 2026 00:40:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、黄仁勋正式辞职，英伟达 33 年时代一日终结：董事会 11 月 11 日晚接受辞呈，CFO Colette Kress 临时代理、Harvey Jones 出任首任董事长；股价盘中一度跌 14.3%，收盘跌 4.34% 至 166.19 美元，成交量 7.34 亿股为 3 个月均值 4 倍多；市值一个月蒸发超 1 万亿美元；11 月 17 日 Q3 财报是下一个验证点。 2、Anthropic IPO 正式路演但估值大缩水：发行价 70–78 美元、8.25 亿股、募资上限约 643.5 亿美元，完全摊薄估值约 1.4 万亿美元，较此前市场讨论的 2 万亿美元缩水约三成；另有 260 亿美元战略私募（谷歌、英伟达各 100 亿）同步进入；11 月 19 日纳斯达克上市（ANT）将是 AI 繁荣的第一次公开市场定价检验。 3、效率模型与开源生图同时压低成本：谷歌 Gemini 4 Hydrogen 上线（1.50/7.50 美元每百万 tokens，Terminal-Bench 4.1 得分 57%，对 3.8 Flash 的 18.2%），MiniMax 开源 33B 的 H3-Image（原生 4K、6 步出图，API 价为竞品 50%–70%）；与此同时 Mirendil 以 10 亿美元 A 轮证明“一人训出前沿模型”仍能拿到大钱——资本在收紧，但效率叙事仍在拿钱。 【最值得研究的机会（76分）】H3-Image 低成本视觉资产服务——MiniMax H3-Image 开源：33B 模型、原生 4K、6 步出图，支持 CAD 拆解与爆炸图、复杂文本排版；API 价仅为竞品 50%–70%，首周 16MP 请求五折；高精度生图从“玩具”变成可交付的商业资产 【赚钱案例】Gondola（创作者撮合平台，OpenAI 官方客户案例 2026-11-12） 【今日行动】今天花 30 分钟做两件事：第一，对照 MiniMax H3-Image 的 API 定价（竞品的 50%–70%，首周 16MP 请求五折）给自己一个在用的生图工作流算一次单张 4K 图成本，看能否压到 0.2 元量级；第二，按 Fireworks 事件自查自己产品的上游模型 API 依赖：列出所有第三方模型服务商，确认各家的数据留存与泄露通知条款，关键客户数据不要只经过一道上游。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-13.html</description>
 </item>
 </channel>
 </rss>

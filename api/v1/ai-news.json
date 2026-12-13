@@ -1,129 +1,81 @@
 {
-  "date": "2026-12-12",
-  "fetched_at_cst": "2026-12-12 06:30",
+  "date": "2026-12-13",
+  "fetched_at_cst": "2026-12-13 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
-  "count": 20,
+  "count": 12,
   "items": [
     {
-      "title": "Codex CLI 0.176.1 版本发布",
-      "url": "https://developers.openai.com/codex/changelog",
-      "category": "开发者工具",
-      "source": "developers.openai.com"
-    },
-    {
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "title": "正式推出 GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "category": "模型/产品",
-      "source": "deepmind.google"
+      "source": "openai.com"
     },
     {
-      "title": "Swarms、Solos、Messageboards 与 Artifactory：让 swarm 互相对话，什么时候才真有用？",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "category": "开发者工具",
-      "source": "huggingface.co"
-    },
-    {
-      "title": "GitHub Copilot 中的程序化工具调用",
-      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "title": "GPT-6.3 Astra 现已入驻 GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
       "category": "开发者工具",
       "source": "blog.github.com"
     },
     {
-      "title": "2026年5月GitHub安全事件最新进展",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
+      "title": "GitHub Copilot 使用情况报告功能改进",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "GPT-6.3 Astra 上线日快乐，重置已到位。",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "category": "模型/产品",
+      "source": "x.com"
+    },
+    {
+      "title": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "category": "开发者工具",
+      "source": "github.com"
+    },
+    {
+      "title": "Claude Duet — 面向工作的主动型 AI Agent",
+      "url": "https://www.producthunt.com/products/claude",
+      "category": "模型/产品",
+      "source": "www.producthunt.com"
+    },
+    {
+      "title": "搜索投机：AI操纵研究来证明自己的观点",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
       "category": "风险/合规",
-      "source": "blog.github.com"
+      "source": "www.danshapiro.com"
     },
     {
-      "title": "Playground 正在扩展到全球更多国家和地区，并支持更多语言。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+      "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "category": "模型/产品",
-      "source": "blog.google"
+      "source": "artificialanalysis.ai"
     },
     {
-      "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
-      "url": "https://huggingface.co/blog/hf-s3ream",
+      "title": "OpenAI 推出 Dotmail — 让你的 ChatGPT agent 拥有专属邮箱地址",
+      "url": "https://www.producthunt.com/products/openai",
+      "category": "模型/产品",
+      "source": "www.producthunt.com"
+    },
+    {
+      "title": "大规模进化策略：超越强化学习的 LLM 微调",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "category": "模型/产品",
+      "source": "arxiv.org"
+    },
+    {
+      "title": "Show HN：RDUI——反应扩散沙盒（WebGPU）",
+      "url": "https://rdui.app",
       "category": "开发者工具",
-      "source": "huggingface.co"
+      "source": "rdui.app"
     },
     {
-      "title": "GitHub Desktop 4.0：Copilot 辅助提交与按账号提交",
-      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "为真实场景音频提供准确、稳健的转写",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "title": "Show HN：AI Era——一份始于1700年的人工智能公开时间线",
+      "url": "https://eraofai.org",
       "category": "模型/产品",
-      "source": "deepmind.google"
-    },
-    {
-      "title": "Search Live为语音对话新增视觉回应功能",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-      "category": "模型/产品",
-      "source": "blog.google"
-    },
-    {
-      "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-      "url": "https://www.aibase.com/news/32859",
-      "category": "资本/财报",
-      "source": "AIbase"
-    },
-    {
-      "title": "Nemotron 模型背后的开放数据",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "category": "模型/产品",
-      "source": "huggingface.co"
-    },
-    {
-      "title": "GitHub Copilot 的图像生成功能已正式上线",
-      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
-      "category": "模型/产品",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "SynthID Detector 迎来新更新",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-      "category": "模型/产品",
-      "source": "blog.google"
-    },
-    {
-      "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-      "url": "https://www.aibase.com/news/32847",
-      "category": "企业变现",
-      "source": "AIbase"
-    },
-    {
-      "title": "Issue 状态与仓库看板预览功能改进",
-      "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
-      "url": "https://www.aibase.com/news/32849",
-      "category": "风险/合规",
-      "source": "AIbase"
-    },
-    {
-      "title": "Issue artifacts 现已正式可用",
-      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代",
-      "url": "https://www.aibase.com/news/32841",
-      "category": "风险/合规",
-      "source": "AIbase"
-    },
-    {
-      "title": "查看并移除组织对你 npm 包的访问权限",
-      "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages",
-      "category": "开发者工具",
-      "source": "blog.github.com"
+      "source": "eraofai.org"
     }
   ]
 }

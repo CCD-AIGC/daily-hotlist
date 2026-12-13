@@ -1,9 +1,35 @@
 {
-  "generated_at": "2026-12-12T21:28:17+08:00",
+  "generated_at": "2026-12-13T21:28:30+08:00",
   "window_days": 30,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "count": 50,
   "items": [
+    {
+      "id": "executives-20261213-00",
+      "title": "马斯克（特斯拉）：Cybercab出现在受邀买家App中并提示准备交付，特斯拉尚未公布交付日期",
+      "summary": "【公司动作】至少两名受邀Cybercab买家12月11日在X晒出截图：车辆已出现在特斯拉App顶部，页面显示“特斯拉将联系您准备交付”，并出现车辆详情与文件区，其中一份机动车购买协议日期为12月15日；但截图未显示交付日期，特斯拉也未确认12月15日即交付日。马斯克12月3日曾对股东表示本月将向私人买家出售“几辆”Cybercab，并称让车主使用时不被困住的软件尚未完成、预计一两周内就绪，该窗口约在12月17日到期。Cybercab于11月13日开启邀请制订购，售价29,990美元，另需299美元/月订阅。（来源：EVXL）",
+      "link": "https://evxl.co/2026/12/12/tesla-cybercab-buyers-app-prepare-for-delivery-no-date/",
+      "source_url": "https://evxl.co/2026/12/12/tesla-cybercab-buyers-app-prepare-for-delivery-no-date/",
+      "category": "上市公司高管",
+      "source": "executives",
+      "score": null,
+      "verdict": "公司动作",
+      "published_at": "2026-12-13T09:31:00+08:00",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "executives-20261213-01",
+      "title": "黄仁勋（英伟达）：众议员Waters致信SEC，要求调查黄仁勋复职与英伟达披露",
+      "summary": "【公司动作】众议院金融服务委员会首席民主党议员Maxine Waters于12月11日美股收盘后致信美国证券交易委员会（SEC）主席Paul Atkins，要求调查英伟达董事会11月23日恢复黄仁勋总裁、CEO及董事职务的决定，包括特朗普在其中的作用、可能的内幕交易、公司证券披露是否充分，以及白宫是否曾试图干预SEC既有调查，并要求12月23日前书面回复。Waters称英伟达12月9日迟交的10-Q中关于白宫保证的表述与公开说法存在出入；该信是调查请求，SEC尚未确认已就复职本身立案。英伟达12月11日收于127.53美元、涨1.56%，当周累计跌约8%。（来源：FinPrism（引CNBC））",
+      "link": "https://finprism.org/nvidia-10q-huang-reinstatement-scrutiny/",
+      "source_url": "https://finprism.org/nvidia-10q-huang-reinstatement-scrutiny/",
+      "category": "上市公司高管",
+      "source": "executives",
+      "score": null,
+      "verdict": "公司动作",
+      "published_at": "2026-12-13T09:31:00+08:00",
+      "date": "2026-12-13"
+    },
     {
       "id": "executives-20261212-00",
       "title": "雷军（小米）：小米与育材堂共建先进材料联合创中心，2200MPa超强钢已上全系车型",
@@ -625,32 +651,6 @@
       "source": "executives",
       "score": null,
       "verdict": "言论",
-      "published_at": "2026-12-03T09:31:00+08:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "executives-20261203-01",
-      "title": "马斯克（SpaceX）：SpaceX计划每年向太空发射约190亿美元芯片，支撑轨道数据中心",
-      "summary": "【公司动作】SpaceX规划最多部署100万颗轨道数据中心卫星；按马斯克预期2027年底前每年部署1GW算力（约4500颗卫星/年）测算，仅芯片成本每年约190亿美元。FCC许可要求2038年前发射一半星座；首批SpaceX数据中心预计2027年第三季度开始发射；SpaceX还计划与特斯拉、英特尔合作自建芯片厂。（来源：TechCrunch）",
-      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "source_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "category": "上市公司高管",
-      "source": "executives",
-      "score": null,
-      "verdict": "公司动作",
-      "published_at": "2026-12-03T09:31:00+08:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "executives-20261203-02",
-      "title": "马斯克（SpaceX）：乌克兰裔团体请愿FCC否决SpaceX频谱收购",
-      "summary": "【公司动作】乌克兰国会委员会、乌克兰裔美国律师协会联合FCC监督组织Frequency Forward向FCC提交请愿，要求否决SpaceX收购Starlink Mobile频谱（800MHz频段、至多14MHz），指控马斯克在乌克兰Starlink限速问题上误导公众，并要求等国会调查结束后再批准任何频谱收购或牌照转让。（来源：Seeking Alpha）",
-      "link": "https://seekingalpha.com/news/4678483-ukrainian-americans-urge-fcc-to-block-spacex-starlink-spectrum",
-      "source_url": "https://seekingalpha.com/news/4678483-ukrainian-americans-urge-fcc-to-block-spacex-starlink-spectrum",
-      "category": "上市公司高管",
-      "source": "executives",
-      "score": null,
-      "verdict": "公司动作",
       "published_at": "2026-12-03T09:31:00+08:00",
       "date": "2026-12-03"
     }
