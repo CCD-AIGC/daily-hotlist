@@ -471,8 +471,18 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-14",
+   "file": "research/2026-12-14-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-08 至 2026-12-14，79 条唯一 URL（引擎标 recent 60 条，本版新增 57 条），状态 partial；三千多个海外独立项目真实收款账——近一半 30 天零进账、有流水者月收中位数三百多美元、稳过 3000 美元不到三成，开发工具/效率应用成活率最低（过 3000 美元约一成），销售获客与外呼工具最好（约三成），纹身线稿 Stencil AI、QuickBooks 接口 Conductor 各一人月收五万多美元（V2EX 作者自述追踪，未独立审计）；给 AI 一千美元开公司 77 小时 15 家全亏——Andon Labs MMM-Bench 合计收入 825.91 美元、12 单，Claude Fable 5.2 卖出 11 单仍亏，GPT-6.2 Astra 零销售亏最少，同周 Anything 关编辑器（150 万建造者、托管 2027-01-04 停）而 998 元 AI 一人公司实操营开到第 37 期；AI 公司营收口径能差十倍——a16z 拆总额法/净额法，同样收 1 亿美元、付模型厂商 9000 万，报表营收 1 亿 vs 1000 万；Claude 49 万用户调查 32% 要更安全、27% 要更便宜好用（自选样本）；钱在可调用层——快递100 拆 CLI/Skill/MCP、商汤小浣熊拼可编辑交付、GEO 让文章被大模型引用；GitHub 池高星继续涨——morluto/rea 现核 498,359 星（池记 +945）、NousResearch/hermes-agent 现核 271,622 星、koala73/worldmonitor 现核 94,105 星（池记 +1,242）、Niko1221/Strata 现核 62,498 星（池记 +983）；风险：百度 10 条与知乎 10 条、小红书 1 条全部 unknown 日期只作背景，头条 10 条 recent 多为一人公司叙事（月入 30 万等数字未经核实、不采信），微博引擎 error、Reddit auth-failed、B站/抖音/微信引擎 0 返回；B站官方热门 50 条 3 条真 AI 命中（另 1 条 Hair 误命中）、每日榜 50 条 3 条，抖音两端各 49 条 0 命中，小红书发现页 28 条 1 命中、TikTok 2 条 0 命中。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }
