@@ -6,7 +6,15 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sat, 12 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 观望] SoftSync（softsync.ai）— 全合一 AI CRM：线索发现、邮件外联、会议纪要、预约、电子签与客服合一，面向创始人与小团队；付费点是按席位的销售工…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-14.html</link>
+<guid isPermaLink="false">indie-20261214-00</guid>
+<pubDate>Sun, 13 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 1 证据实，但收入与客户数只有创始人侧口径、未独立核实；八个产品面同时对打 Attio/HubSpot 等专精工具，留存与深度待观察。模式可学的是 MCP 原生设计：把外部 LLM 客户端当一等操作者，而非在产品里塞聊天框。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 跟进] Weaver（weaver.app）— 主动式邮件/消息 AI 助理：把相关邮件聚成事项、盯待办与截止、按你的风格起草回复，发送前必须经你批准；面向收件箱过载的知识…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-13.html</link>
@@ -398,14 +406,6 @@
 <pubDate>Sat, 28 Nov 2026 04:10:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 1；$0.06/秒若属实，比 Seedance 2.5 便宜一个量级，直接压低本雷达所有配方的单条成本，值得创作者先试免费额度；注意 $0.06 为发帖自述、官网未逐项核实，且产品 8 月已发布、本次是模型更新重推，非全新上线，留存与出片质量待实测。</description>
-</item>
-<item>
-<title>[新站 跟进] Depost AI（depost.ai）— LinkedIn AI Agent：读你已发帖子、按你自己的均值打分、找 niche 里胜出的写法、按你的语气起草并配图…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-28.html</link>
-<guid isPermaLink="false">indie-20261128-01</guid>
-<pubDate>Sat, 28 Nov 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 2；2 人小团队、“按你自己的均值打分”切中 LinkedIn 创作者“不知道哪篇有效”的痛点，免费工具无需账号即可试；注意 Anthony Rose 推荐与 7.7K 粉丝均为发帖自述，未独立核实，且产品 1 月已发布、本次为更新重推。</description>
 </item>
 </channel>
 </rss>

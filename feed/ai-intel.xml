@@ -6,7 +6,87 @@
 <description>每天 08:30 的 AI 商业情报 TOP7 与机会。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sat, 12 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>Ramp AI Index 11 月：企业 AI 支出环比仅 +0.6%，Anthropic +5.5%、OpenAI …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html</link>
+<guid isPermaLink="false">ai-intel-20261214-00</guid>
+<pubDate>Sun, 13 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>这是昨日 WSJ 报道（OpenAI 11 月企业销售较目标低 42%）的第三方支出侧印证：总盘子降速、份额向 Anthropic 迁移、降价没有换来 OpenAI 的支出增长。卖 API 与 Agent 的公司要按零和份额战做预算，而不是按行业高速增长做预算。</description>
+</item>
+<item>
+<title>三星 145 亿美元收购数据中心冷却商 Modexus，韩国企业最大海外收购：三星电子 12 月 8 日（美国时间）宣布…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html</link>
+<guid isPermaLink="false">ai-intel-20261214-01</guid>
+<pubDate>Sun, 13 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>AI 基础设施的利润池从芯片向散热、电力等物理层扩散，且已被巨头用真金白银定价：145 亿美元买的是北美超大规模数据中心的冷却产能与客户关系。冷却从配套件变成战略资产。</description>
+</item>
+<item>
+<title>Karman Industries 3.2 亿美元 B 轮、估值 16 亿美元：冷却系统尚未出货，谷歌微软参投：数据中心…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html</link>
+<guid isPermaLink="false">ai-intel-20261214-02</guid>
+<pubDate>Sun, 13 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>与三星收购同周出现，冷却赛道一周内完成巨头收购与独角兽融资两级定价。超大规模客户亲自参投说明冷却产能已被视为算力交付的瓶颈，预付与产能锁定正在发生。</description>
+</item>
+<item>
+<title>K2Lab 半年三轮融资：电商 Agent Moras 不收订阅、只按成交抽佣：36氪报道、Dealroom 12 月 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html</link>
+<guid isPermaLink="false">ai-intel-20261214-03</guid>
+<pubDate>Sun, 13 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>按结果付费是 Agent 商业化里最硬的模式验证：客户零预付、服务商承担算力与试错成本、收入与成交直接挂钩。能跑通的前提是场景有可归因的交易闭环，内容电商正好满足。</description>
+</item>
+<item>
+<title>软通动力联合华为发布 MindAgent 智能体一体机：昇腾 950 整机预置行业技能：12 月 12 日昇腾开源软件大…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html</link>
+<guid isPermaLink="false">ai-intel-20261214-04</guid>
+<pubDate>Sun, 13 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>国内政企 AI 的交付形态正在定型：整机 + 私有化平台 + 预置行业技能，打包进采购清单。卖点从模型能力变成可验收的整机与场景包，渠道与集成能力决定谁能拿到单。</description>
+</item>
+<item>
+<title>SandBase 数百万美元种子轮：一个 API key 接 2000+ 模型与数据 API，带沙箱运行时：AI Age…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html</link>
+<guid isPermaLink="false">ai-intel-20261214-05</guid>
+<pubDate>Sun, 13 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>接入层与运行时层正在合并成一个入口：开发者买的不是模型，而是免去逐个对接数据 API 与搭建执行环境的胶水工作。与昨日 LiteLLM 的网关治理逻辑相邻，SandBase 更偏个人 Agent 的数据与执行。</description>
+</item>
+<item>
+<title>Canva 发布 Cora：免费版可用、Ultra 档付费专属，AI 额度加量包 20/50/100 美元：Canva …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html</link>
+<guid isPermaLink="false">ai-intel-20261214-06</guid>
+<pubDate>Sun, 13 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>消费级创作工具的 AI 定价样本：基础能力免费引流、强档与额度收费，且不公布额度数值以保留调整空间。8000 万 AI 用户是分发优势，独立 AI 设计工具的获客成本被再次抬高。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 80分] 做按成交抽佣的垂直 Agent：零订阅、收入与结果挂钩</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261214-00</guid>
+<pubDate>Sun, 13 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>中小商家与达人不愿为 AI 工具预付订阅，但愿意为真实成交分佣；传统服务商靠人海只能服务头部客户</description>
+</item>
+<item>
+<title>[AI商业情报 机会 77分] 做智能体一体机之上的行业 Skill 包与连接器</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261214-01</guid>
+<pubDate>Sun, 13 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>政企买了整机与平台后，缺的是能调系统、读文档、走流程的行业技能与连接器，且要求私有化与可验收</description>
+</item>
+<item>
+<title>[AI商业情报 机会 70分] 做数据中心冷却的运维与能效服务：改造、监测、PUE 报表</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261214-02</guid>
+<pubDate>Sun, 13 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>存量机房上高密度 AI 负载后，冷却改造、能效监测与 PUE 合规报表成为刚需，整机厂商不做长尾运维</description>
+</item>
 <item>
 <title>OpenAI 11 月收入目标大面积未达：企业业务差目标 42%（WSJ）：TechCrunch 12 月 12 日转述…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-13.html</link>
@@ -324,86 +404,6 @@
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-10.html</link>
 <guid isPermaLink="false">ai-intel-opp-20261210-02</guid>
 <pubDate>Wed, 09 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>Agent 正在获得花钱的能力：Chainalysis 12 月 7 日约 1 亿美元收购 Gen Labs（Agent 加密支付），AWS 11 月让 Agent 用美元按次购买 x402 产品、结算进 AWS 账单（Tavily 首批卖家）；但绝大多数商家的结账流程是给人设计的，Agent 多耗 45 倍 token 也未必能完成一次购买（Ora 的数据）。12 月 8 日黑五复盘给了第一个硬数字：代理完成的购买不足交易量的 0.5%（Adyen 经 CNBC），Visa 基准测试中 22 个 AI 购物助手 42.8% 的测试失败；同日 Brex 收购 Logic（Agent 可靠性），…</description>
-</item>
-<item>
-<title>Overland AI：3.6 亿美元 B 轮、15 亿美元估值，国防 Physical AI 最大单笔：西雅图国防创企…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-09.html</link>
-<guid isPermaLink="false">ai-intel-20261209-00</guid>
-<pubDate>Tue, 08 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>Physical AI 从演示进入量产叙事：钱不再投给「能跑的原型」，而是投给「能批量造的工厂」——Overland 的融资用途第一句就是建厂。2.3 亿美元已签合同 + 15 亿美元估值，说明国防 Physical AI 的付费方（美军）已经下单，资本跟的是订单不是概念。</description>
-</item>
-<item>
-<title>Atom Computing：3.55 亿美元 D 轮、59 亿美元估值，量子计算再拿巨额支票：中性原子量子计算公司 A…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-09.html</link>
-<guid isPermaLink="false">ai-intel-20261209-01</guid>
-<pubDate>Tue, 08 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>量子计算的融资曲线与 PQC 时间表互相印证：NSA 12 月 2 日迁移令、8 家科技公司 12 月 3 日联合背书之后，量子硬件公司 5 天内就拿到了 3.55 亿美元——「量子威胁」越可信，「抗量子」与「造量子」两边的钱都越好拿。Atom 卖的是整机与政府合同，不是云端按次计费，收入结构比纯软件量子公司更重、也更实在。</description>
-</item>
-<item>
-<title>OpenAI CFO 回应收入停滞报道：Q3 约 100 亿美元、同比 +140–150%，随后又澄清：OpenAI C…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-09.html</link>
-<guid isPermaLink="false">ai-intel-20261209-02</guid>
-<pubDate>Tue, 08 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>这是 OpenAI 一周内第二次「先报数、再澄清」（上周是广告年化 30 亿美元 = 网购星期一单日×365）。收入数字本身没变，变的是市场对 OpenAI 数字的信任折扣——CFO 越急着反驳，投资者越要打折扣。对 AI 产业链的直接影响在 Oracle（12 月 14 日财报，称已为 OpenAI 锁定建设计划融资）与 SoftBank CDS（上周升至 2009 年以来最高）。</description>
-</item>
-<item>
-<title>LiteLLM：2470 万美元融资，ARR 超 2500 万美元、12 个月 6 倍，零销售团队：开源 AI 网关 L…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-09.html</link>
-<guid isPermaLink="false">ai-intel-20261209-03</guid>
-<pubDate>Tue, 08 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>这是 12 月 8 日含金量最高的收入数字：不是估值、不是融资额，是 ARR 与 6 倍增速。LiteLLM 卡在「企业 AI 花费」这个环节——模型越便宜、用量越大，CFO 越需要一个能审计、能设预算、能 failover 的控制层。AT&amp;T 称接入后部分高级 AI 任务成本最高下降 56%，这是可量化的省钱证据，不是增长故事。</description>
-</item>
-<item>
-<title>Formal：3500 万美元 A 轮，a16z 押注「Agent 最小权限」安全层：旧金山创企 Formal 12 月…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-09.html</link>
-<guid isPermaLink="false">ai-intel-20261209-04</guid>
-<pubDate>Tue, 08 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>Agent 进生产环境的「控制层」在同一天拿了三笔钱（Formal 3500 万、LiteLLM 2470 万、Obin 2800 万）：企业不缺能干活的 Agent，缺的是「敢让 Agent 碰核心系统」的安全与治理。Formal 的打法是旧原则新场景——最小权限从 1975 年的概念变成 Agent 时代的付费产品，客户名单（Cursor、Notion）证明 AI 原生公司自己先买了单。</description>
-</item>
-<item>
-<title>谷歌 Nano Banana 3：图像模型变「可编辑工作流」，API 定价与上代持平：谷歌 12 月 8 日在官方博客发…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-09.html</link>
-<guid isPermaLink="false">ai-intel-20261209-05</guid>
-<pubDate>Tue, 08 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>图像模型从「生成」转向「可编辑生产工具」：图层、透明背景、hex 精确改色、SVG 文本导出——每一项都是设计与广告工作流里的付费功能，不是演示参数。API 定价与 Nano Banana 2.1 持平（1K 图像约 0.0336 美元/张，8K 图像 0.34 美元/张），谷歌选择用「同价更好用」抢设计与广告场景，而不是涨价。</description>
-</item>
-<item>
-<title>ANT 收复 0.97%、NVDA 再跌 0.77%：美联储今日议息、英伟达 10-Q 截止日：ANT 12 月 8 日…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-09.html</link>
-<guid isPermaLink="false">ai-intel-20261209-06</guid>
-<pubDate>Tue, 08 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>两个硬节点同一天落地：英伟达能不能按时交 10-Q（财报可信度），美联储加不加息（资金成本）。ANT 的反弹说明 12 月 7 日的跌幅更多是 Amodei「暂停」言论触发的情绪，NVDA 的连跌则是治理与财报的定价问题——前者看言论，后者看文件。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 78分] 卖「后量子迁移（PQC）咨询与加密盘点」服务给中型企业</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-09.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261209-00</guid>
-<pubDate>Tue, 08 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>QIZ 12 月 7 日拿 1900 万美元 A 轮（累计 3600 万美元）、25+ 企业客户、FedRAMP Moderate 已获批——「加密盘点」这个品类 5 天内从政策变成付费产品；NSA 12 月 2 日迁移令、8 家科技公司 12 月 3 日联合背书、NIST 2030/2035 时间表写死，企业不知道自己的系统里哪里还在用 RSA/ECC，也没人帮它们排优先级；Atom Computing 同日拿 3.55 亿美元 D 轮、59 亿美元估值——量子硬件的钱越多，企业越相信迁移时间表是真的</description>
-</item>
-<item>
-<title>[AI商业情报 机会 73分] 做「AI 员工」的垂直行业版：不做通用同事，做一个行业的熟手</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-09.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261209-01</guid>
-<pubDate>Tue, 08 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>Viktor 证明通用 AI 员工能收到钱（5000 万美元年化收入、8 万+ 团队、20 亿美元估值），但它住在 Slack/Teams 里、做的是通用任务；垂直行业的任务（报税季的凭证整理、律所的证据开示、电商的退换货全流程）需要行业知识与合规口径，通用 Agent 做不好；12 月 8 日单日三起垂直 Agent 融资：Concept 的 Operator（1800 万美元种子轮，「替代人类员工」）、Obin 的金融受监管 Agent（2800 万美元 A 轮，覆盖机构合计管理资产超 1 万亿美元）、Zo Cloud 多 Agent 协作（2000 万美元 A 轮）</description>
-</item>
-<item>
-<title>[AI商业情报 机会 66分] 做「Agent 可读的支付与结算」服务：帮商家接住 Agent 的订单</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-09.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261209-02</guid>
-<pubDate>Tue, 08 Dec 2026 21:30:00 +0000</pubDate>
 <category>AI商业情报</category>
 <description>Agent 正在获得花钱的能力：Chainalysis 12 月 7 日约 1 亿美元收购 Gen Labs（Agent 加密支付），AWS 11 月让 Agent 用美元按次购买 x402 产品、结算进 AWS 账单（Tavily 首批卖家）；但绝大多数商家的结账流程是给人设计的，Agent 多耗 45 倍 token 也未必能完成一次购买（Ora 的数据）。12 月 8 日黑五复盘给了第一个硬数字：代理完成的购买不足交易量的 0.5%（Adyen 经 CNBC），Visa 基准测试中 22 个 AI 购物助手 42.8% 的测试失败；同日 Brex 收购 Logic（Agent 可靠性），…</description>
 </item>

@@ -1,9 +1,22 @@
 {
-  "generated_at": "2026-12-13T21:28:30+08:00",
+  "generated_at": "2026-12-14T21:28:22+08:00",
   "window_days": 30,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "count": 30,
   "items": [
+    {
+      "id": "ai-intel-daily-20261214",
+      "title": "AI商业情报日报 2026-12-14｜最值得研究（80分）：做按成交抽佣的垂直 Agent：零订阅、收入与结果挂钩",
+      "summary": "【今日 3 条关键结论】1、企业 AI 支出没有停，但开始零和：Ramp 11 月数据（8.5 万+美国企业样本）显示模型厂商总支出环比仅 +0.6%，Anthropic +5.5%、OpenAI -6.2%；截至 12 月 4 日一周，Anthropic 占 token 支出 60.7%、OpenAI 34.2%，一个月前是 52.9% 对 42.7%。与昨日 WSJ 的 OpenAI 收入放缓互相印证——份额在换手，总盘子在降速。 2、钱往物理层和结果层两头走：三星 145 亿美元收购数据中心冷却商 Modexus（12 月 8 日宣布，韩国企业最大海外收购）、Karman 冷却系统 3.2 亿美元 B 轮估值 16 亿美元（产品尚未出货）；另一头 K2Lab 的电商 Agent 不收订阅、只按成交抽佣，半年三轮融资。中间层（通用工具订阅）最难讲故事。 3、国内企业级 Agent 进入一体机形态：软通动力联合华为 12 月 12 日发布首个基于 MindAgent 的智能体一体机（昇腾 950 + 天鹤 AIOS + MindAgent），预置风控、巡检、质检等行业能力，但价格与客户部署数字均未公布——政企私有化交付的货架已经摆好，卖点从模型变成整机与预置技能。 【最值得研究的机会（80分）】做按成交抽佣的垂直 Agent：零订阅、收入与结果挂钩——中小商家与达人不愿为 AI 工具预付订阅，但愿意为真实成交分佣；传统服务商靠人海只能服务头部客户 【赚钱案例】lemlist（AI 辅助冷邮件与外呼平台）：ARR 6500 万美元、零风投、30% EBITDA 利润率 【今日行动】今天花 30 分钟做一件事：选一个你熟悉、成交可归因的垂直场景，列出 5 个潜在客户与他们的成交路径，写清如果按成交抽佣、归因怎么算、结算怎么走、单客户算力成本上限是多少。写不出来，说明这个场景不适合抽佣模式，换一个。成本 0 元。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html",
+      "link": "https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html",
+      "source_url": "",
+      "category": "AI商业情报日报",
+      "source": "ai-intel-daily",
+      "score": 80,
+      "verdict": null,
+      "published_at": "2026-12-14T05:30:00+08:00",
+      "date": "2026-12-14"
+    },
     {
       "id": "ai-intel-daily-20261213",
       "title": "AI商业情报日报 2026-12-13｜最值得研究（82分）：做 AI 网关之上的行业治理包：路由策略 + 成本分摊 + 审计报表",
@@ -380,19 +393,6 @@
       "verdict": null,
       "published_at": "2026-11-15T08:47:00+08:00",
       "date": "2026-11-15"
-    },
-    {
-      "id": "ai-intel-daily-20261114",
-      "title": "AI商业情报日报 2026-11-14｜最值得研究（74分）：Agent 电商代付接入服务",
-      "summary": "【今日 3 条关键结论】1、英伟达余震从股价蔓延到创投资金链：11 月 13 日再跌 2.01% 收 162.85 美元，市值跌破 4 万亿美元（7 月以来首次），本周跌 12.7%、连续第六周下跌；VC 称黄仁勋一年参与 105 轮的投资机器一旦停摆，是 AI 创业公司的直接融资风险；11 月 17 日 Q3 财报是下一个验证点。 2、Agent 开始真正收钱、管钱：LangChain 3 亿美元 C 轮估值 30 亿美元（7,000 家 LangSmith 客户）、ChatGPT Wallet 让 Agent 代付落地、DeepSeek 把联网工具调用成本压到 GPT-4o 的约 12%——Agent 的商业化从“演示”进入“结算与成本”阶段。 3、巨头在收缩与合并中重新排位：Anthropic IPO 认购约 6 倍但估值已较 2 万亿美元讨论价缩水三成；特斯拉与 SpaceX 谈判史上最大合并（合计约 3.4 万亿美元）；马斯克砍掉 Grok 视频团队转向编码 Agent；出口禁令芯片的权重指纹争议让“谁在用什么芯片训练”成为新的合规与竞争变量。 【最值得研究的机会（74分）】Agent 电商代付接入服务——ChatGPT Wallet 上线：Agent 可以代用户完成购买，但大量网站会无意中拦截 Agent 请求、风控会拒掉令牌支付；商家需要有人帮它把“能被搜到”变成“能被买到” 【赚钱案例】Shield（IT 服务商平台 Forge，OpenAI 官方客户案例 2026-11-13） 【今日行动】对照 ChatGPT Wallet 的 Commerce Partner Playbook，给自己在用的一个产品或独立站做一次“Agent 可买”检查：商品信息能否被 ChatGPT 认领并上传 feed、网站防火墙是否会误拦 Agent 请求（配置 Web Bot Auth）、支付风控是否会拒掉令牌支付；30 分钟列出 3 项要改的地方，先改最便宜的那一项。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-14.html",
-      "link": "https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-14.html",
-      "source_url": "",
-      "category": "AI商业情报日报",
-      "source": "ai-intel-daily",
-      "score": 74,
-      "verdict": null,
-      "published_at": "2026-11-14T08:40:00+08:00",
-      "date": "2026-11-14"
     }
   ]
 }

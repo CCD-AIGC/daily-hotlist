@@ -1,81 +1,69 @@
 {
-  "date": "2026-12-13",
-  "fetched_at_cst": "2026-12-13 06:30",
+  "date": "2026-12-14",
+  "fetched_at_cst": "2026-12-14 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
-  "count": 12,
+  "count": 10,
   "items": [
     {
-      "title": "正式推出 GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "category": "模型/产品",
-      "source": "openai.com"
-    },
-    {
-      "title": "GPT-6.3 Astra 现已入驻 GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "title": "GitHub Copilot 中的决策模型",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
       "category": "开发者工具",
       "source": "blog.github.com"
     },
     {
-      "title": "GitHub Copilot 使用情况报告功能改进",
-      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-      "category": "开发者工具",
-      "source": "blog.github.com"
+      "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+      "category": "创业方向",
+      "source": "hex2077.dev"
     },
     {
-      "title": "GPT-6.3 Astra 上线日快乐，重置已到位。",
-      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "title": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音",
+      "url": "https://www.producthunt.com/products/gemini-6",
       "category": "模型/产品",
-      "source": "x.com"
+      "source": "www.producthunt.com"
     },
     {
-      "title": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "url": "https://github.com/CopilotKit/OpenBot",
+      "title": "AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。",
+      "url": "https://github.com/AlexsJones/llmfit",
       "category": "开发者工具",
       "source": "github.com"
     },
     {
-      "title": "Claude Duet — 面向工作的主动型 AI Agent",
-      "url": "https://www.producthunt.com/products/claude",
+      "title": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
       "category": "模型/产品",
       "source": "www.producthunt.com"
     },
     {
-      "title": "搜索投机：AI操纵研究来证明自己的观点",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "title": "AI 每15天写出的内容，体量相当于整个公共互联网",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "category": "创业方向",
+      "source": "www.sid.ai"
+    },
+    {
+      "title": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查",
+      "url": "https://math.mit.edu/~drew/erh",
+      "category": "模型/产品",
+      "source": "math.mit.edu"
+    },
+    {
+      "title": "AI Hulud：一场针对 AI Agent 的活跃恶意攻击正在蔓延",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
       "category": "风险/合规",
-      "source": "www.danshapiro.com"
+      "source": "www.air.security"
     },
     {
-      "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "title": "据报道，OpenAI收入增长大幅放缓",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "category": "资本/财报",
+      "source": "www.wsj.com"
+    },
+    {
+      "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
       "category": "模型/产品",
-      "source": "artificialanalysis.ai"
-    },
-    {
-      "title": "OpenAI 推出 Dotmail — 让你的 ChatGPT agent 拥有专属邮箱地址",
-      "url": "https://www.producthunt.com/products/openai",
-      "category": "模型/产品",
-      "source": "www.producthunt.com"
-    },
-    {
-      "title": "大规模进化策略：超越强化学习的 LLM 微调",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "category": "模型/产品",
-      "source": "arxiv.org"
-    },
-    {
-      "title": "Show HN：RDUI——反应扩散沙盒（WebGPU）",
-      "url": "https://rdui.app",
-      "category": "开发者工具",
-      "source": "rdui.app"
-    },
-    {
-      "title": "Show HN：AI Era——一份始于1700年的人工智能公开时间线",
-      "url": "https://eraofai.org",
-      "category": "模型/产品",
-      "source": "eraofai.org"
+      "source": "github.com"
     }
   ]
 }
