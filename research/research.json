@@ -481,8 +481,18 @@
    "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
    "title": "AI创业与内容起号调研",
    "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+  },
+  {
+   "date": "2026-12-15",
+   "file": "research/2026-12-15-ai-startup-creator-research-hub.html",
+   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-09 至 2026-12-15，86 条唯一 URL（引擎标 recent 69 条，本版新增 63 条），状态 partial；中国 ACE Studio 不照 Suno 做大众生成器、专做专业制作人可编辑人声，创始人称 7 月月收入近 200 万美元、约九成来自海外、付费用户约 10 万，年卡 199/264 美元且取消月付转化未明显下降，每 100 美元收入推理约 5–6 美元（文章转述创始人采访，未独立审计）；vibe coding 退潮有账——9 至 11 月 10 个主流平台 8 个流量下滑（Rocket.new -68%、Bolt -38%、Replit -27%），Lovable 调查 60.5% 想赚钱者零收入、仅 19.8% 有直接收入，活路是 Base44 靠 Wix 流量+自研模型把调整后毛利率拉到 58% 或 Bolt 转 B2B 毛利近 70%（转述 Begin Capital / Similarweb 与公司披露）；大钱流向企业 Agent 与电力——Perplexity 以 350 亿美元估值完成新一轮（英伟达参与、金额未披露），CEO 称企业占收入 48%、含 52 家财富 100 强、74% token 为 Agent 任务；Antares Nuclear 4.65 亿美元 D 轮估值 40 亿美元、不到 5 个月累计募 9.35 亿美元，先卖军用小堆再谈数据中心；AI 创业安全账——PaddySec 渗透 11 家初创，三类通病是员工自建影子 IT 裸奔公网、密钥泄进 Docker 镜像与前端包、URL 抓取 SSRF 进内网；GitHub 池高星——heygen-com/hyperframes 现核 103,974 星（池记 +9,811，开源 AI 视频编辑）、DietrichGebert/ponytail 现核 213,146 星（池记 +2,644）、koala73/worldmonitor 现核 94,744 星（池记 +1,278）、NousResearch/hermes-agent 现核 272,254 星（池记 +1,162）、morluto/rea 现核 499,472 星（池记 +1,105）、Niko1221/Strata 现核 63,469 星（池记 +975）；风险：知乎 9 条、抖音 4 条、小红书 3 条、微信 1 条全部 unknown 日期只作背景，百度 7 条与头条 9 条 recent 多为一人公司叙事（标题数字未经核实、不采信），微博引擎 error（需登录）、B站引擎 0 返回、Reddit auth-failed；共享快照 B站热门 100 条 AI 命中 6 条、每日榜 50 条命中 5 条（全是 AI 影视/动画/游戏赛），抖音每日榜 49 条命中 1 条（DeepSeek 更新 Flash 模型版本第 20 位）。",
+   "source": "Research Hub",
+   "source_slug": "research-hub",
+   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+   "title": "AI创业与内容起号调研",
+   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
   }
  ],
  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }
