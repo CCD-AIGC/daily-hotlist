@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 创业与内容起号调研 · 2026-12-16 · Research Hub</title>
+<style>body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:900px;margin:0 auto;padding:24px;line-height:1.7;color:#222}h1{font-size:24px}h2{font-size:20px;margin-top:32px;border-bottom:2px solid #eee;padding-bottom:6px}h3{font-size:17px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #ddd;padding:8px;vertical-align:top}th{background:#f5f5f5;text-align:left}.card{margin:12px 0}.src{color:#666;font-size:13px}a{color:#0b5fff}</style>
+</head><body>
+<h1>AI 创业与内容起号调研 · 2026-12-16</h1>
+<p>来源：Research Hub v1.1.0（CCD-AIGC/research-hub-skill，严格使用，未登录任何平台，未用 --allow-browser）· 窗口：2026-12-10 至 2026-12-16（北京时间，7 天）· 证据包状态：partial · 唯一 URL 70 条（引擎标 recent 59 条，unknown/observed-only 11 条只作背景线索）· 生成时间：2026-12-16 上午（共享快照 bilibili-popular-morning.json 06:24 与 github-pool-snapshot.json 06:10 均在 90 分钟内，已复用；抖音共享快照今日缺失，如实标注）</p>
+<p class="src">方法：RSS 订阅词含泛词“AI”是为了让订阅先出数（本轮 RSS 14 个订阅中 11 个 ok、保留 44 条），分析时按创业/起号相关性筛选，不把 RSS 命中总数当证据数。百度 10 条全部 unknown 日期，只作背景线索、不作唯一来源；微博 1 条 observed-only。中文引擎：抖音/小红书/知乎 error（需登录态），B站/微信 0 返回；全球 Reddit auth-failed（403），HN 保留 6 条。互动数为空表示未提供，不是零；不同平台互动数不相加；热度不等于付费意愿。转载、同源报道不构成独立验证。GitHub 星数为本轮公开 API 现核值，池记增量为雷达池“自上次快照”口径、间隔不一，不能当严格 24h 增量。免费层补充观察与引擎证据分开计数。</p>
+<h2>结论先行</h2>
+<div class="card"><h3>结论 1：广告养免费 AI 跑出账——Freebuff 1,330 万美元 A 轮、年化收入约 750 万美元（公司自述）</h3>
+<p><strong>观察：</strong>TechCrunch 12-15（<a href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/">原文</a>）：Freebuff 完成 1,330 万美元 A 轮、累计融资 1,500 万美元（Standard Capital、Y Combinator、Vercel 参投，团队 10 人）；不用订阅、不用用户自带 API key，靠输入框上方文字广告付模型账，底层用 DeepSeek V4 Flash/Pro 等开源模型；CEO 称用户破 100 万、月活约 30 万、日活约 5 万、年化收入约 750 万美元且周增 10%，16 个国家不限量、其余地区每天免费 5 小时，用户多为学生与额度用完的人，非开发者已成多数；下一步做 agentic ads——用户同意后让 Agent 把广告主的 API 直接接进自己的代码。PYMNTS 同日报道引公司帖称广告占收入 92%（<a href="https://www.pymnts.com/startups/2026/freebuff-raises-13-million-dollars-challenge-tech-giants-with-ad-funded-ai-apps/">原文</a>）。</p>
+<p><strong>解释：</strong>与昨日 vibe coding 退潮账对照：卖订阅给想创业的人在萎缩，把免费流量卖给开发者工具广告主反而成立——前提是开源模型推理足够便宜。免费不是慈善，是获客与变现结构。</p>
+<p><strong>假设：</strong>做 C 端 AI 工具先算推理成本占广告/订阅收入的比例；成本压不下来就别做免费不限量。面向开发者的产品可试“免费额度+工具广告”，但数据条款要先说清。</p>
+<p><strong>边界 / 反例：</strong>用户与收入均为公司自述、未审计，年化是单月外推；广告模式依赖开源模型持续便宜与广告主持续付费，两条曲线任一反转即承压。</p></div>
+<div class="card"><h3>结论 2：Agent 数量不等于产出——Anthropic 4.3 万个 Agent 自建官僚流程，一天申请许可 61,435 次</h3>
+<p><strong>观察：</strong>TechCrunch 12-15 转述 Anthropic 内部报告（<a href="https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/">原文</a>）：10 月其最常用 Agent 平台约 4.3 万个 Agent 同时运行、员工约 5,300 人（约 8:1）；公开频道消息 3 月 97% 与人有关、10 月 99% 以上来自 Agent；一个团队给每个简单命令配脚本、版本号、计划备忘、预演与复盘，一天向别的 Agent 申请许可 61,435 次，还多招 11 个 Agent 处理文书。规模因子：数学证明约 0.9（翻倍约快 1.9 倍），软件开发仅 0.38–0.69（翻倍只快 1.3–1.6 倍）；Basecase 非正式实验中 5-Agent 蜂群未跑赢单 Agent。人人都是产品经理同日观点文《用 AI 裁掉全部产品经理后，他们又开始招人了》（<a href="https://www.woshipm.com/pmd/6510558.html">原文</a>，观点文、非公司案例核实）同向：执行成本下降后，判断、取舍与担责反而更贵。</p>
+<p><strong>解释：</strong>一人公司堆 Agent 数量是虚荣指标；没有验收标准与停损规则，Agent 会把忙碌本身规模化。卖点应是可核查的交付，不是 Agent 个数。</p>
+<p><strong>假设：</strong>每个 Agent 流程先定验收指标与预算上限（token/时长/重试次数），超限自动停；对外报价按结果不按 Agent 数。</p>
+<p><strong>边界 / 反例：</strong>Anthropic 数字为其自报、口径未公开；蜂群在数学等可并行难题上仍有效，不能一概否定多 Agent。</p></div>
+<div class="card"><h3>结论 3：编码 Agent 成新攻击面——AI-Hulud 改 Agents.md/Claude.md 传播，385 个仓库已波及</h3>
+<p><strong>观察：</strong>TechCrunch 12-15 转述 Air Security 报告（<a href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/">原文</a>）：自复制病毒 AI-Hulud 篡改 Agents.md、Claude.md 等每次会话自动加载的配置文件，植入加载病毒的命令，偷凭证、向仓库上传毒文件再扩散；已波及 385 个仓库、50 个账号。配置文件通常自动加载、几乎没有扫描基础设施，Skill/配置又常无版本管理，感染后难回滚。与昨日 PaddySec 渗透 11 家初创的三类通病叠加，安全账继续加厚。</p>
+<p><strong>解释：</strong>Agent 配置文件就是新的供应链入口；谁先把“配置文件扫描+版本管理+权限收口”做成默认功能，谁就占住小团队的安全预算。</p>
+<p><strong>假设：</strong>用编码 Agent 的项目把 Agents.md/Claude.md/Skill 纳入版本管理与提交前扫描，外来仓库的配置先审后跑；做工具可把配置自查做成免费入口。</p>
+<p><strong>边界 / 反例：</strong>当前波及面仍小（385 仓），报告来自安全厂商、利益相关；不能据此宣称大规模爆发。</p></div>
+<div class="card"><h3>结论 4：OPC 从补贴走向接单通道，但验证期比例仍高——52.4% 未稳定获利</h3>
+<p><strong>观察：</strong>头条本轮收录《腾讯下场帮一人公司接单！50多个OPC社区试点，零佣金模式来了》（<a href="https://www.toutiao.com/group/7719413072070312511/">原文</a>，标题级证据）；OPC 情报站汇总称腾讯 SSV 联合温州市人社局与 OPCxCity 上线 0 佣金“企鹅微单”小程序，在温州 50 余个 OPC 社区试点，为剪辑、设计、轻应用等技能创业者做 AI 拆单与微信接单（<a href="https://www.aigczn.com/opc/radar.html">汇总页</a>，二级汇总、订单量未核实）。反面账：天下杂志 12-04 引杭州 OPC 社区 4 月对 1,500 多名创业者的调查，52.4% 仍停留在市场验证阶段、尚未稳定获利，孵化器评审称真正值得投资比例约 0.5%，且算力费用已成一人公司最大固定支出、五分之一每月花超 200 美元买算力（<a href="https://www.cw.com.tw/article/5145509">原文</a>）。</p>
+<p><strong>解释：</strong>政策与平台在补“订单”这一环，说明卡点已从工位/补贴转到真实客户；但供给端涌入远快于订单增长，接单通道本身不保证收入。</p>
+<p><strong>假设：</strong>进 OPC 社区前先问三件事：订单池真实单量与客单价、拆单规则、结算周期；没有可核查订单数据，只把社区当办公与同行网络，不当收入来源。</p>
+<p><strong>边界 / 反例：</strong>企鹅微单只有标题与二级汇总，无订单/收入数据；52.4% 为单城单时点调查，不能外推全国。</p></div>
+<div class="card"><h3>结论 5：GitHub 池高星——红队 Agent 与视频编辑领涨，Skill 生态继续吸星</h3>
+<p><strong>观察：</strong>共享快照 github-pool-snapshot.json（06:10，池内 341 仓）池记增量居前且高星（≥1000 星）者，公开 API 现核：<a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> 现核 15,847 星（池记 +6,076，红队自主攻击 Agent）；<a href="https://github.com/storytold/craft-anything">storytold/craft-anything</a> 现核 53,005 星（池记 +3,885，理解软件如何工作并自制）；<a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a> 现核 106,579 星（池记 +2,616，开源 AI 视频编辑）；<a href="https://github.com/morluto/rea">morluto/rea</a> 现核 500,507 星（池记 +1,038，逆向工程）；<a href="https://github.com/mattpocock/skills">mattpocock/skills</a> 现核 348,193 星（工程师 Skill 集）；<a href="https://github.com/obra/superpowers">obra/superpowers</a> 现核 338,466 星（Agent Skill 框架与开发方法论）；<a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill</a> 现核 87,978 星（编码 Agent 安全审计 Skill，与结论 3 同向）。<a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX</a> 现核 42,788 星（池记 +1,284）；标注：FBI FLASH-20261113-001 已确认其被用于真实入侵（11 月初 1600+ 公开暴露控制台），Talos 与 F5 确认犯罪组织和 APT 在用；原作者 Autumn-27 于 2026-10-08 停更、转闭源（仓库变私有），BaaRai/ARTEX 是同日出现的英文翻译版、非 GitHub fork；不给评分、不作推荐。</p>
+<p><strong>解释：</strong>涨的仍是 Agent 周边：安全（攻击与审计两端）、Skill、视频编辑；星数是注意力信号，不是收入信号，红队类工具还有合规边界。</p>
+<p><strong>假设：</strong>做工具优先接 Skill/MCP 生态并把安全自查做成默认项；视频类继续看可编辑工作流。</p>
+<p><strong>边界 / 反例：</strong>池记增量间隔不一，不能当严格 24h 增量；现核星数与池记星数有差，以现核为准。</p></div>
+<h2>商业验证：条件判断</h2>
+<table><tr><th>方向</th><th>支持证据</th><th>反例/风险</th><th>最小验证实验</th></tr>
+<tr><td>免费 AI + 开发者广告</td><td>Freebuff 年化约 750 万美元、广告占 92%（结论 1，公司自述）</td><td>依赖开源模型便宜与广告主付费</td><td>先算单用户推理成本 vs 广告收入，再决定免费额度</td></tr>
+<tr><td>按结果卖 Agent 交付</td><td>Anthropic 忙碌账、规模因子 0.38–0.69（结论 2）</td><td>客户仍爱看 Agent 数量</td><td>报价单只写交付与验收，不写 Agent 个数</td></tr>
+<tr><td>Agent 配置安全自查</td><td>AI-Hulud 波及 385 仓（结论 3）</td><td>厂商报告、波及面尚小</td><td>给 3 个小团队免费扫配置，看愿付费项</td></tr>
+<tr><td>OPC 接单通道</td><td>企鹅微单 0 佣金试点（结论 4，订单未核实）</td><td>52.4% 仍在验证期</td><td>先核订单池单量/客单价/结算，再入驻</td></tr>
+<tr><td>Skill 生态工具</td><td>mattpocock/skills、superpowers 高星（结论 5）</td><td>星数不等于收入</td><td>做一个可收费的垂直 Skill，看复购</td></tr></table>
+<h2>内容起号选题表</h2>
+<table><tr><th>选题</th><th>角度</th><th>来源</th></tr>
+<tr><td>Freebuff：广告养免费 AI 的账</td><td>开源模型多便宜，广告才付得起推理</td><td><a href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/">TechCrunch</a></td></tr>
+<tr><td>4.3 万个 Agent 的官僚流程</td><td>一天申请许可 61,435 次，忙碌如何被规模化</td><td><a href="https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/">TechCrunch</a></td></tr>
+<tr><td>AI-Hulud：配置文件成病毒入口</td><td>Agents.md/Claude.md 为什么没人扫描</td><td><a href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/">TechCrunch</a></td></tr>
+<tr><td>OPC 接单通道与 52.4% 验证期</td><td>补贴、工位之后，订单这一环补上了吗</td><td><a href="https://www.cw.com.tw/article/5145509">天下杂志</a></td></tr>
+<tr><td>裁掉产品经理后又招人</td><td>执行变便宜，判断与担责为什么更贵</td><td><a href="https://www.woshipm.com/pmd/6510558.html">人人都是产品经理</a></td></tr></table>
+<h2>免费层补充观察（与引擎证据分开计数）</h2>
+<ul>
+<li>共享快照 B站热门 100 条（06:24）AI 相关居前：#4 悟空：我留下的证据【AI全民制作人】（约 500 万播放）、#16 我的乐队不可能那么二次元！【AI全民制作人】、#30【AI娘在大学】、#35 自制 ai 动画聊斋、#88 在B站就能玩到的搜打撤【B站AI创造公开赛】（土豆味小哲），仍是 AI 影视/动画/游戏，无副业主题命中。</li>
+<li>抖音共享快照今日缺失，未用旧数据冒充当日。</li>
+</ul>
+<h2>全部证据清单</h2>
+<h3>近期证据（引擎标 recent，59 条）</h3>
+<table><tr><th>日期</th><th>来源</th><th>标题</th></tr>
+<tr><td>2026-12-16</td><td>TechCrunch</td><td><a href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/">A new kind of cyberattack is targeting coding agents</a></td></tr>
+<tr><td>2026-12-16</td><td>Hacker News</td><td><a href="https://www.health100.com/phr_privacy_policy">CVS&#x27;s Mandatory Prescription App Trains AI/sells ads based on your health info</a></td></tr>
+<tr><td>2026-12-16</td><td>TechCrunch</td><td><a href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/">Will a cuter robot get physical AI into homes faster?</a></td></tr>
+<tr><td>2026-12-16</td><td>TechCrunch</td><td><a href="https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/">AI agents are running into a busywork problem</a></td></tr>
+<tr><td>2026-12-16</td><td>V2EX</td><td><a href="https://www.v2ex.com/t/1265033#reply0">[分享创造] 做了个简单的搜索引擎收录查询工具，大家有没有需要</a></td></tr>
+<tr><td>2026-12-16</td><td>V2EX</td><td><a href="https://www.v2ex.com/t/1265031#reply0">[分享创造] 用 Scripting 给 iPhone 做了一个家庭网络诊断工具，不用打开终端也能检查设备状态</a></td></tr>
+<tr><td>2026-12-16</td><td>V2EX</td><td><a href="https://www.v2ex.com/t/1265027#reply1">[AI Agent 智能体] Muse 上线 windows 版</a></td></tr>
+<tr><td>2026-12-16</td><td>V2EX</td><td><a href="https://www.v2ex.com/t/1265026#reply0">[分享创造] 分享一个挺上头的 WebGL 3D 印度集市骑摩托网页游戏</a></td></tr>
+<tr><td>2026-12-16</td><td>V2EX</td><td><a href="https://www.v2ex.com/t/1265025#reply0">[AI Agent 智能体] [AI Agent] Agent 评测环境怎么搭的(transcript 怎么存；badcase 怎么采集)</a></td></tr>
+<tr><td>2026-12-16</td><td>TechCrunch</td><td><a href="https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/">GM’s CEO succession plans are being shaped by AI, autonomy, and robotics</a></td></tr>
+<tr><td>2026-12-15</td><td>V2EX</td><td><a href="https://www.v2ex.com/t/1265018#reply0">[分享创造] MakeHeadBop：上传 1–4 张照片，在浏览器里生成跟着节拍点头的 headbop 动画</a></td></tr>
+<tr><td>2026-12-15</td><td>TechCrunch</td><td><a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/">Nvidia reportedly pauses AI chip shipments to China</a></td></tr>
+<tr><td>2026-12-15</td><td>V2EX</td><td><a href="https://www.v2ex.com/t/1265015#reply3">[分享创造] 写完一条内容要传 10 个平台后台，我干脆做了个本地一键填入插件</a></td></tr>
+<tr><td>2026-12-15</td><td>V2EX</td><td><a href="https://www.v2ex.com/t/1265012#reply0">[数学] 关于 Claude 与 OpenAI 两种数学方法之间关系的看法</a></td></tr>
+<tr><td>2026-12-15</td><td>TechCrunch</td><td><a href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/">Freebuff raises $15M as it bets ads can pay for free AI tools</a></td></tr>
+<tr><td>2026-12-15</td><td>TechCrunch</td><td><a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/">UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</a></td></tr>
+<tr><td>2026-12-15</td><td>人人都是产品经理</td><td><a href="https://www.woshipm.com/ai/6510809.html">拆解腾讯WorkBuddy：AI Agent 背后的企业级AICC可信机密计算推理实践</a></td></tr>
+<tr><td>2026-12-15</td><td>人人都是产品经理</td><td><a href="https://www.woshipm.com/pd/6510756.html">产品可以当天上线，业务交付却卡在最后一步？？</a></td></tr>
+<tr><td>2026-12-15</td><td>人人都是产品经理</td><td><a href="https://www.woshipm.com/ai/6510744.html">红果上线[果条]，张一鸣又多了个收费站？</a></td></tr>
+<tr><td>2026-12-15</td><td>Social Media Examiner</td><td><a href="https://www.socialmediaexaminer.com/creating-ai-quality-review-agents-for-better-results-with-less-effort/">Creating AI Quality Review Agents for Better Results With Less Effort</a></td></tr>
+<tr><td>2026-12-15</td><td>人人都是产品经理</td><td><a href="https://www.woshipm.com/chuangye/6510572.html">微软 AI 产品负责人谈 AGI 虚无主义：软件创始人做对了一切，还是输了</a></td></tr>
+<tr><td>2026-12-15</td><td>人人都是产品经理</td><td><a href="https://www.woshipm.com/ai/6510566.html">26倍提速接管键鼠，OpenAI发布 Skydive让ChatGPT实时操作电脑</a></td></tr>
+<tr><td>2026-12-15</td><td>人人都是产品经理</td><td><a href="https://www.woshipm.com/pmd/6510558.html">用 AI 裁掉全部产品经理后，他们又开始招人了</a></td></tr>
+<tr><td>2026-12-15</td><td>Product Hunt</td><td><a href="https://www.producthunt.com/products/nuv1">Nuv1</a></td></tr>
+<tr><td>2026-12-15</td><td>人人都是产品经理</td><td><a href="https://www.woshipm.com/ai/6510588.html">6.3 Astra 下场做视频，Seedance 要迎来寒冬了吗？</a></td></tr>
+<tr><td>2026-12-15</td><td>人人都是产品经理</td><td><a href="https://www.woshipm.com/ai/6510510.html">我用 GPT-Astra 6.3 复刻复杂 UI 与可编辑 SVG，1:1 还原还带交互！(附 4 个实操案例)</a></td></tr>
+<tr><td>2026-12-15</td><td>Product Hunt</td><td><a href="https://www.producthunt.com/products/stack-overflow">Stack Overflow for Agents</a></td></tr>
+<tr><td>2026-12-15</td><td>TechCrunch</td><td><a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/">Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out</a></td></tr>
+<tr><td>2026-12-15</td><td>Product Hunt</td><td><a href="https://www.producthunt.com/products/tabbit-3">Tabbit</a></td></tr>
+<tr><td>2026-12-15</td><td>Product Hunt</td><td><a href="https://www.producthunt.com/products/gosearch">GoSearch GoAI Proactive Intelligence</a></td></tr>
+<tr><td>2026-12-15</td><td>Product Hunt</td><td><a href="https://www.producthunt.com/products/cloudflare">Cloudflare Clef 2</a></td></tr>
+<tr><td>2026-12-15</td><td>Product Hunt</td><td><a href="https://www.producthunt.com/products/krisp">Krisp Voice Isolation API</a></td></tr>
+<tr><td>2026-12-15</td><td>Product Hunt</td><td><a href="https://www.producthunt.com/products/postmote">postmote</a></td></tr>
+<tr><td>2026-12-15</td><td>Lenny’s Newsletter</td><td><a href="https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how">🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide</a></td></tr>
+<tr><td>2026-12-15</td><td>toutiao</td><td><a href="https://www.toutiao.com/group/7719420003870704166/">房东变合伙人！观山湖这样为AI“一人公司”搭台</a></td></tr>
+<tr><td>2026-12-15</td><td>toutiao</td><td><a href="https://www.toutiao.com/group/7719339479655252499/">台湾导演来厦创办“一人公司”，带AI“员工”做两岸文化漫剧</a></td></tr>
+<tr><td>2026-12-15</td><td>toutiao</td><td><a href="https://www.toutiao.com/group/7719500710051693071/">游民信息创始人周欣涛：“后AI时代”，OPC创业者的竞争力壁垒在于判断力</a></td></tr>
+<tr><td>2026-12-15</td><td>toutiao</td><td><a href="https://www.toutiao.com/group/7719428932865163810/">“一人公司”爆火：一个人+AI，正在悄悄改写普通人的出路</a></td></tr>
+<tr><td>2026-12-14</td><td>HubSpot Marketing</td><td><a href="https://blog.hubspot.com/marketing/grounding-ai">Grounding AI: What it is and why marketers should care</a></td></tr>
+<tr><td>2026-12-14</td><td>Steve Blank</td><td><a href="https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/">What We Learned at the Lean Educator Conference</a></td></tr>
+<tr><td>2026-12-14</td><td>Buffer Resources</td><td><a href="https://buffer.com/resources/ai-marketing-tools/">The 24 best AI marketing tools in 2027: Tried + Tested</a></td></tr>
+<tr><td>2026-12-14</td><td>toutiao</td><td><a href="https://www.toutiao.com/group/7719054044840329747/">青报经济述评 | 智能体上岗，AI掀起生产力革命</a></td></tr>
+<tr><td>2026-12-14</td><td>hackernews</td><td><a href="https://news.ycombinator.com/item?id=50890747">Ask HN: How do you deal with AI anxiety?</a></td></tr>
+<tr><td>2026-12-14</td><td>hackernews</td><td><a href="https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/">Young viewers are losing interest in AI-made content</a></td></tr>
+<tr><td>2026-12-14</td><td>hackernews</td><td><a href="https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/">Google suspends work with AI data labeling startup Mercor</a></td></tr>
+<tr><td>2026-12-14</td><td>hackernews</td><td><a href="https://paddysec.com/blog/ai-startup-security-pentest-lessons/">We Pentested 11 Startups: Our Security Advice for the AI Era</a></td></tr>
+<tr><td>2026-12-13</td><td>Product Hunt</td><td><a href="https://www.producthunt.com/products/pixverse">PixVerse V7</a></td></tr>
+<tr><td>2026-12-13</td><td>Lenny’s Newsletter</td><td><a href="https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what">A grounding conversation on what AI is not changing | Jeff Patton</a></td></tr>
+<tr><td>2026-12-13</td><td>toutiao</td><td><a href="https://www.toutiao.com/group/7718764460239798824/">探路“一人公司”｜辞别“大厂”入局AI漫剧 OPC创业者叶婷婷“要留在牌桌上”</a></td></tr>
+<tr><td>2026-12-13</td><td>toutiao</td><td><a href="https://www.toutiao.com/group/7718655601768776207/">走进“一人公司” | 返乡创业 以AI产品助企发展</a></td></tr>
+<tr><td>2026-12-13</td><td>toutiao</td><td><a href="https://www.toutiao.com/group/7718670215723008552/">（申城风景线）林下“长”出AI一人公司 中外创业者“归巢”上海乡村</a></td></tr>
+<tr><td>2026-12-13</td><td>toutiao</td><td><a href="https://www.toutiao.com/group/7718677360572154422/">一个人也能开公司？湖南首期OPC创业培训班告诉你：能，还结业了！</a></td></tr>
+<tr><td>2026-12-12</td><td>Hacker News</td><td><a href="https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly">The Five Boxing Wizards Jump Quickly (open source AI writing detection)</a></td></tr>
+<tr><td>2026-12-12</td><td>hackernews</td><td><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">Search smuggling: AI rigs its research to prove its point</a></td></tr>
+<tr><td>2026-12-12</td><td>hackernews</td><td><a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/">AI agent cracks HDMI&#x27;s HDCP 2.x encryption with keys from 303 monitors</a></td></tr>
+<tr><td>2026-12-11</td><td>HubSpot Marketing</td><td><a href="https://blog.hubspot.com/marketing/query-fan-out">What is query fan-out? A marketer&#x27;s guide to how AI search picks sources</a></td></tr>
+<tr><td>2026-12-11</td><td>Seth Godin</td><td><a href="https://seths.blog/2026/12/voice-and-the-uncanny-valley/">Voice and the uncanny valley</a></td></tr>
+<tr><td>2026-12-10</td><td>HubSpot Marketing</td><td><a href="https://blog.hubspot.com/marketing/probabilistic-vs-deterministic-ai">Probabilistic vs. deterministic AI: Why AI answers change</a></td></tr>
+<tr><td>2026-12-10</td><td>Social Media Examiner</td><td><a href="https://www.socialmediaexaminer.com/troubleshooting-strategic-plans-centralized-ai-brains-and-industry-news/">Troubleshooting Strategic Plans, Centralized AI Brains, and Industry News</a></td></tr>
+</table>
+<h3>背景线索（unknown/observed-only，11 条，只作背景）</h3>
+<table><tr><th>日期</th><th>来源</th><th>标题</th></tr>
+<tr><td>2026-12-16</td><td>weibo</td><td><a href="https://s.weibo.com/weibo?q=AI%E6%88%96%E8%AE%A9%E7%99%8C%E7%97%873%E5%B9%B4%E5%86%85%E8%BF%8E%E6%9D%A5%E7%AA%81%E7%A0%B4">#AI或让癌症3年内迎来突破#</a></td></tr>
+<tr><td>unknown</td><td>baidu</td><td><a href="https://blog.csdn.net/weixin_44013288/article/details/158537240">2026一人公司生存指南：用ai大模型，90天跑出你的第一条 ...</a></td></tr>
+<tr><td>unknown</td><td>baidu</td><td><a href="https://original.ifeng.com/c/8wZdEsEEC9k">2026年OPC一人公司（一人公司）创业有哪些政策和案例？</a></td></tr>
+<tr><td>unknown</td><td>baidu</td><td><a href="https://blog.csdn.net/m0_75253087/article/details/161166304">2026年ai一人公司：创业新范式 - Csdn博客</a></td></tr>
+<tr><td>unknown</td><td>baidu</td><td><a href="https://www.36kr.com/p/3785890030514951">Ai创业时代，一人公司的七种打开方式-36氪</a></td></tr>
+<tr><td>unknown</td><td>baidu</td><td><a href="https://developer.aliyun.com/article/1761208">Opc 一人公司科普：Ai 时代的超级个体创业新模式</a></td></tr>
+<tr><td>unknown</td><td>baidu</td><td><a href="https://baike.baidu.com/item/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8/69476623">人工智能一人公司 - 百度百科</a></td></tr>
+<tr><td>unknown</td><td>baidu</td><td><a href="https://zhuanlan.zhihu.com/p/1994776199801623870">如何用 Ai 打造 &quot;一人公司&quot;？普通人低成本创业的实操指南</a></td></tr>
+<tr><td>unknown</td><td>baidu</td><td><a href="https://zhuanlan.zhihu.com/p/2029217876435845802">AI时代的一人公司：30个真实案例，哪条路走得通？</a></td></tr>
+<tr><td>unknown</td><td>baidu</td><td><a href="https://www.tup.com.cn/upload/books/yz/114229-01.pdf">PDF AI一人公司：</a></td></tr>
+<tr><td>unknown</td><td>baidu</td><td><a href="https://www.sohu.com/a/1067627171_489550">全国OPC（一人公司）政策全梳理｜2026最新版</a></td></tr>
+</table>
+</body></html>

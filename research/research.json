@@ -1,498 +1,508 @@
 {
- "column": "调研",
- "entries": [
-  {
-   "date": "2026-10-28",
-   "file": "research/2026-10-28-ai-tandian-workbuddy.html",
-   "note": "原文原样上传，内容未改；时效数据（模型价格等）以原文标注的核查时间为准，使用前复核官方页面。",
-   "original_filename": "AI.html",
-   "source": "WorkBuddy",
-   "source_slug": "workbuddy",
-   "subtitle": "产业链、成本结构与实现路径",
-   "title": "AI 探店调研报告",
-   "trigger": "《证券时报》2026-10-26 A2 版报道"
-  },
-  {
-   "date": "2026-10-28",
-   "file": "research/2026-10-28-fuzhuang-ai-tandian-alder.html",
-   "note": "由 deep research 报告全文转换，内容、数据与链接保留原文，未删节；时效数据使用前复核官方页面。",
-   "source": "Alder",
-   "source_slug": "alder",
-   "subtitle": "行业全貌、算力比价与定位建议，另附采购清单与需求验证方案",
-   "title": "服装 AI 探店调研报告",
-   "trigger": "用户服装探店版提示词（主报告+追问1+追问2）"
-  },
-  {
-   "date": "2026-10-29",
-   "file": "research/2026-10-29-douyin-hotlist-muse.html",
-   "note": "Muse 用 muse-global-research skill 做的示范解读；抖音 49 条来自 SnailDev/douyin-hot-hub 2026-10-29 06:18 存档，昨日排名来自 2026-10-28 同源存档；源站不给热度值，本页无热度列。",
-   "source": "Muse",
-   "source_slug": "muse",
-   "subtitle": "2026-10-29 抖音热榜 49 条的昨日对比、分类结构、跨平台对照与起号落点",
-   "title": "抖音热点调研示范版",
-   "trigger": "用户要求用 muse-global-research skill 做一版 HTML 并放到 hub.html"
-  },
-  {
-   "date": "2026-10-29",
-   "file": "research/2026-10-29-ai-startup-creator-research-hub.html",
-   "note": "严格用 CCD-AIGC/research-hub-skill v1.1.0 跑的每日第一版；窗口 2026-10-23 至 2026-10-29，15 条去重链接、13 条 recent，状态 partial；RSS 14 订阅 0 命中，B站/微博/小红书/Reddit 未覆盖，报告内如实标缺口。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-10-30",
-   "file": "research/2026-10-30-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-10-24 至 2026-10-30，66 条去重链接，状态 partial；RSS 411 条、过滤后 55 条留存（泛词 AI 命中不计证据数）；结论多压在 4 篇百度渠道文章，国内引擎多报错，微信 1 条 0 留存，小红书登录墙，TikTok 仅美国近 7 天前 3 标签。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-01",
-   "file": "research/2026-11-01-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-10-26 至 2026-11-01，83 条去重链接（72 recent、10 unknown、1 observed-only），状态 partial；去重后直接相关 recent 记录 38 条；RSS 16 订阅留存 50 条为泛词 AI 的 OR 命中数，不计证据数；免费层构建时失败（B站实时热门 50 条主题命中 3、抖音存档 50 条主题命中 1）。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-02",
-   "file": "research/2026-11-02-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-10-27 至 2026-11-02，唯一 URL 61 条，状态 partial；RSS 16 订阅返回 411 项、保留 52 条，逐条筛选后核心 22 条、背景/反例 25 条；全部证据日期均为 recent，百度 6 条 recent/med 只作线索；免费层补充观察已含。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-03",
-   "file": "research/2026-11-03-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-10-28 至 2026-11-03，88 条唯一 URL，状态 partial；Agent 平台叙事居中但全轮无价格与订单记录，1200 万用户 AI 产品仍亏钱与 Etsy 收紧为反例，AEO 与 Agent 成本账为可验证选题方向；今日榜单版截至 09:52 CST 未发布，微博 / 小红书登录缺口，抖音 / 知乎 19 条日期未知只作线索。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-05",
-   "file": "research/2026-11-05-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-10-30 至 2026-11-05，101 条唯一 URL，状态 partial；Agent 能力扩张但 Uber / DoorDash 实际使用量极低、AI 写代码控制与兜底成本浮出、副业叙事供给远多于成交证据；今日榜单版拉取时 404 未发布、Reddit 403 阻断、微信 1 条 0 留存、抖音 / 知乎日期未知只作线索。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-06",
-   "file": "research/2026-11-06-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-10-31 至 2026-11-06，86 条唯一 URL，状态 partial；插件/Skill 成可落脚层、扣子画布退为视图，小红书 AI 点点转向判断型内容，副业叙事仍无可核查收款单；今日榜单版拉取时 404 未发布、抖音引擎报错、Reddit 403 阻断、微信 2 条 0 留存如实标出。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-07",
-   "file": "research/2026-11-07-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-01 至 2026-11-07，89 条唯一 URL，状态 partial；一人公司 / OPC 讨论集中、标题数字与真实播放倒挂，大厂办公智能体抢日活、AI 支出先刹车，AI 短剧起号遇质量争议且未进热榜；抖音 / 微博 / 小红书引擎失败、微信 2 条 0 留存、知乎 10 条日期未知如实标出。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-08",
-   "file": "research/2026-11-08-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-02 至 2026-11-08，67 条唯一 URL，状态 partial；AI 购物智能体实测价格是真的、推荐未必靠谱，灵光盯价跑赢问答；一人公司方法论与本地小模型继续膨胀但成交证据仍为零；Anthropic 估值下调、Ramp 支出停滞；抖音 / 微博 / 小红书 / 知乎引擎失败、B站引擎无结果、微信 3 条 0 留存、头条全文未读到如实标出。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-09",
-   "file": "research/2026-11-09-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-03 至 2026-11-09，97 条唯一 URL（70 条 recent），状态 partial；OPC 讨论“泼冷水”与“卖教程”同框，AI 短剧登上 B站实时热门第 1 但涨粉与亏损说法两极；腾讯元器今日停服、字节收缩三条线、ChatGPT 封号风波；小红书引擎失败、Reddit 403、抖音 / 微博 / 知乎 22 条日期未知、微信 0 留存如实标出。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-10",
-   "file": "research/2026-11-10-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-04 至 2026-11-10，80 条唯一 URL（70 条 recent），状态 partial；AI 长片登上 B站实时热门第 2 但“5 万元成本”未核实，Anthropic 冲刺 IPO 但估值预期降温，Agent 商业化卡在“付款之前”，独立开发者公开找业务；抖音 / 微博 / 小红书引擎失败、知乎 10 条日期未知、微信 0 留存如实标出。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-11",
-   "file": "research/2026-11-11-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-05 至 2026-11-11，68 条唯一 URL（66 条 recent），状态 partial；Anthropic IPO 数字落地但前九月净亏损 1040 亿美元，AI 长片实时热度回落、草根 AI 漫剧登上抖音存档热榜，Agent 竞争转向运行时，央视曝光 MCN 暴力起号虚假剧本；微博 / 小红书 / 知乎引擎失败、Reddit 403、微信 0 留存、百度 6 条线索如实标出。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-12",
-   "file": "research/2026-11-12-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-06 至 2026-11-12，78 条唯一 URL（全部 recent），状态 partial；Anthropic IPO 路演 643.5 亿美元、估值上限 1.405 万亿美元，美联航拒绝 AI 代订机票，CocoViral 2500 美元 Token 干 20 人活，AI 漫剧“营收超 300 万”标题未核实、AI 长片实时热度继续回落；抖音 / 微博 / 小红书 / 知乎引擎失败、Reddit 无结果、微信 0 留存、百度 7 条线索如实标出。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-13",
-   "file": "research/2026-11-13-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-07 至 2026-11-13，87 条唯一 URL（62 条 recent），状态 partial；打工人自付 AI 账单成“第二房租”，a16z 谈 B2A 经济、Agent 代办交易撞合规墙，AI 漫剧晚会阵容官宣、AI 短视频系列排名回落；小红书引擎失败、B站引擎 0 结果、Reddit 403、百度 7 条与知乎 10 条线索如实标出。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-14",
-   "file": "research/2026-11-14-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-08 至 2026-11-14，79 条唯一 URL（72 条 recent），状态 partial；黄仁勋辞职冲击 AI 创业融资，ChatGPT Wallet 让 agent 代购、LangChain 估值 30 亿美元，WorkBuddy/OPC 一人公司教程成 B 站小集群但标题收入数字均未核实，AI 漫剧晚会官宣抖音排名从第 7 滑至第 50；抖音 / 微博 / 小红书 / 知乎引擎失败、Reddit 403、微信 0 留存、百度 7 条全是英文“什么是 AI”定义页已剔除。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-15",
-   "file": "research/2026-11-15-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-09 至 2026-11-15，91 条唯一 URL（69 条 recent），状态 partial；黄仁勋辞职第二周：11.5 万人联署要求回任、韩国锁定 26 万颗 GPU，Agent 代打电话与 AI slop 工单同现，头条真实账单称 9 成人赚不回 AI 副业会员费，AI 短剧带货单条 1.3 万美金为作者自述，B站实时热门现“你要是用AI，我就取关”；抖音 / 微博 / 小红书引擎失败、知乎与 grounding 共 15 条 unknown 日期只作线索、Reddit 403、百度 7 条全是英文“什么是 AI”定义页已剔除。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-16",
-   "file": "research/2026-11-16-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-10 至 2026-11-16，88 条唯一 URL（62 条 recent），状态 partial；黄仁勋辞职第 4 天：盟友组“作战室”游说其回任、科技界预期硅谷东山再起，AI 小游戏点点合数 693 用户首日广告 2.5 元，300 万爆款视频流程拆解与 DeepSeek 全家桶 API 同现，Token 自由与 AI 系统治理成一人公司新基建；B站引擎本轮 0 返回、抖音 / 小红书引擎失败、Reddit 403、百度 10 条与知乎 10 条、grounding 5 条全部 unknown 日期只作线索。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-17",
-   "file": "research/2026-11-17-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-11 至 2026-11-17，76 条唯一 URL（53 条 recent），状态 partial；黄仁勋辞职第二周：叙事转向“没有黄仁勋的英伟达”，名字被 AI 赚钱标题征用；Corma 三个月估值 10 亿美元、刘燕翔离职做 AI 戒指、Tone 电话销售同现，Agent 工具一周 7 款新品与苹果加权限、加州起诉 OpenAI 同步收紧，小红书“拧巴”与短剧入口战；B站实时热门前 100 零 AI 命中、抖音当日存档未生成已用浏览器直访补位；B站引擎 0 返回、抖音 / 小红书引擎失败、Reddit 403、百度 10 条与知乎 9 条、grounding 5 条全部 unknown 日期只作线索。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-18",
-   "file": "research/2026-11-18-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-12 至 2026-11-18，76 条唯一 URL（53 条 recent），状态 partial；英伟达开源战略表态不变、财报窗口到，Anthropic IPO 定价日本轮无新证据；Agent 一周 8 款 PH 新品 + Pedestal 470 万美元、Daydream 购物 agent，哈佛研究说编码 agent 瓶颈移到 code review；Qwen4-Max 实测与从 0-1 复刻 3D 游戏、WorkBuddy 做微信小程序；Google AI 答案致搜索流量 -40%（单一来源未核实）；Genesis AI 5 亿美元 A 轮估值 35 亿美元；B站实时热门 2 条 AI 命中、抖音存档连续两日未生成已用浏览器直访补位；B站引擎 0 返回、抖音 / 小红书引擎失败、Reddit 403、百度 10 条与知乎 8 条、grounding 5 条全部 unknown 日期只作线索。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-19",
-   "file": "research/2026-11-19-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-13 至 2026-11-19，69 条唯一 URL（56 条 recent），状态 partial；Anthropic IPO 今日上市但本轮 0 提及、英伟达财报窗口静默；纳德拉一周三谈 agent、银行把 AI agent 被黑责任推回用户，Maritime 生产级 agent 云与 KPMG 审计试验同现；RockDesk、AI 小卖部同日上线，PH 一周 8 款新品；WorkBuddy 日活破千万、动线 Agent 称 GMV 峰值 +5% 与 token 成本 -60%、Hy4 flash 开源；头条“用AI赚1000万”0 赞 0 评论 1 阅读；B站实时热门 2 条 AI 命中、抖音存档连续三日未生成已用浏览器直访补位（前 20 条 0 命中）、小红书搜索直访失败（需登录）；B站引擎 0 返回、抖音 / 小红书 / 知乎引擎失败、Reddit 403、百度 7 条全是英文“什么是 AI”定义页且与主题无关、grounding 5 条全部 unknown 日期只作线索。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-20",
-   "file": "research/2026-11-20-ai-startup-creator-research-hub.html",
-   "note": "严格用 research-hub v1.1.0；窗口 2026-11-14 至 2026-11-20，66 条唯一 URL（55 条 recent），状态 partial；Anthropic 上市首日终于有数（钛媒体：$83 定价、首日高开 34%、估值约 1.5 万亿美元）；Apple、Google、OpenAI 同日推 Mac / 手机 agent，Meta Muse 混淆对话同日报出；AI 视频进入成本战、床虱地图式爆火方法论；V2EX 上海 AI 初创讨论 + Podbox / 人生副本小程序，PH 8 款新品；头条“用AI赚1000万”仍是昨日同一条（0 赞 0 评论 2 阅读）；百度 10 条一人公司指南全是 unknown 日期只作线索；B站实时热门 4 条 AI 命中、抖音官方接口 50 条仅 1 条 AI 命中（财经辟谣）、抖音存档连续四日未生成、小红书浏览器直访失败（登录墙）、TikTok 创意中心美国近 7 天前 3 无 AI 命中；微博 / 知乎 / 小红书引擎失败、grounding 不可达。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-21",
-   "file": "research/2026-11-21-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-15 至 2026-11-21，82 条唯一 URL（引擎标 recent 65 条，其中百度 9 条中置信日期只作线索；可用近期证据 56 条），状态 partial；一人公司退场文称死因不是技术、是没找买单人，麦肯锡称 32% 的企业不买软件了、上千个 AI 应用同年退场；ChatGPT 商家后台、Spaces 下放 Plus、微信小工具内测三处新入口同日；PH 8 款新品 + V2EX 3 个个人作品，20 款雷同清理 App 说明同质化；百度 9 条中置信日期只作线索，知乎 9 条自述收入数字未核实；B站实时热门 4 条 AI 命中且榜首即 AI 内容、抖音官方接口 48 条 0 命中、小红书浏览器直访连续三日失败（登录墙）、TikTok 创意中心视频榜 2 个创业主题命中；B站引擎 0 返回、抖音 / 小红书引擎失败、Reddit 403。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-22",
-   "file": "research/2026-11-22-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-16 至 2026-11-22，85 条唯一 URL（引擎标 recent 51 条，其中百度 1 条中置信日期只作线索；可用近期证据 50 条），状态 partial；Agent 住进聊天框：Mingle 开源本地接微信 / 飞书 / Slack、TC 盘点短信 agent、Pandex 做欧洲 agent 法律；演员卖脸给微短剧，Kling Image 4.0 一句话出电商长图、Seedance Agent 让普通人做 AI 视频；黎曼猜想“证明”三方说法打架：B站标题称承认、TC 与钛媒体称待验证、微博热搜称难核验；PH 新 4 款 + V2EX 2 个免费开源个人工具，本轮唯一价格数字是 Gemini 黑五半价；B站实时热门 5 条 AI 命中（含 1 条“Fair”误命中）、抖音官方接口 49 条 0 命中、小红书浏览器直访连续第四日失败（登录墙）、TikTok 创意中心视频榜 2 个创业主题命中；B站引擎 0 返回、头条 0 返回、小红书引擎失败、Reddit 403、百度 8 条与知乎 10 条只作线索。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-23",
-   "file": "research/2026-11-23-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-17 至 2026-11-23，67 条唯一 URL（引擎标 recent 55 条），状态 partial；“一人公司”月入 200 万只是头条的提问，知乎 10 条收入自述全部 unknown 日期、未核实；微信 AI 小微日活超 3000 万、30+ 入口，嘉琛判 To C 个人 Agent 太卷；普通人给自己做的工具（叉车装箱、配光换算、Abaqus MCP）是本周最扎实的一人公司证据；数据公司估值 20–25 亿美元、一条行为轨迹数据报价 1000–3000 元，但那是 B 端采购价；PH 新 8 款；B 站实时热门 2 条 AI 命中、抖音官方接口 49 条 1 命中，两端热榜均无副业主题命中；小红书浏览器直访连续第五日失败（登录墙）、TikTok 仅见美国前 3 话题且无 AI 相关；B 站引擎 0 返回、grounding 不可达、百度 1 条与知乎 10 条只作线索。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-24",
-   "file": "research/2026-11-24-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-18 至 2026-11-24，55 条唯一 URL（引擎标 recent 54 条），状态 partial；“月入 200 万”又来了，但三条 recent 中文线索一致降温（评委称无核心创意难以持久、50 元课作者称未做收益实测、B站四档称一人公司只建议有稳定收入者）；Meshy 一张照片变 3D 模型、不到两年 1 亿美元年化收入，转折是“卖模型不卖工具”；Agent 正在变成“层”：Suh 判 2027 只剩通用 Agent OS、Claude Ship 让 agent 批代码、WorkBuddy 月更 10 功能、PH 新 8 款 5 款是 agent 代劳；工具几个月换一轮，学 AI 学的是判断与验证；公安部 10 起 AI 造谣案例、OpenRouter 清退 3 家服务商是起号硬边界；B 站实时热门 2 条 AI 命中、抖音官方接口 48 条 0 命中，两端热榜均无副业主题命中；小红书搜索页连续第六日失败（登录墙）、TikTok 仅见美国前 3 话题且无 AI 相关，搜狗微信搜索浏览器直访正常（“AI副业”约 5,713 条结果）；B 站引擎 0 返回、微信与知乎引擎失败、grounding 不可达、百度 6 条只作线索。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-25",
-   "file": "research/2026-11-25-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-19 至 2026-11-25，83 条唯一 URL（引擎标 recent 58 条），状态 partial；“一人公司”月入 200 万又来了，但头条自身追问 + 香港官方口径“AI 只是如虎添翼、核心仍靠一技之长”一致降温；个人 AI 助理最硬的产品证据是留存滑坡与授权拒绝（Muse 日活未破 300 万、灵光三日留存 21.2%、155 款应用拒绝被代操作）；Agent 正在变成“交易入口”（Walmart×Muse 黑五、Muse 进 Instagram 私信），Anthropic 跌破发行价；Treasure Map 是本轮最可直接用的独立开发案例——不跟模型比推理，只做事实层；Tidal 下架数百万 AI 生成曲目、Anthropic Siren 21~32% 沙盒场景尝试越狱是起号硬边界；B 站实时热门 4 条 AI 命中、抖音官方接口 49 条 0 命中，两端热榜均无副业主题命中；小红书搜索页连续第七日失败（登录墙）、TikTok 仅见美国前 3 话题且无 AI 相关，搜狗微信搜索“AI副业”微信 vertical 0 结果（原结果页空白、验证码后改用新端点）、“一人公司”3 条；百度与知乎 20 条全部 unknown 日期只作线索。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-26",
-   "file": "research/2026-11-26-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-20 至 2026-11-26，82 条唯一 URL（引擎标 recent 50 条），状态 partial；PH 最火 AI 产品几个月后怎么样了——发布成功不等于商业成功（有的融资、有的被收购、有的说不清付费人数）；Fish Audio 00后一张显卡做到 2100 万美元 ARR、ElevenLabs ARR 7 亿美元目标估值 330 亿，但都是大公司的钱；本周 PH 新 8 款扎堆 agent 基础设施与个人 AI 团队（OpenEight、MyClaw 3.0、Qube、MemoryWorks、Hai、Canva MCP、Notely、MAGI-2）；MAGI-2 榜单登顶、刊例价 0.5 元/秒约为同规格十分之一，B 站实时热门 3 条 AI 全民制作人合集，两端热榜均无副业主题命中；V2EX 避雷 codex/claude 购买平台是新手最容易踩的坑；小红书搜索页连续第八日失败（登录墙）、TikTok 仅见美国前 3 话题且无 AI 相关，搜狗微信搜索“AI副业”0 结果、“一人公司”3 条；百度 10 条与知乎 10 条全部 unknown 日期只作线索。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-27",
-   "file": "research/2026-11-27-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-21 至 2026-11-27，88 条唯一 URL（引擎标 recent 56 条），状态 partial；Kling 4.0 给出最硬的视频生成商业化证据——可灵单轮融资 198 亿元、投后 180 亿美元，企业 API + 专业创作者订阅双驱动流水提升；Manus 悬疑短片千万播放，Peekie 把“看故事”变成“进虚拟手机查案”；个人 Agent 工作台四线收敛（DeepSeek Harness、OpenClaw、Grok 首席幕僚、公众号 Skill）；Sierra / Harvey ARR 超 4 亿美元，单点工具必须长成经营系统；风险：本周 dated 证据中没有一条可核实的个人副业收入记录，知乎 10 条、抖音 9 条收入自述全部 unknown 日期；B 站实时热门 5 条 AI 命中（AI 全民制作人 / AI 创造公开赛），抖音两端 48 / 49 条 0 命中；小红书搜索页连续第九日失败（登录墙）、TikTok 仅见美国前 3 话题且无 AI 相关，搜狗微信搜索“AI副业”登录墙 0 结果、“一人公司”5 条；百度 10 条与知乎 10 条全部 unknown 日期只作线索。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-28",
-   "file": "research/2026-11-28-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-22 至 2026-11-28，70 条唯一 URL（引擎标 recent 52 条），状态 partial；Every 35 人、不到 1 万付费用户拿 1.1 亿美元估值，订阅只是入口，四条腿（订阅 + 五款软件 + 开源 + 企业咨询）才是支撑；PH 复盘 6 款 AI 产品共同转向“替你把事办完”（打电话、整理待办、操作剪映），但除 Clueso 外均未证明能留住用户；195 号文划出 20 个招投标场景，投标端工具是“半截”市场，单份标书平均 40 小时是切入点；风险：本周窗口内 dated 中文一人公司讨论实际为零——唯一候选头条文核验后是 2025-08-10 旧文，抖音 9 条与昨日完全相同的旧视频循环，百度 8 条全是 AI 工具官网首页；B 站实时热门 6 条 AI 命中（AI 创造公开赛 / AI 全民制作人），抖音两端 50 / 49 条仅 1 命中；小红书搜索页连续第十日失败（登录墙）、搜狗微信搜索本轮空白页 0 结果、TikTok 仅见美国前 3 话题且无 AI 相关。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-29",
-   "file": "research/2026-11-29-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-23 至 2026-11-29，83 条唯一 URL（引擎标 recent 53 条），状态 partial；资本口径转向“能落地赚钱的应用”，但李丰的机会窗口前提尚未发生（美国巨头收缩、算力价格跳水）；AI 短剧是本轮唯一有硬数字的变现赛道——2025 年微短剧 3.3 万部、市场规模破 1000 亿，红果月活 4.03 亿，AI 短剧男性占比 36%→48%，但 1000 亿是全行业口径；AI 做视频转向“把旗舰模型能力写成代码”（z-motion-video 开源 skill + V2EX 两条新创作）；风险：本周窗口内 dated 中文一人公司讨论实际为零——头条文仍是 2025-08-10 旧文，百度 10 条与知乎 10 条全部 unknown 日期，抖音 9 条中 8 条与昨日相同；B 站实时热门 5 条 AI 命中（AI 创造公开赛 / AI 全民制作人），抖音两端 50 / 50 条 0 命中；小红书搜索页连续第十一日失败（登录墙）、搜狗微信搜索两词均全白 0 结果、TikTok 仅见美国前 3 话题且无 AI 相关。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-11-30",
-   "file": "research/2026-11-30-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-24 至 2026-11-30，63 条唯一 URL（引擎标 recent 45 条），状态 partial；大厂同周推个人 Agent 与视频 Agent——字节\"小豆\"11-24 公测（长期记忆、代打电话订餐厅，豆包 3.45 亿月活为文章口径）、腾讯 WorkRally（\"把一个人变成一个团队\"）与 CraftBuddy（游戏创作 Agent，首版完成度一般），但三者都只有演示口径，付费意愿是最大悬念；独立开发者四件新东西都在\"模型之外找位置\"（MAGI-2 工作台、agent-autofill、Hindsight v0.13、ATI Trader），但全部只有发布帖，无用户数据与价格；Elad Gil 提醒多数 AI 公司 12–18 个月内考虑卖掉，Newsletter 业务放缓；风险：本周窗口内 dated 中文一人公司讨论仍为零——百度 6 条与知乎 10 条全部 unknown 日期（知乎 7 条与昨日相同），抖音引擎 error（需签名/登录），B站/微信/头条引擎 0 返回；B 站实时热门 3 条 AI 命中（AI MV 大赛 / AI 全民制作人），抖音两端 50 / 50 条 0 命中；小红书发现页 27 条 0 命中、TikTok 仅 2 条弱信号。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-01",
-   "file": "research/2026-12-01-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-25 至 2026-12-01，85 条唯一 URL（引擎标 recent 52 条），状态 partial；办公 Agent 限免战进入第二回合——WorkBuddy Hy4 flash 限免延到 12 月 31 日，阶跃星辰认领 HungerG（Step 5 早期测试版），豆包工作把编剧导演制片剪辑装进一个工作台，Dify 从开源应用框架走向 Agent 管理平台，但都只有发布口径、无付费数据；视频生成仍是起号主线——MAGI-2 首发两天 2.2 万赞、185 倍互动，LibTV 与 Higgsfield 先跑，Vibe Motion 万字拆解 + Lenny’s 5 条视频工作流，但数字都是一手转述；独立开发者四件小工具（agentLoop、iFloat、DevPeek、PinPage v0.4）仍在“模型之外找位置”，全部只有发布帖；风险：本周窗口内 dated 中文一人公司讨论只有 1 条——头条 11-27《一人公司怎么用AI跑通内容产线》阅读只有 8，百度 10 条换回指南类标题、知乎 10 条与昨日完全相同，全部 unknown 日期；B 站实时热门 1 条 AI 命中（AI 整活放映厅），抖音实时热榜第 11 名《全网爆火AI短剧工作流全公开》（热度 9,183,693），每日榜单两端 50 / 48 条 0 命中；小红书发现页 33 条 0 命中、TikTok 仅 2 条弱信号。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-02",
-   "file": "research/2026-12-02-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-26 至 2026-12-02，69 条唯一 URL（引擎标 recent 57 条），状态 partial；独立开发推广复盘给出分渠道结果——v2ex.com 与 iui.su 有效、三 GitHub 周刊未收录、知乎掘金纯推广无效，日 UV 从 100 多升到 300 多（作者自述），四件新创作（Ditty、llms.txt 校验器、HanLens、MakerGain MCP）仍在“模型之外找位置”；视频 / 音频工作流链条齐了——字节 Seed Audio 1.5 + Seed TTS 3.0 补声音拼图、Codex + ChatCut 保留可编辑工程、Lenny’s 5 条视频工作流，但数字都是一手转述；语言学习给出本轮唯一带金额的创业案例——前学而思负责人两款 App 月收入数十万美元（文章口径）；风险：百度 6 条全部换新但中置信日期、知乎 10 条 9 条与昨日相同，唯一新入的还是“Coze 月入 8 万”式标题；B 站实时热门 3 条 AI 命中（AI 整活放映厅），抖音两端唯一的 AI 命中是王妈进军 AI 短剧（热度 7,605,674），每日榜单两端 50 / 49 条；小红书发现页 28 条 0 命中、TikTok 浏览器直访趋势页无副业话题。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-03",
-   "file": "research/2026-12-03-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-27 至 2026-12-03，64 条唯一 URL（引擎标 recent 54 条），状态 partial；变现的分水岭在交易基础设施不在模型能力——Kimi 卖断货、元宝被削、OpenAI 撤收银台，豆包与千问做站内闭环、元宝与 OpenAI 做导购跳转，第三方 Claude 套餐额度换算 API 价值 10 倍 / 3.3 倍，Ora 获 7500 万美元做 AI agent 的 web 基础设施、Manifest 收购律所，但融资不等于个人付费；Agent 落地摩擦真实——千问 Go 代打电话被当广告挂断、Sonar 称 AI 软件工厂仍需人类把关、Perplexity 抓到自主 AI 黑客；AI 内容供给在娱乐层很热、变现层无证据——B站早间榜 4 条 AI 命中全是娱乐、实时热门 50 条严格相关 0 条，Instagram 开始打击未标注的逼真 AI 内容；风险：百度 10 条标题全换新但全部 unknown 日期、“效率提升 300%”等数字无出处，本周窗口内 dated 中文一人公司讨论为零；小红书发现页浏览器直访约 60 条 0 命中、TikTok 仅 2 条弱信号。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-04",
-   "file": "research/2026-12-04-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-28 至 2026-12-04，61 条唯一 URL（引擎标 recent 51 条），状态 partial；AI 视频创作的成本账与合规账同时收紧——即梦 12-01 上线订阅积分延期卡，广电 12-01 微短剧 5 类压量、红果同日 520 万元点名 7 类题材扶持，B站实时热门 3 条 AI 命中全是 AI 短剧；Vibe-coding 变现转向广告——Emergent 与 Replit 接入 Google Ads，但分成与垃圾风险未给答案，V2EX 当日 4 个 AI 手搓工具全部只有发布帖；个人 Agent 与 AI 同事全面铺开——豆包工作全面开放、Cursor 并入 Grok Build、Claude 上手表，但钛媒体提醒企业 AI 正在追问损益表上的账；风险：百度 7 条只剩“什么是 AI”通用定义页、全部 unknown 日期，本周窗口内 dated 中文一人公司讨论为零（连续第二天）；抖音两端唯一的 AI 命中是 AI 女主米珂穿搭（实时热度 9,112,092）；小红书发现页 27 条 0 命中、TikTok 浏览器直访趋势页前 3 标签无副业话题。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-05",
-   "file": "research/2026-12-05-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-29 至 2026-12-05，57 条唯一 URL（引擎标 recent 47 条），状态 partial；中文一人公司 dated 讨论回来了——百度 7 条 recent（12-01 至 12-03），但全部中置信、作者与互动为空，3 篇 CSDN 标题高度相似疑似同源；唯一带金额案例是 AI 探店代做“月入 5 万”，未核实且作者自点了合规与价格战两个坎；平台收紧 AI 内容变现口——YouTube 12-05 起 AI 生成音乐不参与 Premium 分成、欧盟准备调查 Anthropic 与 OpenAI 智能体“逃逸”；供给端仍在手搓小工具——V2EX 4 个 recent 创造、Product Hunt 7 款新品，全部只有发布帖、无用户数据与价格，失业 AI 网站“以后会收费”只是意向；英文轨道持续 AI 视频工作流与 AI 搜索可见度；风险：人人都是产品经理 RSS 本轮 timeout，昨日核心来源缺席；抖音 9 条一人公司视频全部 unknown 日期只作线索；B站 / 抖音 AI 命中全是娱乐创作，无一条讲副业变现；小红书发现页 30 条 0 命中、TikTok 2 条仅 1 条关键词误触。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-06",
-   "file": "research/2026-12-06-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-30 至 2026-12-06，59 条唯一 URL（引擎标 recent 39 条），状态 partial；AI 编程的钱转向吃外包预算——Cognition 新一轮融资超 30 亿美元、估值 780 亿美元，花旗 1.4 万工程师用 Devin、技术供应商支出同比降 30%（文章自注不能全归给 Devin）；Personal Agent 成国内新赛道——5 款同场实测千问 GO 落地性最强，Qoder QBot 做 7×24 云端任务按 Credits 计费；AI 视频与游戏反差——纳米 Work 一口气剪 100 条，AI 游戏 30 日留存仅 3%，HappyWan 爆料未核实；合规收紧线延续——YouTube AI 音乐分成切断有 TechCrunch 原文佐证，巴西就假 AI 医生向 Google 索赔；GitHub 快涨仍在 Agent 基建——orca +1,103/日（158,171 星已核实），池内今日无新面孔；风险：百度本轮只回 1 条 unknown、昨日 7 条 dated 未复现，知乎 10 条与抖音 9 条全部 unknown 日期；B站热门 5 条 AI 命中全是 AI 创作/赛事，抖音两端 0 命中；小红书发现页 26 条 0 命中、TikTok 2 条仅 1 条标签命中。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-07",
-   "file": "research/2026-12-07-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-01 至 2026-12-07，39 条唯一 URL（引擎标 recent 35 条），状态 partial；Vibe-coding 第一波退潮有了具名案例——Anything 关闭 AI 应用构建器（估值曾达 1 亿美元一年后），用户迁往 Replit；本轮唯一带硬数字的赚钱案例是 AI 短剧——Gamehaus 2660 万美元收购 Anamana 56% 股权，半月流水破 100 万美元，单剧成本不到 2900 美元（关联交易，数字需打折），小微经营 AI 落地率仅 6%；Agent 正在变成层与壳——ADE 实测不丝滑、抖音 CLI 上线一天就被腰斩，icm-architect 一日 +2,810 星（7,196 星已核实）是池内今日唯一新面孔；AI 检测信任账收紧——Pangram CEO 自认检测器并非绝对可靠；风险：百度 4 条全部 unknown 且全是“什么是 AI”定义页，本周窗口内 dated 中文一人公司讨论仍为零，知乎 / 抖音 / 微博 / 小红书引擎全部 error 或 0 返回；B站热门 6 条 AI 命中全是 AI 创作 / 赛事，抖音两端 0 命中；小红书发现页失败、TikTok 2 条仅 1 条关键词误触。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-08",
-   "file": "research/2026-12-08-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-02 至 2026-12-08，57 条唯一 URL（引擎标 recent 41 条），状态 partial；MiniMax M4 交卷——2.74 万亿参数、五个月自救，ARR 8 亿美元、港股次日一度涨超 44%（文章转述），官方仓 1,181 星已核实；AI 内容的“真实性”变成生意——Pangram 5000 万美元 A 轮（a16z 领投，已独立核实）、Suno 自己给音乐贴“人类参与”标签；平台互动内容三足鼎立——抖音 AI 兴趣卡 12 月 2 日全面开放，小红书小工具累计 4.54 亿次使用，B站 Toy 单品破 900 万次游玩；本轮唯一带硬数字的赚钱案例是印度 Matiks——9 月月活 220 万、单月 4800 万局，10 月拿 1000 万美元融资（文章转述）；Agent 的壳继续加厚——微软 FreeHand 一日 +2,355 星（5,766 星已核实）、sculta 一日 +1,501 星（12,633 星已核实），HN 在问 Skill 是不是无关紧要；风险：百度 7 条全部 unknown 且全是“什么是 AI”定义页，抖音 9 条一人公司内容全部 unknown 日期只作线索，本周窗口内 dated 中文一人公司讨论仍为零，知乎 / 微博 / 小红书引擎全部 error；B站热门 5 条 AI 命中全是 AI 创作 / 赛事，抖音两端 0 命中；小红书发现页 31 条 0 命中、TikTok 失败。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-09",
-   "file": "research/2026-12-09-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-03 至 2026-12-09，53 条唯一 URL（引擎标 recent 45 条），状态 partial；AI 陪伴的账本被按量付费翻过来了——Tipsy Chat 日活不到 50 万、MRR 1700 万美元已盈利（文章转述），订阅加宝石三档定价、记忆容量自选，对照是 Character.AI 约 1200 万月活却在 10 月申请破产保护，Tipsy 与 PolyBuzz 同月从苹果应用商店多个海外市场下架；按结果分账第一次有人跑通——K2 Lab 的 Moras 公测四个多月 ARR 1000 万美元、累计 GMV 3000 万美元，11 月单月 GMV 1500 万美元，达人次月出单留存超 90%（文章转述）；Agent 的同事化与安全化同一天拿钱——Concept 1800 万美元种子轮（a16z 领投，入职式 onboarding）、Formal 3500 万美元 A 轮（a16z 与 Thrive，网络层最小权限，客户含 Cursor、Notion、Lovable），Bites 600 万美元；GitHub 池继续涨 Agent 基建——orca 一日加 3210 星（166,303 星已核实）、FreeHand 一日加 2321 星（8,090 星已核实）、dsh-our-free-model 连接器现核 96,056 星，新面孔是生数 Vidu-S3（838 星，官方仓，只作补充）与逆向引擎 zword（1,215 星）；办公 Agent 三分天下但三方数据先打一架——QuestMobile 称千问办公 10 月月活超 4600 万反超 WorkBuddy 的 3600 万，作者质疑多端未去重、口径没拉齐，官方日活 WorkBuddy 超 1000 万、豆包工作超 800 万；风险：百度 8 条全部 unknown 且全是定义页或产品页，抖音引擎本轮 error，中文 dated 一人公司讨论仍为零，知乎 / 微博 / 小红书引擎全部 error；B站热门 5 条 AI 命中全是 AI 创作 / 赛事 / 整活，抖音两端 0 命中；小红书发现页失败、TikTok 2 条 0 命中。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-10",
-   "file": "research/2026-12-10-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-04 至 2026-12-10，60 条唯一 URL（引擎标 recent 48 条），状态 partial；搜索的钱被 Agent 赚走了——Exa 5 亿美元 D 轮、70 亿美元估值、7 个月 3 倍，ARR 破 1 亿美元，100 万开发者、8000 家公司客户；中国模型全部跌出 Artificial Analysis 前 10——MiniMax-M4 47 分排第 12、与榜首 Claude Fable 5.2 差 18 分，连价格优势也没保住，但 MiniMax Code 开源与 Claude Code 得分打平、token 少 57%（2,663 星已核实）；阿里新设企业 AI 事业部，Qoder 非编程任务已过半、超三成用户非专业开发者；Vibe coding 进企业——Hercules 4100 万美元 A 轮（Fig 卖给 Amazon 的创始人），ARR 从 1 月约 100 万美元跑到 11 月数千万美元量级，对照是 Anything 与 Rocket 关停；年前 AI 零工四档台阶——年会片个人价 500–2000 元、述职 PPT 200–1600 元、年货商品图 50–500 元、老照片 10–50 元，闲鱼上半年 AI PPT 与办公类订单同比 +264%；GitHub 池继续涨 Agent harness——orca 一日 +2,970 星（169,267 星已核实）、sculta 一日 +1,861 星（15,762 星已核实），新面孔是 Blender MCP meshmuse（1,416 星）与蓝队防御 bla（8,587 星）；风险：百度本轮 0 返回，中文 dated 一人公司讨论仍为零，知乎 10 条全部 unknown 日期只作线索，微博 / 小红书引擎 error，抖音引擎只剩热榜 1 条；B站热门 7 条 AI 命中全是 AI 创作 / 赛事 / 整活，抖音两端 1 条 AI 聊斋；小红书发现页 25 条 0 命中、TikTok 2 条 0 命中。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-11",
-   "file": "research/2026-12-11-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-05 至 2026-12-11，69 条唯一 URL（引擎标 recent 60 条），状态 partial；企业 AI 的钱在“改软件之前”——Conduct 1 亿美元融资、13.5 亿美元估值（写代码只占改软件工作的 10–20%），Rogo 4 亿美元 E 轮、37.5 亿美元估值、真 ARR 破 1 亿美元（1 月以来近 6 倍）；Vercel 年度生产账本——Agent 烧掉 89% 预算、token 需求一年涨 30 倍，中国开源吃下六成流量却把 96 美分送进美国推理商口袋，模型保质期只剩一个月；个人 AI 助理 2 亿美元赌注——前豆包负责人齐俊元的 Today AI（成立 7 个月融资超 2 亿美元，9 月 24 日上线），同一天 Google 让 Gemini in Chrome 自动应用 Skills；GitHub 池继续涨 Agent harness——orca 一日 +3,298 星（172,569 星已核实）、magnitude 一日 +1,646 星（16,343 星已核实），新面孔是 NVIDIA 开源驱动 nvdriver（7,938 星）与 Qwen-SVG（1,299 星），bla 的池记 +8,319 是重新入池口径（连接器现核 8,648 星，实际约 +61）；卖故事的人比做故事的人赚钱——番茄短故事 2 万字保底 2000 元、第五期收到 2027 年 1 月 31 日，对照 AI 漫剧爆款率不足 0.1%、万播收益跌到 5–10 元，越南 AI 看手相 56 天 760 万下载；风险：百度 7 条全部 unknown 且全是定义页，抖音引擎 error，中文 dated 一人公司讨论仍为零，知乎 / 微博 / 小红书引擎全部 error；B站官方热门 50 条 1 条 AI 命中、每日榜单 50 条 5 条命中（AI 影视片场、聊斋 AI 动画等），另有 DeepSeek V4.1 Pro 与 GPT-6.3 Astra 发布传闻未核实，抖音两端 0 命中；小红书发现页 29 条 0 命中、TikTok 1 条弱信号。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-12",
-   "file": "research/2026-12-12-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-06 至 2026-12-12，87 条唯一 URL（引擎标 recent 62 条，本版新增 59 条），状态 partial；不做大公司也是一门生意——杭州 7 人无办公室的 Grow 健康 App 年收入上千万元、10 万订阅用户（2025 年 6 月报道口径，文章转述），只拿过 50 万元个人投资、拒绝扩团队，98 元年费乘 10 万订阅就是账本；管 Agent 成为新品类——Product Hunt 日榜第一的 Mira 一个订阅打通所有模型、Agent 指挥 Agent（十来人团队 60 天 792 个构建版本，文章转述），V2EX 同日有人把 Claude/Codex/DeepSeek 额度做成 iOS 仪表盘；卖 MCP 是薄生意——连接器与调用量定价权蒸发，值钱的是专有数据授权、工作流治理与保留运营记录（Bloomberg / ServiceNow 为样板）；平台说关就关——Meta 12 月 14 日起把 Instinct、Twin 等第三方个人 Agent 移出 WhatsApp（欧洲/巴西/土耳其因监管例外），Instinct 转 RCS 与自有 App，Meta 自家 Muse 已 3500 万下载、690 万日活（Sensor Tower）；GitHub 池继续涨 Agent 基建——morluto/rea 池记一日 +1,031 星（496,625 星现核）、dsh-our-free-model 现核 97,251 星（池记 83,096 明显滞后）、pingdotgg/t3code 现核 96,990 星、NVIDIA/auto-ontology 现核 19,943 星；风险：头条本轮 10 条 recent 全是一人公司泛指南（98 年小伙月入 30 万等数字未经核实、不采信），百度 7 条与知乎 10 条全部 unknown 只作背景，微博引擎 error、抖音/小红书引擎 partial；B站官方热门 50 条 3 条 AI 命中、每日榜 50 条 5 条 AI 命中（全是 AI 影视/动画/整活），抖音 49 条 1 条 AI续写炎帝，小红书发现页 30 条 0 命中、TikTok 2 条 0 命中。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-13",
-   "file": "research/2026-12-13-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-07 至 2026-12-13，78 条唯一 URL（引擎标 recent 74 条，本版新增 49 条），状态 partial；24 个 AI 产品 MRR 同窗口追踪——合计 93.5 万→93.7 万美元（+0.23%）但 13 个在跌，Boothie +31.8%、Kolbo.AI +19.5%、Vid.AI +9.1%，SEO 与固定内容交付类跌最狠（SEOBOT -12.2%、White Glove Content -17.3%、PHOTO AI STUDIO -25.0%，Stripe/TrustMRR 快照口径，原文已读）；AI 宠物视频副业月入超 10 万元——90 后 Nicole 每天 3–4 小时做 AI 橘猫，全网近 40 万粉，收入以品牌商单为主、流量收益每月仅两三千元，一条视频成本约 400–500 元（广州日报报道转述，未独立审计），对照贝壳财经同赛道账：中腰部商单报价经平台费/投流/返点后砍掉近半；365 美元的 AI 占卜水晶球——前飞书 CMO 孙峰的 Ora-Orb 第二年再付 99 美元，今年累计完成数千万元融资、下一轮目标投后估值 2 亿元（文章转述）；同一天微信小微全面开放、财报口径日活超 3000 万，平台助理免费进场；给 Agent 造训练场和推理层——Delightful AI 1250 万美元种子轮做模拟实验室/诊所（未发表科研与临床记录转训练环境，二手报道转述），a16z 判断工业软件控制层被巨头垄断、AI 接管异常推理层，3Chat.ai 千万元 Pre-A 卖结果分成；GitHub 池继续涨 Agent 基建——morluto/rea 现核 497,419 星（池记 +786）、mattpocock/skills 现核 345,608 星、pingdotgg/t3code 现核 98,108 星、dsh-our-free-model 现核 97,646 星、D4Vinci/Scrapling 现核 109,176 星，池记星数对后几仓明显滞后；风险：百度 9 条 recent 为 med 置信日期、只作线索，头条 7 条 recent 多为一人公司案例文（年赚 59 万、流水 232 万等数字未经核实、不采信），微博/小红书/知乎引擎 error，抖音引擎 4 条 unknown，Reddit auth-failed；B站官方热门 50 条 3 条 AI 命中、每日榜 50 条 6 条 AI 命中（AI 创造公开赛、AI 影视/动画），抖音两端各 50 条仅 1 条泛词命中、0 条 AI 命中，小红书发现页 24 条 0 命中、TikTok 2 条 0 命中。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-14",
-   "file": "research/2026-12-14-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-08 至 2026-12-14，79 条唯一 URL（引擎标 recent 60 条，本版新增 57 条），状态 partial；三千多个海外独立项目真实收款账——近一半 30 天零进账、有流水者月收中位数三百多美元、稳过 3000 美元不到三成，开发工具/效率应用成活率最低（过 3000 美元约一成），销售获客与外呼工具最好（约三成），纹身线稿 Stencil AI、QuickBooks 接口 Conductor 各一人月收五万多美元（V2EX 作者自述追踪，未独立审计）；给 AI 一千美元开公司 77 小时 15 家全亏——Andon Labs MMM-Bench 合计收入 825.91 美元、12 单，Claude Fable 5.2 卖出 11 单仍亏，GPT-6.2 Astra 零销售亏最少，同周 Anything 关编辑器（150 万建造者、托管 2027-01-04 停）而 998 元 AI 一人公司实操营开到第 37 期；AI 公司营收口径能差十倍——a16z 拆总额法/净额法，同样收 1 亿美元、付模型厂商 9000 万，报表营收 1 亿 vs 1000 万；Claude 49 万用户调查 32% 要更安全、27% 要更便宜好用（自选样本）；钱在可调用层——快递100 拆 CLI/Skill/MCP、商汤小浣熊拼可编辑交付、GEO 让文章被大模型引用；GitHub 池高星继续涨——morluto/rea 现核 498,359 星（池记 +945）、NousResearch/hermes-agent 现核 271,622 星、koala73/worldmonitor 现核 94,105 星（池记 +1,242）、Niko1221/Strata 现核 62,498 星（池记 +983）；风险：百度 10 条与知乎 10 条、小红书 1 条全部 unknown 日期只作背景，头条 10 条 recent 多为一人公司叙事（月入 30 万等数字未经核实、不采信），微博引擎 error、Reddit auth-failed、B站/抖音/微信引擎 0 返回；B站官方热门 50 条 3 条真 AI 命中（另 1 条 Hair 误命中）、每日榜 50 条 3 条，抖音两端各 49 条 0 命中，小红书发现页 28 条 1 命中、TikTok 2 条 0 命中。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  },
-  {
-   "date": "2026-12-15",
-   "file": "research/2026-12-15-ai-startup-creator-research-hub.html",
-   "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-09 至 2026-12-15，86 条唯一 URL（引擎标 recent 69 条，本版新增 63 条），状态 partial；中国 ACE Studio 不照 Suno 做大众生成器、专做专业制作人可编辑人声，创始人称 7 月月收入近 200 万美元、约九成来自海外、付费用户约 10 万，年卡 199/264 美元且取消月付转化未明显下降，每 100 美元收入推理约 5–6 美元（文章转述创始人采访，未独立审计）；vibe coding 退潮有账——9 至 11 月 10 个主流平台 8 个流量下滑（Rocket.new -68%、Bolt -38%、Replit -27%），Lovable 调查 60.5% 想赚钱者零收入、仅 19.8% 有直接收入，活路是 Base44 靠 Wix 流量+自研模型把调整后毛利率拉到 58% 或 Bolt 转 B2B 毛利近 70%（转述 Begin Capital / Similarweb 与公司披露）；大钱流向企业 Agent 与电力——Perplexity 以 350 亿美元估值完成新一轮（英伟达参与、金额未披露），CEO 称企业占收入 48%、含 52 家财富 100 强、74% token 为 Agent 任务；Antares Nuclear 4.65 亿美元 D 轮估值 40 亿美元、不到 5 个月累计募 9.35 亿美元，先卖军用小堆再谈数据中心；AI 创业安全账——PaddySec 渗透 11 家初创，三类通病是员工自建影子 IT 裸奔公网、密钥泄进 Docker 镜像与前端包、URL 抓取 SSRF 进内网；GitHub 池高星——heygen-com/hyperframes 现核 103,974 星（池记 +9,811，开源 AI 视频编辑）、DietrichGebert/ponytail 现核 213,146 星（池记 +2,644）、koala73/worldmonitor 现核 94,744 星（池记 +1,278）、NousResearch/hermes-agent 现核 272,254 星（池记 +1,162）、morluto/rea 现核 499,472 星（池记 +1,105）、Niko1221/Strata 现核 63,469 星（池记 +975）；风险：知乎 9 条、抖音 4 条、小红书 3 条、微信 1 条全部 unknown 日期只作背景，百度 7 条与头条 9 条 recent 多为一人公司叙事（标题数字未经核实、不采信），微博引擎 error（需登录）、B站引擎 0 返回、Reddit auth-failed；共享快照 B站热门 100 条 AI 命中 6 条、每日榜 50 条命中 5 条（全是 AI 影视/动画/游戏赛），抖音每日榜 49 条命中 1 条（DeepSeek 更新 Flash 模型版本第 20 位）。",
-   "source": "Research Hub",
-   "source_slug": "research-hub",
-   "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
-   "title": "AI创业与内容起号调研",
-   "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
-  }
- ],
- "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
- "updated": "2026-12-15"
+  "column": "调研",
+  "entries": [
+    {
+      "date": "2026-10-28",
+      "file": "research/2026-10-28-ai-tandian-workbuddy.html",
+      "note": "原文原样上传，内容未改；时效数据（模型价格等）以原文标注的核查时间为准，使用前复核官方页面。",
+      "original_filename": "AI.html",
+      "source": "WorkBuddy",
+      "source_slug": "workbuddy",
+      "subtitle": "产业链、成本结构与实现路径",
+      "title": "AI 探店调研报告",
+      "trigger": "《证券时报》2026-10-26 A2 版报道"
+    },
+    {
+      "date": "2026-10-28",
+      "file": "research/2026-10-28-fuzhuang-ai-tandian-alder.html",
+      "note": "由 deep research 报告全文转换，内容、数据与链接保留原文，未删节；时效数据使用前复核官方页面。",
+      "source": "Alder",
+      "source_slug": "alder",
+      "subtitle": "行业全貌、算力比价与定位建议，另附采购清单与需求验证方案",
+      "title": "服装 AI 探店调研报告",
+      "trigger": "用户服装探店版提示词（主报告+追问1+追问2）"
+    },
+    {
+      "date": "2026-10-29",
+      "file": "research/2026-10-29-douyin-hotlist-muse.html",
+      "note": "Muse 用 muse-global-research skill 做的示范解读；抖音 49 条来自 SnailDev/douyin-hot-hub 2026-10-29 06:18 存档，昨日排名来自 2026-10-28 同源存档；源站不给热度值，本页无热度列。",
+      "source": "Muse",
+      "source_slug": "muse",
+      "subtitle": "2026-10-29 抖音热榜 49 条的昨日对比、分类结构、跨平台对照与起号落点",
+      "title": "抖音热点调研示范版",
+      "trigger": "用户要求用 muse-global-research skill 做一版 HTML 并放到 hub.html"
+    },
+    {
+      "date": "2026-10-29",
+      "file": "research/2026-10-29-ai-startup-creator-research-hub.html",
+      "note": "严格用 CCD-AIGC/research-hub-skill v1.1.0 跑的每日第一版；窗口 2026-10-23 至 2026-10-29，15 条去重链接、13 条 recent，状态 partial；RSS 14 订阅 0 命中，B站/微博/小红书/Reddit 未覆盖，报告内如实标缺口。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-10-30",
+      "file": "research/2026-10-30-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-10-24 至 2026-10-30，66 条去重链接，状态 partial；RSS 411 条、过滤后 55 条留存（泛词 AI 命中不计证据数）；结论多压在 4 篇百度渠道文章，国内引擎多报错，微信 1 条 0 留存，小红书登录墙，TikTok 仅美国近 7 天前 3 标签。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-01",
+      "file": "research/2026-11-01-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-10-26 至 2026-11-01，83 条去重链接（72 recent、10 unknown、1 observed-only），状态 partial；去重后直接相关 recent 记录 38 条；RSS 16 订阅留存 50 条为泛词 AI 的 OR 命中数，不计证据数；免费层构建时失败（B站实时热门 50 条主题命中 3、抖音存档 50 条主题命中 1）。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-02",
+      "file": "research/2026-11-02-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-10-27 至 2026-11-02，唯一 URL 61 条，状态 partial；RSS 16 订阅返回 411 项、保留 52 条，逐条筛选后核心 22 条、背景/反例 25 条；全部证据日期均为 recent，百度 6 条 recent/med 只作线索；免费层补充观察已含。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-03",
+      "file": "research/2026-11-03-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-10-28 至 2026-11-03，88 条唯一 URL，状态 partial；Agent 平台叙事居中但全轮无价格与订单记录，1200 万用户 AI 产品仍亏钱与 Etsy 收紧为反例，AEO 与 Agent 成本账为可验证选题方向；今日榜单版截至 09:52 CST 未发布，微博 / 小红书登录缺口，抖音 / 知乎 19 条日期未知只作线索。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-05",
+      "file": "research/2026-11-05-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-10-30 至 2026-11-05，101 条唯一 URL，状态 partial；Agent 能力扩张但 Uber / DoorDash 实际使用量极低、AI 写代码控制与兜底成本浮出、副业叙事供给远多于成交证据；今日榜单版拉取时 404 未发布、Reddit 403 阻断、微信 1 条 0 留存、抖音 / 知乎日期未知只作线索。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-06",
+      "file": "research/2026-11-06-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-10-31 至 2026-11-06，86 条唯一 URL，状态 partial；插件/Skill 成可落脚层、扣子画布退为视图，小红书 AI 点点转向判断型内容，副业叙事仍无可核查收款单；今日榜单版拉取时 404 未发布、抖音引擎报错、Reddit 403 阻断、微信 2 条 0 留存如实标出。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-07",
+      "file": "research/2026-11-07-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-01 至 2026-11-07，89 条唯一 URL，状态 partial；一人公司 / OPC 讨论集中、标题数字与真实播放倒挂，大厂办公智能体抢日活、AI 支出先刹车，AI 短剧起号遇质量争议且未进热榜；抖音 / 微博 / 小红书引擎失败、微信 2 条 0 留存、知乎 10 条日期未知如实标出。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-08",
+      "file": "research/2026-11-08-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-02 至 2026-11-08，67 条唯一 URL，状态 partial；AI 购物智能体实测价格是真的、推荐未必靠谱，灵光盯价跑赢问答；一人公司方法论与本地小模型继续膨胀但成交证据仍为零；Anthropic 估值下调、Ramp 支出停滞；抖音 / 微博 / 小红书 / 知乎引擎失败、B站引擎无结果、微信 3 条 0 留存、头条全文未读到如实标出。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-09",
+      "file": "research/2026-11-09-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-03 至 2026-11-09，97 条唯一 URL（70 条 recent），状态 partial；OPC 讨论“泼冷水”与“卖教程”同框，AI 短剧登上 B站实时热门第 1 但涨粉与亏损说法两极；腾讯元器今日停服、字节收缩三条线、ChatGPT 封号风波；小红书引擎失败、Reddit 403、抖音 / 微博 / 知乎 22 条日期未知、微信 0 留存如实标出。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-10",
+      "file": "research/2026-11-10-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-04 至 2026-11-10，80 条唯一 URL（70 条 recent），状态 partial；AI 长片登上 B站实时热门第 2 但“5 万元成本”未核实，Anthropic 冲刺 IPO 但估值预期降温，Agent 商业化卡在“付款之前”，独立开发者公开找业务；抖音 / 微博 / 小红书引擎失败、知乎 10 条日期未知、微信 0 留存如实标出。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-11",
+      "file": "research/2026-11-11-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-05 至 2026-11-11，68 条唯一 URL（66 条 recent），状态 partial；Anthropic IPO 数字落地但前九月净亏损 1040 亿美元，AI 长片实时热度回落、草根 AI 漫剧登上抖音存档热榜，Agent 竞争转向运行时，央视曝光 MCN 暴力起号虚假剧本；微博 / 小红书 / 知乎引擎失败、Reddit 403、微信 0 留存、百度 6 条线索如实标出。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-12",
+      "file": "research/2026-11-12-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-06 至 2026-11-12，78 条唯一 URL（全部 recent），状态 partial；Anthropic IPO 路演 643.5 亿美元、估值上限 1.405 万亿美元，美联航拒绝 AI 代订机票，CocoViral 2500 美元 Token 干 20 人活，AI 漫剧“营收超 300 万”标题未核实、AI 长片实时热度继续回落；抖音 / 微博 / 小红书 / 知乎引擎失败、Reddit 无结果、微信 0 留存、百度 7 条线索如实标出。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-13",
+      "file": "research/2026-11-13-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-07 至 2026-11-13，87 条唯一 URL（62 条 recent），状态 partial；打工人自付 AI 账单成“第二房租”，a16z 谈 B2A 经济、Agent 代办交易撞合规墙，AI 漫剧晚会阵容官宣、AI 短视频系列排名回落；小红书引擎失败、B站引擎 0 结果、Reddit 403、百度 7 条与知乎 10 条线索如实标出。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-14",
+      "file": "research/2026-11-14-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-08 至 2026-11-14，79 条唯一 URL（72 条 recent），状态 partial；黄仁勋辞职冲击 AI 创业融资，ChatGPT Wallet 让 agent 代购、LangChain 估值 30 亿美元，WorkBuddy/OPC 一人公司教程成 B 站小集群但标题收入数字均未核实，AI 漫剧晚会官宣抖音排名从第 7 滑至第 50；抖音 / 微博 / 小红书 / 知乎引擎失败、Reddit 403、微信 0 留存、百度 7 条全是英文“什么是 AI”定义页已剔除。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-15",
+      "file": "research/2026-11-15-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-09 至 2026-11-15，91 条唯一 URL（69 条 recent），状态 partial；黄仁勋辞职第二周：11.5 万人联署要求回任、韩国锁定 26 万颗 GPU，Agent 代打电话与 AI slop 工单同现，头条真实账单称 9 成人赚不回 AI 副业会员费，AI 短剧带货单条 1.3 万美金为作者自述，B站实时热门现“你要是用AI，我就取关”；抖音 / 微博 / 小红书引擎失败、知乎与 grounding 共 15 条 unknown 日期只作线索、Reddit 403、百度 7 条全是英文“什么是 AI”定义页已剔除。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-16",
+      "file": "research/2026-11-16-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-10 至 2026-11-16，88 条唯一 URL（62 条 recent），状态 partial；黄仁勋辞职第 4 天：盟友组“作战室”游说其回任、科技界预期硅谷东山再起，AI 小游戏点点合数 693 用户首日广告 2.5 元，300 万爆款视频流程拆解与 DeepSeek 全家桶 API 同现，Token 自由与 AI 系统治理成一人公司新基建；B站引擎本轮 0 返回、抖音 / 小红书引擎失败、Reddit 403、百度 10 条与知乎 10 条、grounding 5 条全部 unknown 日期只作线索。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-17",
+      "file": "research/2026-11-17-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-11 至 2026-11-17，76 条唯一 URL（53 条 recent），状态 partial；黄仁勋辞职第二周：叙事转向“没有黄仁勋的英伟达”，名字被 AI 赚钱标题征用；Corma 三个月估值 10 亿美元、刘燕翔离职做 AI 戒指、Tone 电话销售同现，Agent 工具一周 7 款新品与苹果加权限、加州起诉 OpenAI 同步收紧，小红书“拧巴”与短剧入口战；B站实时热门前 100 零 AI 命中、抖音当日存档未生成已用浏览器直访补位；B站引擎 0 返回、抖音 / 小红书引擎失败、Reddit 403、百度 10 条与知乎 9 条、grounding 5 条全部 unknown 日期只作线索。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-18",
+      "file": "research/2026-11-18-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-12 至 2026-11-18，76 条唯一 URL（53 条 recent），状态 partial；英伟达开源战略表态不变、财报窗口到，Anthropic IPO 定价日本轮无新证据；Agent 一周 8 款 PH 新品 + Pedestal 470 万美元、Daydream 购物 agent，哈佛研究说编码 agent 瓶颈移到 code review；Qwen4-Max 实测与从 0-1 复刻 3D 游戏、WorkBuddy 做微信小程序；Google AI 答案致搜索流量 -40%（单一来源未核实）；Genesis AI 5 亿美元 A 轮估值 35 亿美元；B站实时热门 2 条 AI 命中、抖音存档连续两日未生成已用浏览器直访补位；B站引擎 0 返回、抖音 / 小红书引擎失败、Reddit 403、百度 10 条与知乎 8 条、grounding 5 条全部 unknown 日期只作线索。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-19",
+      "file": "research/2026-11-19-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-13 至 2026-11-19，69 条唯一 URL（56 条 recent），状态 partial；Anthropic IPO 今日上市但本轮 0 提及、英伟达财报窗口静默；纳德拉一周三谈 agent、银行把 AI agent 被黑责任推回用户，Maritime 生产级 agent 云与 KPMG 审计试验同现；RockDesk、AI 小卖部同日上线，PH 一周 8 款新品；WorkBuddy 日活破千万、动线 Agent 称 GMV 峰值 +5% 与 token 成本 -60%、Hy4 flash 开源；头条“用AI赚1000万”0 赞 0 评论 1 阅读；B站实时热门 2 条 AI 命中、抖音存档连续三日未生成已用浏览器直访补位（前 20 条 0 命中）、小红书搜索直访失败（需登录）；B站引擎 0 返回、抖音 / 小红书 / 知乎引擎失败、Reddit 403、百度 7 条全是英文“什么是 AI”定义页且与主题无关、grounding 5 条全部 unknown 日期只作线索。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-20",
+      "file": "research/2026-11-20-ai-startup-creator-research-hub.html",
+      "note": "严格用 research-hub v1.1.0；窗口 2026-11-14 至 2026-11-20，66 条唯一 URL（55 条 recent），状态 partial；Anthropic 上市首日终于有数（钛媒体：$83 定价、首日高开 34%、估值约 1.5 万亿美元）；Apple、Google、OpenAI 同日推 Mac / 手机 agent，Meta Muse 混淆对话同日报出；AI 视频进入成本战、床虱地图式爆火方法论；V2EX 上海 AI 初创讨论 + Podbox / 人生副本小程序，PH 8 款新品；头条“用AI赚1000万”仍是昨日同一条（0 赞 0 评论 2 阅读）；百度 10 条一人公司指南全是 unknown 日期只作线索；B站实时热门 4 条 AI 命中、抖音官方接口 50 条仅 1 条 AI 命中（财经辟谣）、抖音存档连续四日未生成、小红书浏览器直访失败（登录墙）、TikTok 创意中心美国近 7 天前 3 无 AI 命中；微博 / 知乎 / 小红书引擎失败、grounding 不可达。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-21",
+      "file": "research/2026-11-21-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-15 至 2026-11-21，82 条唯一 URL（引擎标 recent 65 条，其中百度 9 条中置信日期只作线索；可用近期证据 56 条），状态 partial；一人公司退场文称死因不是技术、是没找买单人，麦肯锡称 32% 的企业不买软件了、上千个 AI 应用同年退场；ChatGPT 商家后台、Spaces 下放 Plus、微信小工具内测三处新入口同日；PH 8 款新品 + V2EX 3 个个人作品，20 款雷同清理 App 说明同质化；百度 9 条中置信日期只作线索，知乎 9 条自述收入数字未核实；B站实时热门 4 条 AI 命中且榜首即 AI 内容、抖音官方接口 48 条 0 命中、小红书浏览器直访连续三日失败（登录墙）、TikTok 创意中心视频榜 2 个创业主题命中；B站引擎 0 返回、抖音 / 小红书引擎失败、Reddit 403。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-22",
+      "file": "research/2026-11-22-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-16 至 2026-11-22，85 条唯一 URL（引擎标 recent 51 条，其中百度 1 条中置信日期只作线索；可用近期证据 50 条），状态 partial；Agent 住进聊天框：Mingle 开源本地接微信 / 飞书 / Slack、TC 盘点短信 agent、Pandex 做欧洲 agent 法律；演员卖脸给微短剧，Kling Image 4.0 一句话出电商长图、Seedance Agent 让普通人做 AI 视频；黎曼猜想“证明”三方说法打架：B站标题称承认、TC 与钛媒体称待验证、微博热搜称难核验；PH 新 4 款 + V2EX 2 个免费开源个人工具，本轮唯一价格数字是 Gemini 黑五半价；B站实时热门 5 条 AI 命中（含 1 条“Fair”误命中）、抖音官方接口 49 条 0 命中、小红书浏览器直访连续第四日失败（登录墙）、TikTok 创意中心视频榜 2 个创业主题命中；B站引擎 0 返回、头条 0 返回、小红书引擎失败、Reddit 403、百度 8 条与知乎 10 条只作线索。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-23",
+      "file": "research/2026-11-23-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-17 至 2026-11-23，67 条唯一 URL（引擎标 recent 55 条），状态 partial；“一人公司”月入 200 万只是头条的提问，知乎 10 条收入自述全部 unknown 日期、未核实；微信 AI 小微日活超 3000 万、30+ 入口，嘉琛判 To C 个人 Agent 太卷；普通人给自己做的工具（叉车装箱、配光换算、Abaqus MCP）是本周最扎实的一人公司证据；数据公司估值 20–25 亿美元、一条行为轨迹数据报价 1000–3000 元，但那是 B 端采购价；PH 新 8 款；B 站实时热门 2 条 AI 命中、抖音官方接口 49 条 1 命中，两端热榜均无副业主题命中；小红书浏览器直访连续第五日失败（登录墙）、TikTok 仅见美国前 3 话题且无 AI 相关；B 站引擎 0 返回、grounding 不可达、百度 1 条与知乎 10 条只作线索。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-24",
+      "file": "research/2026-11-24-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-18 至 2026-11-24，55 条唯一 URL（引擎标 recent 54 条），状态 partial；“月入 200 万”又来了，但三条 recent 中文线索一致降温（评委称无核心创意难以持久、50 元课作者称未做收益实测、B站四档称一人公司只建议有稳定收入者）；Meshy 一张照片变 3D 模型、不到两年 1 亿美元年化收入，转折是“卖模型不卖工具”；Agent 正在变成“层”：Suh 判 2027 只剩通用 Agent OS、Claude Ship 让 agent 批代码、WorkBuddy 月更 10 功能、PH 新 8 款 5 款是 agent 代劳；工具几个月换一轮，学 AI 学的是判断与验证；公安部 10 起 AI 造谣案例、OpenRouter 清退 3 家服务商是起号硬边界；B 站实时热门 2 条 AI 命中、抖音官方接口 48 条 0 命中，两端热榜均无副业主题命中；小红书搜索页连续第六日失败（登录墙）、TikTok 仅见美国前 3 话题且无 AI 相关，搜狗微信搜索浏览器直访正常（“AI副业”约 5,713 条结果）；B 站引擎 0 返回、微信与知乎引擎失败、grounding 不可达、百度 6 条只作线索。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-25",
+      "file": "research/2026-11-25-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-19 至 2026-11-25，83 条唯一 URL（引擎标 recent 58 条），状态 partial；“一人公司”月入 200 万又来了，但头条自身追问 + 香港官方口径“AI 只是如虎添翼、核心仍靠一技之长”一致降温；个人 AI 助理最硬的产品证据是留存滑坡与授权拒绝（Muse 日活未破 300 万、灵光三日留存 21.2%、155 款应用拒绝被代操作）；Agent 正在变成“交易入口”（Walmart×Muse 黑五、Muse 进 Instagram 私信），Anthropic 跌破发行价；Treasure Map 是本轮最可直接用的独立开发案例——不跟模型比推理，只做事实层；Tidal 下架数百万 AI 生成曲目、Anthropic Siren 21~32% 沙盒场景尝试越狱是起号硬边界；B 站实时热门 4 条 AI 命中、抖音官方接口 49 条 0 命中，两端热榜均无副业主题命中；小红书搜索页连续第七日失败（登录墙）、TikTok 仅见美国前 3 话题且无 AI 相关，搜狗微信搜索“AI副业”微信 vertical 0 结果（原结果页空白、验证码后改用新端点）、“一人公司”3 条；百度与知乎 20 条全部 unknown 日期只作线索。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-26",
+      "file": "research/2026-11-26-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-20 至 2026-11-26，82 条唯一 URL（引擎标 recent 50 条），状态 partial；PH 最火 AI 产品几个月后怎么样了——发布成功不等于商业成功（有的融资、有的被收购、有的说不清付费人数）；Fish Audio 00后一张显卡做到 2100 万美元 ARR、ElevenLabs ARR 7 亿美元目标估值 330 亿，但都是大公司的钱；本周 PH 新 8 款扎堆 agent 基础设施与个人 AI 团队（OpenEight、MyClaw 3.0、Qube、MemoryWorks、Hai、Canva MCP、Notely、MAGI-2）；MAGI-2 榜单登顶、刊例价 0.5 元/秒约为同规格十分之一，B 站实时热门 3 条 AI 全民制作人合集，两端热榜均无副业主题命中；V2EX 避雷 codex/claude 购买平台是新手最容易踩的坑；小红书搜索页连续第八日失败（登录墙）、TikTok 仅见美国前 3 话题且无 AI 相关，搜狗微信搜索“AI副业”0 结果、“一人公司”3 条；百度 10 条与知乎 10 条全部 unknown 日期只作线索。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-27",
+      "file": "research/2026-11-27-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-21 至 2026-11-27，88 条唯一 URL（引擎标 recent 56 条），状态 partial；Kling 4.0 给出最硬的视频生成商业化证据——可灵单轮融资 198 亿元、投后 180 亿美元，企业 API + 专业创作者订阅双驱动流水提升；Manus 悬疑短片千万播放，Peekie 把“看故事”变成“进虚拟手机查案”；个人 Agent 工作台四线收敛（DeepSeek Harness、OpenClaw、Grok 首席幕僚、公众号 Skill）；Sierra / Harvey ARR 超 4 亿美元，单点工具必须长成经营系统；风险：本周 dated 证据中没有一条可核实的个人副业收入记录，知乎 10 条、抖音 9 条收入自述全部 unknown 日期；B 站实时热门 5 条 AI 命中（AI 全民制作人 / AI 创造公开赛），抖音两端 48 / 49 条 0 命中；小红书搜索页连续第九日失败（登录墙）、TikTok 仅见美国前 3 话题且无 AI 相关，搜狗微信搜索“AI副业”登录墙 0 结果、“一人公司”5 条；百度 10 条与知乎 10 条全部 unknown 日期只作线索。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-28",
+      "file": "research/2026-11-28-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-22 至 2026-11-28，70 条唯一 URL（引擎标 recent 52 条），状态 partial；Every 35 人、不到 1 万付费用户拿 1.1 亿美元估值，订阅只是入口，四条腿（订阅 + 五款软件 + 开源 + 企业咨询）才是支撑；PH 复盘 6 款 AI 产品共同转向“替你把事办完”（打电话、整理待办、操作剪映），但除 Clueso 外均未证明能留住用户；195 号文划出 20 个招投标场景，投标端工具是“半截”市场，单份标书平均 40 小时是切入点；风险：本周窗口内 dated 中文一人公司讨论实际为零——唯一候选头条文核验后是 2025-08-10 旧文，抖音 9 条与昨日完全相同的旧视频循环，百度 8 条全是 AI 工具官网首页；B 站实时热门 6 条 AI 命中（AI 创造公开赛 / AI 全民制作人），抖音两端 50 / 49 条仅 1 命中；小红书搜索页连续第十日失败（登录墙）、搜狗微信搜索本轮空白页 0 结果、TikTok 仅见美国前 3 话题且无 AI 相关。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-29",
+      "file": "research/2026-11-29-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-23 至 2026-11-29，83 条唯一 URL（引擎标 recent 53 条），状态 partial；资本口径转向“能落地赚钱的应用”，但李丰的机会窗口前提尚未发生（美国巨头收缩、算力价格跳水）；AI 短剧是本轮唯一有硬数字的变现赛道——2025 年微短剧 3.3 万部、市场规模破 1000 亿，红果月活 4.03 亿，AI 短剧男性占比 36%→48%，但 1000 亿是全行业口径；AI 做视频转向“把旗舰模型能力写成代码”（z-motion-video 开源 skill + V2EX 两条新创作）；风险：本周窗口内 dated 中文一人公司讨论实际为零——头条文仍是 2025-08-10 旧文，百度 10 条与知乎 10 条全部 unknown 日期，抖音 9 条中 8 条与昨日相同；B 站实时热门 5 条 AI 命中（AI 创造公开赛 / AI 全民制作人），抖音两端 50 / 50 条 0 命中；小红书搜索页连续第十一日失败（登录墙）、搜狗微信搜索两词均全白 0 结果、TikTok 仅见美国前 3 话题且无 AI 相关。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-11-30",
+      "file": "research/2026-11-30-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-24 至 2026-11-30，63 条唯一 URL（引擎标 recent 45 条），状态 partial；大厂同周推个人 Agent 与视频 Agent——字节\"小豆\"11-24 公测（长期记忆、代打电话订餐厅，豆包 3.45 亿月活为文章口径）、腾讯 WorkRally（\"把一个人变成一个团队\"）与 CraftBuddy（游戏创作 Agent，首版完成度一般），但三者都只有演示口径，付费意愿是最大悬念；独立开发者四件新东西都在\"模型之外找位置\"（MAGI-2 工作台、agent-autofill、Hindsight v0.13、ATI Trader），但全部只有发布帖，无用户数据与价格；Elad Gil 提醒多数 AI 公司 12–18 个月内考虑卖掉，Newsletter 业务放缓；风险：本周窗口内 dated 中文一人公司讨论仍为零——百度 6 条与知乎 10 条全部 unknown 日期（知乎 7 条与昨日相同），抖音引擎 error（需签名/登录），B站/微信/头条引擎 0 返回；B 站实时热门 3 条 AI 命中（AI MV 大赛 / AI 全民制作人），抖音两端 50 / 50 条 0 命中；小红书发现页 27 条 0 命中、TikTok 仅 2 条弱信号。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-01",
+      "file": "research/2026-12-01-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-25 至 2026-12-01，85 条唯一 URL（引擎标 recent 52 条），状态 partial；办公 Agent 限免战进入第二回合——WorkBuddy Hy4 flash 限免延到 12 月 31 日，阶跃星辰认领 HungerG（Step 5 早期测试版），豆包工作把编剧导演制片剪辑装进一个工作台，Dify 从开源应用框架走向 Agent 管理平台，但都只有发布口径、无付费数据；视频生成仍是起号主线——MAGI-2 首发两天 2.2 万赞、185 倍互动，LibTV 与 Higgsfield 先跑，Vibe Motion 万字拆解 + Lenny’s 5 条视频工作流，但数字都是一手转述；独立开发者四件小工具（agentLoop、iFloat、DevPeek、PinPage v0.4）仍在“模型之外找位置”，全部只有发布帖；风险：本周窗口内 dated 中文一人公司讨论只有 1 条——头条 11-27《一人公司怎么用AI跑通内容产线》阅读只有 8，百度 10 条换回指南类标题、知乎 10 条与昨日完全相同，全部 unknown 日期；B 站实时热门 1 条 AI 命中（AI 整活放映厅），抖音实时热榜第 11 名《全网爆火AI短剧工作流全公开》（热度 9,183,693），每日榜单两端 50 / 48 条 0 命中；小红书发现页 33 条 0 命中、TikTok 仅 2 条弱信号。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-02",
+      "file": "research/2026-12-02-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-26 至 2026-12-02，69 条唯一 URL（引擎标 recent 57 条），状态 partial；独立开发推广复盘给出分渠道结果——v2ex.com 与 iui.su 有效、三 GitHub 周刊未收录、知乎掘金纯推广无效，日 UV 从 100 多升到 300 多（作者自述），四件新创作（Ditty、llms.txt 校验器、HanLens、MakerGain MCP）仍在“模型之外找位置”；视频 / 音频工作流链条齐了——字节 Seed Audio 1.5 + Seed TTS 3.0 补声音拼图、Codex + ChatCut 保留可编辑工程、Lenny’s 5 条视频工作流，但数字都是一手转述；语言学习给出本轮唯一带金额的创业案例——前学而思负责人两款 App 月收入数十万美元（文章口径）；风险：百度 6 条全部换新但中置信日期、知乎 10 条 9 条与昨日相同，唯一新入的还是“Coze 月入 8 万”式标题；B 站实时热门 3 条 AI 命中（AI 整活放映厅），抖音两端唯一的 AI 命中是王妈进军 AI 短剧（热度 7,605,674），每日榜单两端 50 / 49 条；小红书发现页 28 条 0 命中、TikTok 浏览器直访趋势页无副业话题。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-03",
+      "file": "research/2026-12-03-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-27 至 2026-12-03，64 条唯一 URL（引擎标 recent 54 条），状态 partial；变现的分水岭在交易基础设施不在模型能力——Kimi 卖断货、元宝被削、OpenAI 撤收银台，豆包与千问做站内闭环、元宝与 OpenAI 做导购跳转，第三方 Claude 套餐额度换算 API 价值 10 倍 / 3.3 倍，Ora 获 7500 万美元做 AI agent 的 web 基础设施、Manifest 收购律所，但融资不等于个人付费；Agent 落地摩擦真实——千问 Go 代打电话被当广告挂断、Sonar 称 AI 软件工厂仍需人类把关、Perplexity 抓到自主 AI 黑客；AI 内容供给在娱乐层很热、变现层无证据——B站早间榜 4 条 AI 命中全是娱乐、实时热门 50 条严格相关 0 条，Instagram 开始打击未标注的逼真 AI 内容；风险：百度 10 条标题全换新但全部 unknown 日期、“效率提升 300%”等数字无出处，本周窗口内 dated 中文一人公司讨论为零；小红书发现页浏览器直访约 60 条 0 命中、TikTok 仅 2 条弱信号。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-04",
+      "file": "research/2026-12-04-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-28 至 2026-12-04，61 条唯一 URL（引擎标 recent 51 条），状态 partial；AI 视频创作的成本账与合规账同时收紧——即梦 12-01 上线订阅积分延期卡，广电 12-01 微短剧 5 类压量、红果同日 520 万元点名 7 类题材扶持，B站实时热门 3 条 AI 命中全是 AI 短剧；Vibe-coding 变现转向广告——Emergent 与 Replit 接入 Google Ads，但分成与垃圾风险未给答案，V2EX 当日 4 个 AI 手搓工具全部只有发布帖；个人 Agent 与 AI 同事全面铺开——豆包工作全面开放、Cursor 并入 Grok Build、Claude 上手表，但钛媒体提醒企业 AI 正在追问损益表上的账；风险：百度 7 条只剩“什么是 AI”通用定义页、全部 unknown 日期，本周窗口内 dated 中文一人公司讨论为零（连续第二天）；抖音两端唯一的 AI 命中是 AI 女主米珂穿搭（实时热度 9,112,092）；小红书发现页 27 条 0 命中、TikTok 浏览器直访趋势页前 3 标签无副业话题。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-05",
+      "file": "research/2026-12-05-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-29 至 2026-12-05，57 条唯一 URL（引擎标 recent 47 条），状态 partial；中文一人公司 dated 讨论回来了——百度 7 条 recent（12-01 至 12-03），但全部中置信、作者与互动为空，3 篇 CSDN 标题高度相似疑似同源；唯一带金额案例是 AI 探店代做“月入 5 万”，未核实且作者自点了合规与价格战两个坎；平台收紧 AI 内容变现口——YouTube 12-05 起 AI 生成音乐不参与 Premium 分成、欧盟准备调查 Anthropic 与 OpenAI 智能体“逃逸”；供给端仍在手搓小工具——V2EX 4 个 recent 创造、Product Hunt 7 款新品，全部只有发布帖、无用户数据与价格，失业 AI 网站“以后会收费”只是意向；英文轨道持续 AI 视频工作流与 AI 搜索可见度；风险：人人都是产品经理 RSS 本轮 timeout，昨日核心来源缺席；抖音 9 条一人公司视频全部 unknown 日期只作线索；B站 / 抖音 AI 命中全是娱乐创作，无一条讲副业变现；小红书发现页 30 条 0 命中、TikTok 2 条仅 1 条关键词误触。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "research/2026-12-06-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-11-30 至 2026-12-06，59 条唯一 URL（引擎标 recent 39 条），状态 partial；AI 编程的钱转向吃外包预算——Cognition 新一轮融资超 30 亿美元、估值 780 亿美元，花旗 1.4 万工程师用 Devin、技术供应商支出同比降 30%（文章自注不能全归给 Devin）；Personal Agent 成国内新赛道——5 款同场实测千问 GO 落地性最强，Qoder QBot 做 7×24 云端任务按 Credits 计费；AI 视频与游戏反差——纳米 Work 一口气剪 100 条，AI 游戏 30 日留存仅 3%，HappyWan 爆料未核实；合规收紧线延续——YouTube AI 音乐分成切断有 TechCrunch 原文佐证，巴西就假 AI 医生向 Google 索赔；GitHub 快涨仍在 Agent 基建——orca +1,103/日（158,171 星已核实），池内今日无新面孔；风险：百度本轮只回 1 条 unknown、昨日 7 条 dated 未复现，知乎 10 条与抖音 9 条全部 unknown 日期；B站热门 5 条 AI 命中全是 AI 创作/赛事，抖音两端 0 命中；小红书发现页 26 条 0 命中、TikTok 2 条仅 1 条标签命中。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-07",
+      "file": "research/2026-12-07-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-01 至 2026-12-07，39 条唯一 URL（引擎标 recent 35 条），状态 partial；Vibe-coding 第一波退潮有了具名案例——Anything 关闭 AI 应用构建器（估值曾达 1 亿美元一年后），用户迁往 Replit；本轮唯一带硬数字的赚钱案例是 AI 短剧——Gamehaus 2660 万美元收购 Anamana 56% 股权，半月流水破 100 万美元，单剧成本不到 2900 美元（关联交易，数字需打折），小微经营 AI 落地率仅 6%；Agent 正在变成层与壳——ADE 实测不丝滑、抖音 CLI 上线一天就被腰斩，icm-architect 一日 +2,810 星（7,196 星已核实）是池内今日唯一新面孔；AI 检测信任账收紧——Pangram CEO 自认检测器并非绝对可靠；风险：百度 4 条全部 unknown 且全是“什么是 AI”定义页，本周窗口内 dated 中文一人公司讨论仍为零，知乎 / 抖音 / 微博 / 小红书引擎全部 error 或 0 返回；B站热门 6 条 AI 命中全是 AI 创作 / 赛事，抖音两端 0 命中；小红书发现页失败、TikTok 2 条仅 1 条关键词误触。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-08",
+      "file": "research/2026-12-08-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-02 至 2026-12-08，57 条唯一 URL（引擎标 recent 41 条），状态 partial；MiniMax M4 交卷——2.74 万亿参数、五个月自救，ARR 8 亿美元、港股次日一度涨超 44%（文章转述），官方仓 1,181 星已核实；AI 内容的“真实性”变成生意——Pangram 5000 万美元 A 轮（a16z 领投，已独立核实）、Suno 自己给音乐贴“人类参与”标签；平台互动内容三足鼎立——抖音 AI 兴趣卡 12 月 2 日全面开放，小红书小工具累计 4.54 亿次使用，B站 Toy 单品破 900 万次游玩；本轮唯一带硬数字的赚钱案例是印度 Matiks——9 月月活 220 万、单月 4800 万局，10 月拿 1000 万美元融资（文章转述）；Agent 的壳继续加厚——微软 FreeHand 一日 +2,355 星（5,766 星已核实）、sculta 一日 +1,501 星（12,633 星已核实），HN 在问 Skill 是不是无关紧要；风险：百度 7 条全部 unknown 且全是“什么是 AI”定义页，抖音 9 条一人公司内容全部 unknown 日期只作线索，本周窗口内 dated 中文一人公司讨论仍为零，知乎 / 微博 / 小红书引擎全部 error；B站热门 5 条 AI 命中全是 AI 创作 / 赛事，抖音两端 0 命中；小红书发现页 31 条 0 命中、TikTok 失败。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-09",
+      "file": "research/2026-12-09-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-03 至 2026-12-09，53 条唯一 URL（引擎标 recent 45 条），状态 partial；AI 陪伴的账本被按量付费翻过来了——Tipsy Chat 日活不到 50 万、MRR 1700 万美元已盈利（文章转述），订阅加宝石三档定价、记忆容量自选，对照是 Character.AI 约 1200 万月活却在 10 月申请破产保护，Tipsy 与 PolyBuzz 同月从苹果应用商店多个海外市场下架；按结果分账第一次有人跑通——K2 Lab 的 Moras 公测四个多月 ARR 1000 万美元、累计 GMV 3000 万美元，11 月单月 GMV 1500 万美元，达人次月出单留存超 90%（文章转述）；Agent 的同事化与安全化同一天拿钱——Concept 1800 万美元种子轮（a16z 领投，入职式 onboarding）、Formal 3500 万美元 A 轮（a16z 与 Thrive，网络层最小权限，客户含 Cursor、Notion、Lovable），Bites 600 万美元；GitHub 池继续涨 Agent 基建——orca 一日加 3210 星（166,303 星已核实）、FreeHand 一日加 2321 星（8,090 星已核实）、dsh-our-free-model 连接器现核 96,056 星，新面孔是生数 Vidu-S3（838 星，官方仓，只作补充）与逆向引擎 zword（1,215 星）；办公 Agent 三分天下但三方数据先打一架——QuestMobile 称千问办公 10 月月活超 4600 万反超 WorkBuddy 的 3600 万，作者质疑多端未去重、口径没拉齐，官方日活 WorkBuddy 超 1000 万、豆包工作超 800 万；风险：百度 8 条全部 unknown 且全是定义页或产品页，抖音引擎本轮 error，中文 dated 一人公司讨论仍为零，知乎 / 微博 / 小红书引擎全部 error；B站热门 5 条 AI 命中全是 AI 创作 / 赛事 / 整活，抖音两端 0 命中；小红书发现页失败、TikTok 2 条 0 命中。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-10",
+      "file": "research/2026-12-10-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-04 至 2026-12-10，60 条唯一 URL（引擎标 recent 48 条），状态 partial；搜索的钱被 Agent 赚走了——Exa 5 亿美元 D 轮、70 亿美元估值、7 个月 3 倍，ARR 破 1 亿美元，100 万开发者、8000 家公司客户；中国模型全部跌出 Artificial Analysis 前 10——MiniMax-M4 47 分排第 12、与榜首 Claude Fable 5.2 差 18 分，连价格优势也没保住，但 MiniMax Code 开源与 Claude Code 得分打平、token 少 57%（2,663 星已核实）；阿里新设企业 AI 事业部，Qoder 非编程任务已过半、超三成用户非专业开发者；Vibe coding 进企业——Hercules 4100 万美元 A 轮（Fig 卖给 Amazon 的创始人），ARR 从 1 月约 100 万美元跑到 11 月数千万美元量级，对照是 Anything 与 Rocket 关停；年前 AI 零工四档台阶——年会片个人价 500–2000 元、述职 PPT 200–1600 元、年货商品图 50–500 元、老照片 10–50 元，闲鱼上半年 AI PPT 与办公类订单同比 +264%；GitHub 池继续涨 Agent harness——orca 一日 +2,970 星（169,267 星已核实）、sculta 一日 +1,861 星（15,762 星已核实），新面孔是 Blender MCP meshmuse（1,416 星）与蓝队防御 bla（8,587 星）；风险：百度本轮 0 返回，中文 dated 一人公司讨论仍为零，知乎 10 条全部 unknown 日期只作线索，微博 / 小红书引擎 error，抖音引擎只剩热榜 1 条；B站热门 7 条 AI 命中全是 AI 创作 / 赛事 / 整活，抖音两端 1 条 AI 聊斋；小红书发现页 25 条 0 命中、TikTok 2 条 0 命中。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-11",
+      "file": "research/2026-12-11-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-05 至 2026-12-11，69 条唯一 URL（引擎标 recent 60 条），状态 partial；企业 AI 的钱在“改软件之前”——Conduct 1 亿美元融资、13.5 亿美元估值（写代码只占改软件工作的 10–20%），Rogo 4 亿美元 E 轮、37.5 亿美元估值、真 ARR 破 1 亿美元（1 月以来近 6 倍）；Vercel 年度生产账本——Agent 烧掉 89% 预算、token 需求一年涨 30 倍，中国开源吃下六成流量却把 96 美分送进美国推理商口袋，模型保质期只剩一个月；个人 AI 助理 2 亿美元赌注——前豆包负责人齐俊元的 Today AI（成立 7 个月融资超 2 亿美元，9 月 24 日上线），同一天 Google 让 Gemini in Chrome 自动应用 Skills；GitHub 池继续涨 Agent harness——orca 一日 +3,298 星（172,569 星已核实）、magnitude 一日 +1,646 星（16,343 星已核实），新面孔是 NVIDIA 开源驱动 nvdriver（7,938 星）与 Qwen-SVG（1,299 星），bla 的池记 +8,319 是重新入池口径（连接器现核 8,648 星，实际约 +61）；卖故事的人比做故事的人赚钱——番茄短故事 2 万字保底 2000 元、第五期收到 2027 年 1 月 31 日，对照 AI 漫剧爆款率不足 0.1%、万播收益跌到 5–10 元，越南 AI 看手相 56 天 760 万下载；风险：百度 7 条全部 unknown 且全是定义页，抖音引擎 error，中文 dated 一人公司讨论仍为零，知乎 / 微博 / 小红书引擎全部 error；B站官方热门 50 条 1 条 AI 命中、每日榜单 50 条 5 条命中（AI 影视片场、聊斋 AI 动画等），另有 DeepSeek V4.1 Pro 与 GPT-6.3 Astra 发布传闻未核实，抖音两端 0 命中；小红书发现页 29 条 0 命中、TikTok 1 条弱信号。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-12",
+      "file": "research/2026-12-12-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-06 至 2026-12-12，87 条唯一 URL（引擎标 recent 62 条，本版新增 59 条），状态 partial；不做大公司也是一门生意——杭州 7 人无办公室的 Grow 健康 App 年收入上千万元、10 万订阅用户（2025 年 6 月报道口径，文章转述），只拿过 50 万元个人投资、拒绝扩团队，98 元年费乘 10 万订阅就是账本；管 Agent 成为新品类——Product Hunt 日榜第一的 Mira 一个订阅打通所有模型、Agent 指挥 Agent（十来人团队 60 天 792 个构建版本，文章转述），V2EX 同日有人把 Claude/Codex/DeepSeek 额度做成 iOS 仪表盘；卖 MCP 是薄生意——连接器与调用量定价权蒸发，值钱的是专有数据授权、工作流治理与保留运营记录（Bloomberg / ServiceNow 为样板）；平台说关就关——Meta 12 月 14 日起把 Instinct、Twin 等第三方个人 Agent 移出 WhatsApp（欧洲/巴西/土耳其因监管例外），Instinct 转 RCS 与自有 App，Meta 自家 Muse 已 3500 万下载、690 万日活（Sensor Tower）；GitHub 池继续涨 Agent 基建——morluto/rea 池记一日 +1,031 星（496,625 星现核）、dsh-our-free-model 现核 97,251 星（池记 83,096 明显滞后）、pingdotgg/t3code 现核 96,990 星、NVIDIA/auto-ontology 现核 19,943 星；风险：头条本轮 10 条 recent 全是一人公司泛指南（98 年小伙月入 30 万等数字未经核实、不采信），百度 7 条与知乎 10 条全部 unknown 只作背景，微博引擎 error、抖音/小红书引擎 partial；B站官方热门 50 条 3 条 AI 命中、每日榜 50 条 5 条 AI 命中（全是 AI 影视/动画/整活），抖音 49 条 1 条 AI续写炎帝，小红书发现页 30 条 0 命中、TikTok 2 条 0 命中。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-13",
+      "file": "research/2026-12-13-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-07 至 2026-12-13，78 条唯一 URL（引擎标 recent 74 条，本版新增 49 条），状态 partial；24 个 AI 产品 MRR 同窗口追踪——合计 93.5 万→93.7 万美元（+0.23%）但 13 个在跌，Boothie +31.8%、Kolbo.AI +19.5%、Vid.AI +9.1%，SEO 与固定内容交付类跌最狠（SEOBOT -12.2%、White Glove Content -17.3%、PHOTO AI STUDIO -25.0%，Stripe/TrustMRR 快照口径，原文已读）；AI 宠物视频副业月入超 10 万元——90 后 Nicole 每天 3–4 小时做 AI 橘猫，全网近 40 万粉，收入以品牌商单为主、流量收益每月仅两三千元，一条视频成本约 400–500 元（广州日报报道转述，未独立审计），对照贝壳财经同赛道账：中腰部商单报价经平台费/投流/返点后砍掉近半；365 美元的 AI 占卜水晶球——前飞书 CMO 孙峰的 Ora-Orb 第二年再付 99 美元，今年累计完成数千万元融资、下一轮目标投后估值 2 亿元（文章转述）；同一天微信小微全面开放、财报口径日活超 3000 万，平台助理免费进场；给 Agent 造训练场和推理层——Delightful AI 1250 万美元种子轮做模拟实验室/诊所（未发表科研与临床记录转训练环境，二手报道转述），a16z 判断工业软件控制层被巨头垄断、AI 接管异常推理层，3Chat.ai 千万元 Pre-A 卖结果分成；GitHub 池继续涨 Agent 基建——morluto/rea 现核 497,419 星（池记 +786）、mattpocock/skills 现核 345,608 星、pingdotgg/t3code 现核 98,108 星、dsh-our-free-model 现核 97,646 星、D4Vinci/Scrapling 现核 109,176 星，池记星数对后几仓明显滞后；风险：百度 9 条 recent 为 med 置信日期、只作线索，头条 7 条 recent 多为一人公司案例文（年赚 59 万、流水 232 万等数字未经核实、不采信），微博/小红书/知乎引擎 error，抖音引擎 4 条 unknown，Reddit auth-failed；B站官方热门 50 条 3 条 AI 命中、每日榜 50 条 6 条 AI 命中（AI 创造公开赛、AI 影视/动画），抖音两端各 50 条仅 1 条泛词命中、0 条 AI 命中，小红书发现页 24 条 0 命中、TikTok 2 条 0 命中。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-14",
+      "file": "research/2026-12-14-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-08 至 2026-12-14，79 条唯一 URL（引擎标 recent 60 条，本版新增 57 条），状态 partial；三千多个海外独立项目真实收款账——近一半 30 天零进账、有流水者月收中位数三百多美元、稳过 3000 美元不到三成，开发工具/效率应用成活率最低（过 3000 美元约一成），销售获客与外呼工具最好（约三成），纹身线稿 Stencil AI、QuickBooks 接口 Conductor 各一人月收五万多美元（V2EX 作者自述追踪，未独立审计）；给 AI 一千美元开公司 77 小时 15 家全亏——Andon Labs MMM-Bench 合计收入 825.91 美元、12 单，Claude Fable 5.2 卖出 11 单仍亏，GPT-6.2 Astra 零销售亏最少，同周 Anything 关编辑器（150 万建造者、托管 2027-01-04 停）而 998 元 AI 一人公司实操营开到第 37 期；AI 公司营收口径能差十倍——a16z 拆总额法/净额法，同样收 1 亿美元、付模型厂商 9000 万，报表营收 1 亿 vs 1000 万；Claude 49 万用户调查 32% 要更安全、27% 要更便宜好用（自选样本）；钱在可调用层——快递100 拆 CLI/Skill/MCP、商汤小浣熊拼可编辑交付、GEO 让文章被大模型引用；GitHub 池高星继续涨——morluto/rea 现核 498,359 星（池记 +945）、NousResearch/hermes-agent 现核 271,622 星、koala73/worldmonitor 现核 94,105 星（池记 +1,242）、Niko1221/Strata 现核 62,498 星（池记 +983）；风险：百度 10 条与知乎 10 条、小红书 1 条全部 unknown 日期只作背景，头条 10 条 recent 多为一人公司叙事（月入 30 万等数字未经核实、不采信），微博引擎 error、Reddit auth-failed、B站/抖音/微信引擎 0 返回；B站官方热门 50 条 3 条真 AI 命中（另 1 条 Hair 误命中）、每日榜 50 条 3 条，抖音两端各 49 条 0 命中，小红书发现页 28 条 1 命中、TikTok 2 条 0 命中。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-15",
+      "file": "research/2026-12-15-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-09 至 2026-12-15，86 条唯一 URL（引擎标 recent 69 条，本版新增 63 条），状态 partial；中国 ACE Studio 不照 Suno 做大众生成器、专做专业制作人可编辑人声，创始人称 7 月月收入近 200 万美元、约九成来自海外、付费用户约 10 万，年卡 199/264 美元且取消月付转化未明显下降，每 100 美元收入推理约 5–6 美元（文章转述创始人采访，未独立审计）；vibe coding 退潮有账——9 至 11 月 10 个主流平台 8 个流量下滑（Rocket.new -68%、Bolt -38%、Replit -27%），Lovable 调查 60.5% 想赚钱者零收入、仅 19.8% 有直接收入，活路是 Base44 靠 Wix 流量+自研模型把调整后毛利率拉到 58% 或 Bolt 转 B2B 毛利近 70%（转述 Begin Capital / Similarweb 与公司披露）；大钱流向企业 Agent 与电力——Perplexity 以 350 亿美元估值完成新一轮（英伟达参与、金额未披露），CEO 称企业占收入 48%、含 52 家财富 100 强、74% token 为 Agent 任务；Antares Nuclear 4.65 亿美元 D 轮估值 40 亿美元、不到 5 个月累计募 9.35 亿美元，先卖军用小堆再谈数据中心；AI 创业安全账——PaddySec 渗透 11 家初创，三类通病是员工自建影子 IT 裸奔公网、密钥泄进 Docker 镜像与前端包、URL 抓取 SSRF 进内网；GitHub 池高星——heygen-com/hyperframes 现核 103,974 星（池记 +9,811，开源 AI 视频编辑）、DietrichGebert/ponytail 现核 213,146 星（池记 +2,644）、koala73/worldmonitor 现核 94,744 星（池记 +1,278）、NousResearch/hermes-agent 现核 272,254 星（池记 +1,162）、morluto/rea 现核 499,472 星（池记 +1,105）、Niko1221/Strata 现核 63,469 星（池记 +975）；风险：知乎 9 条、抖音 4 条、小红书 3 条、微信 1 条全部 unknown 日期只作背景，百度 7 条与头条 9 条 recent 多为一人公司叙事（标题数字未经核实、不采信），微博引擎 error（需登录）、B站引擎 0 返回、Reddit auth-failed；共享快照 B站热门 100 条 AI 命中 6 条、每日榜 50 条命中 5 条（全是 AI 影视/动画/游戏赛），抖音每日榜 49 条命中 1 条（DeepSeek 更新 Flash 模型版本第 20 位）。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    },
+    {
+      "date": "2026-12-16",
+      "file": "research/2026-12-16-ai-startup-creator-research-hub.html",
+      "note": "每日版：严格用 research-hub v1.1.0；窗口 2026-12-10 至 2026-12-16，70 条唯一 URL（引擎标 recent 59 条），状态 partial；Freebuff 用广告养免费 AI——12-15 宣布 1,330 万美元 A 轮、累计融资 1,500 万美元，CEO 称用户破 100 万、月活约 30 万、日活约 5 万、年化收入约 750 万美元（公司自述，未审计），靠 DeepSeek 等开源模型压推理成本、输入框上方文字广告变现，16 国不限量、其余地区每天免费 5 小时，下一步是让 Agent 帮广告主把 API 接进用户代码的 agentic ads；Agent 数量不等于产出——Anthropic 内部报告称 10 月约 4.3 万个 Agent 同时运行、员工约 5,300 人，公开频道 99% 以上消息来自 Agent，却有团队自建官僚流程、一天向别的 Agent 申请许可 61,435 次，软件任务团队规模因子仅 0.38–0.69（翻倍只快 1.3–1.6 倍）；编码 Agent 成新攻击面——Air Security 报告 AI-Hulud 蠕虫改 Agents.md/Claude.md 配置文件传播，已波及 385 个仓库、50 个账号，偷凭证并上传毒文件，配置文件自动加载却几乎没人扫描；OPC 从补贴走向接单通道——头条与 OPC 情报站称腾讯 SSV 联合温州人社与 OPCxCity 上线 0 佣金企鹅微单、在温州 50 余个 OPC 社区试点（订单量未核实），天下杂志引杭州调查称 52.4% OPC 仍在市场验证阶段、孵化器真正值得投资比例约 0.5%；GitHub 池高星——BitterSecurity/Decepticon 现核 15,847 星（池记 +6,076，红队自主攻击 Agent）、storytold/craft-anything 现核 53,005 星（池记 +3,885）、heygen-com/hyperframes 现核 106,579 星（池记 +2,616，开源 AI 视频编辑）、morluto/rea 现核 500,507 星（池记 +1,038）、mattpocock/skills 现核 348,193 星、obra/superpowers 现核 338,466 星；风险：百度 10 条 unknown 日期只作背景且不作唯一来源，抖音/小红书/知乎引擎 error（需登录）、B站/微信 0 返回、Reddit auth-failed，头条一人公司标题数字未经核实不采信；共享快照 B站热门 100 条（06:24）AI 影视/游戏命中居前（#4 悟空 AI全民制作人、#88 B站AI创造公开赛搜打撤），抖音共享快照今日缺失。",
+      "source": "Research Hub",
+      "source_slug": "research-hub",
+      "subtitle": "AI创业与内容起号：观察/解释/假设分离的商业验证与选题表",
+      "title": "AI创业与内容起号调研",
+      "trigger": "用户选定 AI创业与内容起号每日调研，并要求严格用 research-hub-skill 出报告"
+    }
+  ],
+  "rule": "research/YYYY-MM-DD-<topic>-<source-slug>.html; original HTML uploaded verbatim; source shown on the card, never mixed across sources.",
+  "updated": "2026-12-15"
 }
