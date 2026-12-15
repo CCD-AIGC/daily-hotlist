@@ -6,7 +6,15 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sun, 13 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] own.page 2.0（own.page）— 创作者 link-in-bio 个人站：粘贴一个社交主页链接，AI 一分钟内生成 bento 风格个人页（三套设计可…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-15.html</link>
+<guid isPermaLink="false">indie-20261215-00</guid>
+<pubDate>Mon, 14 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 1 证据实、定价页可核实；模式可学的是把 AI 放在冷启动环节（粘贴链接即生成整页，解决空页流失），而非给编辑器加聊天框，且已支持经 MCP 用 Claude/ChatGPT 编辑页面。创作者数只有创始人自述，未独立核实。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 观望] SoftSync（softsync.ai）— 全合一 AI CRM：线索发现、邮件外联、会议纪要、预约、电子签与客服合一，面向创始人与小团队；付费点是按席位的销售工…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-14.html</link>
@@ -398,14 +406,6 @@
 <pubDate>Sun, 29 Nov 2026 04:10:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 4 + YC F26；“登录只验一次、敏感操作前再验一次”是 agent 代操作时代的刚需缺口，$66K MRR 两个月 7 倍增长若属实则商业化已验证；注意 MRR 与会话数均为创始人自述，未独立核实，定价未公开。</description>
-</item>
-<item>
-<title>[新站 跟进] Wizstar R1（wizstar.com）— 参考图生成视频模型：单张参考图 + 提示词生成 5–15 秒视频，角色与产品一致性 + 原生音画同步，面向创作者、…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-28.html</link>
-<guid isPermaLink="false">indie-20261128-00</guid>
-<pubDate>Sat, 28 Nov 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 1；$0.06/秒若属实，比 Seedance 2.5 便宜一个量级，直接压低本雷达所有配方的单条成本，值得创作者先试免费额度；注意 $0.06 为发帖自述、官网未逐项核实，且产品 8 月已发布、本次是模型更新重推，非全新上线，留存与出片质量待实测。</description>
 </item>
 </channel>
 </rss>

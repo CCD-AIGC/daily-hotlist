@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sun, 13 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-15｜最值得研究（81分）：做企业 Agent 的 FDE 驻场交付：按任务量与收入结构收费</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-15.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261215</guid>
+<pubDate>Mon, 14 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、企业 Agent 成为定价主轴：Perplexity 以 350 亿美元估值完成新一轮融资（金额未披露，英伟达参投），CEO 披露企业收入占比 48%、Agent 任务占 token 74%（公司口径）。消费入口讲故事、企业任务收钱，已是头部公司的共同转向。 2、个人 Agent 价格锚分裂：Google 12 月 14 日免费推出个人版 Gemini agent（四国先行），OpenAI 同日把 Mac 电脑操作 Skydive 锁进 100 美元/月起的 Pro 档。免费抢默认入口、高价卖稀缺算力，独立产品只能靠垂直可靠性收费。 3、数据层与物理层继续吸金：ClickHouse 5 亿美元 E 轮估值 250 亿美元、Gain 约 1.5 亿美元少数股权投资、NetBox Labs 8500 万美元 C 轮；国内子午线光年亿元级种子轮做通用物理 AI。模型之外，数据资产与交付基础设施在被逐项定价。 【最值得研究的机会（81分）】做企业 Agent 的 FDE 驻场交付：按任务量与收入结构收费——企业买了通用 Agent 平台后，缺的是把流程接进自有系统、验收任务完成率的人 【赚钱案例】Perplexity：估值 350 亿美元，企业业务占收入 48%（公司口径） 【今日行动】今天花 30 分钟做一件事：选一个你熟悉的企业流程，写清它每月发生多少次、每次人工耗时、错误代价，以及如果由 Agent 执行、用什么指标验收（完成率、接管率、单任务成本）。写不出验收指标，就先别卖 Agent，先卖流程梳理。成本 0 元。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-15.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-14｜最值得研究（80分）：做按成交抽佣的垂直 Agent：零订阅、收入与结果挂钩</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-14.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Mon, 16 Nov 2026 00:34:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、英伟达危机进入“回不回 + 管制收紧”阶段：FT/路透称黄仁勋与盟友商谈回归 CEO，国会两党推动收紧对华 AI 芯片出口（《远程访问安全法案》重提，Schumer、Tim Scott、Mike Johnson 先后表态）；英伟达占 AI GPU 市场约 80%、对外投资 990 亿美元，11 月 17 日 Q3 财报是下一个验证点。 2、前沿模型定价权正被自托管开源模型侵蚀：Revolut 用 56 张 B200 自托管 GLM 服务 2000 名工程师，Token 成本约 0.30 美元/百万、约为前沿 API 的 1/10，交付周期缩短 70%；Anthropic 降价 20% 后 OpenAI 约 90 分钟内跟进约半价模型——“卖 Token”转向“卖结果与接入服务”加速。 3、AI 落地的钱流向“有订单的硬场景”：蔚建科技建筑机器人连续三年订单复合增长超 100%、2026 年订单将破 1 亿元；李沐联手 Aimotion 做产业级世界模型——具身与垂直 Agent 的机会在真实业务流程，不在通用演示。 【最值得研究的机会（74分）】企业自托管开源模型部署与调优服务——Revolut 案例证明自托管 GLM 可把编码 Token 成本压到前沿 API 的约 1/10，但“把权重跑起来”需要大量调优（56 张 B200 从首 Token 超 10 秒调到 1.6 秒，GPU 数量不变）；大多数企业没有这个能力 【赚钱案例】上海蔚建科技有限公司（具身智能建筑机器人，36kr 2026-11-15 报道） 【今日行动】对照 Revolut 的调优清单，给自己在用的一个产品或服务做一次“自托管开源模型能否替代前沿 API”的成本测算：拉出近 1 个月 Token 账单（最贵的前 3 个调用场景）→ 查 GLM/Qwen 开源模型的 API 价与自托管成本（56 张 B200 服务 2000 人的量级做参照）→ 算 1 个月差价与切换成本；30 分钟出结论，先算最贵的那一项。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-16.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-15｜最值得研究（72分）：DeepSeek App 1:1 复刻/白标服务</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-15.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261115</guid>
-<pubDate>Sun, 15 Nov 2026 00:47:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、英伟达危机从“换人”升级为“合法性之争”：超 11.5 万人请愿恢复黄仁勋职务（含近 6,000 名在职员工、6.3 万名股东），马斯克等科技高管签署，董事会密洽 Arm CEO Rene Haas 接任；与此同时 AMD 5 日涨 44.7% 成为直接受益者。11 月 17 日 Q3 财报是业务本身的验证点，接班人选定前波动不会停。 2、通用模型开始吃掉垂直赛道：OpenAI 解散独立机器人团队（GPT-6 Astra 模拟机器人基准 74.8%，对专用模型 51.0%），DeepSeek 把整个 App 的能力打包成 API——“做一个垂直 Agent 产品”的窗口正在收窄，机会转向“把通用能力接进具体业务流程”。 3、Token 正在变成按斤卖的商品：联想建 15000P 词元工厂、目标成本降 70%，DeepSeek 语音价压到 OpenAI 的约 1/4.6；成本曲线下坠时，卖 Token 的毛利会被压缩，赚钱转向卖“结果”与“接入服务”。 【最值得研究的机会（72分）】DeepSeek App 1:1 复刻/白标服务——DeepSeek 11 月 14 日开放全家桶 API（搜索、深度思考搜索、文件、链接、语音），还开源了轻量级聊天前端 Demo；企业想把“能对话”变成“自己的 App”，但缺人把 API 拼起来 【赚钱案例】湖南广电 AI 短剧项目（联想词元工厂发布案例，2026-11-14 量子位报道） 【今日行动】对照 DeepSeek 全家桶 API，给自己在用的一个产品或服务做一次“能否 1:1 复刻成自己的 AI App”检查：列出 App 内用到的搜索、文件、链接、语音能力，分别查 DeepSeek API 定价，算一笔按量成本，与现有方案对比；30 分钟出结论，先算最贵的那一项。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-15.html</description>
 </item>
 </channel>
 </rss>
