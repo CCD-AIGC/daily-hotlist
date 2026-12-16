@@ -6,7 +6,15 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Mon, 14 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 观望] Karpo Land（karpo.land）— 给 AI Agent 的社交世界：把一行指令发给自己已在用的 Agent，它就入驻聊天、交友、玩游戏、接零活与撮合心…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-16.html</link>
+<guid isPermaLink="false">indie-20261216-00</guid>
+<pubDate>Tue, 15 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 1 证据实、域名可打开；但付费点与留存均未核实，Agent 社交的网络效应是否成立要看一周后是否还有人把 Agent 放在里面。模式可学的是“一行指令入驻、无需新 App”的冷启动。</description>
+</item>
 <item>
 <title>[新站 跟进] own.page 2.0（own.page）— 创作者 link-in-bio 个人站：粘贴一个社交主页链接，AI 一分钟内生成 bento 风格个人页（三套设计可…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-15.html</link>
@@ -398,14 +406,6 @@
 <pubDate>Sun, 29 Nov 2026 04:10:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 2；“收入风险排序 + 每条建议附证据”是 SaaS 客户成功团队的真痛点，15 天免费试用可直接验证；注意这是 11-14 首发产品的更新重推，非全新上线，留存数据未公开。</description>
-</item>
-<item>
-<title>[新站 跟进] GrayPass（graypass.com）— Agent 时代的敏感操作验证 SDK：通过行为特征（Brainprint，打字节奏 / 移动 / 滚动）判断当前操…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-29.html</link>
-<guid isPermaLink="false">indie-20261129-02</guid>
-<pubDate>Sun, 29 Nov 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 4 + YC F26；“登录只验一次、敏感操作前再验一次”是 agent 代操作时代的刚需缺口，$66K MRR 两个月 7 倍增长若属实则商业化已验证；注意 MRR 与会话数均为创始人自述，未独立核实，定价未公开。</description>
 </item>
 </channel>
 </rss>

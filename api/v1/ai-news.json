@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-15",
-  "fetched_at_cst": "2026-12-15 06:30",
+  "date": "2026-12-16",
+  "fetched_at_cst": "2026-12-16 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 20,
   "items": [
     {
-      "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-      "url": "https://www.aibase.com/news/32886",
-      "category": "资本/财报",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-      "url": "https://www.aibase.com/news/32881",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model 让 LLM 具备表格上下文学习能力",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "category": "模型/产品",
-      "source": "www.aibase.com"
+      "source": "huggingface.co"
     },
     {
-      "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-      "url": "https://www.aibase.com/news/32885",
-      "category": "风险/合规",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-      "url": "https://www.aibase.com/news/32883",
-      "category": "风险/合规",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-      "url": "https://www.aibase.com/news/32882",
-      "category": "模型/产品",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
-      "url": "https://www.aibase.com/news/32866",
-      "category": "模型/产品",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "Jason AI GTM Harness：内置在你 AI agent 里的九人 GTM 专家团队",
-      "url": "https://www.producthunt.com/products/reply-io",
-      "category": "创业方向",
-      "source": "www.producthunt.com"
-    },
-    {
-      "title": "openai/openai-cookbook — 使用 OpenAI API 的示例与指南",
-      "url": "https://github.com/openai/openai-cookbook",
+      "title": "GitHub Copilot 云端会话现已支持 computer use",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
       "category": "开发者工具",
-      "source": "github.com"
+      "source": "blog.github.com"
     },
     {
-      "title": "年轻观众对 AI 制作的内容兴趣正在减退",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "category": "创业方向",
-      "source": "kidscreen.com"
+      "source": "openai.com"
     },
     {
-      "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-      "url": "https://www.aibase.com/news/32871",
-      "category": "风险/合规",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
-      "url": "https://www.air.security/blog-posts/ai-hulud",
-      "category": "风险/合规",
-      "source": "www.air.security"
-    },
-    {
-      "title": "openai/skills — Codex 技能目录",
-      "url": "https://github.com/openai/skills",
-      "category": "开发者工具",
-      "source": "github.com"
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1214更新，网页APP与API同步切换且价格不变",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "title": "Gemini 4 如何帮助科学家加速研究",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
       "category": "模型/产品",
-      "source": "api-docs.deepseek.com"
+      "source": "blog.google"
     },
     {
-      "title": "Radio ga ga 用模拟旋钮和电子墨水屏取代屏幕，打造 AI 音频设备",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
-      "category": "模型/产品",
-      "source": "www.designboom.com"
-    },
-    {
-      "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-      "url": "https://www.aibase.com/news/32868",
-      "category": "风险/合规",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "AI每15天就能写出相当于整个公共互联网的内容",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "category": "创业方向",
-      "source": "www.sid.ai"
-    },
-    {
-      "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-      "url": "https://www.aibase.com/news/32869",
-      "category": "创业方向",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "Bild AI（YC W25）正在招聘创始产品工程师",
-      "url": "https://news.ycombinator.com/item?id=50881178",
-      "category": "创业方向",
-      "source": "news.ycombinator.com"
-    },
-    {
-      "title": "AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。",
-      "url": "https://github.com/AlexsJones/llmfit",
+      "title": "GitHub Copilot Fusion 如何在编码 Agent 任务中节省能耗",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
       "category": "开发者工具",
-      "source": "github.com"
+      "source": "blog.github.com"
     },
     {
-      "title": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
-      "url": "https://www.aibase.com/news/32861",
+      "title": "Lyria 4：让音乐生成进化为共创",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "category": "模型/产品",
+      "source": "deepmind.google"
+    },
+    {
+      "title": "Ash 用 8 GB 的 Jetson 驱动真实机械臂，技能在仿真中学会",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "category": "模型/产品",
+      "source": "huggingface.co"
+    },
+    {
+      "title": "在云端用 Copilot 构建和测试的新方式",
+      "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "动态 Weird Machine 编程",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "category": "开发者工具",
+      "source": "openai.com"
+    },
+    {
+      "title": "Google Flow 中更实用的创作 Agent",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "category": "模型/产品",
+      "source": "blog.google"
+    },
+    {
+      "title": "构建稳健且领域适配的表格基础模型",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "category": "模型/产品",
+      "source": "huggingface.co"
+    },
+    {
+      "title": "Copilot 代码审查：Max、Adaptive 和安全扫描正式上线，新增 30% 折扣",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "新数据揭示科学家实际如何使用AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
       "category": "创业方向",
+      "source": "blog.google"
+    },
+    {
+      "title": "Meesho 如何用 AI 处理低风险的 pull request",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "category": "企业变现",
+      "source": "openai.com"
+    },
+    {
+      "title": "Copilot 自动化：分享更便捷，新增工具",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+      "url": "https://www.aibase.com/news/32912",
+      "category": "模型/产品",
       "source": "www.aibase.com"
+    },
+    {
+      "title": "从 6000 万次 AI 交互中学到的 3 件事",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "category": "创业方向",
+      "source": "blog.google"
+    },
+    {
+      "title": "AI 应用正在加速，公司之间的差距也在拉大。",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "category": "企业变现",
+      "source": "openai.com"
+    },
+    {
+      "title": "Phonon 更小巧了：开源三款体积在 12 MB 到 22 MB 之间的文本转语音模型",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "category": "模型/产品",
+      "source": "huggingface.co"
+    },
+    {
+      "title": "云端 Agent Merge 新增审查修复功能，发布部署更省心",
+      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+      "category": "开发者工具",
+      "source": "blog.github.com"
     }
   ]
 }

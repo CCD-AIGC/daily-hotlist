@@ -6,7 +6,95 @@
 <description>每天 08:30 的 GitHub 早期爆款雷达 TOP10。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/repo-radar.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Mon, 14 Dec 2026 22:05:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 22:10:00 +0000</lastBuildDate>
+<item>
+<title>[GitHub雷达 95分] walidboulanouar/freefall — OpenAI Skydive 的开源替代：macOS 语音+屏幕 agent，说话它就点，可换任…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-16.html</link>
+<guid isPermaLink="false">repo-radar-20261216-00</guid>
+<pubDate>Tue, 15 Dec 2026 22:10:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>5850★ · P0已确认（AF44 报警）；创建 2026-12-15 00:03 UTC，约30小时破 5,850；AF44→本轮 +1,379/约4小时（约 +328/小时）；fork 率约 17.2% 健康；ossradar repo of the day +2.6k 佐证 · 上手：macOS 应用，配模型 API key 即可，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 90分] wrong-nebula/sculta — 1.2 MB 纯 Rust 3D 建模引擎，供 AI agent 调用：B-rep 建模 + CLI + …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-16.html</link>
+<guid isPermaLink="false">repo-radar-20261216-01</guid>
+<pubDate>Tue, 15 Dec 2026 22:10:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>28169★ · 24h +2,119（基线核实，26,050→28,169）；P1已确认；创建 2026-12-02 · 上手：cargo 安装或下载预编译包，MCP 一键接入，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 88分] ccch1mneyyy/dsh-Go — DeepSeek Harness 装进口袋：手机本机运行 dsh，也能遥控电脑</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-16.html</link>
+<guid isPermaLink="false">repo-radar-20261216-02</guid>
+<pubDate>Tue, 15 Dec 2026 22:10:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>56649★ · 24h +2,601（基线核实，54,048→56,649）；P1已确认；DeepSeek Harness 生态 · 上手：手机安装 APK 或 Go 编译，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 86分] tiann/iDroid — 在安卓手机上原生跑未修改的 iOS 用户空间，直达主屏幕，无需 root 与 CPU 模拟</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-16.html</link>
+<guid isPermaLink="false">repo-radar-20261216-03</guid>
+<pubDate>Tue, 15 Dec 2026 22:10:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>13910★ · 24h +1,002（基线核实，12,908→13,910）；P1已确认；创建 2026-12-09 · 上手：需 8GB 内存 + 50GB 空间，仅特定机型/固件，WIP，门槛高</description>
+</item>
+<item>
+<title>[GitHub雷达 85分] Gradiated/grad — 开源后训练栈：用生产 traces 训练、评估并发布 100M–27B 任务专用小模型</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-16.html</link>
+<guid isPermaLink="false">repo-radar-20261216-04</guid>
+<pubDate>Tue, 15 Dec 2026 22:10:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>1009★ · P1已确认（AF44 报警，Show HN 引爆）；AF44→本轮 +55/约4小时 pace 约 +314/日仍过 B档 300 线；ossradar 今日 +719 佐证；创建 2026-11-26 · 上手：MIT beta，克隆按文档跑训练管线，需 GPU，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 82分] ACE-Music/ACE-Music-V1-Flash — 本地文本生成整首歌曲，流式生成快于播放，8GB 显存可跑</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-16.html</link>
+<guid isPermaLink="false">repo-radar-20261216-05</guid>
+<pubDate>Tue, 15 Dec 2026 22:10:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>2682★ · 24h +288（基线核实）；P1已确认；创建 2026-12-11 · 上手：桌面安装包，约 13GB 磁盘，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 80分] saadkamal/opensky — OpenAI Skydive 的实验性开源替代：macOS/Windows/Linux 语音或文字操控桌面</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-16.html</link>
+<guid isPermaLink="false">repo-radar-20261216-06</guid>
+<pubDate>Tue, 15 Dec 2026 22:10:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>785★ · 今日新立 P1待确认：ossradar 441（14:02 UTC 版）→本轮直核 785，约8小时 +344、pace 过 B档 300 线；与 freefall 同为 Skydive 替代，生态簇候选；fork 率约 17.3% 健康；创建 2026-12-14；待下轮二次确认 · 上手：跨平台桌面应用，配模型 key，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 78分] erkamyaman/sleepytoken — 趁你睡觉花掉剩余 AI token，把笔记里的想法推进成活</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-16.html</link>
+<guid isPermaLink="false">repo-radar-20261216-07</guid>
+<pubDate>Tue, 15 Dec 2026 22:10:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>1810★ · 24h +261（基线核实，1,549→1,810）；P1待确认未确认：AF44→本轮 +42/约4小时 pace 约 +240/日回落至 300 线下 · 上手：接入已有 AI 订阅与笔记，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 80分] magnitudedev/magnitude — 开源推理引擎：模型分摊到 GPU/RAM/SSD，跑在日常 Mac/PC</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-16.html</link>
+<guid isPermaLink="false">repo-radar-20261216-08</guid>
+<pubDate>Tue, 15 Dec 2026 22:10:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>20447★ · 24h +867（基线核实）；P1已确认 · 上手：下载安装，文档齐全，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 76分] ersinkoc/phonebox — 把旧安卓手机变成可定制桌面面板与触控控制台，控制 Windows/Linux/macOS</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-16.html</link>
+<guid isPermaLink="false">repo-radar-20261216-09</guid>
+<pubDate>Tue, 15 Dec 2026 22:10:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>16892★ · 24h +421（基线核实，16,471→16,892）；P1待确认未确认：AF44→本轮 +74/约4小时 pace 约 +423/日 &lt; C档 500 线 · 上手：旧安卓手机 + 桌面端配对，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 74分] 51bodila/all-uncensored-ai — 24h +365，P1已确认</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-16.html</link>
+<guid isPermaLink="false">repo-radar-new-20261216-04</guid>
+<pubDate>Tue, 15 Dec 2026 22:10:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>24h +365，P1已确认</description>
+</item>
 <item>
 <title>[GitHub雷达 91分] wrong-nebula/sculta — 1.2 MB 纯 Rust 3D 建模引擎，供 AI agent 调用：B-rep 建模 + CLI + …</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-15.html</link>
@@ -318,94 +406,6 @@
 <pubDate>Fri, 11 Dec 2026 22:10:00 +0000</pubDate>
 <category>GitHub早期爆款</category>
 <description>2567★ · 24h +1,300（基线核实，1,267→2,567）；AF28 2,466→本轮 +101/约4h，速率回落；fork 率约 3.5% 偏低；P1已确认；创建 2026-12-08 · 上手：官方仓库，克隆即用，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 81分] Misakago/langcore-live2d-studio — 零 SDK WebGL2 Live2D 工作室：Nano Banana 3 分部件…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-12.html</link>
-<guid isPermaLink="false">repo-radar-20261212-05</guid>
-<pubDate>Fri, 11 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>2601★ · 24h +1,032（基线核实，1,569→2,601）；ossradar 当日第 5 位 +749；AF28 2,555→本轮 +46/约4h，明显减速；P1已确认；创建 2026-12-09 · 上手：浏览器打开即用，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 89分] magnitudedev/magnitude — 开源推理引擎：模型分摊到 GPU/RAM/SSD，跑在日常 Mac/PC</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-12.html</link>
-<guid isPermaLink="false">repo-radar-20261212-06</guid>
-<pubDate>Fri, 11 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>17502★ · 24h +1,192（基线核实）；P1已确认；创建 2026-06-12，老仓复活 · 上手：下载安装，文档齐全，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 90分] wrong-nebula/sculta — 1.2 MB 纯 Rust 3D 建模引擎，供 AI agent 调用：B-rep 建模 + CLI + …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-12.html</link>
-<guid isPermaLink="false">repo-radar-20261212-07</guid>
-<pubDate>Fri, 11 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>18406★ · 24h +1,061（基线核实）；ossradar 当日第 6 位 +590；P1已确认；创建 2026-12-02 · 上手：cargo 安装或下载预编译包，MCP 一键接入 agent，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 92分] microsoft/FreeHand — 微软官方 agent harness：一个 bash 工具 + 约 200 词提示词，决策权交给模型自己管理…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-12.html</link>
-<guid isPermaLink="false">repo-radar-20261212-08</guid>
-<pubDate>Fri, 11 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>10446★ · 24h +682（基线核实），破 10,000；ossradar 当日第 12 位 +410；P1已确认；创建 2026-11-17 · 上手：克隆即用，Python 环境，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 86分] PurpleDoubleD/locally-uncensored — 桌面一体本地 AI 工作室：聊天、图片与视频生成、编码 agent，全本地运行</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-12.html</link>
-<guid isPermaLink="false">repo-radar-20261212-09</guid>
-<pubDate>Fri, 11 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>7972★ · 24h +723（基线核实）；创建 2026-03-24 · 上手：下载安装包，Windows/Linux 一键运行，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 78分] anshpay/simbox — Linux 上零虚拟机跑未修改 ARM64 iOS/iPadOS 模拟器</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-12.html</link>
-<guid isPermaLink="false">repo-radar-new-20261212-04</guid>
-<pubDate>Fri, 11 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>Linux 上零虚拟机跑未修改 ARM64 iOS/iPadOS 模拟器</description>
-</item>
-<item>
-<title>[GitHub雷达 78分] tiann/iDroid — 在安卓手机上原生跑未修改的 iOS 用户空间，直达主屏幕，无需 root 与 CPU 模拟</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-11.html</link>
-<guid isPermaLink="false">repo-radar-20261211-00</guid>
-<pubDate>Thu, 10 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>4602★ · AF22 分片 2,205 → 本轮 4,602，约16h +2,397；AF24 4,267 → 本轮 +335/约4h，速率回落（+145/h → +84/h）；P1已确认；创建 2026-12-09 · 上手：需 8GB 内存 + 50GB 空间，仅特定机型/固件，WIP，门槛高</description>
-</item>
-<item>
-<title>[GitHub雷达 89分] ccch1mneyyy/dsh-Go — DeepSeek Harness 装进口袋：手机本机运行 dsh，也能遥控电脑</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-11.html</link>
-<guid isPermaLink="false">repo-radar-20261211-01</guid>
-<pubDate>Thu, 10 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>44009★ · AF21 41,819 → 本轮 44,009，约22h +2,190（约 +100/h）；DT07 39,600 → 本轮 +4,409，pace 约 +1,080/日；P1已确认；ossradar 当日第 3 位 +923 · 上手：手机安装 APK 或 Go 编译，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 89分] magnitudedev/magnitude — 开源推理引擎：模型分摊到 GPU/RAM/SSD，跑在日常 Mac/PC</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-11.html</link>
-<guid isPermaLink="false">repo-radar-20261211-02</guid>
-<pubDate>Thu, 10 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>16310★ · 24h +1,646（基线核实）；Trending 本版第 2 位；P1已确认；创建 2026-06-12，老仓复活 · 上手：下载安装，文档齐全，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 90分] wrong-nebula/sculta — 1.2 MB 纯 Rust 3D 建模引擎，供 AI agent 调用：B-rep 建模 + CLI + …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-11.html</link>
-<guid isPermaLink="false">repo-radar-20261211-03</guid>
-<pubDate>Thu, 10 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>17345★ · 24h +1,618（基线核实）；ossradar 当日第 1 位 +1.2k；P1已确认；创建 2026-12-02 · 上手：cargo 安装或下载预编译包，MCP 一键接入 agent，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 88分] HKUDS/Game-Anything — 边玩游戏边学任何东西：游戏化学习 + agentic 强化学习环境</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-11.html</link>
-<guid isPermaLink="false">repo-radar-20261211-04</guid>
-<pubDate>Thu, 10 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>5743★ · 24h +1,148（基线核实），破 5,000 总星；ossradar 当日第 4 位 +897；P1已确认；创建 2026-12-06 · 上手：JavaScript，npm 安装，门槛低</description>
 </item>
 </channel>
 </rss>

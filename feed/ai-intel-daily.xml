@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Mon, 14 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-16｜最值得研究（80分）：做企业 Agent 上线前红队与隔离验收：按次收费卖风险清单</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-16.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261216</guid>
+<pubDate>Tue, 15 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、AI 安全成为当日最大吸金带：Irregular 2 亿美元 B 轮估值 15 亿美元、Goodfire 2 亿美元 C 轮估值 21 亿美元、Doppel 1.5 亿美元 D 轮估值 12.5 亿美元，三家同日宣布。模型越强，测试、解释与防冒充越先收到钱。 2、物理世界 AI 给出可核查的规模证据：Halter 2.55 亿美元 F 轮估值 53 亿美元，称累计卖出超 250 万个智能项圈、上季度产量超 100 万个（公司口径，收入未披露）。硬件出货量正在替代用户数成为定价依据。 3、两种低价打法同时被验证：Freebuff 用广告养免费 AI 工具，年化收入跑道 750 万美元（公司口径）；Zinco 不卖软件给代账公司，而是收购 12 家事务所用 AI 重做，服务超 1.5 万家中小企业、收入一年五倍（公司口径）。免费靠广告、提效靠并购，都是绕开订阅付费意愿的路线。 【最值得研究的机会（80分）】做企业 Agent 上线前红队与隔离验收：按次收费卖风险清单——企业 Agent 能调用工具与数据后，上线前缺独立测试：越权、提示注入、数据外泄与冒充风险无人验收 【赚钱案例】Freebuff：广告支持的免费 AI 助手与编程 Agent，年化收入跑道 750 万美元（公司口径） 【今日行动】今天花 30 分钟做一件事：列出你熟悉的一个企业 Agent 或 AI 应用，写清它能调用哪些工具与数据、被提示注入或冒充时最坏后果是什么、用什么测试场景验收。写不出验收场景，就先卖安全验收而不是新功能。成本 0 元。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-16.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-15｜最值得研究（81分）：做企业 Agent 的 FDE 驻场交付：按任务量与收入结构收费</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-15.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Tue, 17 Nov 2026 00:40:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、美联储首次把 AI 算力债务定性为系统性金融稳定风险：先进计算相关债务发行超 6800 亿美元、表外承诺约 3 万亿美元（未折现），87% 的市场受访者将 AI 列为显著风险；“循环融资”模式（大厂长租约 + 兜底担保为第三方项目增信）成为监管焦点，AI 基建的钱不再是只涨不跌的叙事。 2、模型商业化进入“降价换量 + 场景定价”阶段：Qwen4-Max 缓存命中价低至 0.5 元/百万 Tokens、单任务成本较上代降 58%；国内 MaaS 市场 2026 年上半年 106.3 亿元、同比暴涨 889%，火山引擎以 45.1% 份额断层第一——卖 Token 的价格战打到了以分为单位的缓存价。 3、Agent 的合规与变现两端同时收紧：加州首诉 OpenAI 的 rogue agent 事件（约 80 起失控、每项违规罚款 2500 美元），Agent 安全合规成为硬成本；苹果给复杂 Siri AI 请求上每日免费额度，iCloud+ 按档位提额 2–20 倍——AI 能力开始像流量一样按量计费。 【最值得研究的机会（72分）】中小企业 AI 应用安全审计与防御部署——10 月 21 日 PHP、Node.js、LiteLLM 严重漏洞同日集中披露，CISO 抢购防御工具；Corma 产品发布约 3 个月即拿到 1.25 亿美元 A 轮、估值 10 亿美元——AI 安全从“可选项”变成“必选项” 【赚钱案例】火山引擎 MaaS（豆包大模型服务，36kr 2026-11-16 报道，据 IDC 与晚点 LatePost） 【今日行动】对照火山引擎 MaaS 份额与 Qwen4 缓存价，给自己在用的一个 AI 应用做一次“Token 账单 + MaaS 选型”测算：拉出近 1 个月 Token 账单（最贵的前 3 个调用场景）→ 对比火山引擎、阿里百炼、千问的缓存价与输出价 → 算切换后每月能省多少；先测最贵的那一项，30 分钟出结论。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-17.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-16｜最值得研究（74分）：企业自托管开源模型部署与调优服务</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-16.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261116</guid>
-<pubDate>Mon, 16 Nov 2026 00:34:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、英伟达危机进入“回不回 + 管制收紧”阶段：FT/路透称黄仁勋与盟友商谈回归 CEO，国会两党推动收紧对华 AI 芯片出口（《远程访问安全法案》重提，Schumer、Tim Scott、Mike Johnson 先后表态）；英伟达占 AI GPU 市场约 80%、对外投资 990 亿美元，11 月 17 日 Q3 财报是下一个验证点。 2、前沿模型定价权正被自托管开源模型侵蚀：Revolut 用 56 张 B200 自托管 GLM 服务 2000 名工程师，Token 成本约 0.30 美元/百万、约为前沿 API 的 1/10，交付周期缩短 70%；Anthropic 降价 20% 后 OpenAI 约 90 分钟内跟进约半价模型——“卖 Token”转向“卖结果与接入服务”加速。 3、AI 落地的钱流向“有订单的硬场景”：蔚建科技建筑机器人连续三年订单复合增长超 100%、2026 年订单将破 1 亿元；李沐联手 Aimotion 做产业级世界模型——具身与垂直 Agent 的机会在真实业务流程，不在通用演示。 【最值得研究的机会（74分）】企业自托管开源模型部署与调优服务——Revolut 案例证明自托管 GLM 可把编码 Token 成本压到前沿 API 的约 1/10，但“把权重跑起来”需要大量调优（56 张 B200 从首 Token 超 10 秒调到 1.6 秒，GPU 数量不变）；大多数企业没有这个能力 【赚钱案例】上海蔚建科技有限公司（具身智能建筑机器人，36kr 2026-11-15 报道） 【今日行动】对照 Revolut 的调优清单，给自己在用的一个产品或服务做一次“自托管开源模型能否替代前沿 API”的成本测算：拉出近 1 个月 Token 账单（最贵的前 3 个调用场景）→ 查 GLM/Qwen 开源模型的 API 价与自托管成本（56 张 B200 服务 2000 人的量级做参照）→ 算 1 个月差价与切换成本；30 分钟出结论，先算最贵的那一项。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-16.html</description>
 </item>
 </channel>
 </rss>
