@@ -1,0 +1,398 @@
+{
+ "title": "AI 内容雷达",
+ "tagline": "海外先火的 AI 视频格式，国内还没火之前先看到：每天找一个值得低成本试的拍法。",
+ "date": "2026-12-17",
+ "generated_at_cst": "2026-12-17 06:30",
+ "formats": [
+  {
+   "name": "被派去买热狗 / Sent for a Hotdog",
+   "format_en": "Sent for a Hotdog",
+   "score": 89,
+   "scores": {
+    "heat": 37,
+    "ease": 27,
+    "novelty": 25
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "今日新上榜直接登顶第 1：35 个账号、AI 占比 100%、最火一支约 81 万播放，12-15 才首次出现，窗口最开。雪地球场上被一句话支走、目瞪口呆冲出画面的反差无文化门槛；本土化切口：被派去买奶茶/取快递/接娃的“支走”瞬间。标注 AI 生成，勿冒充真实赛事画面。",
+   "overseas_heat": "TrendTemplate 2026-12-16：第 1 名（新上榜），24 小时内 35 个账号发 AI 版、合计约 46.9 万播放，AI 占比 100%，状态 New；最火一支约 81 万播放。",
+   "overseas_first_seen": "2026-12-15（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-17.json 为准，05:00 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外 12-15 出现、今日登顶，国内热榜暂未出现；格式仅两天，窗口正开",
+   "recipe": {
+    "effect": "你在雪地球场上目瞪口呆，被派去买热狗后转身狂奔冲出画面",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片；奔跑动作易糊，需重抽）"
+   }
+  },
+  {
+   "name": "冰蓝雪花自拍 / Icy Blue Snowflake",
+   "format_en": "Icy Blue Snowflake",
+   "score": 86,
+   "scores": {
+    "heat": 34,
+    "ease": 28,
+    "novelty": 24
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "今日新上榜第 16，但配套声音单日新增约 1.46 万条使用，是全榜声音增速最高的一档；videosi 今日亦新收录 Blue Snowflake Portrait（11-26 起势）。黑白画面只留冰蓝毛衣的色彩、掌心吹出雪花，冬季氛围拉满且一张自拍即可；本土化切口：初雪/圣诞/跨年自拍。国内正入冬，时令窗口好。",
+   "overseas_heat": "TrendTemplate 2026-12-16：第 16 名（新上榜），24 小时内 13 个账号、AI 占比 100%，最火一支约 3.2 万播放，配套声音单日约 1.46 万条新增使用；videosi 2026-12-16 新收录同格式，记 11-26 起势。",
+   "overseas_first_seen": "2026-11-26（TikTok；videosi）／AI 版 2026-12-16 上榜",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-17.json 为准，05:00 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外 11 月底起势、声音今日爆发，国内热榜暂未出现",
+   "recipe": {
+    "effect": "黑白画面中只留冰蓝毛衣的色彩，你对着掌心吹出闪亮雪花，雪花纷飞",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站",
+    "length": "6–10 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片）"
+   }
+  },
+  {
+   "name": "全场影院为你疯狂 / Theater Going Insane",
+   "format_en": "Theater Going Insane",
+   "score": 85,
+   "scores": {
+    "heat": 36,
+    "ease": 27,
+    "novelty": 22
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "昨日登顶、今日第 3 转 Peaking：31 个账号（昨日 43），热度仍在但增速放缓，窗口开始收窄，要试就这两天。本土化切口：自己的照片/宠物/画作登上影院大银幕、全场起立尖叫。标注 AI 生成，勿冒充真实影院事件。",
+   "overseas_heat": "TrendTemplate 2026-12-16：第 3 名（昨日第 1），24 小时内 31 个账号、AI 占比 96%，状态 Peaking；最火一支约 79.2 万播放。指南页记绿幕原素材 12-08、照片版 12-12 首支破百万。",
+   "overseas_first_seen": "2026-12-08（TikTok 绿幕原素材；指南页）／AI 版 2026-12-15 上榜",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-17.json 为准，05:00 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外 12-08 起势、昨日登顶今日转 Peaking，国内热榜暂未出现；窗口收窄中",
+   "recipe": {
+    "effect": "一张照片填满影院巨幕，满场观众尖叫起立挥手、有人冲下过道",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站",
+    "length": "10–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片；人群动作易糊，需重抽）"
+   }
+  },
+  {
+   "name": "把旧我留在 2026 / Leaving My Old Self In 2026",
+   "format_en": "Leaving My Old Self In 2026",
+   "score": 84,
+   "scores": {
+    "heat": 35,
+    "ease": 27,
+    "novelty": 22
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "昨日第 10、今日升至第 4：28 个账号（昨日 22）、状态 Peaking，跨年情绪格式进入加速段。新我烧桥、旧我挥手告别的仪式感正对国内年末总结潮；本土化切口：“把加班的我留在 2026”。越靠近跨年越热，但也越容易撞模板，宜早发。",
+   "overseas_heat": "TrendTemplate 2026-12-16：第 4 名（昨日第 10），24 小时内 28 个账号、AI 占比 71%，状态 Peaking；最火一支约 47 万播放，配套声音单日约 732 条新增。",
+   "overseas_first_seen": "2026-12-10（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-17.json 为准，05:00 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外 12-10 出现、今日升至第 4，国内热榜暂未出现；跨年前窗口",
+   "recipe": {
+    "effect": "你点燃雾气弥漫的桥走过去，旧我在桥那头挥手告别",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片）"
+   }
+  },
+  {
+   "name": "告别 2026 迎接 2027 / Goodbye 2026 Welcome 2027",
+   "format_en": "Goodbye 2026 Welcome 2027",
+   "score": 83,
+   "scores": {
+    "heat": 36,
+    "ease": 27,
+    "novelty": 20
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "昨日第 7、今日第 5：27 个账号（昨日 25），最火一支约 2,560 万播放为全榜最高，跨年倒计时格式的存量热度已验证。国内年末总结氛围正浓、热榜未见同类模板；与“把旧我留在 2026”二选一即可，避免同质。注意火焰特效标注 AI 生成。",
+   "overseas_heat": "TrendTemplate 2026-12-16：第 5 名（昨日第 7），24 小时内 27 个账号、合计约 110 万播放，AI 占比 94%，状态 Peaking；最火一支约 2,560 万播放，配套声音单日约 1,300 条新增。",
+   "overseas_first_seen": "2026-11-05（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-17.json 为准，05:00 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外 11 月出现、跨年前持续走高，国内热榜暂未出现",
+   "recipe": {
+    "effect": "你点燃巨型 2026 数字，从火焰中走出，2027 以烟火形式浮现",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片）"
+   }
+  },
+  {
+   "name": "我要汉堡宠物 / I Want A Hamburger Pet",
+   "format_en": "I Want A Hamburger Pet",
+   "score": 82,
+   "scores": {
+    "heat": 34,
+    "ease": 26,
+    "novelty": 22
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "昨日第 15、今日升至第 10 并转 Rising：23 个账号（昨日 14）、24 小时合计约 54 万播放，配套声音单日约 5,800 条新增，为全榜第二高。宠物点餐的拟人笑点无门槛；本土化切口：自家猫狗在柜台点奶茶/烧烤。需宠物照片两张以内，成本低。",
+   "overseas_heat": "TrendTemplate 2026-12-16：第 10 名（昨日第 15），24 小时内 23 个账号、合计约 54.1 万播放，AI 占比 66%，状态 Rising；最火一支约 55.1 万播放，配套声音单日约 5,800 条新增。",
+   "overseas_first_seen": "2026-12-16（TikTok AI 版；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-17.json 为准，05:00 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外今日 AI 版集中上榜并转 Rising，国内热榜暂未出现",
+   "recipe": {
+    "effect": "你的宠物站在柜台前一本正经点餐，店员递上汉堡",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（宠物照片；口型与爪子动作需重抽）"
+   }
+  },
+  {
+   "name": "猫咪剁肉舞 / Cat Chopping Meat",
+   "format_en": "Cat Chopping Meat",
+   "score": 80,
+   "scores": {
+    "heat": 30,
+    "ease": 27,
+    "novelty": 23
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "videosi 今日新收录（12-09 起势）：一只猫在厨房按节奏剁肉、另一只猫偷偷跟着律动，厨师抬头立刻装没事。双猫反差是现成的宠物号素材，国内热榜未见；本土化切口：自家猫+“深夜食堂”文案。海外账号数未核实，热度分保守给。",
+   "overseas_heat": "videosi 2026-12-16 新收录：12-09 起势，状态 Just starting，需 2 张宠物照片；TrendTemplate 今日榜未收录，账号数与播放量未核实。",
+   "overseas_first_seen": "2026-12-09（TikTok；videosi）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-17.json 为准，05:00 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外 12-09 起势、今日被收录，国内热榜暂未出现",
+   "recipe": {
+    "effect": "一只猫在厨房按节奏剁肉，另一只猫偷偷跟着律动，厨师抬头立刻装没事",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（两张宠物照片；双猫同框易串脸）"
+   }
+  },
+  {
+   "name": "迷你三轮撞树 / Tricycle Crashes Into A Tree",
+   "format_en": "Tricycle Crashes Into A Tree",
+   "score": 78,
+   "scores": {
+    "heat": 34,
+    "ease": 27,
+    "novelty": 17
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "昨日第 4、今日第 6 转 Peaking：27 个账号（昨日 29），增速见顶。成人骑儿童三轮飞跃比耶撞树的肢体笑点仍可试，但窗口已过最开阶段，优先级低于今日新上榜两条。标注 AI 生成、勿模仿真实危险骑行。",
+   "overseas_heat": "TrendTemplate 2026-12-16：第 6 名（昨日第 4），24 小时内 27 个账号、AI 占比 100%，状态 Peaking；最火一支约 25.9 万播放。指南页记该梗 11 月已在 TikTok 以教学帖传播、单支破百万。",
+   "overseas_first_seen": "2026-11-08 前后（TikTok 教学帖；指南页）／AI 版 2026-12-15 上榜",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-17.json 为准，05:00 晨间快照 100 条复核一致）；抖音今日热搜 49 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外 11 月起势、昨日集中上榜今日转 Peaking，国内热榜暂未出现；窗口收窄",
+   "recipe": {
+    "effect": "成人蜷在迷你三轮上冲下土坡，腾空比耶后撞上大树滑落",
+    "tool": "Seedance 2.5 / Kling 3.0；或模板站",
+    "length": "4–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片；撞击瞬间易变形）"
+   }
+  }
+ ],
+ "aihot_signals": [
+  {
+   "date": "2026-12-17",
+   "item": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
+   "signal": "新模型信号：12-16 15:00 发布，可在 Muse 应用内或经 Agent 与 API 使用，视频定价 $0.08/秒、图像 $0.01/张。按 10 秒一条约 $0.8，低于多数模板站单条价，本期配方工具栏可把 Muse Video 2 列为候选，实际可用性与国内访问未核实。",
+   "source": "https://aihot.news/items/lfc8mef83mg3h5azkg983pf1g"
+  },
+  {
+   "date": "2026-12-17",
+   "item": "Google 发布 Gemini Live 1 与全双工模型 Duplex 1（当前热点第 9）",
+   "signal": "新模型信号：实时音频视频对话模型，70+ 语言、2000+ 预设声音（12-17 04:00 发布）。对口型/合唱类格式的配音环节是潜在降本项，与视频生成本身无直接关系。",
+   "source": "https://aihot.news/items/au5oijc16fue2ullwb7olq9b3"
+  },
+  {
+   "date": "2026-12-17",
+   "item": "Lyria 4 热度延续（当前热点第 3）；抖音 Seedance 条目上热搜",
+   "signal": "模型侧观察：Lyria 4 昨日已记入信号、今日仍居热点第 3（6 个信源，最新进展 12-16 23:27）；国内侧抖音热搜 #10《许宏宇用Seedance创作AI短片》、#7《豆包工作日活突破1200万》，模型与工具名本身进入国内热搜，格式搬运的认知门槛在下降。",
+   "source": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd"
+  }
+ ],
+ "domestic_today": {
+  "bilibili_ai": "Bilibili 今日前 50（05:00 快照，100 条复核）：#6《悟空：我留下的证据【AI全民制作人】》（5,586,336 播放，昨日 #4 降 2 位）；#24【自制ai动画】聊斋系列之《陆判》（下）（1,553,147 播放，昨日 #35 升 11 位）；#28《我的乐队不可能那么二次元！【AI全民制作人】》（1,036,945 播放，昨日 #17 降 11 位）；#37《她每天都来杀我【AI全民制作人】》（1,600,500 播放，新进前 50）。晨间快照 100 条内另见 #75《洗洗洗，怎么都洗不完吗？【AI全民制作人】》、#77《珠海航展 世界巡演【AI音乐】》、#92《你不是外国AI吗？》。本期 8 个格式今日均未进前 50。",
+  "douyin_ai": "抖音今日热搜 49 条（官方公开 API）：AI 条目 2 条——#7《豆包工作日活突破1200万》（热度约 864.1 万）、#10《许宏宇用Seedance创作AI短片》（热度约 813.2 万），均为新进；昨日 #39《GPT6.3到底进化在哪》今日已退出。其余以体育与年度回顾为主。",
+  "note": "与昨日对比（TrendTemplate 12-16 版）：8 个新上榜（Sent for a Hotdog 直接登顶第 1、35 个账号；Mija Regalame Un Besito 第 2、34 个账号，内容未核实未入选；Filoso De Kane Rodriguez 第 11、21 个账号；Icy Blue Snowflake 第 16、13 个账号但声音单日约 1.46 万条；Boom Clap Cannon 第 17 回榜、12 个账号；One Day I Will Be Just a Memory 第 18、9 个账号；Car Transition 第 19、8 个账号、Cooling；Happywan 第 21 回榜、6 个账号）；Theater Going Insane 跌至第 3 并转 Peaking（31 个账号）；Leaving My Old Self In 2026 升至第 4（28 个账号）；Goodbye 2026 Welcome 2027 第 5（27 个账号、最火一支约 2,560 万播放）；Tricycle Crashes Into A Tree 第 6（27 个账号、Peaking）；Pimpwalk Entrance 第 7（27 个账号）；I Want A Hamburger Pet 升至第 10 并转 Rising（23 个账号）；Rainbow Breath 第 12（20 个账号）；Dancing With Santa 第 22（5 个账号）。跌入降温榜：La Bamba New York Subway（昨日第 2，今日仅 2 个账号）、Fattmack Album Cover、Migos Dance、Mambo Lupita、Fullychop Takis。videosi 更新至 12-16 版，新收录 Blue Snowflake Portrait、Christmas Ice Queen、Cat Chopping Meat、Cat Transition。轮换出本期：地铁合唱 La Bamba（降温榜）、大佬步入场（第 7）、彩虹呼吸（第 12）、和圣诞老人红毯共舞（第 22）。"
+ },
+ "backtest": {
+  "conclusion": "按格式级滞后约 4–5 周算，10 月初海外起势的 CCTV 历史 / 灵异版，本应在 11 月初就进入国内观察池；本雷达若当时已运行，武松打虎可提前约 1 个月进入“值得低成本试”名单，而不是等国内报道后再追。",
+  "note": "用户原说法“一个多月前在海外就开始火了”在格式层面成立：AI CCTV 格式 2025 年 7 月动物版已火，2026 年 10 月初历史 / 灵异版在海外起势；但武松打虎这一条本身海外出现（11-07）只比国内报道（11-09）早约 2 天。机会不在跟拍同一条，而在格式刚在海外起势时就搬运与本土化。",
+  "timeline": [
+   {
+    "date": "2025-07",
+    "event": "AI CCTV 动物版（兔子蹦床）TikTok 爆火，格式起源（KreatorFlow 指南）"
+   },
+   {
+    "date": "2026-10-07",
+    "event": "“CCTV AI Trend”教学贴发布（IG @naise_ai，Seedance 2.5 / Flow 工作流）"
+   },
+   {
+    "date": "2026-10-13",
+    "event": "特朗普与老虎 AI 视频（Truth Social @realDonaldTrump）"
+   },
+   {
+    "date": "2026-10-19",
+    "event": "约克郡老虎袭击疑似 AI 造假事件发酵"
+   },
+   {
+    "date": "2026-10-21",
+    "event": "多机位深夜 CCTV 灵异合集（IG，画面时间戳 10-21）"
+   },
+   {
+    "date": "2026-11-07",
+    "event": "武松打虎“CAM 05 景阳冈”剪辑出现在海外 FB / IG（检索到的最早海外帖）"
+   },
+   {
+    "date": "2026-11-09",
+    "event": "半月谈、新京报集中报道“古早监控”走红，国内出圈"
+   },
+   {
+    "date": "2026-11-10",
+    "event": "封面评论等持续跟进，讨论真假边界"
+   }
+  ],
+  "title": "武松打虎回测：格式级滞后约 4–5 周，单条滞后约 2 天"
+ },
+ "indie_sites": [
+  {
+   "domain": "g-mos.com",
+   "name": "G-MOS",
+   "category": "AI 图片与设计",
+   "industry": "营销与获客",
+   "what": "给电商卖家的广告素材自动化：把商品 feed 字段（图、价、折扣、促销期）绑到模板上，批量生成并自动更新广告图，再以 XML feed 分发到 Meta、TikTok、Pinterest 等平台。分类按付费点是素材生产、行业按服务电商广告主定。",
+   "maker": "G-MOS 团队（Maker：Nadiia Prokofieva、Daryna Radiichuk，Product Hunt 发布帖自述）",
+   "viral_channel": "Product Hunt 日榜",
+   "viral_date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "traction": "Product Hunt 2026-12-16 日榜第 1；域名 g-mos.com 今日打开返回 200；案例数字（Calzedonia Meta 广告收入 +214%、Goodwine 收入翻倍）为发布帖自述，未独立核实",
+   "verification": "创始人自述",
+   "pricing": "Product Hunt 标 Free Options；站内付费档位未核实",
+   "model": "免费增值",
+   "verdict": "观望",
+   "verdict_note": "日榜第 1 证据实、域名可打开，feed 驱动素材自动更新是真痛点；但增长案例均为自述、付费档位未核实，且并非新公司（产品页 11-19 已建）。可学的是“模板绑数据字段、促销自动上下线”的产品形态，国内电商素材工具可对照。",
+   "sources": [
+    "https://www.producthunt.com/leaderboard/daily/2026/12/16/all",
+    "https://www.producthunt.com/products/g-mos",
+    "https://g-mos.com/"
+   ]
+  }
+ ],
+ "indie_seed": [],
+ "method": {
+  "domestic_check": "国内状态以当日 repo 热榜 data/<date>.json 快照为准；“未见”指当日热榜前 50 未见，不等于国内从未出现过。",
+  "overseas_check": "海外热度来自公开指南、检索结果与平台公开帖的二手汇总；未直接读取 TikTok / Instagram 趋势页（需登录或地区限制），未编造任何播放量。本期工具侧更正（沿用 11-25）：多家 11 月指南一致转述 OpenAI 帮助中心——Sora 网页与 App 已于 2026-04-26 停服，API 于 2026-09-24 关闭；各格式配方以 Veo 3.1 / Kling 3.0 / Seedance 2.5 为主。",
+  "scoring": "三维度：海外热度 40 / 复刻容易度 30 / 新颖度 30；评分是主观判断，依据写在每条理由里，不是真实市场统计数字。",
+  "verdicts": [
+   "值得低成本试：海外已验证、国内热榜未见、单条成本低",
+   "观望：已传入正热但成本高，或本土化风险大",
+   "已传入别追了：国内已爆，跟拍同一条无窗口（模板可迁移）"
+  ]
+ },
+ "channel_health": {
+  "Bilibili / 抖音热榜（repo data）": "正常：data/2026-12-17.json（Bilibili 50，05:00 快照；抖音 49 条，官方公开 API，AI 条目 #7 豆包日活、#10 Seedance 短片）；晨间快照 100 条复核，AI 条目一致（晨间另见 #75、#77、#92）",
+  "Bilibili 晨间快照（shared-snapshots）": "采用：bilibili-popular-morning.json（05:00 CST 快照，100 条，出刊时约 90 分钟内）；与 repo 热榜 AI 条目一致",
+  "GitHub 共享快照（shared-snapshots）": "正常：github-pool-snapshot.json 抓取于 06:05 CST，出刊时 <90 分钟；池内以代码仓库为主、无独立站域名，未入表",
+  "Hacker News 前页": "正常：前页 ≥300 分条目中无 AI 独立站（Anna's Archive 1,620 分、Gemini Titanium 587 分、Opensky 365 分等均为新闻/开源项目），未入表",
+  "Product Hunt 日榜": "正常（browser.open 读取）：12-16 日榜；第 1 G-MOS 入表；第 4 SparrowCRM、第 7 Gleap 2、第 8 Cra 等未入表（本期只取第 1，避免凑数）",
+  "V2EX 分享创造": "失败：/go/creative curl 返回 200 但未解析出帖子列表（20KB 正文，0 个 topic-link），连续第二十二日未从 V2EX 猎取",
+  "videosi.io/trending": "正常（browser.open 读取）：更新至 12-16 版，新收录 Blue Snowflake Portrait、Christmas Ice Queen、Cat Chopping Meat、Cat Transition；Cat Chopping Meat 入选本期格式",
+  "TrendTemplate": "正常（browser.open 读取）：2026-12-16 版已定榜；Sent for a Hotdog 新上榜登顶第 1、Mija Regalame Un Besito 新上榜第 2、Theater Going Insane 跌至第 3；La Bamba New York Subway 等跌入降温榜",
+  "日报 REST（/api/v1/agent*）": "正常：/api/v1/agent/latest 200（过去 24 小时 20 条，以 Muse Video 2、Gemini Live 1 为主）；精选·产品 24 小时 4 条；当前热点 Top 10：Gemini Titanium 第 1、Skydive 第 2、Lyria 4 第 3、Gemini Live 1 第 9；curl 需加 --compressed，否则 406 compression required",
+  "日报 RSS（feed.xml / feed/daily.xml）": "未拉取：本期以 REST 为准"
+ },
+ "sources": [
+  "日报最新 24 小时（/api/v1/agent/latest，2026-12-17 核实；20 条，以 Muse Video 2、Gemini Live 1 为主）",
+  "当前热点（/api/v1/agent/hot，2026-12-17 核实：Gemini Titanium 第 1、Skydive 第 2、Lyria 4 第 3、Gemini Live 1 第 9）",
+  "精选·产品 24 小时（/api/v1/agent/latest?category=ai-products，2026-12-17 核实：4 条）",
+  "Muse Video 2 / Muse Image 2（AIHOT item 页，2026-12-17 核实）",
+  "Gemini Live 1 / Duplex 1（AIHOT item 页，2026-12-17 核实）",
+  "repo data/2026-12-17.json（Bilibili 50，05:00 快照；抖音 49 条，官方公开 API，AI 条目 #7 豆包日活、#10 Seedance 短片；B站晨间快照 100 条复核一致）",
+  "trendtemplate.com/tiktok-ai-trends（2026-12-16 核实：Sent for a Hotdog 第 1、Mija Regalame Un Besito 第 2、Theater Going Insane 第 3、La Bamba 等跌入降温榜）",
+  "videosi.io/trending/（12-16 版，2026-12-17 核实：新收录 Blue Snowflake Portrait、Cat Chopping Meat 等）",
+  "Product Hunt 日榜 2026-12-16（G-MOS 第 1、SparrowCRM 第 4、Gleap 2 第 7；2026-12-17 读取；入表 1 站）",
+  "g-mos.com（2026-12-17 打开返回 200）",
+  "Hacker News 前页（2026-12-17 读取：无 ≥300 分的 AI 独立站新条目）",
+  "V2EX /go/creative（2026-12-17 读取：curl 返回 200 但未解析出帖子列表，连续第二十二日未从 V2EX 猎取）",
+  "GitHub 共享快照（shared-snapshots/2026-12-17/github-pool-snapshot.json，抓取于 06:05 CST；池内以代码仓库为主、无独立站域名，未入表）"
+ ]
+}
