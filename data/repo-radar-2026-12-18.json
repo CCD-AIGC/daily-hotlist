@@ -1,0 +1,703 @@
+{
+ "date": "2026-12-18",
+ "generated_at_cst": "2026-12-18 06:10",
+ "top_potential": [
+  {
+   "repo": "walidboulanouar/freefall",
+   "stars": 25399,
+   "category": "Agent/编程助手",
+   "score": 95,
+   "what": "OpenAI Skydive 的开源替代：macOS 语音+屏幕 agent，说话它就点，可换任意模型",
+   "setup": "macOS 应用，配模型 API key 即可，门槛低",
+   "basis": "P0已确认；24h +7,645（基线核实，17,754→25,399），AF52→本轮 +827/约4小时仍加速；ossradar repo of the day 24h +8.3k 佐证；创建 2026-12-15"
+  },
+  {
+   "repo": "saadkamal/opensky",
+   "stars": 4693,
+   "category": "Agent/编程助手",
+   "score": 91,
+   "what": "OpenAI Skydive 的实验性开源替代：macOS/Windows/Linux 语音或文字操控桌面",
+   "setup": "跨平台桌面应用，配模型 key，门槛低",
+   "basis": "P1已确认；24h +2,024（2,669→4,693）；ossradar 今日 +2.4k 佐证；Skydive 替代生态簇；创建 2026-12-14"
+  },
+  {
+   "repo": "lymvista/DeskDive",
+   "stars": 2184,
+   "category": "Agent/编程助手",
+   "score": 89,
+   "what": "约17 MB Rust 版 Skydive 开源替代：三平台，支持 DeepSeek/Gemini Live/Ollama 与 stdio MCP",
+   "setup": "下载二进制配模型 key，门槛低",
+   "basis": "P1已确认（AF49 报警）；24h +1,156（1,028→2,184）；ossradar 今日 +1.3k 佐证；fork 率约 11.1% 健康；创建 2026-12-15"
+  },
+  {
+   "repo": "PopostAI/popost",
+   "stars": 3646,
+   "category": "AI 视频/内容生成",
+   "score": 88,
+   "what": "贴链接复刻 TikTok/小红书等爆款视频与图文为可编辑工程，Skill 接入 20+ Agent",
+   "setup": "Skill 接入 Codex/Claude Code 等，门槛中低",
+   "basis": "P1已确认；24h +926（2,720→3,646）；ossradar 今日 +1.1k 佐证；fork 率约 9.4% 健康；创建 2026-11-19"
+  },
+  {
+   "repo": "wrong-nebula/sculta",
+   "stars": 31204,
+   "category": "MCP/协议与工具",
+   "score": 87,
+   "what": "1.2 MB 纯 Rust 3D 建模引擎，供 AI agent 调用：B-rep 建模 + CLI + MCP 服务器",
+   "setup": "cargo 安装或下载预编译包，MCP 一键接入，门槛低",
+   "basis": "P1已确认；24h +1,343（基线核实）；ossradar 今日 +1.4k 佐证；创建 2026-12-02"
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "stars": 61454,
+   "category": "Agent/编程助手",
+   "score": 86,
+   "what": "DeepSeek Harness 装进口袋：手机本机运行 dsh，也能遥控电脑",
+   "setup": "手机安装 APK 或 Go 编译，门槛低",
+   "basis": "P1已确认；24h +2,228（基线核实）；ossradar 今日 +2.4k 佐证；DeepSeek Harness 生态"
+  },
+  {
+   "repo": "SirilLM/siri-llm",
+   "stars": 1466,
+   "category": "生产力/自动化",
+   "score": 85,
+   "what": "把国行 Siri 的通用问答、画图、写作与视觉智能改接到自己的大模型，无需服务器",
+   "setup": "Surge/Loon/Quantumult X 等代理工具导入脚本，配模型 key，门槛中低",
+   "basis": "P1已确认（AF52 报警）；AF51 首核 1,077→本轮 1,466，约10小时 +389；ossradar 今日 +1.2k（估算口径）佐证；fork 率约 12.2% 健康；创建 2026-12-16"
+  },
+  {
+   "repo": "openai/plugins",
+   "stars": 11149,
+   "category": "Skills 生态",
+   "score": 84,
+   "what": "OpenAI 官方 Codex 插件集与默认 marketplace，插件带 skills/MCP",
+   "setup": "Codex 内直接启用，门槛低",
+   "basis": "P1已确认（AF49 报警）；24h +1,149（10,000→11,149）；官方组织新动态快车道"
+  },
+  {
+   "repo": "future-agi/omega",
+   "stars": 1828,
+   "category": "Agent/编程助手",
+   "score": 84,
+   "what": "长时自改进自主 Agent 团队框架，一个运行时替代编排+记忆+CLI+trace 多件套",
+   "setup": "Apache-2.0，克隆按文档部署，门槛中",
+   "basis": "P1已确认；24h +380（1,448→1,828），仍过 B档 300 线；ossradar 今日 +458 佐证；创建 2026-12-10"
+  },
+  {
+   "repo": "ACE-Music/ACE-Music-V1-Flash",
+   "stars": 3742,
+   "category": "AI 视频/内容生成",
+   "score": 82,
+   "what": "本地文本生成整首歌曲，流式生成快于播放，8GB 显存可跑",
+   "setup": "桌面安装包，约 13GB 磁盘，门槛中低",
+   "basis": "P1已确认；24h +825（2,917→3,742）；创建 2026-12-11"
+  }
+ ],
+ "fastest_24h": [
+  {
+   "repo": "walidboulanouar/freefall",
+   "stars": 25399,
+   "delta": "+7,645（约24小时，基线核实）",
+   "status": "P0已确认"
+  },
+  {
+   "repo": "stablyai/orca",
+   "stars": 191721,
+   "delta": "+3,081（约24小时，基线核实）",
+   "status": "P1已确认；D档对照"
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "stars": 61454,
+   "delta": "+2,228（约24小时，基线核实）",
+   "status": "P1已确认"
+  },
+  {
+   "repo": "saadkamal/opensky",
+   "stars": 4693,
+   "delta": "+2,024（约24小时，基线核实）",
+   "status": "P1已确认"
+  },
+  {
+   "repo": "wrong-nebula/sculta",
+   "stars": 31204,
+   "delta": "+1,343（约24小时，基线核实）",
+   "status": "P1已确认"
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "stars": 19075,
+   "delta": "+1,296（约24小时，基线核实）",
+   "status": "P1已确认；Trending 第 9 位"
+  },
+  {
+   "repo": "mattpocock/skills",
+   "stars": 350759,
+   "delta": "+1,261（约24小时，基线核实）",
+   "status": "Trending 第 1 位；D档对照"
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "stars": 72411,
+   "delta": "+1,221（约24小时，基线核实）",
+   "status": "Trending 第 2 位；D档对照"
+  },
+  {
+   "repo": "LewisOrton/tailremote",
+   "stars": 10017,
+   "delta": "+1,167（约24小时，基线核实）",
+   "status": "非 AI 主线（Tailscale 远程桌面），线索队首不立 P 线"
+  },
+  {
+   "repo": "lymvista/DeskDive",
+   "stars": 2184,
+   "delta": "+1,156（约24小时，基线核实）",
+   "status": "P1已确认（AF49）"
+  }
+ ],
+ "new_projects": [
+  {
+   "repo": "SirilLM/siri-llm",
+   "stars": 1466,
+   "created": "2026-12-16",
+   "score": 85,
+   "what": "国行 Siri 改接自己的大模型（代理脚本、无需服务器）；P1已确认（AF52），AF51 首核 1,077→1,466"
+  },
+  {
+   "repo": "xzx34/PaperDraw",
+   "stars": 602,
+   "created": "2026-12-16",
+   "score": 72,
+   "what": "Agent 绘制论文图与表格的 harness；本轮首核，AF52 分片 557→602 约4小时 +45，pace 未过 B档 300 线，线索续观"
+  },
+  {
+   "repo": "lymvista/DeskDive",
+   "stars": 2184,
+   "created": "2026-12-15",
+   "score": 89,
+   "what": "Rust 版 Skydive 替代（三平台+MCP）；P1已确认，24h +1,156"
+  },
+  {
+   "repo": "saadkamal/opensky",
+   "stars": 4693,
+   "created": "2026-12-14",
+   "score": 91,
+   "what": "Skydive 实验性开源替代（跨平台）；P1已确认，24h +2,024"
+  },
+  {
+   "repo": "nexu-io/opentv",
+   "stars": 1002,
+   "created": "2026-12-14",
+   "score": 74,
+   "what": "Higgsfield/LibTV 开源替代，200+ 短剧/漫剧模板一键复刻；本轮首核 1,002，AF52 分片 952→+50/约4小时，fork 率约 20.1% 健康，线索续观待差分确认"
+  }
+ ],
+ "revived": [
+  {
+   "repo": "stablyai/orca",
+   "stars": 191721,
+   "age": "创建于 2026-03-17",
+   "status": "24h +3,081（基线核实）"
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "stars": 21721,
+   "age": "创建于 2026-06-12",
+   "status": "24h +583（基线核实）"
+  },
+  {
+   "repo": "hindsightai/hindsight",
+   "stars": 74510,
+   "age": "创建于 2025-10-30",
+   "status": "24h +492（基线核实）"
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "stars": 25571,
+   "age": "创建于 2022-12-07",
+   "status": "24h +287（基线核实）"
+  },
+  {
+   "repo": "morluto/rea",
+   "stars": 502855,
+   "age": "创建于 2026-04-14",
+   "status": "24h +1,123（基线核实）"
+  }
+ ],
+ "trending_major": [
+  {
+   "repo": "mattpocock/skills",
+   "stars": 350759,
+   "today_gain": "第 1 位；24h +1,261（基线核实）",
+   "what": "Matt Pocock 的 .agents skills 集（D档对照）"
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "stars": 72411,
+   "today_gain": "第 2 位；24h +1,221（基线核实）",
+   "what": "Claude Code 最佳实践集，Skills 生态（D档对照）"
+  },
+  {
+   "repo": "google-gemini/gemini-skills",
+   "stars": 5900,
+   "today_gain": "第 3 位（本轮首核，无昨日基线）",
+   "what": "Gemini API/SDK 与模型/agent 交互的官方 Skills 集，Skills 生态线索待差分"
+  },
+  {
+   "repo": "danieldaeschle/rusty-teams",
+   "stars": 3033,
+   "today_gain": "第 4 位（本轮直核，昨日版 2,551）",
+   "what": "原生 Microsoft Teams 客户端，非 AI 主线"
+  },
+  {
+   "repo": "gofiber/fiber",
+   "stars": 40943,
+   "today_gain": "第 5 位；24h +301（基线核实）",
+   "what": "Go Web 框架，非 AI 主线"
+  },
+  {
+   "repo": "commaai/openpilot",
+   "stars": 65256,
+   "today_gain": "第 6 位（本轮直核，无昨日基线）",
+   "what": "机器人操作系统，升级 300+ 车型驾驶辅助，老仓对照"
+  },
+  {
+   "repo": "aquasecurity/trivy",
+   "stars": 40786,
+   "today_gain": "第 7 位；24h +334（基线核实）",
+   "what": "容器/K8s/代码漏洞与 SBOM 扫描，老仓对照"
+  },
+  {
+   "repo": "Zaneris/passenger",
+   "stars": 2143,
+   "today_gain": "第 8 位；24h +287（基线核实）",
+   "what": "C#/.NET 开源 IDE，带 AI agent 工具，非 AI 主线"
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "stars": 19075,
+   "today_gain": "第 9 位；24h +1,296（基线核实）",
+   "what": "红队自主黑客 agent；P1已确认续观"
+  },
+  {
+   "repo": "obra/superpowers",
+   "stars": 339742,
+   "today_gain": "第 10 位；24h +569（基线核实）",
+   "what": "Agentic skills 框架与开发方法论（D档对照）"
+  }
+ ],
+ "yesterday_alerts": [
+  {
+   "repo": "saadkamal/opensky",
+   "stars": 4693,
+   "follow": "P1已确认续观；24h +2,024（基线核实）"
+  },
+  {
+   "repo": "future-agi/omega",
+   "stars": 1828,
+   "follow": "P1已确认续观；24h +380（基线核实）"
+  },
+  {
+   "repo": "PopostAI/popost",
+   "stars": 3646,
+   "follow": "P1已确认续观；24h +926（基线核实）"
+  },
+  {
+   "repo": "stablyai/orca",
+   "stars": 191721,
+   "follow": "P1已确认续观；24h +3,081（基线核实）"
+  },
+  {
+   "repo": "wrong-nebula/sculta",
+   "stars": 31204,
+   "follow": "P1已确认续观；24h +1,343（基线核实）"
+  },
+  {
+   "repo": "mxhm11cr/WSM",
+   "stars": 7667,
+   "follow": "P1已确认续观；24h +75（基线核实）"
+  },
+  {
+   "repo": "BaaRai/ARTEX",
+   "stars": 45026,
+   "follow": "FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐；24h +1,068（基线核实）"
+  },
+  {
+   "repo": "janestreet/agent_skills",
+   "stars": 20216,
+   "follow": "P1已确认续观；24h +753（基线核实）"
+  },
+  {
+   "repo": "thesysdev/openui",
+   "stars": 24310,
+   "follow": "P1已确认续观；24h +120（基线核实）"
+  },
+  {
+   "repo": "openai/mcpfs",
+   "stars": 4057,
+   "follow": "P1已确认续观；24h +28（基线核实）"
+  },
+  {
+   "repo": "Infisical/infisical",
+   "stars": 34243,
+   "follow": "P1已确认续观；24h +29（基线核实）"
+  },
+  {
+   "repo": "microsoft/FreeHand",
+   "stars": 12982,
+   "follow": "P1已确认续观；24h +412（基线核实）"
+  },
+  {
+   "repo": "nvdriver/nvdriver",
+   "stars": 9319,
+   "follow": "P1已确认续观；24h +195（基线核实）"
+  },
+  {
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "stars": 7667,
+   "follow": "P1已确认续观；24h +161（基线核实）"
+  },
+  {
+   "repo": "RinDig/icm-architect",
+   "stars": 13239,
+   "follow": "P1已确认续观；24h +240（基线核实）"
+  },
+  {
+   "repo": "HKUDS/Game-Anything",
+   "stars": 8214,
+   "follow": "P1已确认续观；24h +191（基线核实）"
+  },
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "stars": 24432,
+   "follow": "P1已确认续观；24h +72（基线核实）"
+  },
+  {
+   "repo": "4lwayz/portwatch-vi",
+   "stars": 9235,
+   "follow": "P1已确认续观；24h +3（基线核实）"
+  },
+  {
+   "repo": "n8n-io/nod",
+   "stars": 7687,
+   "follow": "P1已确认续观；24h +57（基线核实）"
+  },
+  {
+   "repo": "alesha-pro/llm.asm",
+   "stars": 8844,
+   "follow": "P1已确认续观；24h +124（基线核实）"
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "stars": 19075,
+   "follow": "P1已确认续观；24h +1,296（基线核实）"
+  },
+  {
+   "repo": "xikhar/pixelcore",
+   "stars": 3142,
+   "follow": "P1已确认续观；24h +48（基线核实）"
+  },
+  {
+   "repo": "INK-Q/agy-fast",
+   "stars": 5880,
+   "follow": "P1已确认续观；24h +68（基线核实）"
+  },
+  {
+   "repo": "andrewyng/openworker",
+   "stars": 23814,
+   "follow": "P1已确认续观；24h +129（基线核实）"
+  },
+  {
+   "repo": "jesdga95/basalt",
+   "stars": 7995,
+   "follow": "P1已确认续观；24h +298（基线核实）"
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "stars": 21721,
+   "follow": "P1已确认续观；24h +583（基线核实）"
+  },
+  {
+   "repo": "flectar/mail",
+   "stars": 5022,
+   "follow": "P1已确认续观；24h +62（基线核实）"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "stars": 17266,
+   "follow": "P1已确认续观；24h +167（基线核实）"
+  },
+  {
+   "repo": "elementalsouls/Claude-BugHunter",
+   "stars": 39199,
+   "follow": "P1已确认续观；24h +235（基线核实）"
+  },
+  {
+   "repo": "lemomo-ai/lemo-opuscar",
+   "stars": 30584,
+   "follow": "P1已确认续观；24h +269（基线核实）"
+  },
+  {
+   "repo": "storytold/craft-anything",
+   "stars": 53619,
+   "follow": "P1已确认续观；24h +297（基线核实）"
+  },
+  {
+   "repo": "yetone/magpie",
+   "stars": 49878,
+   "follow": "P1已确认续观；24h +387（基线核实）"
+  },
+  {
+   "repo": "nexu-io/opengame",
+   "stars": 7115,
+   "follow": "P1已确认续观；24h +62（基线核实）"
+  },
+  {
+   "repo": "Reukix/Reloc",
+   "stars": 5576,
+   "follow": "P1已确认续观；24h +30（基线核实）"
+  },
+  {
+   "repo": "Nwflower/Reims-Go",
+   "stars": 4630,
+   "follow": "P1已确认续观；24h +88（基线核实）"
+  },
+  {
+   "repo": "gary23w/f-ck_data_brokers",
+   "stars": 10450,
+   "follow": "P1已确认续观；24h +352（基线核实）"
+  },
+  {
+   "repo": "RMvdesi/obsidian-prism",
+   "stars": 5847,
+   "follow": "P1已确认续观；24h +77（基线核实）"
+  },
+  {
+   "repo": "EL4CTEO/fast-anything",
+   "stars": 7759,
+   "follow": "P1已确认续观；24h +81（基线核实）"
+  },
+  {
+   "repo": "gokayfem/glsl-studies",
+   "stars": 2180,
+   "follow": "P1已确认续观；24h +83（基线核实）"
+  },
+  {
+   "repo": "shinyobjectz/raea",
+   "stars": 6406,
+   "follow": "P1已确认续观；24h +19（基线核实）"
+  },
+  {
+   "repo": "XinaTian/MROffice",
+   "stars": 4475,
+   "follow": "P1已确认续观；24h +5（基线核实）"
+  },
+  {
+   "repo": "sai2fast/zword",
+   "stars": 3228,
+   "follow": "P1已确认续观；24h +81（基线核实）"
+  },
+  {
+   "repo": "QwinkleTee/fastsh",
+   "stars": 2579,
+   "follow": "P1已确认续观；24h +74（基线核实）"
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "stars": 61454,
+   "follow": "P1已确认续观；24h +2,228（基线核实）"
+  },
+  {
+   "repo": "tiann/iDroid",
+   "stars": 15436,
+   "follow": "P1已确认续观；24h +725（基线核实）"
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "stars": 8013,
+   "follow": "P1已确认续观；24h +47（基线核实）"
+  },
+  {
+   "repo": "anshpay/simbox",
+   "stars": 3625,
+   "follow": "P1已确认续观；24h +54（基线核实）"
+  },
+  {
+   "repo": "heydamir/unslop",
+   "stars": 31285,
+   "follow": "P1已确认续观；24h +398（基线核实）"
+  },
+  {
+   "repo": "51bodila/all-uncensored-ai",
+   "stars": 7381,
+   "follow": "P1已确认续观；24h +228（基线核实）"
+  },
+  {
+   "repo": "Misakago/langcore-live2d-studio",
+   "stars": 3609,
+   "follow": "P1已确认续观；24h +76（基线核实）"
+  },
+  {
+   "repo": "QwenLM/Qwen-SVG",
+   "stars": 3465,
+   "follow": "P1已确认续观；24h +42（基线核实）"
+  },
+  {
+   "repo": "warpdotdev/open-factory-spec",
+   "stars": 1599,
+   "follow": "P1已确认续观；24h +121（基线核实）"
+  },
+  {
+   "repo": "ACE-Music/ACE-Music-V1-Flash",
+   "stars": 3742,
+   "follow": "P1已确认续观；24h +825（基线核实）"
+  },
+  {
+   "repo": "Gradiated/grad",
+   "stars": 1404,
+   "follow": "P1已确认续观；24h +97（基线核实）"
+  },
+  {
+   "repo": "walidboulanouar/freefall",
+   "stars": 25399,
+   "follow": "P0已确认续观；24h +7,645（基线核实）"
+  },
+  {
+   "repo": "lymvista/DeskDive",
+   "stars": 2184,
+   "follow": "P1已确认（AF49 报警）；24h +1,156（基线核实）"
+  },
+  {
+   "repo": "openai/plugins",
+   "stars": 11149,
+   "follow": "P1已确认（AF49 报警）；24h +1,149（基线核实）"
+  },
+  {
+   "repo": "SirilLM/siri-llm",
+   "stars": 1466,
+   "follow": "P1已确认（AF52 报警）；AF51 首核 1,077→本轮 1,466"
+  }
+ ],
+ "entrepreneur_top3": [
+  {
+   "repo": "walidboulanouar/freefall",
+   "stars": 25399,
+   "category": "Agent/编程助手",
+   "score": 95,
+   "what": "OpenAI Skydive 的开源替代：macOS 语音+屏幕 agent，说话它就点，可换任意模型",
+   "setup": "macOS 应用，配模型 API key 即可，门槛低",
+   "basis": "P0已确认；24h +7,645，Skydive 替代生态簇龙头"
+  },
+  {
+   "repo": "PopostAI/popost",
+   "stars": 3646,
+   "category": "AI 视频/内容生成",
+   "score": 88,
+   "what": "贴链接复刻爆款视频与图文为可编辑工程，Skill 接入 20+ Agent",
+   "setup": "Skill 接入 Codex/Claude Code 等，门槛中低",
+   "basis": "P1已确认；24h +926，内容复刻是可直接变现的格式"
+  },
+  {
+   "repo": "SirilLM/siri-llm",
+   "stars": 1466,
+   "category": "生产力/自动化",
+   "score": 85,
+   "what": "把国行 Siri 改接到自己的大模型，无需服务器",
+   "setup": "代理工具导入脚本，配模型 key，门槛中低",
+   "basis": "P1已确认（AF52）；创建 2 天到 1,466 星，中文社区传播明确，国行用户直接可用"
+  }
+ ],
+ "rea_backtest": {
+  "conclusion": "按日度数据，P2/P1 理论最早在 10-03（累计 540 星），P0 在 10-04（累计 2,962 星）。但候选发现未验证：没有任何证据表明系统能在 10-03 当天实际把它从候选池中捞出来——created 搜索必然漏掉（创建于 2026-04-14），Trending 到 10-07 才第 8 名（累计已 1.7 万星），最早可验证传播信号是 10-04 的 X @_vmlops 首发帖（当天已是 P0 级），HN 主帖 10-10 已是滞后信号。纯日度监测相对小时级快照监测晚约半天到 1 天。",
+  "daily": [
+   {
+    "cum": 414,
+    "date": "10-02",
+    "gain": 11
+   },
+   {
+    "cum": 540,
+    "date": "10-03",
+    "gain": 126
+   },
+   {
+    "cum": 2962,
+    "date": "10-04",
+    "gain": 2422
+   },
+   {
+    "cum": 6107,
+    "date": "10-05",
+    "gain": 3145
+   },
+   {
+    "cum": 10388,
+    "date": "10-06",
+    "gain": 4281
+   },
+   {
+    "cum": 17113,
+    "date": "10-07",
+    "gain": 6725
+   },
+   {
+    "cum": 30493,
+    "date": "10-08",
+    "gain": 13380
+   },
+   {
+    "cum": 53408,
+    "date": "10-09",
+    "gain": 22915
+   },
+   {
+    "cum": 78344,
+    "date": "10-10",
+    "gain": 24936
+   },
+   {
+    "cum": 118211,
+    "date": "10-11",
+    "gain": 39867
+   },
+   {
+    "cum": 172189,
+    "date": "10-12",
+    "gain": 53978
+   }
+  ],
+  "first_trigger": {
+   "p0": "2026-10-04（24h +2,422），小时级 1h≥100/6h≥150 规则在 10-04 白天发酵后数小时内即可触发，日度确认比真实小时级晚约 6–12 小时。",
+   "p1": "日度代理下与 P2 同日 10-03；真实小时级下很可能要到 10-04 白天（6h 新增随 @_vmlops 帖冲上 ≥50）才触发，比日度代理晚约 12–24 小时。",
+   "p2": "2026-10-03（24h +126，前 24h 11，11.45 倍），累计 540 星；真实小时级下 P2 很可能在 10-03 下午触发，比日度确认早约 6–12 小时。"
+  },
+  "source": "官方 Star History API（全量求和 434,921，与当前星数一致）+ 仓库详情 API + 公开搜索。换算：week 均为周日 00:00 UTC，days[0]=周日；UTC 日后 8 小时属北京时间次日，日度桶有约 ±1/3 天时区不确定性。",
+  "title": "REA 回测：2026-09-25 至 2026-10-12",
+  "trigger": "10-03 无明确公开引爆点，只有 3.2.0/3.2.1 发布（此前沉寂近 2 个月）；10-04 X @_vmlops 首发帖（315,000 浏览）；10-07/08 Replit CEO 帖 + Matthew Berman“Software is done”（2.8M 浏览）第二波放大。",
+  "warning": "2026-08-13 单日 +117 星后次日即衰减至 +8 星：单日峰值不等于趋势，需连续两日确认；P1 误报多来自单日峰值。"
+ },
+ "levels_today": {
+  "p0_new": "本版新增P0 0 个（freefall P0已确认续观，24h +7,645，未达单日 +10,000 重报线）。",
+  "p1_confirmed_new": "本版新增P1已确认 0 个（昨日至今已确认报警 3 个：AF49 lymvista/DeskDive、AF49 openai/plugins、AF52 SirilLM/siri-llm，均已发雷达专聊）。P1已确认共 59 个。",
+  "p1_pending": "P1待确认 6 个（无新增）：ersinkoc/phonebox（17,745，24h +457 <500 线，AF52→本轮 +74 pace 约 +444/日）、erkamyaman/sleepytoken（2,133，24h +117 <300 线）、icodehq/icode-dive（541，24h +38，fork 率约 4.3% 偏低）、anomalyco/tear（1,996，24h +38，fork 率约 3.2% 刷星嫌疑未解除）、facebookresearch/universal-brain（1,736，24h +26）、kajisho5/ffmpeg-skill（17,448，24h +222 <500 线）。",
+  "p2_triggered": [
+   "新增P2 0 个。P2 保持 25 个。P2 复核：Aditya1404Sal/wasmdroid（2,040，24h +156，留 P2）、atomsprout/vphone-windows（2,304，24h +36，留 P2）、shengshu-ai/Vidu-S3（1,828，24h +35，留 P2）、MiniMax-AI/MFlashKV（3,316，24h +33，留 P2）。其余 P2 本轮未核实，沿用既有值。",
+   "最高优先 watch（本轮核实，不立 P 线）：LewisOrton/tailremote（10,017，24h +1,167，非 AI 主线线索队首）、lostfnm/hotd0g（2,300，24h +379，无简介无法分类 AI 主线）、google-gemini/gemini-skills（5,900，Trending 第 3 位首核，待差分）、nexu-io/opentv（1,002 首核，fork 率约 20.1%）、xzx34/PaperDraw（602 首核）、huizhi-ai/AI-IAM（448，fork 率约 2.9% 偏低）、mrnote-ai/MRNote（3,418，fork 256 不变，刷星嫌疑不变，不进 TOP 榜）、anomalyco/blood（2,374，fork 率约 1.3% 严重偏低）、clipy-recorder/clipy（4,014，fork 4,789 异常）、mksglu/context-mode（42,111，24h +380，watch 口径）。"
+  ]
+ },
+ "channel_health": {
+  "trending": "本版（2026-12-17 22:04 UTC 抓取，10 仓）：mattpocock/skills 第 1 位、claude-code-best-practice 第 2 位、google-gemini/gemini-skills 第 3 位、rusty-teams 第 4 位、fiber 第 5 位、commaai/openpilot 第 6 位、trivy 第 7 位、passenger 第 8 位、Decepticon 第 9 位、obra/superpowers 第 10 位；与 AF52 同版，无新面孔。",
+  "ossradar": "2026-12-17 19:05 UTC 版（已刷新）：freefall repo of the day 24h +8.3k、orca +3.2k、opensky +2.4k、dsh-Go +2.4k、sculta +1.4k、DeskDive +1.3k、hyperframes +1.3k、tailremote +1.2k、siri-llm +1.2k（估算）、rea +1.2k、popost +1.1k、phonebox +478、omega +458；BaaRai/ARTEX +1.1k（FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐）；只作佐证，定级以直核差分为准，无新慢燃 P2（7d 值文本抓取未显示）。",
+  "github_search": "本轮新仓分片 total 3,567（口径 created>2026-12-11 stars:20..5000）；头部 opensky 4,695、blood 2,374（fork 率约 1.3% 排除评级）、DeskDive 2,184、humanoit 1,553（非 AI 主线）、siri-llm 1,466、Facet 1,264（非 AI 主线）、GPT-code-video-skills 1,072、nb3-pixel-character-craft 1,054、opentv 1,002；无其他新面孔立 P 线。复活分片 total 13,358（口径 created<2026-09-19 pushed>2026-12-11 stars 1000..10000；前列均为约 9.9k 星老仓，无新面孔）。厂商监测 org:openai total 250，常规维护无新仓/新发布关注点，下轮轮换 org:anthropic（anthropics）。",
+  "hacker_news": "本版未做新的 HN/X 引爆点搜索（DeskDive/plugins/siri-llm 引爆点各轮已查）。",
+  "cross_system": "本版未取得新的 B 站热榜快照，无新跨系统信号。",
+  "star_history": "Star History API 本轮未调用（沿用既往口径，不编造基线）。"
+ },
+ "method": {
+  "thresholds_v1_revised": [],
+  "note": "本版快照窗口约24小时（2026-12-17 06:05 → 2026-12-18 约06:10 CST）；连接器核实：本版直接核实 102 仓 + 新仓分片 1 次 + 复活分片 1 次 + 厂商轮换 1 次（org:openai，total 250，无新仓/新发布关注点；下轮轮换 org:anthropics），共 105 次连接器调用 + 浏览器 2 页（Trending、ossradar）；约24小时增量 = 本版核实 − 昨日版（2026-12-17 06:05），昨日版未直核的仓库不算真24h增量；AF52（2026-12-18 02:00）→ 本轮约4小时窗口用于速率裁决；MRNote 刷星嫌疑结论不变，不立 P 线、不进 TOP 榜；ossradar 为 2026-12-17 19:05 UTC 版，只作佐证；池子状态（本版后）：热池 24 个、温池 76 个、冷池 0 个，共 100 个；新入池 0 个，降级 0 个，移出 0 个（池满，入池排队；phonebox 列 P1待确认队首）。"
+ },
+ "archive_note": "本版快照窗口约24小时（2026-12-17 06:05 → 2026-12-18 约06:10 CST）；连接器核实 102 仓 + 分片 2 次 + org:openai 1 次，共 105 次 + 浏览器 2 页；池子状态（本版后）：热池 24 个、温池 76 个、冷池 0 个，共 100 个；新入池 0 个，降级 0 个，移出 0 个（池满，入池排队）。",
+ "scores_note": "评分是主观判断，不是真实市场统计数字；星数只代表关注度，不代表可用性与收入。“上手”只写一句话部署门槛。",
+ "spam_note": "反刷星：本轮直接核实 102 仓，重点 fork 率：freefall 约 17.7%、opensky 约 14.1%、DeskDive 约 11.1%、popost 约 9.4%、siri-llm 约 12.2%、opentv 约 20.1%、PaperDraw 约 5.8%、omega 约 3.4%（偏低已报警续观）、icode-dive 约 4.3%、tear 约 3.2%、blood 约 1.3%、AI-IAM 约 2.9%、MRNote 约 7.5%（fork 256 不变）、clipy 约 119%（fork 多于星，异常）、ARTEX 约 35.9%。tear、blood、icode-dive、AI-IAM fork 率偏低，嫌疑未解除，不确认 P 线；clipy fork 率异常，单源增量不采信为定级依据；MRNote 刷星嫌疑结论不变。"
+}
