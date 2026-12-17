@@ -1,27 +1,33 @@
 {
-  "date": "2026-12-16",
-  "fetched_at_cst": "2026-12-16 06:30",
+  "date": "2026-12-17",
+  "fetched_at_cst": "2026-12-17 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 20,
   "items": [
     {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model 让 LLM 具备表格上下文学习能力",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "category": "模型/产品",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "category": "风险/合规",
       "source": "huggingface.co"
     },
     {
-      "title": "GitHub Copilot 云端会话现已支持 computer use",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+      "title": "通过 REST API 下载 GitHub Enterprise Server 许可证",
+      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
       "category": "开发者工具",
       "source": "blog.github.com"
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "category": "创业方向",
+      "title": "动态 Weird Machine 编程",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "category": "开发者工具",
       "source": "openai.com"
+    },
+    {
+      "title": "代码仓库每周定时 AI 扫描",
+      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "category": "开发者工具",
+      "source": "blog.github.com"
     },
     {
       "title": "Gemini 4 如何帮助科学家加速研究",
@@ -42,21 +48,15 @@
       "source": "deepmind.google"
     },
     {
-      "title": "Ash 用 8 GB 的 Jetson 驱动真实机械臂，技能在仿真中学会",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "category": "模型/产品",
+      "title": "tokenizers v1.0.0：更快、更准、全覆盖。",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "category": "开发者工具",
       "source": "huggingface.co"
     },
     {
-      "title": "在云端用 Copilot 构建和测试的新方式",
-      "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "动态 Weird Machine 编程",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "category": "开发者工具",
+      "title": "Deutsche Telekom如何将对话转化为连接",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "category": "企业变现",
       "source": "openai.com"
     },
     {
@@ -66,64 +66,64 @@
       "source": "blog.google"
     },
     {
-      "title": "构建稳健且领域适配的表格基础模型",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model 让 LLM 具备表格上下文学习能力",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "category": "模型/产品",
       "source": "huggingface.co"
     },
     {
-      "title": "Copilot 代码审查：Max、Adaptive 和安全扫描正式上线，新增 30% 折扣",
-      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-      "category": "开发者工具",
+      "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+      "url": "https://www.aibase.com/news/32939",
+      "category": "企业变现",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "密钥扫描新增 Datadog 和 Siemens 检测器",
+      "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+      "category": "风险/合规",
       "source": "blog.github.com"
     },
     {
-      "title": "新数据揭示科学家实际如何使用AI",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "category": "创业方向",
-      "source": "blog.google"
-    },
-    {
-      "title": "Meesho 如何用 AI 处理低风险的 pull request",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "category": "企业变现",
       "source": "openai.com"
     },
     {
-      "title": "Copilot 自动化：分享更便捷，新增工具",
-      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
-      "category": "开发者工具",
+      "title": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
+      "url": "https://www.aibase.com/news/32940",
+      "category": "风险/合规",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "按需密钥扫描功能扩展至 VS Code Chat",
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "category": "风险/合规",
       "source": "blog.github.com"
     },
     {
-      "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
-      "url": "https://www.aibase.com/news/32912",
+      "title": "索尼公开两项 AI 光追专利，画质与帧率有望双兼顾",
+      "url": "https://www.aibase.com/news/32941",
       "category": "模型/产品",
       "source": "www.aibase.com"
     },
     {
-      "title": "从 6000 万次 AI 交互中学到的 3 件事",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-      "category": "创业方向",
-      "source": "blog.google"
-    },
-    {
-      "title": "AI 应用正在加速，公司之间的差距也在拉大。",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "category": "企业变现",
-      "source": "openai.com"
-    },
-    {
-      "title": "Phonon 更小巧了：开源三款体积在 12 MB 到 22 MB 之间的文本转语音模型",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "category": "模型/产品",
-      "source": "huggingface.co"
-    },
-    {
-      "title": "云端 Agent Merge 新增审查修复功能，发布部署更省心",
-      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+      "title": "GitHub Copilot 模型将于 2026 年 12 月 14 日弃用",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
       "category": "开发者工具",
       "source": "blog.github.com"
+    },
+    {
+      "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 上线",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "category": "模型/产品",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+      "url": "https://www.aibase.com/news/32933",
+      "category": "模型/产品",
+      "source": "www.aibase.com"
     }
   ]
 }

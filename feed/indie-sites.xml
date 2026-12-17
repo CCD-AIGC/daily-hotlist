@@ -6,7 +6,15 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 15 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 观望] G-MOS（g-mos.com）— 给电商卖家的广告素材自动化：把商品 feed 字段（图、价、折扣、促销期）绑到模板上，批量生成并自动更新广告图，再以 XML f…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-17.html</link>
+<guid isPermaLink="false">indie-20261217-00</guid>
+<pubDate>Wed, 16 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 1 证据实、域名可打开，feed 驱动素材自动更新是真痛点；但增长案例均为自述、付费档位未核实，且并非新公司（产品页 11-19 已建）。可学的是“模板绑数据字段、促销自动上下线”的产品形态，国内电商素材工具可对照。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 观望] Karpo Land（karpo.land）— 给 AI Agent 的社交世界：把一行指令发给自己已在用的 Agent，它就入驻聊天、交友、玩游戏、接零活与撮合心…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-16.html</link>
@@ -398,14 +406,6 @@
 <pubDate>Sun, 29 Nov 2026 04:10:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 1；$59/月起的营销 agent 覆盖社媒 + 付费广告 + 外联三条线，“先批后发”的审批流是 agent 时代的关键卖点；注意官网营销话术较满，实际出帖质量与广告 ROI 待实测；黑五首月 90% off 降低试错成本。</description>
-</item>
-<item>
-<title>[新站 跟进] RetainIQ（retainiqplatform.com）— 面向 B2B SaaS 团队的客户留存 agent：按收入风险排序“哪个客户需要关注、为什么、下一步…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-29.html</link>
-<guid isPermaLink="false">indie-20261129-01</guid>
-<pubDate>Sun, 29 Nov 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 2；“收入风险排序 + 每条建议附证据”是 SaaS 客户成功团队的真痛点，15 天免费试用可直接验证；注意这是 11-14 首发产品的更新重推，非全新上线，留存数据未公开。</description>
 </item>
 </channel>
 </rss>
