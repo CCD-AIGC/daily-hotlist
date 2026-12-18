@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日热点榜单 · 2026-12-19</title>
+<style>
+:root{color-scheme:light;--bg:#f4f5f7;--card:#fff;--ink:#1c2333;--muted:#667085;--line:#e6e8ee;--blue:#2563eb;--pink:#fb7299}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.65}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px 56px}
+.hero{background:linear-gradient(135deg,#1e3a8a,#2563eb 60%,#0ea5e9);color:#fff;padding:36px 0 28px}
+.hero h1{margin:0 0 8px;font-size:30px;line-height:1.25;letter-spacing:.2px}
+.hero p{margin:4px 0;color:#dbeafe;font-size:15px}
+.date-pill{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:4px 12px;border-radius:999px;font-size:14px;margin-bottom:14px}
+.nav{position:sticky;top:0;z-index:5;background:rgba(244,245,247,.94);backdrop-filter:blur(8px);padding:12px 0;border-bottom:1px solid var(--line)}
+.nav a{display:inline-block;margin:0 6px 6px 0;padding:7px 13px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+.nav a:hover{border-color:var(--blue);color:var(--blue)}
+h2{font-size:21px;margin:34px 0 12px}
+h2 small{display:block;font-size:13px;color:var(--muted);font-weight:400;margin-top:4px}
+.hl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.hl{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 1px 3px rgba(16,24,40,.06)}
+.hl-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.tag{background:#eef2ff;color:#3730a3;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700}
+.hl-rank{color:var(--muted);font-size:13px}
+.hl h3{margin:0 0 6px;font-size:17px;line-height:1.5}
+.hl p{margin:0;color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 16px;box-shadow:0 1px 3px rgba(16,24,40,.06)}
+.row{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid #f0f1f4}
+.row:last-child{border-bottom:0}
+.rank{flex:0 0 30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background:#eef0f4;color:#475467;font-weight:800;font-size:14px}
+.rank.r1{background:#fef3c7;color:#92400e}.rank.r2{background:#e5e7eb;color:#374151}.rank.r3{background:#ffedd5;color:#9a3412}
+.row-title{flex:1;font-size:16px;line-height:1.55}
+.views{flex:0 0 auto;color:var(--muted);font-size:13px;background:#f2f4f7;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.badge{flex:0 0 auto;font-size:12px;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.badge.new{background:#dcfce7;color:#166534;font-weight:700}
+.badge.up{background:#dbeafe;color:#1e40af}
+.badge.down{background:#fee2e2;color:#991b1b}
+.badge.same{background:#f2f4f7;color:#667085}
+.source{border-top:1px solid #f0f1f4;padding:14px 0}
+.source:first-child{border-top:0}
+.source-head{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.source p{margin:5px 0 0;color:var(--muted);font-size:14px}
+.pill{font-size:12px;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.pill.ok{background:#dcfce7;color:#166534}.pill.bad{background:#fee2e2;color:#991b1b}
+.note-box{background:#fffbeb;border:1px solid #fde68a;border-radius:16px;padding:16px}
+.note-box li{margin:6px 0}
+.chips a{display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--blue);text-decoration:none}
+.search{width:100%;padding:13px 16px;font-size:16px;border:1px solid var(--line);border-radius:12px;background:#fff;margin-top:18px}
+.search:focus{outline:2px solid var(--blue);outline-offset:1px}
+.empty{display:none;padding:18px;text-align:center;color:var(--muted)}
+footer{margin-top:36px;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:560px){.hero h1{font-size:25px}.row-title{font-size:15px}.views{display:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap" style="padding-bottom:0">
+<span class="date-pill">2026-12-19</span>
+<h1>每日热点榜单</h1>
+<p>B站 + 抖音 · 每天早上更新 · 只看值得注意的变化</p>
+<p>抓取时间（北京时间）：2026-12-19 约 05:00 · 本版为 05:00 快照 · 与昨日同一来源、同一口径比较，每条后标昨日排名。</p>
+</div></header>
+<div class="wrap">
+<nav class="nav"><a href="#summary">今日总结</a><a href="#diff">昨日对比</a><a href="#highlights">值得看</a><a href="#bilibili">B站热门</a><a href="#douyin">抖音热榜</a><a href="#sources">来源与口径</a><a href="#archive">往期存档</a></nav>
+<input class="search" id="q" type="search" placeholder="搜榜单里的标题，比如：大肥鱼、DeepSeek…" aria-label="搜索榜单标题">
+<p class="empty" id="empty">没有匹配的标题，换个关键词试试。</p>
+<section id="summary" style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:16px;padding:18px 20px;margin-top:18px;box-shadow:0 1px 3px rgba(16,24,40,.06)"><h2 style="margin:0 0 6px">今日总结</h2><p style="margin:10px 0;font-size:15px"><span style="display:inline-block;background:#2563eb;color:#fff;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:700;margin-right:8px">B站</span>榜首不变：「这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！」（作者时命AIGC）守住第1位，310.0万播放；播放量最高的是第23位「断眉劝你别读博」，548.5万播放；升幅最大的是第8位「谁给黑粉说我死了的」（昨日第43位升至第8位，升35位）；榜单新进22条，AI 相关标题3条（第19位「齐 天 大 圣【AI MV大赛】」141.0万播放、第21位「女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】」昨日第33位升至第21位、第46位「AI能搜魂了 提取大脑画面和声音」），另有作者名带 AIGC 的榜首。</p>
+<p style="margin:10px 0;font-size:15px"><span style="display:inline-block;background:#2563eb;color:#fff;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:700;margin-right:8px">抖音</span>榜首「吴宜泽锁定年终世界第一」热度1190.1万，新进；第4位「千岛群岛发生7.0级地震」热度1110.1万、新进，第6位「智神星一号完成垂直起降技术验证」热度1053.5万、新进；榜单新进45条（昨日49条、今日50条），今日无标题直接提及 AI 的条目。</p></section>
+<section id="diff"><h2>昨日对比<small>与昨日同一来源、同一口径比较，按标题精确比对；标题加后缀的系列变体会计为新进，见说明</small></h2>
+<div class="card"><p><strong>B站：</strong>新进 22 条，升 ≥10 位 7 条，掉出前 50 22 条。升幅最大的：谁给黑粉说我死了的（昨日第43位 → 今日第8位）；那些初中辍学的农村女生的路该往哪里走？【农村青年录】（昨日第47位 → 今日第18位）；Roblox 可怕故事，霍布（昨日第24位 → 今日第12位）。</p>
+<p><strong>抖音：</strong>新进 45 条，升 ≥10 位 0 条，掉出前 50 44 条。升幅最大的：无。</p>
+<p class="note">每条榜单后都标了昨日排名：新上榜、升位、降位、持平一眼可见，不只罗列今日排名。</p></div></section>
+<section id="highlights"><h2>值得看<small>和 AI、知识、虚拟主播、鲸鱼娘、DeepSeek 直接相关的条目</small></h2>
+<div class="hl-grid">
+<article class="hl"><div class="hl-top"><span class="tag">bilibili</span><span class="hl-rank">第 1 位</span></div><h3>这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！</h3><p>作者为时命AIGC，昨日第1位守住榜首，310.0万播放，按标题与作者名转述，不据此认定其制作方式。</p></article>
+<article class="hl"><div class="hl-top"><span class="tag">bilibili</span><span class="hl-rank">第 19 位</span></div><h3>齐 天 大 圣【AI MV大赛】</h3><p>标题直接提及 AI MV大赛，今日按标题精确比对为新进第19位（昨日同系列标题后缀不同），作者鹿幸lu，141.0万播放，按标题转述，不据此认定其制作方式。</p></article>
+<article class="hl"><div class="hl-top"><span class="tag">bilibili</span><span class="hl-rank">第 21 位</span></div><h3>女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】</h3><p>标题带【AI整活放映厅】，昨日第33位升至今日第21位，作者真誠最高，125.9万播放，按标题转述，不据此认定其制作方式。</p></article>
+<article class="hl"><div class="hl-top"><span class="tag">bilibili</span><span class="hl-rank">第 46 位</span></div><h3>AI能搜魂了 提取大脑画面和声音</h3><p>标题直接提及 AI，昨日第49位升至今日第46位，作者juebukeyi，161.8万播放，按标题转述。</p></article>
+</div></section>
+<section id="bilibili"><h2>B站热门前 50<small>含播放量，播放量已换算为“万”为单位</small></h2>
+<div class="card">
+<div class="row"><span class="rank r1">1</span><span class="row-title">这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！</span><span class="badge same">昨日第1位</span><span class="views">310.0万播放</span></div>
+<div class="row"><span class="rank r2">2</span><span class="row-title">《我家闹人了》</span><span class="badge new">新上榜</span><span class="views">292.3万播放</span></div>
+<div class="row"><span class="rank r3">3</span><span class="row-title">大牙 || 27考研政治——分析题抄材料教程！</span><span class="badge up">昨日第7位</span><span class="views">348.5万播放</span></div>
+<div class="row"><span class="rank rn">4</span><span class="row-title">“起初人们以为只是一场普通的雪...”</span><span class="badge same">昨日第4位</span><span class="views">431.0万播放</span></div>
+<div class="row"><span class="rank rn">5</span><span class="row-title">蜈 ！蚣 ！船 ！！！</span><span class="badge up">升11位 · 昨日第16位</span><span class="views">214.0万播放</span></div>
+<div class="row"><span class="rank rn">6</span><span class="row-title">我高先生一尺身，先生高我一昆仑</span><span class="badge up">昨日第9位</span><span class="views">189.9万播放</span></div>
+<div class="row"><span class="rank rn">7</span><span class="row-title">毁灭博士喝大了！非得跟他们打</span><span class="badge up">升10位 · 昨日第17位</span><span class="views">306.5万播放</span></div>
+<div class="row"><span class="rank rn">8</span><span class="row-title">谁给黑粉说我死了的</span><span class="badge up">升35位 · 昨日第43位</span><span class="views">121.7万播放</span></div>
+<div class="row"><span class="rank rn">9</span><span class="row-title">点击看我的回应。</span><span class="badge down">昨日第2位</span><span class="views">356.2万播放</span></div>
+<div class="row"><span class="rank rn">10</span><span class="row-title">我 要 打 响 指 了！</span><span class="badge up">昨日第15位</span><span class="views">148.5万播放</span></div>
+<div class="row"><span class="rank rn">11</span><span class="row-title">这一锅130斤肉、80公斤胡萝卜、75公斤大米的抓饭，就是团结的味道吧！</span><span class="badge new">新上榜</span><span class="views">95.1万播放</span></div>
+<div class="row"><span class="rank rn">12</span><span class="row-title">Roblox 可怕故事，霍布</span><span class="badge up">升12位 · 昨日第24位</span><span class="views">88.9万播放</span></div>
+<div class="row"><span class="rank rn">13</span><span class="row-title">命运让他们彼此对立，也让他们彼此靠近【2】</span><span class="badge new">新上榜</span><span class="views">87.7万播放</span></div>
+<div class="row"><span class="rank rn">14</span><span class="row-title">《复联5》无剧透点评！哈哈！</span><span class="badge down">昨日第12位</span><span class="views">291.0万播放</span></div>
+<div class="row"><span class="rank rn">15</span><span class="row-title">沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！</span><span class="badge new">新上榜</span><span class="views">274.8万播放</span></div>
+<div class="row"><span class="rank rn">16</span><span class="row-title">K:吼辣~我要炸了| Au:？！刚刚炸了啥！？我再睡会</span><span class="badge up">昨日第18位</span><span class="views">232.8万播放</span></div>
+<div class="row"><span class="rank rn">17</span><span class="row-title">须鲸：独属此生此世的奇观</span><span class="badge up">昨日第23位</span><span class="views">162.6万播放</span></div>
+<div class="row"><span class="rank rn">18</span><span class="row-title">那些初中辍学的农村女生的路该往哪里走？【农村青年录】</span><span class="badge up">升29位 · 昨日第47位</span><span class="views">145.9万播放</span></div>
+<div class="row"><span class="rank rn">19</span><span class="row-title">齐 天 大 圣【AI MV大赛】</span><span class="badge new">新上榜</span><span class="views">141.0万播放</span></div>
+<div class="row"><span class="rank rn">20</span><span class="row-title">穷人写爽文 VS 穷人写落魄</span><span class="badge up">升10位 · 昨日第30位</span><span class="views">275.9万播放</span></div>
+<div class="row"><span class="rank rn">21</span><span class="row-title">女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】</span><span class="badge up">升12位 · 昨日第33位</span><span class="views">125.9万播放</span></div>
+<div class="row"><span class="rank rn">22</span><span class="row-title">完美的时间线</span><span class="badge up">昨日第26位</span><span class="views">129.0万播放</span></div>
+<div class="row"><span class="rank rn">23</span><span class="row-title">断眉劝你别读博</span><span class="badge down">昨日第21位</span><span class="views">548.5万播放</span></div>
+<div class="row"><span class="rank rn">24</span><span class="row-title">《长官我不想干了》</span><span class="badge new">新上榜</span><span class="views">190.3万播放</span></div>
+<div class="row"><span class="rank rn">25</span><span class="row-title">b 站 热 度 年 度 总 结 ★【年度套娃2026】</span><span class="badge down">昨日第5位</span><span class="views">343.4万播放</span></div>
+<div class="row"><span class="rank rn">26</span><span class="row-title">这才是我想看到的链锯人电次和蕾塞的结局</span><span class="badge new">新上榜</span><span class="views">134.2万播放</span></div>
+<div class="row"><span class="rank rn">27</span><span class="row-title">本期规则：一人只能说一个字！！！</span><span class="badge down">昨日第8位</span><span class="views">209.8万播放</span></div>
+<div class="row"><span class="rank rn">28</span><span class="row-title">。</span><span class="badge new">新上榜</span><span class="views">65.0万播放</span></div>
+<div class="row"><span class="rank rn">29</span><span class="row-title">在东京发现了一家只需2000多日元的酒店！【动画Vlog】</span><span class="badge down">昨日第28位</span><span class="views">113.1万播放</span></div>
+<div class="row"><span class="rank rn">30</span><span class="row-title">原神咖啡店开始营业!</span><span class="badge up">昨日第38位</span><span class="views">90.9万播放</span></div>
+<div class="row"><span class="rank rn">31</span><span class="row-title">你管这叫观赏鱼???</span><span class="badge down">昨日第14位</span><span class="views">482.6万播放</span></div>
+<div class="row"><span class="rank rn">32</span><span class="row-title">当植物可以无限释放大招</span><span class="badge new">新上榜</span><span class="views">116.1万播放</span></div>
+<div class="row"><span class="rank rn">33</span><span class="row-title">所有人，立即观察乳头！</span><span class="badge new">新上榜</span><span class="views">115.2万播放</span></div>
+<div class="row"><span class="rank rn">34</span><span class="row-title">以色列新总理何许人也</span><span class="badge new">新上榜</span><span class="views">110.4万播放</span></div>
+<div class="row"><span class="rank rn">35</span><span class="row-title">律师盲选大挑战！大家觉得我选的实习律师怎么样？</span><span class="badge new">新上榜</span><span class="views">203.6万播放</span></div>
+<div class="row"><span class="rank rn">36</span><span class="row-title">我超威！《复联5》49分拉胯开局！真的那么烂？</span><span class="badge up">昨日第42位</span><span class="views">229.2万播放</span></div>
+<div class="row"><span class="rank rn">37</span><span class="row-title">我四级听力就这么听的</span><span class="badge new">新上榜</span><span class="views">101.4万播放</span></div>
+<div class="row"><span class="rank rn">38</span><span class="row-title">元旦休假请4休9，大家怎么都不放啊？</span><span class="badge down">昨日第27位</span><span class="views">137.0万播放</span></div>
+<div class="row"><span class="rank rn">39</span><span class="row-title">2026年底大赛抽象总合集</span><span class="badge new">新上榜</span><span class="views">151.9万播放</span></div>
+<div class="row"><span class="rank rn">40</span><span class="row-title">我的角色【原神旅途正长 × bilibilionly】</span><span class="badge new">新上榜</span><span class="views">25.4万播放</span></div>
+<div class="row"><span class="rank rn">41</span><span class="row-title">新 宿 决 战 E01</span><span class="badge down">昨日第10位</span><span class="views">243.1万播放</span></div>
+<div class="row"><span class="rank rn">42</span><span class="row-title">看 到 正 版 刃 牙 了</span><span class="badge new">新上榜</span><span class="views">128.9万播放</span></div>
+<div class="row"><span class="rank rn">43</span><span class="row-title">抽完女皇还剩这么多原石，本来这些都是抽法尔伽的</span><span class="badge new">新上榜</span><span class="views">125.6万播放</span></div>
+<div class="row"><span class="rank rn">44</span><span class="row-title">特厨探店|吃着特别踏实的饭是啥样？！</span><span class="badge new">新上榜</span><span class="views">115.8万播放</span></div>
+<div class="row"><span class="rank rn">45</span><span class="row-title">【 新 宿 决 战 】前传 秤金次 VS 鹿紫云一【年度动画巡礼】</span><span class="badge new">新上榜</span><span class="views">123.1万播放</span></div>
+<div class="row"><span class="rank rn">46</span><span class="row-title">AI能搜魂了 提取大脑画面和声音</span><span class="badge up">昨日第49位</span><span class="views">161.8万播放</span></div>
+<div class="row"><span class="rank rn">47</span><span class="row-title">复旦副教授用Excel列公式编数据，公式忘删了，上传官网了！</span><span class="badge new">新上榜</span><span class="views">87.3万播放</span></div>
+<div class="row"><span class="rank rn">48</span><span class="row-title">☝🤓 左右为男⚡⚡⚡</span><span class="badge new">新上榜</span><span class="views">151.7万播放</span></div>
+<div class="row"><span class="rank rn">49</span><span class="row-title">代驾迎来最憋屈的一集</span><span class="badge new">新上榜</span><span class="views">186.2万播放</span></div>
+<div class="row"><span class="rank rn">50</span><span class="row-title">《蓝色星原：旅谣》源千代PV | 此身此刃</span><span class="badge down">昨日第46位</span><span class="views">242.0万播放</span></div>
+</div></section>
+<section id="douyin"><h2>抖音热榜前 50<small>标题 + 热度值</small></h2>
+<div class="card">
+<div class="row"><span class="rank r1">1</span><span class="row-title">吴宜泽锁定年终世界第一</span><span class="badge new">新上榜</span><span class="views">热度 1190.1万热度</span></div>
+<div class="row"><span class="rank r2">2</span><span class="row-title">冬天的鲜香麻辣都在锅里</span><span class="badge new">新上榜</span><span class="views">热度 1188.5万热度</span></div>
+<div class="row"><span class="rank r3">3</span><span class="row-title">数说2026全国粮食增产</span><span class="badge new">新上榜</span><span class="views">热度 1140.6万热度</span></div>
+<div class="row"><span class="rank rn">4</span><span class="row-title">千岛群岛发生7.0级地震</span><span class="badge new">新上榜</span><span class="views">热度 1110.1万热度</span></div>
+<div class="row"><span class="rank rn">5</span><span class="row-title">日本政府正式确定新版安保三文件</span><span class="badge new">新上榜</span><span class="views">热度 1053.7万热度</span></div>
+<div class="row"><span class="rank rn">6</span><span class="row-title">智神星一号完成垂直起降技术验证</span><span class="badge new">新上榜</span><span class="views">热度 1053.5万热度</span></div>
+<div class="row"><span class="rank rn">7</span><span class="row-title">和平精英单挑王对决来了</span><span class="badge new">新上榜</span><span class="views">热度 939.2万热度</span></div>
+<div class="row"><span class="rank rn">8</span><span class="row-title">雪中悍刀行首播观后感</span><span class="badge new">新上榜</span><span class="views">热度 937.5万热度</span></div>
+<div class="row"><span class="rank rn">9</span><span class="row-title">恩德里克公开表态希望离开皇马</span><span class="badge new">新上榜</span><span class="views">热度 931.3万热度</span></div>
+<div class="row"><span class="rank rn">10</span><span class="row-title">大主宰3神二代小队集结</span><span class="badge new">新上榜</span><span class="views">热度 930.3万热度</span></div>
+<div class="row"><span class="rank rn">11</span><span class="row-title">C罗回应父子同场竞技可能性</span><span class="badge new">新上榜</span><span class="views">热度 923.0万热度</span></div>
+<div class="row"><span class="rank rn">12</span><span class="row-title">罗素兄弟透露复联6三周后开拍</span><span class="badge new">新上榜</span><span class="views">热度 919.0万热度</span></div>
+<div class="row"><span class="rank rn">13</span><span class="row-title">涉喀什马鞍山两条文旅信息不实</span><span class="badge new">新上榜</span><span class="views">热度 914.0万热度</span></div>
+<div class="row"><span class="rank rn">14</span><span class="row-title">第五人格春节前瞻</span><span class="badge new">新上榜</span><span class="views">热度 913.2万热度</span></div>
+<div class="row"><span class="rank rn">15</span><span class="row-title">有缘无份这结局我认</span><span class="badge new">新上榜</span><span class="views">热度 909.4万热度</span></div>
+<div class="row"><span class="rank rn">16</span><span class="row-title">复联5观影前补课攻略</span><span class="badge new">新上榜</span><span class="views">热度 903.7万热度</span></div>
+<div class="row"><span class="rank rn">17</span><span class="row-title">周杰伦三亚演唱会</span><span class="badge new">新上榜</span><span class="views">热度 884.6万热度</span></div>
+<div class="row"><span class="rank rn">18</span><span class="row-title">火旺开启正德寺地狱副本</span><span class="badge new">新上榜</span><span class="views">热度 872.0万热度</span></div>
+<div class="row"><span class="rank rn">19</span><span class="row-title">我的脑袋住着一座游乐园</span><span class="badge new">新上榜</span><span class="views">热度 860.3万热度</span></div>
+<div class="row"><span class="rank rn">20</span><span class="row-title">樊振东乒乓欧冠首战</span><span class="badge new">新上榜</span><span class="views">热度 842.1万热度</span></div>
+<div class="row"><span class="rank rn">21</span><span class="row-title">就此发动虚式茈吧</span><span class="badge new">新上榜</span><span class="views">热度 826.5万热度</span></div>
+<div class="row"><span class="rank rn">22</span><span class="row-title">克里米亚大桥再次遭袭</span><span class="badge new">新上榜</span><span class="views">热度 782.3万热度</span></div>
+<div class="row"><span class="rank rn">23</span><span class="row-title">恭喜老己拿到大奖状了</span><span class="badge new">新上榜</span><span class="views">热度 780.3万热度</span></div>
+<div class="row"><span class="rank rn">24</span><span class="row-title">单依纯北京演唱会</span><span class="badge new">新上榜</span><span class="views">热度 779.5万热度</span></div>
+<div class="row"><span class="rank rn">25</span><span class="row-title">A2O三团年末舞台</span><span class="badge new">新上榜</span><span class="views">热度 778.7万热度</span></div>
+<div class="row"><span class="rank rn">26</span><span class="row-title">晒出葡萄成熟时</span><span class="badge new">新上榜</span><span class="views">热度 778.5万热度</span></div>
+<div class="row"><span class="rank rn">27</span><span class="row-title">一口气看完第五人格新时装爆料</span><span class="badge new">新上榜</span><span class="views">热度 778.0万热度</span></div>
+<div class="row"><span class="rank rn">28</span><span class="row-title">复联5蚁人给女儿打电话看哭了</span><span class="badge new">新上榜</span><span class="views">热度 777.0万热度</span></div>
+<div class="row"><span class="rank rn">29</span><span class="row-title">小朋友自己的事情要自己做</span><span class="badge new">新上榜</span><span class="views">热度 776.2万热度</span></div>
+<div class="row"><span class="rank rn">30</span><span class="row-title">挑战把自己p入复联5不被发现</span><span class="badge new">新上榜</span><span class="views">热度 775.5万热度</span></div>
+<div class="row"><span class="rank rn">31</span><span class="row-title">刘德华24天连开20场演唱会</span><span class="badge new">新上榜</span><span class="views">热度 774.8万热度</span></div>
+<div class="row"><span class="rank rn">32</span><span class="row-title">这麻将一打一个不吱声</span><span class="badge new">新上榜</span><span class="views">热度 774.2万热度</span></div>
+<div class="row"><span class="rank rn">33</span><span class="row-title">跨年我最想见的人</span><span class="badge new">新上榜</span><span class="views">热度 774.2万热度</span></div>
+<div class="row"><span class="rank rn">34</span><span class="row-title">阿如那新剧喊出老实人的委屈</span><span class="badge new">新上榜</span><span class="views">热度 774.1万热度</span></div>
+<div class="row"><span class="rank rn">35</span><span class="row-title">赵露思冬日暖光胡同随拍</span><span class="badge new">新上榜</span><span class="views">热度 774.0万热度</span></div>
+<div class="row"><span class="rank rn">36</span><span class="row-title">第五人格COA10狱城狂欢</span><span class="badge new">新上榜</span><span class="views">热度 773.8万热度</span></div>
+<div class="row"><span class="rank rn">37</span><span class="row-title">后浪挑战24小时集体搬家</span><span class="badge down">昨日第16位</span><span class="views">热度 773.5万热度</span></div>
+<div class="row"><span class="rank rn">38</span><span class="row-title">养宠人看白云苍后劲好大</span><span class="badge new">新上榜</span><span class="views">热度 773.1万热度</span></div>
+<div class="row"><span class="rank rn">39</span><span class="row-title">伦纳德接受左膝关节镜手术</span><span class="badge new">新上榜</span><span class="views">热度 772.9万热度</span></div>
+<div class="row"><span class="rank rn">40</span><span class="row-title">千万不要把我甩在你身后边</span><span class="badge new">新上榜</span><span class="views">热度 772.8万热度</span></div>
+<div class="row"><span class="rank rn">41</span><span class="row-title">白小纯称不敢和青稚沟通</span><span class="badge new">新上榜</span><span class="views">热度 772.6万热度</span></div>
+<div class="row"><span class="rank rn">42</span><span class="row-title">哈尔滨雪王越雕越有样</span><span class="badge new">新上榜</span><span class="views">热度 772.4万热度</span></div>
+<div class="row"><span class="rank rn">43</span><span class="row-title">你的痛苦我都心疼 想为你解决</span><span class="badge new">新上榜</span><span class="views">热度 772.4万热度</span></div>
+<div class="row"><span class="rank rn">44</span><span class="row-title">小姨牌噜噜鞋太可爱了叭</span><span class="badge new">新上榜</span><span class="views">热度 772.1万热度</span></div>
+<div class="row"><span class="rank rn">45</span><span class="row-title">就好像你曾在我隔壁的班级</span><span class="badge down">昨日第17位</span><span class="views">热度 771.7万热度</span></div>
+<div class="row"><span class="rank rn">46</span><span class="row-title">抖音热点记忆2026</span><span class="badge down">昨日第4位</span><span class="views">热度 770.9万热度</span></div>
+<div class="row"><span class="rank rn">47</span><span class="row-title">东北冰浮堪称抗冻挑战</span><span class="badge down">昨日第2位</span><span class="views">热度 770.7万热度</span></div>
+<div class="row"><span class="rank rn">48</span><span class="row-title">穿搭反叛美学</span><span class="badge new">新上榜</span><span class="views">热度 770.6万热度</span></div>
+<div class="row"><span class="rank rn">49</span><span class="row-title">皮草穿搭美就完事了</span><span class="badge down">昨日第43位</span><span class="views">热度 770.5万热度</span></div>
+<div class="row"><span class="rank rn">50</span><span class="row-title">冬日淡色猫眼美甲太温柔</span><span class="badge new">新上榜</span><span class="views">热度 770.0万热度</span></div>
+</div></section>
+<section id="sources"><h2>来源与口径</h2>
+<div class="card">
+<div class="source"><div class="source-head"><strong>bilibili · B站实时热门榜 API</strong><span class="pill ok">正常</span></div><p>更新：2026-12-19 05:00 CST（快照时间）</p><p>B站实时热门榜 API https://api.bilibili.com/x/web-interface/ranking/v2 直接返回，取前50条按源站原顺序抄录，未按播放量重排；播放量取 stat.view；本版为 05:00 快照，不再等 996Token 日版。</p></div>
+<div class="source"><div class="source-head"><strong>douyin · 抖音官方热榜接口</strong><span class="pill ok">正常</span></div><p>更新：2026-12-19 约 05:00（抓取时间，实时接口无存档更新时间）</p><p>抖音官方热榜接口 https://www.douyin.com/aweme/v1/web/hot/search/list/ 直接返回，data.word_list 今日 50 条（1-50 位），position 为排名、word 为标题、hot_value 为热度值。</p></div>
+</div></section>
+<section><h2>说明与局限</h2>
+<div class="note-box"><ul>
+<li>与2026-12-18同一来源、同一口径按标题精确比对；B站精确新进22条、排名上升≥10位7条（升幅最大的：谁给黑粉说我死了的（昨日第43位 → 今日第8位）；那些初中辍学的农村女生的路该往哪里走？【农村青年录】（昨日第47位 → 今日第18位）；Roblox 可怕故事，霍布（昨日第24位 → 今日第12位）；女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】（昨日第33位 → 今日第21位）；蜈 ！蚣 ！船 ！！！（昨日第16位 → 今日第5位）；毁灭博士喝大了！非得跟他们打（昨日第17位 → 今日第7位）；穷人写爽文 VS 穷人写落魄（昨日第30位 → 今日第20位）；昨日、今日B站均为50条，掉出前50共22条）；抖音精确新进45条、排名上升≥10位0条（昨日49条、今日50条，掉出前50共44条）。</li>
+<li>今日值得看仅列标题直接相关的条目：B站4条（含作者名带 AIGC 的榜首）、抖音0条，均按标题转述；今日B站无标题直接提及 DeepSeek 的条目，抖音无标题直接提及 AI 的条目。</li>
+<li>只记录榜单快照与差分，不声称全站统计；低粉爆款需要对同一视频连续采样，本版尚未上线该功能。</li>
+</ul></div></section>
+<section id="archive"><h2>往期存档<small>只新增、不覆盖</small></h2>
+<div class="chips">
+<a href="./archive/2026-10-28.html">2026-10-28</a>
+<a href="./archive/2026-10-29.html">2026-10-29</a>
+<a href="./archive/2026-10-30.html">2026-10-30</a>
+<a href="./archive/2026-10-31.html">2026-10-31</a>
+<a href="./archive/2026-11-01.html">2026-11-01</a>
+<a href="./archive/2026-11-02.html">2026-11-02</a>
+<a href="./archive/2026-11-03.html">2026-11-03</a>
+<a href="./archive/2026-11-04.html">2026-11-04</a>
+<a href="./archive/2026-11-05.html">2026-11-05</a>
+<a href="./archive/2026-11-06.html">2026-11-06</a>
+<a href="./archive/2026-11-07.html">2026-11-07</a>
+<a href="./archive/2026-11-08.html">2026-11-08</a>
+<a href="./archive/2026-11-09.html">2026-11-09</a>
+<a href="./archive/2026-11-10.html">2026-11-10</a>
+<a href="./archive/2026-11-11.html">2026-11-11</a>
+<a href="./archive/2026-11-12.html">2026-11-12</a>
+<a href="./archive/2026-11-13.html">2026-11-13</a>
+<a href="./archive/2026-11-14.html">2026-11-14</a>
+<a href="./archive/2026-11-15.html">2026-11-15</a>
+<a href="./archive/2026-11-16.html">2026-11-16</a>
+<a href="./archive/2026-11-17.html">2026-11-17</a>
+<a href="./archive/2026-11-18.html">2026-11-18</a>
+<a href="./archive/2026-11-19.html">2026-11-19</a>
+<a href="./archive/2026-11-20.html">2026-11-20</a>
+<a href="./archive/2026-11-21.html">2026-11-21</a>
+<a href="./archive/2026-11-22.html">2026-11-22</a>
+<a href="./archive/2026-11-23.html">2026-11-23</a>
+<a href="./archive/2026-11-24.html">2026-11-24</a>
+<a href="./archive/2026-11-25.html">2026-11-25</a>
+<a href="./archive/2026-11-26.html">2026-11-26</a>
+<a href="./archive/2026-11-27.html">2026-11-27</a>
+<a href="./archive/2026-11-28.html">2026-11-28</a>
+<a href="./archive/2026-11-29.html">2026-11-29</a>
+<a href="./archive/2026-11-30.html">2026-11-30</a>
+<a href="./archive/2026-12-01.html">2026-12-01</a>
+<a href="./archive/2026-12-02.html">2026-12-02</a>
+<a href="./archive/2026-12-03.html">2026-12-03</a>
+<a href="./archive/2026-12-04.html">2026-12-04</a>
+<a href="./archive/2026-12-05.html">2026-12-05</a>
+<a href="./archive/2026-12-06.html">2026-12-06</a>
+<a href="./archive/2026-12-07.html">2026-12-07</a>
+<a href="./archive/2026-12-08.html">2026-12-08</a>
+<a href="./archive/2026-12-09.html">2026-12-09</a>
+<a href="./archive/2026-12-10.html">2026-12-10</a>
+<a href="./archive/2026-12-11.html">2026-12-11</a>
+<a href="./archive/2026-12-12.html">2026-12-12</a>
+<a href="./archive/2026-12-13.html">2026-12-13</a>
+<a href="./archive/2026-12-14.html">2026-12-14</a>
+<a href="./archive/2026-12-15.html">2026-12-15</a>
+<a href="./archive/2026-12-16.html">2026-12-16</a>
+<a href="./archive/2026-12-17.html">2026-12-17</a>
+<a href="./archive/2026-12-18.html">2026-12-18</a>
+<a href="./archive/2026-12-19.html">2026-12-19</a>
+</div></section>
+<footer><a href="./">最新一天</a> · 每日热点榜单（B站 + 抖音）</footer>
+</div>
+<script>
+var q=document.getElementById('q'),empty=document.getElementById('empty');
+q.addEventListener('input',function(){
+  var v=q.value.trim().toLowerCase(),n=0;
+  document.querySelectorAll('.row').forEach(function(r){
+    var show=!v||r.textContent.toLowerCase().indexOf(v)>-1;
+    r.style.display=show?'':'none'; if(show)n++;
+  });
+  empty.style.display=(v&&!n)?'block':'none';
+});
+</script>
+</body>
+</html>
