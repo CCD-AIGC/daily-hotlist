@@ -1,9 +1,61 @@
 {
-  "generated_at": "2026-12-17T21:28:20+08:00",
+  "generated_at": "2026-12-18T21:31:24+08:00",
   "window_days": 30,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "count": 50,
   "items": [
+    {
+      "id": "executives-20261218-00",
+      "title": "段永平（独立投资人）：段永平谈平常心：旁观者清，当局者迷，当局者很难理性",
+      "summary": "【言论】段永平12月17日11:26在雪球回复网友提问时表示，自己思考与己无关的事或给朋友出主意时较客观、碰到自己的事易受家人朋友意见影响，这很正常：旁观者清，当局者迷，主要原因可能是当你是当局者的时候，你很难理性。基线对照：确认——延续其平常心框架，未涉及具体持仓表态。（来源：雪球（大道无形我有型，阿段笔记收录））",
+      "link": "https://learnduan.com/posts/2026.html",
+      "source_url": "https://learnduan.com/posts/2026.html",
+      "category": "上市公司高管",
+      "source": "executives",
+      "score": null,
+      "verdict": "言论",
+      "published_at": "2026-12-18T09:31:00+08:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "executives-20261218-01",
+      "title": "马斯克（SpaceX）：马斯克否认路透社SpaceX与博通合作开发AI芯片的报道：不属实",
+      "summary": "【言论】马斯克12月16日在X回复引用路透社报道的帖子时只写道：不属实，未说明否认报道的哪一部分。路透社此前引述知情人士称，SpaceX正与博通开发自有AI芯片，最早2028年年中投产，用于其地面数据中心，并计划由台积电代工而非其与特斯拉在得州筹建的Terafab。报道还称马斯克8月曾表示SpaceX的AI服务将完全建在英伟达系统上。基线对照：确认——自研芯片路线仍以Terafab为公开口径，博通合作说法被本人否认。（来源：StockAnalysis（引路透社））",
+      "link": "https://stockanalysis.com/news/musk-denies-spacex-broadcom-chip-report/",
+      "source_url": "https://stockanalysis.com/news/musk-denies-spacex-broadcom-chip-report/",
+      "category": "上市公司高管",
+      "source": "executives",
+      "score": null,
+      "verdict": "言论",
+      "published_at": "2026-12-18T09:31:00+08:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "executives-20261218-02",
+      "title": "黄仁勋（英伟达）：美商务部长在参议院听证就英伟达芯片出口管制推责，司法部长称不知有针对黄仁勋的调查",
+      "summary": "【公司动作】美国商务部长卢特尼克12月17日在参议院银行委员会长达三小时多的公开听证中，就未能阻止英伟达先进AI芯片售往中国一事，把责任推给特朗普政府其他官员与拜登政府，并称财政部长贝森特与贸易代表格里尔出于美中贸易考量，令把新加坡Megaspeed列入芯片销售黑名单延迟了17个月；他还称司法部应调查黄仁勋与其婚外情对象、Megaspeed高管黄爱丽丝，并称黄爱丽丝及其丈夫可能很快被起诉。司法部长布兰奇同日对记者表示，他从未授权卢特尼克说黄爱丽丝将被起诉，被问及司法部是否在调查英伟达时称不知有具体调查、但确信至少针对英伟达员工的调查存在。基线对照：动摇——出口管制与人事风波的政治压力未消退，调查范围仍不明…（来源：USA Today）",
+      "link": "https://www.usatoday.com/story/news/politics/2026/12/17/howard-lutnick-senate-hearing-nvidia-china--live/93276161007/",
+      "source_url": "https://www.usatoday.com/story/news/politics/2026/12/17/howard-lutnick-senate-hearing-nvidia-china--live/93276161007/",
+      "category": "上市公司高管",
+      "source": "executives",
+      "score": null,
+      "verdict": "公司动作",
+      "published_at": "2026-12-18T09:31:00+08:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "executives-20261218-03",
+      "title": "朱啸虎（金沙江创投）：金沙江创投连投两轮清华团队纯直驱灵巧手达显身手，公司半年三轮融资累计数亿元（补记）",
+      "summary": "【投资动作】天脉财经12月17日报道，成立于2026年5月的达显身手在半年内连续完成三轮融资、累计数亿元，新一轮于12月5日进入公众视野；顺为资本三轮未缺席，金沙江创投在灵巧手环节连投两轮，9月11日那轮投资方还包括博瑞基金、慧目资本与中关村资本。公司做五指纯直驱灵巧手，核心产品Tsensei T1为20自由度、重950克、最大抓握5公斤，已小批量交付，海内外成交及储备客户合计超20家，计划2027年1月在CES面向海外发售。基线对照：修正——朱啸虎此前批量退出人形机器人本体，但仍在投机器人核心部件（灵巧手），与基线中投水下机器人、柔性机械臂、仓库分拣的干活机器人方向一致。本条融资于12月5日公开，按报道…（来源：天脉财经）",
+      "link": "https://www.dtm.com.cn/news/202612/314917.html",
+      "source_url": "https://www.dtm.com.cn/news/202612/314917.html",
+      "category": "上市公司高管",
+      "source": "executives",
+      "score": null,
+      "verdict": "投资动作",
+      "published_at": "2026-12-18T09:31:00+08:00",
+      "date": "2026-12-18"
+    },
     {
       "id": "executives-20261217-00",
       "title": "段永平（独立投资人）：段永平回应泡泡玛特四季度看多帖：一个季度一个季度看你得多累啊（补记）",
@@ -601,58 +653,6 @@
       "verdict": "言论",
       "published_at": "2026-12-07T09:31:00+08:00",
       "date": "2026-12-07"
-    },
-    {
-      "id": "executives-20261207-02",
-      "title": "马斯克（特斯拉 / SpaceX）：马斯克回“True”力挺比特币密码学极其安全",
-      "summary": "【言论】比特币受AI破解密码学担忧冲击下跌之际，马斯克12月6日在X上以一个词“True”转发认同网友tetsuo的帖子，该帖称比特币“极其安全”、全网算力猜中一个私钥需10^48年、币是因私钥泄露、随机数缺陷与交易所问题被盗，“从不是因为数学本身”；此前12月4日他已称AI进展对银行账户或加密货币“没有即时风险”。据SEC文件，特斯拉持有11,509枚、SpaceX持有18,712枚比特币，合计30,221枚。（来源：TradingView）",
-      "link": "https://www.tradingview.com/news/u_today:38ca832d0094b:0-elon-musk-defends-bitcoin-s-extremely-safe-math-amid-ai-rout/",
-      "source_url": "https://www.tradingview.com/news/u_today:38ca832d0094b:0-elon-musk-defends-bitcoin-s-extremely-safe-math-amid-ai-rout/",
-      "category": "上市公司高管",
-      "source": "executives",
-      "score": null,
-      "verdict": "言论",
-      "published_at": "2026-12-07T09:31:00+08:00",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "executives-20261207-03",
-      "title": "黄仁勋（英伟达）：黄仁勋披露英伟达每年评估50至100家公司、亲自参与重大交易",
-      "summary": "【言论】据彭博对黄仁勋与美国众议院两委员会成员闭门访谈的报道（快科技12月6日转引），黄仁勋称英伟达每年评估约50至100家潜在投资或合作对象，他本人经常直接参与交易评估与决策，涉及英特尔、康宁等供应链伙伴时通常在交易初期就介入；以Groq交易为例，他曾就英伟达应授权使用Groq技术提供意见，交易金额200亿美元；最终决策由业务开发、财务、法务多部门共同参与，有时交董事会决定。过去几年英伟达已通过股权投资及其他财务支持投入超1000亿美元，对象包括OpenAI、Anthropic、CoreWeave与迈威尔。（来源：快科技（新浪科技转载））",
-      "link": "https://finance.sina.cn/tech/2026-12-06/detail-inkcefkr7732090.d.html?vt=4",
-      "source_url": "https://finance.sina.cn/tech/2026-12-06/detail-inkcefkr7732090.d.html?vt=4",
-      "category": "上市公司高管",
-      "source": "executives",
-      "score": null,
-      "verdict": "言论",
-      "published_at": "2026-12-07T09:31:00+08:00",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "executives-20261206-00",
-      "title": "马斯克（特斯拉）：NHTSA驳回特斯拉突然加速召回请愿，涉约220万辆车",
-      "summary": "【公司动作】美国国家公路交通安全管理局12月4日驳回要求召回约220万辆特斯拉的请愿，称未发现所谓电子故障与突然加速报告之间存在关联；请愿覆盖2013–2023年生产的Model S/3/X/Y，案件自2023年6月复查，此前2021年1月已结案一次。（来源：TeslaNorth）",
-      "link": "https://teslanorth.com/2026/12/05/tesla-unintended-acceleration-recall-petition-denied/",
-      "source_url": "https://teslanorth.com/2026/12/05/tesla-unintended-acceleration-recall-petition-denied/",
-      "category": "上市公司高管",
-      "source": "executives",
-      "score": null,
-      "verdict": "公司动作",
-      "published_at": "2026-12-06T09:31:00+08:00",
-      "date": "2026-12-06"
-    },
-    {
-      "id": "executives-20261206-01",
-      "title": "马斯克（SpaceX）：马斯克称SpaceX迫切希望租用算力跑Grok推理，Colossus 2腾挪给训练",
-      "summary": "【言论】马斯克12月5日在X发文称，SpaceX“迫切希望租用AI/SI算力做Grok推理”，以便把Colossus 2更多算力用于模型训练，并请有现成算力的运营商联系；他未点名供应商、未宣布新协议，也未说明租用量与价格。他同时称，大规模高速互联芯片组租金在涨，小规模（约5000块以下）芯片组租金则在降。（来源：TeslaNorth）",
-      "link": "https://teslanorth.com/2026/12/05/spacex-rent-gpu-compute-grok-colossus-2/",
-      "source_url": "https://teslanorth.com/2026/12/05/spacex-rent-gpu-compute-grok-colossus-2/",
-      "category": "上市公司高管",
-      "source": "executives",
-      "score": null,
-      "verdict": "言论",
-      "published_at": "2026-12-06T09:31:00+08:00",
-      "date": "2026-12-06"
     }
   ]
 }

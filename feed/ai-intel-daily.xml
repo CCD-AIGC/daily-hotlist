@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Wed, 16 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-18｜最值得研究（80分）：做行业视频工作流聚合层：现成模型加模板、审核与批量交付</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-18.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261218</guid>
+<pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、企业 AI 的钱在财报里兑现：Accenture 一季度收入 194.4 亿美元、新订单 215 亿美元，32 笔订单各达 1 亿美元以上，网络安全业务 2026 财年收入约 120 亿美元且继续双位数增长。客户买的是数据底座、安全与流程改造，不是试点演示。 2、AI 视频的商业模型被 Higgsfield 讲透：公司称年化收入跑道 11 月初破 15 亿美元（最近四周收入乘 13，未审计），企业客户约占收入 60%、净收入留存超 280%，有客户五个月从每月 99 美元订阅扩到 1200 万美元企业合同。聚合多模型加企业扩张，比自研单一模型更先收到钱。 3、垂直场景继续拿钱：Crux 1 亿美元 C 轮做能源融资、Ellipsis Health 7000 万美元 B 轮做语音照护、Kira 3500 万美元 B 轮做教育平台，三家都给了可核查的运营数字（交易量、收入增速、学习者数），收入绝对值仍多未披露。 【最值得研究的机会（80分）】做行业视频工作流聚合层：现成模型加模板、审核与批量交付——商家与机构要批量产出可用视频，单点生成工具解决不了模板、品牌一致性、审核与投放 【赚钱案例】Higgsfield：AI 图片与视频聚合平台，年化收入跑道破 15 亿美元（公司口径，未审计） 【今日行动】今天花 30 分钟算一笔账：选一个你想做的视频或语音场景，按 Meta 视频 0.08 美元/秒或语音调用的公开价算单次成本，再写清客户现在人工做一次花多少钱、每月做多少次。成本锚与人工成本都写得出数字，才谈定价。成本 0 元。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-18.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-17｜最值得研究（82分）：做中型企业的 Agent 数据权限盘点与运行时审批：先卖报告，再卖管控</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-17.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Thu, 19 Nov 2026 00:40:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、Anthropic 以 83 美元定价、1.5 万亿美元完全稀释估值挂牌纳斯达克（今日上市，代码 ANT）：AI 实验室 IPO 的定价锚落地，亚马逊/谷歌合计持股近 30% 加 260 亿美元私募配售，把云与芯片巨头绑成利益共同体；但估值低于早前传闻的 2 万亿美元，首日表现将定调 OpenAI 等后来者的 IPO 预期。 2、旗舰模型价格战进入“按任务计价”阶段：Gemini 4 Neon 以每任务成本比 Carbon 低 32% 上线（输入 3 美元、输出 15 美元/每百万 Tokens），OpenAI 同期给 GPT-6.2 Astra 加 2 小时 7 折、8 小时 6 折的后台窗口——模型厂商比拼的不再是单价，而是“一个任务多少钱”，做 Agent 要按“可等待任务”重排成本结构。 3、Agent 经济的责任缺口正式成为商业变量：花旗、摩根大通、美银、PNC 等银行相继改条款——用户自担 AI Agent 造成的一切损失，哪怕是被黑；个人金融 Agent 的“只读”设计与第三方责任险、审计服务因此有了付费理由；与此同时具身智能数据赛道验证了真金白银：Humyn Labs 7 个月收入 1000 万美元、已签 2000 万美元合同。 【最值得研究的机会（72分）】垂直场景机器人操作数据服务——Humyn Labs 4–10 月收入 1000 万美元、已签 2000 万美元合同，12 个付费客户；Genesis 5 亿美元 A 轮、估值 35 亿美元；浙大+宇树开源 500 万条机器人预训练数据——具身智能的数据需求侧在放大，供给侧缺口真实存在 【赚钱案例】Humyn Labs：7 个月收入 1000 万美元，已签 2000 万美元合同，机器人训练数据服务 【今日行动】今晚把你最常用的一个长耗时 Agent 任务（批量报告、代码审查、数据处理）改成 8 小时后台窗口或 Batch 跑一次：GPT-6.2 Astra 8 小时窗口 6 折、Batch 5 折，Gemini 4 Neon 每任务成本比 Carbon 低 32%——先拿一个真实任务测出“等 8 小时能省多少”，再决定哪些任务进夜间队列。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-19.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-18｜最值得研究（68分）：投行与咨询垂直场景 Agent 服务</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-18.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261118</guid>
-<pubDate>Wed, 18 Nov 2026 00:40:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、英伟达 Q3 收入 1158 亿美元（同比 +103%）、Q4 指引 1300 亿美元，AI 基建需求叙事未被黄仁勋离职与 SEC 调查打断：财报验证需求，监管与“循环融资”仍是估值变量，盘后股价约 +4%。 2、旗舰模型进入“降价换量 + 场景定价”第二阶段：GPT-6.2 Astra API 降价 20%，法律与科学基准以约 1/5–1/6 的成本大幅领先 Claude Fable 5.2；Anthropic 则以 IPO 定价（可能高于 80 美元）回应——竞争从跑分转向单位任务成本。 3、Agent 变现两条线收敛：投行与销售等垂直场景拿到大额融资与巨头合作（Model ML 2.5 亿美元 B 轮、微软×Salesforce Copilotforce），消费级 Agent（Gemini Tasks、Perplexity Computer）用免费加订阅冲规模；DeepSeek 限额催生的迁移与多模型路由，是 1–5 人团队最现实的切口。 【最值得研究的机会（68分）】投行与咨询垂直场景 Agent 服务——Model ML 用 AI 替代投行初级分析师工作，B 轮 2.5 亿美元、估值 15 亿美元；自称用开源模型、成本约为前沿模型的 2%——垂直场景 Agent 的单位经济模型已经有人验证 【赚钱案例】Perplexity：年化收入 run rate 超 10 亿美元，CEO Aravind Srinivas 11 月 16 日在 Semafor 活动上披露 【今日行动】如果你是 DeepSeek 重度用户：今天先从 DeepSeek“数据管理”页导出一份历史记录备份，再用官方开源 Chat Demo 配一个备用 API Key 跑通一次导入——15 分钟，给长对话留一条退路；同时把最常用的 3 个场景在千问与豆包上各跑一次，记下单次成本，限额再收紧时直接切。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-18.html</description>
 </item>
 </channel>
 </rss>

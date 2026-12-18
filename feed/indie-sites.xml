@@ -6,7 +6,15 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Wed, 16 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 观望] LayerPx（layerpx.com）— 把杂乱想法与笔记变成计划树的规划工具：粘贴笔记或 ChatGPT 回答即生成目标、任务与下一步，可用地图/列表/看板协作…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-18.html</link>
+<guid isPermaLink="false">indie-20261218-00</guid>
+<pubDate>Thu, 17 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 1 证据实、域名可打开；但并非新公司（产品页 2024-11 已建、本次为重建再发布），留存与付费转化未核实。可学的是“粘贴 AI 回答即成计划树 + MCP 让 Agent 直接读写计划”的形态，国内办公工具可对照。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 观望] G-MOS（g-mos.com）— 给电商卖家的广告素材自动化：把商品 feed 字段（图、价、折扣、促销期）绑到模板上，批量生成并自动更新广告图，再以 XML f…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-17.html</link>
@@ -398,14 +406,6 @@
 <pubDate>Mon, 30 Nov 2026 04:10:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 3；“把关注转成客户”是专家的真痛点，500 订阅者免费可直接试；注意这是 2026-06-25 首发产品的第二次上线，非全新产品，AI 跟进只是功能之一、非核心；付费价与留存数据未公开。</description>
-</item>
-<item>
-<title>[新站 跟进] Overads（overads.io）— AI 营销 agent：社媒发帖、付费广告与外联全自动跑，只等人工点批准；支持 Meta、Google Ads、Snapc…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-11-29.html</link>
-<guid isPermaLink="false">indie-20261129-00</guid>
-<pubDate>Sun, 29 Nov 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 1；$59/月起的营销 agent 覆盖社媒 + 付费广告 + 外联三条线，“先批后发”的审批流是 agent 时代的关键卖点；注意官网营销话术较满，实际出帖质量与广告 ROI 待实测；黑五首月 90% off 降低试错成本。</description>
 </item>
 </channel>
 </rss>
