@@ -1,7 +1,203 @@
 {
-  "generated_at": "2026-12-18T21:31:24+08:00",
-  "count": 1335,
+  "generated_at": "2026-12-19T21:28:29+08:00",
+  "count": 1363,
   "items": [
+    {
+      "id": "content-radar-20261219-00",
+      "title": "[内容雷达 88分] 大佬撇步入场 / Pimpwalk Entrance — 值得低成本试",
+      "summary": "昨日第 10、今日登顶第 1：33 个账号为全榜最高，状态 Rising。朋友替你扶门、你撇着步子走进来，一拍讲完“大佬登场”。本土化切口：自家猫/老板/新郎/考完试的自己入场，标题避开原名直译的贬义，用“大佬入场”。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "content-radar-20261219-01",
+      "title": "[内容雷达 87分] 地铁合唱 / La Bamba New York Subway — 值得低成本试",
+      "summary": "昨日第 9、今日升至第 2：31 个账号、24 小时约 130 万播放为全榜最高，状态 Rising。本土化切口：带全车厢/全办公室合唱一首大家都会的歌；注意歌曲版权，优先用平台曲库。标注 AI 生成，勿冒充真实地铁事件。",
+      "category": "AI内容格式",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "content-radar-20261219-02",
+      "title": "[内容雷达 84分] Dimas 与 Aini 舞 / Dimas At Aini Dance — 值得低成本试",
+      "summary": "昨日以 Aini Dan Dimas Dance 第 8 上榜、今日第 3：31 个账号，最火一支约 1,640 万播放为全榜最高，12-17 才首次记录，窗口最开。但具体舞步与原素材本轮未核实，复刻前须先看原视频确认动作与音乐版权；本土化切口：把自己的脸/宠物换进同一舞步。",
+      "category": "AI内容格式",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "content-radar-20261219-03",
+      "title": "[内容雷达 83分] 告别 2026 迎接 2027 / Goodbye 2026 Welcome 2027 — 值得低成本试",
+      "summary": "昨日登顶、今日第 5 转 Peaking：29 个账号（昨日 32），增速放缓，窗口开始收窄，要试就这两天、避开跨年当天撞模板。注意火焰特效标注 AI 生成。注：最火一支今日源站记约 3,420 万播放，与昨日版所记数字不一致，本版以今日源站为准。",
+      "category": "AI内容格式",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "content-radar-20261219-06",
+      "title": "[内容雷达 78分] 我要汉堡宠物 / I Want A Hamburger Pet — 值得低成本试",
+      "summary": "昨日跌入降温榜（1 个账号）、今日回榜第 9：22 个账号，配套声音单日约 5,300 条新增为全榜最高，宠物题材国内受众现成。本土化切口：自家猫狗讨要汉堡/奶茶/烤串。回榜是否持续待明日确认，要试趁声音正热。",
+      "category": "AI内容格式",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "content-radar-20261219-07",
+      "title": "[内容雷达 77分] 圣诞礼盒猫咪 / Christmas Gift Box AI — 值得低成本试",
+      "summary": "videosi 仍为 12-17 版（今日未更新），该格式 12-04 起势、状态 Just starting；TrendTemplate 今日榜未见，海外热度为单源二手信息。圣诞临近、宠物题材国内受众现成；本土化切口：自家猫狗+跨年礼盒。需 3 张照片，成本仍低，窗口只到圣诞。",
+      "category": "AI内容格式",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "indie-20261219-00",
+      "title": "[新站 观望] Revolte 2.0（revolte.ai）— AI SDLC 平台（常开的软件工厂）：把框架升级、漏洞修复、flaky 测试、story-to-PR 等工程活变…",
+      "summary": "日榜第 1 证据实、域名可打开、定价透明；但并非新公司（2024 年成立、产品页 5 月已建），留存与付费转化未核实。可学的是“按仓库计价 + 审批门治理 Agent 工作流”的形态，国内 AI 编程工具可对照。（创始人自述，未独立核实）",
+      "category": "AI独立站",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "repo-radar-20261219-00",
+      "title": "[GitHub雷达 94分] walidboulanouar/freefall — OpenAI Skydive 的开源替代：macOS 语音+屏幕 agent，说话它就点，可换任…",
+      "summary": "30323★ · P0已确认续观；24h +4,924（基线核实，25,399→30,323），未达单日 +10,000 重报线；ossradar repo of the day 24h +4.7k 佐证；创建 2026-12-15 · 上手：macOS 应用，配模型 API key 即可，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "repo-radar-20261219-01",
+      "title": "[GitHub雷达 90分] lymvista/DeskDive — 约17 MB Rust 版 Skydive 开源替代：三平台，支持 DeepSeek/Gemini Live/…",
+      "summary": "3213★ · P1已确认；24h +1,029（2,184→3,213），连续两日破千；fork 率约 11.2% 健康；创建 2026-12-15 · 上手：下载二进制配模型 key，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "repo-radar-20261219-02",
+      "title": "[GitHub雷达 89分] PopostAI/popost — 贴链接复刻 TikTok/小红书等爆款视频与图文为可编辑工程，Skill 接入 20+ Agent",
+      "summary": "4656★ · P1已确认；24h +1,010（3,646→4,656）；ossradar 今日 +983 佐证；fork 率约 8.5% 健康 · 上手：Skill 接入 Codex/Claude Code 等，门槛中低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "repo-radar-20261219-03",
+      "title": "[GitHub雷达 88分] saadkamal/opensky — OpenAI Skydive 的实验性开源替代：macOS/Windows/Linux 语音或文字操控桌面",
+      "summary": "5627★ · P1已确认；24h +934（4,693→5,627）；Skydive 替代生态簇；创建 2026-12-14 · 上手：跨平台桌面应用，配模型 key，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "repo-radar-20261219-04",
+      "title": "[GitHub雷达 87分] Leonxlnx/cinetic — 编码 Agent 动效设计 Skill：写脚本/动画/卡音乐剪辑，产出电影级产品发布片并交付源代码",
+      "summary": "3902★ · P1已确认（AF56 报警）；Trending 第 2 位今日 +768，AF56 直核 3,686→本轮 3,902；fork 率约 6.8%；创建 2026-09-28 · 上手：Claude Code/Codex 插件接入，配 Remotion/HyperFrames，门槛中低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "repo-radar-20261219-05",
+      "title": "[GitHub雷达 86分] wrong-nebula/sculta — 1.2 MB 纯 Rust 3D 建模引擎，供 AI agent 调用：B-rep 建模 + CLI + …",
+      "summary": "32234★ · P1已确认；24h +1,030（基线核实）；ossradar 今日 +988 佐证；创建 2026-12-02 · 上手：cargo 安装或下载预编译包，MCP 一键接入，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "repo-radar-20261219-06",
+      "title": "[GitHub雷达 85分] ACE-Music/ACE-Music-V1-Flash — 本地文本生成整首歌曲，流式生成快于播放，8GB 显存可跑",
+      "summary": "4623★ · P1已确认；24h +881（3,742→4,623）；创建 2026-12-11 · 上手：桌面安装包，约 13GB 磁盘，门槛中低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "repo-radar-20261219-07",
+      "title": "[GitHub雷达 85分] SirilLM/siri-llm — 把国行 Siri 的通用问答、画图、写作与视觉智能改接到自己的大模型，无需服务器",
+      "summary": "2019★ · P1已确认；24h +553（1,466→2,019）；ossradar 今日 +536 佐证；fork 率约 12.5% 健康；创建 2026-12-16 · 上手：Surge/Loon/Quantumult X 等代理工具导入脚本，配模型 key，门槛中低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "repo-radar-20261219-08",
+      "title": "[GitHub雷达 84分] nexu-io/opentv — Higgsfield/LibTV 开源替代，200+ 短剧/漫剧模板一键复刻，接 20+ 编码 Agent",
+      "summary": "1451★ · P1已确认（AF55 报警）；24h +449（1,002→1,451）；ossradar 今日 +436 佐证；fork 率约 20.7% 健康；创建 2026-12-14 · 上手：克隆按文档部署，配模型 key，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "repo-radar-20261219-09",
+      "title": "[GitHub雷达 83分] google-gemini/gemini-skills — Gemini API/SDK 与模型/Agent 交互的 Skills 包（README …",
+      "summary": "6539★ · P1已确认（AF55 报警）；24h +639（5,900→6,539），过 C档 500 线；Trending 第 5 位；fork 率约 10.3% 健康 · 上手：按 Skills 方式装入 Agent 即可，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "repo-radar-new-20261219-04",
+      "title": "[GitHub雷达 65分] anthropics/rattle — 官方组织新仓、无简介无法分类；AF56 新仓分片 2,582→本轮直核 6,399，约4小时 +3,817，f…",
+      "summary": "官方组织新仓、无简介无法分类；AF56 新仓分片 2,582→本轮直核 6,399，约4小时 +3,817，fork 率约 4.5% 偏低；立 P1待确认，下轮二次确认，不推荐",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "ai-intel-20261219-00",
+      "title": "Micron 2027 财年一季度：收入 636.1 亿美元，同比增 366%，2027 年 HBM 已售罄：Micro…",
+      "summary": "AI 资本开支最硬的利润证据：内存从周期品变成 AI 数据中心的定价权资产，合同价 2027 年 1 月 1 日重置。下游所有推理与云服务的成本底座被上游锁价。",
+      "category": "AI商业情报",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "ai-intel-20261219-01",
+      "title": "Sharon AI 4 亿美元 GPU 抵押债务：固定利率 12.67%，悉尼 8000 张 B300 已部署：Shar…",
+      "summary": "neocloud 的真实资金成本被公开定价：12.67% 利率加月度还本，意味着 GPU 必须立刻有付费利用率，闲置即失血。这是算力生意与软件生意的分界线。",
+      "category": "AI商业情报",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "ai-intel-20261219-02",
+      "title": "LionsBot 8440 万美元 B2 轮：8000 台以上清洁机器人在 40 多国部署：新加坡 LionsBot 1…",
+      "summary": "具身 AI 里少见的先有装机量再讲人形的顺序：清洁是已付费的刚需工种，装机数据与物业客户关系是扩张到卫生间、酒店等场景的跳板。",
+      "category": "AI商业情报",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "ai-intel-20261219-03",
+      "title": "Savitar 4500 万美元：能源公用事业 AI 操作系统，老客户占收入 90%：Savitar Enterpris…",
+      "summary": "AI 加现场服务的复合成交样本：软件不单独卖，而是绑巡检人力与可审计记录一起卖，扩容来自同一客户加项目，不是拉新。",
+      "category": "AI商业情报",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "ai-intel-20261219-04",
+      "title": "Wolters Kluwer 最高 3000 万欧元收购法律 AI Zeno：200 多家律所、ARR 预计超 300 …",
+      "summary": "垂直 AI 的并购定价锚：约 300 万欧元 ARR、200 多家付费律所，卖出最高 10 倍 ARR；买方买的是客户名单、本地法律语料适配与团队，不是模型。",
+      "category": "AI商业情报",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "ai-intel-20261219-05",
+      "title": "Accurx 收购 NHS AI 记录员 TORTUS：50 份信托合同、三分之一全科诊所活跃使用：英国 Accurx …",
+      "summary": "渠道方反向收购技术方：分发与合规认证比记录模型本身更值钱，医疗 AI 的护城河是进入临床工作流的资格与合同。",
+      "category": "AI商业情报",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "ai-intel-20261219-06",
+      "title": "Truecaller 同意收购电话 Agent hiRobin：下载超 100 万，金额未披露：Truecaller 1…",
+      "summary": "电话 Agent 从企业外呼转向消费者代打：当企业都在用 AI 打电话，消费者侧需要自己的 Agent 接招，通讯平台用并购补齐这一层。",
+      "category": "AI商业情报",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "ai-intel-opp-20261219-00",
+      "title": "[AI商业情报 机会 82分] 做单一法域的律所 AI 研究与文书工作台：以 200 家付费客户为并购级目标",
+      "summary": "中小律所要带出处引用的法规检索、合同审阅与文书初稿，且数据不出境、结果可核查",
+      "category": "AI商业情报",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "ai-intel-opp-20261219-01",
+      "title": "[AI商业情报 机会 79分] 做能源与公用事业现场巡检的可审计记录层：绑现有巡检队伍卖",
+      "summary": "巡检现场的照片、表单与缺陷记录要变成可审计、可追责的交付物，人工整理慢且易漏",
+      "category": "AI商业情报",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "ai-intel-opp-20261219-02",
+      "title": "[AI商业情报 机会 76分] 做清洁机器人装机后的运维与效果验收服务：按点位月费",
+      "summary": "商场、机场、医院买了清洁机器人后缺运营：排班、耗材、故障响应与清洁效果验收没人管",
+      "category": "AI商业情报",
+      "date": "2026-12-19"
+    },
     {
       "id": "content-radar-20261218-00",
       "title": "[内容雷达 88分] 告别 2026 迎接 2027 / Goodbye 2026 Welcome 2027 — 值得低成本试",
