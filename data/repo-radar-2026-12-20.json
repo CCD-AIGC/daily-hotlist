@@ -354,7 +354,7 @@
   {
    "repo": "BaaRai/ARTEX",
    "stars": 46786,
-   "follow": "P1已确认续观；24h +693（基线核实）"
+   "follow": "FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐；24h +693（基线核实）"
   },
   {
    "repo": "janestreet/agent_skills",
@@ -524,7 +524,7 @@
   {
    "repo": "XinaTian/MROffice",
    "stars": 4403,
-   "follow": "P1已确认续观；24h +-72（基线核实）"
+   "follow": "P1已确认续观；24h -72（基线核实，已并入 MRNote）"
   },
   {
    "repo": "sai2fast/zword",
