@@ -1,0 +1,16 @@
+{
+  "description": "B站AI造物窗口关键数据趋势追踪，源自2026-12-19报告。每日更新，失败标注不编造。",
+  "series": [
+    {"date": "2026-12-14", "metric": "s2_creators", "value": 7000, "note": "近7000，媒体转述官方黑马榜"},
+    {"date": "2026-12-14", "metric": "s2_submissions", "value": 15000, "note": "突破1.5万"},
+    {"date": "2026-12-18", "metric": "toy_works", "value": 15000, "note": "近1.5万件，每周新增2000+，二手口径"},
+    {"date": "2026-12-19", "metric": "contest_cutoff_announced", "value": 0, "note": "未见截稿公告，官方承诺提前>=30天"},
+    {"date": "2026-12-19", "metric": "followers_pangxie", "value": 128088, "note": "16:04监控轮"},
+    {"date": "2026-12-19", "metric": "followers_laigaojun", "value": 20140, "note": "16:44主页"},
+    {"date": "2026-12-19", "metric": "followers_makerjackie", "value": 11986, "note": "16:52主页"},
+    {"date": "2026-12-19", "metric": "followers_ours", "value": 1078, "note": "17:10主页"},
+    {"date": "2026-12-19", "metric": "lowfan_confirmed", "value": 24, "note": "12-19晨统计，S20/A4"},
+    {"date": "2026-12-19", "metric": "solo3a_accounts", "value": 169, "note": "含MakerJackie"},
+    {"date": "2026-12-19", "metric": "bombocat_followers", "value": 37458, "note": "12-19晨"}
+  ]
+}
