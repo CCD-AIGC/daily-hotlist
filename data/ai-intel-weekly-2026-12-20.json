@@ -1,0 +1,747 @@
+{
+  "date": "2026-12-20",
+  "fetched_at_cst": "2026-12-20 07:10",
+  "week_window": "2026-12-14 至 2026-12-20",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "coverage": "本周报基于 2026-12-14 至 2026-12-20 的 7 期日报（均为 05:30 早版），7 天齐全、无缺期。日报证据含近 7 天窗口内事件，均已在日报中标注实际日期。GitHub 星数以 12-13 日报公开 API 实测值为基线、12-20 日报实测值为终值；12-13 未上榜者以本周首次出现日为基线，已注明。机会评分为主观判断，不是市场统计；公司口径与媒体转述数字均已标注，未经独立验证者写明未核实。",
+  "daily_editions": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "conclusions": [
+    "Agent 治理层从概念变成过路费生意，且开始被高价收编：Cyera 单轮 10 亿美元、估值 200 亿美元做数据权限与运行时审批（公司口径，收入未披露）；Palo Alto Networks 收购做 Agent 身份盘点的 Clutch Security，金额未披露、媒体报约 5 亿美元（未核实）；Irregular、Goodfire、Doppel 同日合计 5.5 亿美元融资。本周最高分 82 分的两个机会都在这条线与垂直工作台上——企业先为说清有哪些 Agent、拿着谁的钥匙、能碰什么数据付费。背景是 Ramp 11 月数据：模型厂商总支出环比仅增 0.6%，Anthropic 占 token 支出 60.7%、OpenAI 34.2%（平台样本口径），总盘子降速、份额换手，治理与审计成为预算审查下仍能过审的支出。",
+    "钱按收入跑道、装机量与付费客户名单分胜负，小而专有了退出价：Databricks 年化收入跑道破 80 亿美元拿 40 亿美元融资、Ramp 年化收入超 25 亿美元拿 30 亿美元（均为公司口径），Accenture 新订单 215 亿美元（财报口径）；荷兰法律 AI Zeno 以 200 多家律所、ARR 预计超 300 万欧元被最高 3000 万欧元收购（买方公告口径），Ajax 300 多家律所客户中 14 名亲自参投。反例同周出现：Character.AI 月亏 800 万至 900 万美元，破产出售现金仅 2470 万美元。客户名单与计费单位比用户量值钱，是这一周最硬的对照。",
+    "物理层拿走利润、模型牌价继续精细化、资金成本反向上涨：Micron 一季度收入 636.1 亿美元、同比增 366%、2027 年 HBM 已售罄（财报口径），三星约 145 亿美元收购冷却商 Modexus；同一周 Sharon AI 以 12.67% 固定利率借 4 亿美元买 GPU（SEC 8-K 口径），Anthropic 据报谈约 170 亿美元芯片债务（未签约、未核实）。调用侧 GPT-Live-1.2 实时视频指导定价 0.07 美元/分钟（官方定价页，后端另计），Gemini Helium 与上代同价、靠少生成 token 降账单（公司口径，未核实）。按每任务总成本定价，不按牌价。"
+  ],
+  "cost_trend": {
+    "verdict": "每任务调用成本继续下降并精细化（按分钟、按有效 token 计价），但算力资金成本显著上升，净成本两极分化。",
+    "evidence": [
+      "OpenAI GPT-Live-1.2：全双工语音 API 0.05 美元/分钟、带实时视频 0.07 美元/分钟、纯文本 0.02 美元/分钟（官方定价页口径）；后端模型与工具费另计，真实小时成本高于牌价，后端实际账单未核实。",
+      "Google Gemini Helium 与 Hydrogen 同价 1.50/7.50 美元每百万 token、1M 上下文（Google 定价口径）；输出 token 减少 40% 以上为公司口径，未核实——同价少生成等于实际降价。",
+      "Meta Muse Video 2 为 0.08 美元/秒、Image 2 为 0.01 美元/张（Meta 定价页口径，720p、单片段最长 30 秒）；视频生成继续按秒压价。",
+      "个人 Agent 价格锚分裂：Google 个人版 Gemini agent 免费（四国先行），OpenAI Skydive 电脑操作锁进 100 美元/月起 Pro 档——免费抢默认入口、高价卖稀缺算力。",
+      "反向证据：Sharon AI GPU 抵押债务固定利率 12.67%、4 亿美元（SEC 8-K 口径）；Anthropic 据报谈约 170 亿美元芯片债务（媒体口径，未签约）。Micron 2027 年 HBM 已售罄（财报口径），上游供给定价权仍在卖方。"
+    ]
+  },
+  "competition": [
+    {
+      "company": "Anthropic / OpenAI",
+      "action": "Ramp 11 月企业样本：Anthropic 支出环比增 5.5%、OpenAI 降 6.2%，token 支出份额 60.7% 对 34.2%（平台样本口径）；OpenAI 把 Skydive 电脑操作锁进 100 美元/月起 Pro 档；Anthropic 据报谈约 170 亿美元债务买英伟达芯片（未签约、未核实）。",
+      "impact": "企业份额换手加速；个人 Agent 高价档与免费档分化，独立产品须靠垂直可靠性收费。",
+      "source_url": "https://ramp.com/data/ai-index-dec-2026"
+    },
+    {
+      "company": "Google",
+      "action": "12 月 14 日免费推出个人版 Gemini agent（四国先行，绑 Gmail/日历/Drive）；Gemini Helium 同价发布，称输出 token 少 40% 以上（公司口径，未核实）。",
+      "impact": "默认入口免费化压缩通用 Agent 定价空间；同价降 token 是新的实际降价方式。",
+      "source_url": "https://9to5google.com/2026/12/18/gemini-helium/"
+    },
+    {
+      "company": "Palo Alto Networks / Cyera",
+      "action": "Palo Alto Networks 宣布收购 Agent 身份盘点公司 Clutch Security（金额未披露，媒体报约 5 亿美元，未核实）；Cyera 融资 10 亿美元、估值 200 亿美元做 Agent 数据权限与运行时审批。",
+      "impact": "安全平台把 Agent 治理收编为标配层，小团队窗口在中小企业盘点审计与行业包。",
+      "source_url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html"
+    },
+    {
+      "company": "Databricks / ClickHouse",
+      "action": "Databricks 融资 40 亿美元、估值 2360 亿美元，年化收入跑道破 80 亿美元（公司口径）；ClickHouse 5 亿美元 E 轮、估值 250 亿美元，收入未披露。",
+      "impact": "数据栈按 Agent 时代重新定价，数据层接入与治理成为企业必做项。",
+      "source_url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1"
+    },
+    {
+      "company": "三星 / Micron",
+      "action": "三星约 145 亿美元收购数据中心冷却商 Modexus（预计 2027 年年中交割）；Micron 一季度收入 636.1 亿美元、同比增 366%，2027 年 HBM 已售罄（财报口径）。",
+      "impact": "物理层（冷却、HBM）拿走确定性利润，冷却运维与能效服务成为可切入的服务层。",
+      "source_url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/"
+    },
+    {
+      "company": "Accenture",
+      "action": "2027 财年一季度收入 194.4 亿美元、新订单 215 亿美元，32 笔订单各达 1 亿美元以上，网络安全年收入约 120 亿美元（财报口径）。",
+      "impact": "客户买的是数据底座、安全与流程改造；FDE 驻场交付与单点必做项有大盘验证。",
+      "source_url": "https://www.businesswire.com/news/home/20261217903480/en/Accenture-Reports-First-Quarter-Fiscal-2027-Results"
+    },
+    {
+      "company": "Higgsfield",
+      "action": "年化收入跑道破 15 亿美元（最近四周收入乘 13，未审计），企业客户约占收入 60%、净收入留存超 280%（公司口径）；150 亿美元估值为媒体报道，公司未确认。",
+      "impact": "聚合多模型加模板、审核与企业扩张，比自研单一模型更先收到钱。",
+      "source_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+    },
+    {
+      "company": "Wolters Kluwer / Ajax",
+      "action": "Wolters Kluwer 以最高 3000 万欧元收购法律 AI Zeno（200 多家律所，买方公告口径）；Ajax 300 多家律所客户、14 名客户参投 1300 万美元做自动记工时。",
+      "impact": "单一法域、单一工作流攒下付费客户名单，即是可被并购资产；专业服务后台自动化升温。",
+      "source_url": "https://www.morningstar.com/news/globe-newswire/1001318959/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno"
+    }
+  ],
+  "trends_accelerating": [
+    {
+      "theme": "Agent 治理、权限与身份盘点：从概念变并购与大额融资",
+      "evidence": "Cyera 融资 10 亿美元、估值 200 亿美元做 Agent 数据权限与运行时审批，称财富 50 强客户占比 40%（公司口径，收入未披露）；Palo Alto Networks 宣布收购 Agent 身份盘点公司 Clutch Security，金额未披露、媒体报约 5 亿美元（未核实）；Irregular、Goodfire、Doppel 同日分别完成 2 亿、2 亿、1.5 亿美元融资做发布前安全测试、可解释性与防冒充（收入均未披露）。",
+      "source": "TechCrunch 12 月 16 日 / PR Newswire 12 月 17 日 / 各公司公告 12 月 15 日"
+    },
+    {
+      "theme": "有收入跑道的平台继续拿走大钱",
+      "evidence": "Databricks 融资 40 亿美元、估值 2360 亿美元，年化收入跑道破 80 亿美元（公司口径）；Ramp 融资 30 亿美元、估值 780 亿美元，年化收入超 25 亿美元、10 万家企业客户（公司口径）；Accenture 一季度收入 194.4 亿美元、新订单 215 亿美元（财报口径）。",
+      "source": "WSJ 12 月 16 日 / PR Newswire 12 月 16 日 / Business Wire 12 月 17 日"
+    },
+    {
+      "theme": "小而专的垂直产品出现清晰退出价",
+      "evidence": "荷兰法律 AI Zeno 服务 200 多家律所、2026 年末 ARR 预计超 300 万欧元，被 Wolters Kluwer 以最高 3000 万欧元收购（买方公告口径）；Ajax 300 多家律所客户、14 名客户参投 1300 万美元做自动记工时（公司公告口径，收入未披露）；Accurx 收购 NHS AI 记录员 TORTUS，50 份信托合同（公司口径，金额未披露）。",
+      "source": "GlobeNewswire 12 月 18 日 / Ajax 12 月 19 日 / Dealroom 12 月 18 日"
+    },
+    {
+      "theme": "物理层与装机量定价：冷却、HBM、机器人运维",
+      "evidence": "三星约 145 亿美元收购数据中心冷却商 Modexus（预计 2027 年年中交割）；Micron 一季度收入 636.1 亿美元、同比增 366%，2027 年 HBM 已售罄（财报口径）；LionsBot 8000 台以上清洁机器人在 40 多国部署，获 8440 万美元 B2 轮（公司口径，收入未披露）；Halter 智能项圈累计卖出超 250 万个，估值 53 亿美元（公司口径）。",
+      "source": "SiliconAngle 12 月 8 日 / Zacks 12 月 18 日 / LionsBot 12 月 18 日 / GlobeNewswire 12 月 15 日"
+    },
+    {
+      "theme": "按结果收费与聚合层：不卖订阅、卖成交与成片",
+      "evidence": "K2Lab 电商 Agent 不收订阅、只按成交抽佣，三个月 GMV 破 1000 万美元（公司口径，佣金覆盖算力成本未独立核实），半年三轮融资；Higgsfield 年化收入跑道破 15 亿美元（最近四周收入乘 13，未审计），企业客户约占收入 60%、净收入留存超 280%（公司口径）。",
+      "source": "Dealroom 12 月 11 日 / TechCrunch 12 月 16 日"
+    },
+    {
+      "theme": "企业 Agent 任务化：收入占比与 token 结构转向任务",
+      "evidence": "Perplexity 以 350 亿美元估值完成新一轮融资（金额未披露），CEO 披露企业收入占比 48%、Agent 任务占 token 74%（公司口径）；Ramp 11 月数据（8.5 万+美国企业样本）显示模型厂商总支出环比仅增 0.6%，Anthropic 占 token 支出 60.7%、OpenAI 34.2%（平台样本口径）。",
+      "source": "TechCrunch 12 月 14 日 / Ramp AI Index 12 月版"
+    }
+  ],
+  "trends_decelerating": [
+    {
+      "theme": "无付费闭环的消费级大流量证伪",
+      "evidence": "Character.AI 破产出售获批，现金 2470 万美元成交、总对价约 3200 万美元，月亏 800 万至 900 万美元（Reuters 与法院文件报道口径）；用户量没有换来可覆盖推理成本的付费闭环。",
+      "source": "Reuters 转述 12 月 19 日"
+    },
+    {
+      "theme": "通用个人 Agent 被平台免费与高价两头夹击",
+      "evidence": "Google 12 月 14 日免费推出个人版 Gemini agent（四国先行）；OpenAI 同日把 Mac 电脑操作 Skydive 锁进 100 美元/月起的 Pro 档，Plus 不可用。独立通用产品只能靠垂直可靠性收费。",
+      "source": "CryptoBriefing 12 月 14 日 / OpenAI 社区 12 月 14 日"
+    },
+    {
+      "theme": "企业模型支出零和化，总盘子降速",
+      "evidence": "Ramp 11 月数据：模型厂商总支出环比仅增 0.6%，Anthropic 增 5.5%、OpenAI 降 6.2%（平台样本口径）；份额在换手，不再是所有人一起涨。",
+      "source": "Ramp AI Index 12 月版"
+    },
+    {
+      "theme": "算力下游融资成本高企",
+      "evidence": "Sharon AI 以 12.67% 固定利率借 4 亿美元 GPU 抵押债务（SEC 8-K 口径），集群利用率与客户合同金额未披露；Anthropic 据报谈约 170 亿美元债务买英伟达芯片（媒体口径，未签约、条款未核实）。卖铲子的拿走利润，租铲子的先付利息。",
+      "source": "PR Newswire 12 月 18 日 / Barron's 12 月 18 日"
+    },
+    {
+      "theme": "无收入大轮次只标注、不作商业化证明",
+      "evidence": "Physical Intelligence 据报融资超 15 亿美元、估值 206 亿美元为知情人士口径，公司未确认，收入未披露；Karman 冷却系统 3.2 亿美元 B 轮、估值 16 亿美元但产品尚未出货、首批交付 2027 年夏季（公司口径）。",
+      "source": "Reuters 12 月 16 日 / GlobeNewswire 12 月 11 日"
+    }
+  ],
+  "github_weekly": {
+    "hot": [
+      {
+        "project": "stablyai/orca",
+        "repo_url": "https://github.com/stablyai/orca",
+        "change_2d": "12-13 177,611 → 12-20 196,527，七日 +18,916，本周绝对增量最大",
+        "solves": "Agent IDE 内的 bot 舰队：用自己的订阅跑多 bot 并行，桌面、移动与远程运行时",
+        "verdict": "一份订阅多 bot 并行的算力复用需求继续放量，编码 Agent 入口之争主战场"
+      },
+      {
+        "project": "walidboulanouar/freefall",
+        "repo_url": "https://github.com/walidboulanouar/freefall",
+        "change_2d": "12-17 17,662（本周首次记录）→ 12-20 33,579，三日 +15,917",
+        "solves": "语音加屏幕的 macOS Agent：说话即可点击操作，兼容多模型，定位为 OpenAI Skydive 的开源替代（仓库描述口径）",
+        "verdict": "电脑操作 Agent 被锁进高价档后，开源替代三日近翻倍，价格锚分裂的直接受益者"
+      },
+      {
+        "project": "wrong-nebula/sculta",
+        "repo_url": "https://github.com/wrong-nebula/sculta",
+        "change_2d": "12-13 19,379 → 12-20 33,096，七日 +13,717（+71%）",
+        "solves": "纯 Rust 无头 3D 引擎：Agent 用 CLI/WASM/MCP 生成 3D 模型（README 口径）",
+        "verdict": "Agent 原生工具（为 Agent 而非人设计的接口）连续第二周高增"
+      },
+      {
+        "project": "pingdotgg/t3code",
+        "repo_url": "https://github.com/pingdotgg/t3code",
+        "change_2d": "12-13 98,055 → 12-20 105,714，七日 +7,659",
+        "solves": "从任何电脑或手机控制 Claude Code、Codex 等 Agent 的工具（仓库描述口径）",
+        "verdict": "Agent 远程控制台需求稳固，个人与小团队订阅制工具候选"
+      },
+      {
+        "project": "BaaRai/ARTEX",
+        "repo_url": "https://github.com/BaaRai/ARTEX",
+        "change_2d": "12-13 39,042 → 12-20 46,776，七日 +7,734",
+        "solves": "FBI FLASH-20261113-001 已确认其被用于真实入侵（11 月初 1600+ 公开暴露控制台），Talos 与 F5 确认犯罪组织和 APT 在用；原作者 Autumn-27 于 2026-10-08 停更、转闭源，BaaRai/ARTEX 是同日出现的英文翻译版、非 GitHub fork。只作安全新闻记录，不评分、不推荐。",
+        "verdict": "FBI FLASH-20261113-001 已确认其被用于真实入侵，Talos 与 F5 确认犯罪组织和 APT 在用；原作者 Autumn-27 于 2026-10-08 停更转闭源，本仓库为同日出现的英文翻译版、非 GitHub fork。不给评分、不作推荐，仅作安全新闻记录。"
+      }
+    ],
+    "monitored": [
+      {
+        "project": "morluto/rea",
+        "repo_url": "https://github.com/morluto/rea",
+        "change_2d": "12-13 497,383 → 12-20 504,741（+7,358）"
+      },
+      {
+        "project": "mattpocock/skills",
+        "repo_url": "https://github.com/mattpocock/skills",
+        "change_2d": "12-13 345,589 → 12-20 352,962（+7,373）"
+      },
+      {
+        "project": "storytold/craft-anything",
+        "repo_url": "https://github.com/storytold/craft-anything",
+        "change_2d": "12-13 52,082 → 12-20 54,147（+2,065）"
+      },
+      {
+        "project": "HKUDS/Game-Anything",
+        "repo_url": "https://github.com/HKUDS/Game-Anything",
+        "change_2d": "12-13 6,464 → 12-20 8,525（+2,061）"
+      },
+      {
+        "project": "jesdga95/basalt",
+        "repo_url": "https://github.com/jesdga95/basalt",
+        "change_2d": "12-13 6,415 → 12-20 8,603（+2,188）"
+      },
+      {
+        "project": "andrewyng/openworker",
+        "repo_url": "https://github.com/andrewyng/openworker",
+        "change_2d": "12-13 23,324 → 12-16 23,641（+317，三日；12-17 至 12-20 日报未再记录，未核实）"
+      }
+    ],
+    "note": "星数以日报 GitHub 公开 API 实测为准：基线 12-13 日报实测值，终值 12-20 日报实测值（约 05:30）；freefall 12-13 未上榜，以本周首次记录日 12-17 为基线，已注明。openworker 后半周未再记录，不外推。ARTEX 每次出现均加 FBI 定性与作者停更标注，不给评分、不作推荐。",
+    "releases": [
+      "walidboulanouar/freefall 本周进入日报跟踪：12-17 记录 17,662 星，12-20 达 33,579 星，三日 +15,917，为 OpenAI Skydive 的开源替代定位（仓库描述口径）。",
+      "wrong-nebula/sculta 最新推送停在 12-14（12-20 日报口径），星数仍七日 +13,717，增长与提交节奏脱钩，原因未核实。"
+    ]
+  },
+  "re_ratings": [
+    {
+      "title": "Agent 治理与审计服务（上周 78 分）→ 中小企业 Agent 与密钥盘点审计",
+      "prev_score": 78,
+      "new_score": 82,
+      "change": "上调 4 分",
+      "reason": "Cyera 10 亿美元融资与 Palo Alto Networks 收购 Clutch 同周验证盘点、权限、审批的付费意愿与退出路径",
+      "evidence": "Cyera 估值 200 亿美元、财富 50 强客户占比 40%（公司口径）；Clutch 收购金额未披露、媒体报约 5 亿美元（未核实）"
+    },
+    {
+      "title": "AI 网关之上的行业治理包（上周 82 分，本周最高分）",
+      "prev_score": 82,
+      "new_score": 80,
+      "change": "下调 2 分",
+      "reason": "治理层被安全平台与数据权限厂商高价收编，通用治理包窗口收窄，须下沉到中小企业盘点与行业纵深",
+      "evidence": "Palo Alto Networks 收购 Clutch、Cyera 估值 200 亿美元；本周日报未再出现网关层新增收入证据"
+    },
+    {
+      "title": "垂直行业熟手 Agent（上周 75 分）→ 单一法域律所工作台",
+      "prev_score": 75,
+      "new_score": 82,
+      "change": "上调 7 分",
+      "reason": "Zeno 被收购给出 200 家付费客户级退出价，Ajax 客户参投验证律所后台付费意愿",
+      "evidence": "Zeno 最高对价 3000 万欧元、200 多家律所（买方公告口径）；Ajax 300 多家律所、14 名客户参投"
+    },
+    {
+      "title": "Agent 可读支付与结算（上周 66 分）→ Agent 支出限额、审批与对账层",
+      "prev_score": 66,
+      "new_score": 74,
+      "change": "上调 8 分",
+      "reason": "Coinflow 年化支付量跑道超 120 亿美元、收入跑道九位数（公司口径），Agent 支出管控有了支付侧证据",
+      "evidence": "Coinflow 4200 万美元战略轮（公司口径，Agent 占比未披露）"
+    },
+    {
+      "title": "看视频干活的质检/客服（上周 70 分）→ 实时视频远程指导",
+      "prev_score": 70,
+      "new_score": 74,
+      "change": "上调 4 分",
+      "reason": "GPT-Live-1.2 把实时视频指导定价到 0.07 美元/分钟（官方定价页），按工单收费的成本锚成立",
+      "evidence": "0.05/0.07/0.02 美元每分钟（官方口径），后端另计、实际账单未核实"
+    },
+    {
+      "title": "通用 AI 员工 / 通用个人 Agent（上周暂缓）",
+      "prev_score": 0,
+      "new_score": 0,
+      "change": "维持暂缓",
+      "reason": "Google 免费个人 Agent 与 OpenAI 100 美元/月高价档两头夹击；Character.AI 破产出售证伪无付费闭环的大流量",
+      "evidence": "Character.AI 现金 2470 万美元成交、月亏 800 万至 900 万美元（Reuters 与法院文件报道口径）"
+    }
+  ],
+  "new_opportunities": [
+    {
+      "title": "做中小企业的 AI Agent 与密钥盘点审计：先交付清单，再卖季度复查",
+      "score": 82,
+      "need": "企业用了越来越多 Agent 与 API 密钥，却说不清有哪些、谁负责、能访问什么数据，出事无法追责。",
+      "who_pays": "已部署多个 Agent 的中小企业 IT 与安全负责人，审计与合规预算付费。",
+      "customer": "50 至 500 人、已用客服/销售/代码 Agent 的公司。",
+      "mvp": "只读扫描常用 SaaS 与代码仓的密钥与 Agent 清单，输出负责人、权限、最后使用时间与高风险项报告。",
+      "cost": "1 至 2 人、数周；主要成本是连接器与报告模板，推理成本低。",
+      "acquisition_pricing": "一次性盘点按系统数收费，季度复查订阅；先用免费高风险项摘要获客。",
+      "competitors": "Clutch（将被 Palo Alto 收购）、Cyera 等大平台，中小企业市场覆盖弱。",
+      "big_company_threat": "安全平台会把盘点打包进套件；靠本地服务、快速交付与中立清单立足。",
+      "china_vs_overseas": "海外并购已定价；国内企业 Agent 刚起步，盘点需求随等保与数据合规推进，窗口在教育客户。",
+      "solo_entry": "能。先做审计服务验证付费，再产品化扫描器。",
+      "evidence_strength": "中强：并购事件已公告，金额为媒体口径未核实。",
+      "basis": "市场需求 40% 权重得 34、盈利潜力 30% 得 24、执行难度 30% 得 24（难度越低得分越高），合计 82/100，主观评分。依据：Palo Alto 收购 Clutch（金额未披露、媒体报约 5 亿美元）证明盘点层有并购价值。"
+    },
+    {
+      "title": "做单一法域的律所 AI 研究与文书工作台：以 200 家付费客户为并购级目标",
+      "score": 82,
+      "need": "中小律所要带出处引用的法规检索、合同审阅与文书初稿，且数据不出境、结果可核查",
+      "who_pays": "律所按席位月付；Zeno 已证明 200 多家律所愿意为此付费（买方公告口径）",
+      "customer": "10 至 100 人规模的本地律所与企业法务部",
+      "mvp": "一个执业领域（如劳动法或公司法）的检索加引用核验工作台：上传案卷、输出带条文出处的备忘录初稿，人工复核按钮与审计日志齐全",
+      "cost": "现成模型 API 加法规语料整理，主要是语料清洗与引用对齐的人力；无自研模型成本",
+      "acquisition_pricing": "按席位订阅，先以单领域年费切入；用免费试用加律所协会渠道获客，目标先签 20 家再扩领域",
+      "competitors": "Wolters Kluwer Libra 与 Zeno 合并产品、通用法律 AI 平台、本地法律数据库厂商",
+      "big_company_threat": "高：内容巨头正用并购补齐产品线；防御靠本地语料深度、客户关系与可被收购的干净客户名单",
+      "china_vs_overseas": "海外已出现 10 倍 ARR 并购锚；国内律所付费意愿与数据合规要求并存，宜先做企业法务的合同审阅等低敏感场景",
+      "solo_entry": "能：1 至 5 人可做单领域工作台，难点在语料与销售，不在模型",
+      "evidence_strength": "强：并购对价、客户数与 ARR 均为买方公告数字",
+      "basis": "市场需求 34/40（Zeno 200 多家律所付费、ARR 预计超 300 万欧元为实证）；盈利潜力 26/30（订阅加按席位，最高 3000 万欧元退出价锚）；执行难度 22/30（需本地法规语料与引用核验，模型用现成 API）。合计 82/100，主观评分。"
+    },
+    {
+      "title": "做专业服务自动工时记录：律所、咨询、代账的后台记账员",
+      "score": 80,
+      "need": "按工时收费的团队漏记工时等于漏收钱，手工补记耗时且不准。",
+      "who_pays": "律所、咨询、代账与设计公司合伙人，按席位付费。",
+      "customer": "10 至 200 人专业服务公司。",
+      "mvp": "读取日历、邮件与文档活动草拟工时条目，人工一键审核，导出到现有计费表。",
+      "cost": "1 至 3 人、1 至 2 个月；隐私与权限设计是主要成本。",
+      "acquisition_pricing": "按席位月费，试点两周用多捕获工时数证明价值后转付费。",
+      "competitors": "Ajax 及各行业计费软件自带计时功能。",
+      "big_company_threat": "计费平台可能内置；靠跨工具记录与经营分析差异化。",
+      "china_vs_overseas": "海外律所付费成熟；国内律所与咨询的工时计费占比低，先选已按工时收费的涉外与精品团队。",
+      "solo_entry": "能。先服务一个行业、一种计费方式。",
+      "evidence_strength": "中强：客户数与融资为公司公告口径，效果数字未独立核实。",
+      "basis": "市场需求 40% 得 33、盈利潜力 30% 得 25、执行难度 30% 得 22，合计 80/100，主观评分。依据：Ajax 300 多家律所客户、14 名客户参投 1300 万美元融资（公司口径）。"
+    },
+    {
+      "title": "做能源与公用事业现场巡检的可审计记录层：绑现有巡检队伍卖",
+      "score": 79,
+      "need": "巡检现场的照片、表单与缺陷记录要变成可审计、可追责的交付物，人工整理慢且易漏",
+      "who_pays": "巡检承包商与运营商按项目或按记录量付费；Savitar 模式证明软件绑服务一起卖得动",
+      "customer": "电力、燃气、水务的巡检与运维承包商，及园区设施团队",
+      "mvp": "移动端拍照加语音转结构化记录，自动生成缺陷分级与整改工单，导出合规报告；先支持一个资产类型（如燃气表或配电柜）",
+      "cost": "现成多模态 API 加模板配置；主要成本是跟现场跑通模板的人力",
+      "acquisition_pricing": "按点位或按记录条数收费，先以单个巡检项目打包试点价切入，再扩资产类型",
+      "competitors": "Savitar 类垂直整合商、通用工单 SaaS、运营商自研系统",
+      "big_company_threat": "中：大厂做通用平台，垂直证据链规范与现场模板是小团队的缝隙",
+      "china_vs_overseas": "海外老客户扩容模式已验证；国内电网与燃气巡检量大但采购周期长，先从民营承包商与园区切入",
+      "solo_entry": "能：只做记录层不养队伍，1 至 5 人可交付",
+      "evidence_strength": "中强：客户结构与增速为公司口径，收入绝对值未披露",
+      "basis": "市场需求 32/40（Savitar 服务美国前十运营商中五家、老客户占收入 90%）；盈利潜力 25/30（按项目扩容，单客户三年 2 亿美元预期为公司口径）；执行难度 22/30（需行业模板与证据链规范，无需自有队伍）。合计 79/100，主观评分。"
+    },
+    {
+      "title": "做高频核验电话的 Agent 外包：按成功核验次数收费",
+      "score": 78,
+      "need": "保险、医保、政务等后台每天大量重复核验电话，人工排队与记录成本高且可计量",
+      "who_pays": "医疗机构、保险服务商与外包运营商的运营部门；SuperDial 点名三家客户（公司口径）",
+      "customer": "一家每月核验电话量可统计的机构或外包商",
+      "mvp": "单类核验流程的语音 Agent 加结构化结果回填与人工兜底，先跑 1000 通对比成功率",
+      "cost": "人力加语音与模型调用成本；具体金额未核实",
+      "acquisition_pricing": "按成功核验次数收费，低于客户现单通人工成本定价；需首批数据验证",
+      "competitors": "SuperDial、呼叫中心厂商与机构自建团队",
+      "big_company_threat": "中：大厂做通用语音，行业规则库与机构关系是壁垒",
+      "china_vs_overseas": "国内医保商保规则本地化是优势；海外市场已被先行者教育",
+      "solo_entry": "能：2-3 人先做单流程，合规与录音留存须先行",
+      "evidence_strength": "中：通话量与客户为公司口径，收入与定价未披露",
+      "basis": "市场需求 33/40（SuperDial 超 1000 万通电话、3500 家机构，Guidewire 17 亿美元收购垂直承保 AI）；盈利潜力 24/30（按次收费与人工成本直接对比）；执行难度 21/30（语音质量、合规录音与机构规则库是门槛）"
+    }
+  ],
+  "top3": [
+    {
+      "title": "做中型企业的 Agent 数据权限盘点与运行时审批：先卖报告，再卖管控",
+      "score": 82,
+      "need": "企业 Agent 能读数据、调工具后，没人说清每个 Agent 能看什么、做过什么，出事无法追溯",
+      "who_pays": "已上线 Agent 的中型企业 IT 与安全部门；Cyera 称财富 50 强 40% 已合作（公司口径）",
+      "customer": "一个行业中已部署 Agent 的 3-5 家中型企业",
+      "mvp": "Agent 清单加数据可见范围盘点、越权场景测试与审批日志样板，先人工交付",
+      "cost": "人力为主；具体金额未核实",
+      "acquisition_pricing": "单次盘点费加季度复测与日志订阅；价格需首批客户验证",
+      "competitors": "Cyera、Irregular、Doppel 与云厂商内置护栏",
+      "big_company_threat": "中高：平台会内置管控，窗口在独立盘点与行业合规口径",
+      "china_vs_overseas": "国内需适配国产模型与数据合规；海外预算更成熟",
+      "solo_entry": "能：1 名安全工程师加 1 名 Agent 工程师起步",
+      "evidence_strength": "中强：融资与客户占比为公司公告口径，收入未披露",
+      "basis": "市场需求 35/40（Cyera 10 亿美元单轮、财富 50 强 40% 合作口径，叠加昨日三家 Agent 安全融资）；盈利潜力 25/30（盘点费加持续管控订阅）；执行难度 22/30（需安全与 Agent 工程经验，难度分越高越容易）"
+    },
+    {
+      "title": "做单一法域的律所 AI 研究与文书工作台：以 200 家付费客户为并购级目标",
+      "score": 82,
+      "need": "中小律所要带出处引用的法规检索、合同审阅与文书初稿，且数据不出境、结果可核查",
+      "who_pays": "律所按席位月付；Zeno 已证明 200 多家律所愿意为此付费（买方公告口径）",
+      "customer": "10 至 100 人规模的本地律所与企业法务部",
+      "mvp": "一个执业领域（如劳动法或公司法）的检索加引用核验工作台：上传案卷、输出带条文出处的备忘录初稿，人工复核按钮与审计日志齐全",
+      "cost": "现成模型 API 加法规语料整理，主要是语料清洗与引用对齐的人力；无自研模型成本",
+      "acquisition_pricing": "按席位订阅，先以单领域年费切入；用免费试用加律所协会渠道获客，目标先签 20 家再扩领域",
+      "competitors": "Wolters Kluwer Libra 与 Zeno 合并产品、通用法律 AI 平台、本地法律数据库厂商",
+      "big_company_threat": "高：内容巨头正用并购补齐产品线；防御靠本地语料深度、客户关系与可被收购的干净客户名单",
+      "china_vs_overseas": "海外已出现 10 倍 ARR 并购锚；国内律所付费意愿与数据合规要求并存，宜先做企业法务的合同审阅等低敏感场景",
+      "solo_entry": "能：1 至 5 人可做单领域工作台，难点在语料与销售，不在模型",
+      "evidence_strength": "强：并购对价、客户数与 ARR 均为买方公告数字",
+      "basis": "市场需求 34/40（Zeno 200 多家律所付费、ARR 预计超 300 万欧元为实证）；盈利潜力 26/30（订阅加按席位，最高 3000 万欧元退出价锚）；执行难度 22/30（需本地法规语料与引用核验，模型用现成 API）。合计 82/100，主观评分。"
+    },
+    {
+      "title": "做中小企业的 AI Agent 与密钥盘点审计：先交付清单，再卖季度复查",
+      "score": 82,
+      "need": "企业用了越来越多 Agent 与 API 密钥，却说不清有哪些、谁负责、能访问什么数据，出事无法追责。",
+      "who_pays": "已部署多个 Agent 的中小企业 IT 与安全负责人，审计与合规预算付费。",
+      "customer": "50 至 500 人、已用客服/销售/代码 Agent 的公司。",
+      "mvp": "只读扫描常用 SaaS 与代码仓的密钥与 Agent 清单，输出负责人、权限、最后使用时间与高风险项报告。",
+      "cost": "1 至 2 人、数周；主要成本是连接器与报告模板，推理成本低。",
+      "acquisition_pricing": "一次性盘点按系统数收费，季度复查订阅；先用免费高风险项摘要获客。",
+      "competitors": "Clutch（将被 Palo Alto 收购）、Cyera 等大平台，中小企业市场覆盖弱。",
+      "big_company_threat": "安全平台会把盘点打包进套件；靠本地服务、快速交付与中立清单立足。",
+      "china_vs_overseas": "海外并购已定价；国内企业 Agent 刚起步，盘点需求随等保与数据合规推进，窗口在教育客户。",
+      "solo_entry": "能。先做审计服务验证付费，再产品化扫描器。",
+      "evidence_strength": "中强：并购事件已公告，金额为媒体口径未核实。",
+      "basis": "市场需求 40% 权重得 34、盈利潜力 30% 得 24、执行难度 30% 得 24（难度越低得分越高），合计 82/100，主观评分。依据：Palo Alto 收购 Clutch（金额未披露、媒体报约 5 亿美元）证明盘点层有并购价值。"
+    }
+  ],
+  "avoid": {
+    "title": "暂缓：新做通用消费级 AI 陪伴 / 通用个人 Agent",
+    "reason": "Character.AI 月亏 800 万至 900 万美元、破产出售现金仅 2470 万美元（Reuters 与法院文件报道口径），大流量无付费闭环已被证伪；通用个人 Agent 同时被 Google 免费版与 OpenAI 100 美元/月 Pro 档两头夹击，独立产品定价空间被平台清零。Ramp 数据还显示企业模型总支出环比仅增 0.6%，通用工具最先被预算审查砍掉。",
+    "alternative": "改做有计费单位的垂直层：中小企业 Agent 与密钥盘点审计（82 分）、单一法域律所工作台（82 分）、专业服务自动工时记录（80 分）——先交付清单与报表，再卖季度复查与订阅，客户名单本身即退出资产。"
+  },
+  "action": "本周做两件小事（共约 2 小时）：第一，把自己与团队在用的全部 Agent、API 密钥与自动化任务盘一遍，做成一张含负责人、权限范围、月成本的清单——这就是 82 分盘点审计的第一个可卖交付物，先在自己的支出上验证有多少无主密钥；第二，找一家律所、代账或咨询公司聊 30 分钟，只问工时与文书现在怎么记、漏记多少，用 Zeno 被收购（200 多家律所、最高 3000 万欧元）与 Ajax（300 多家律所、14 名客户参投）两个真实案例验证本地付费意愿，不先写代码。",
+  "watchlist": [
+    "Cyera 与 Palo Alto Networks/Clutch：Agent 权限与身份盘点的产品化与定价",
+    "Ramp AI Index 下一期：Anthropic 与 OpenAI 企业份额是否继续换手",
+    "Databricks 收入跑道与 ClickHouse 收入披露",
+    "Zeno 交割与 Wolters Kluwer 法律 AI 整合；Ajax 客户数与定价披露",
+    "Higgsfield 企业收入留存与估值是否获公司确认",
+    "Micron HBM 供给与 Sharon AI 集群利用率披露",
+    "freefall 与 orca 星增是否延续，电脑操作 Agent 开源替代的留存",
+    "Character.AI 交割与隐私条款落地情况",
+    "软通动力/华为智能体一体机价格与客户部署数字（至今未公布）",
+    "K2Lab 抽佣模式的佣金率与 GMV 复核",
+    "Coinflow Agent 支付占比披露",
+    "Physical Intelligence 融资是否获公司确认"
+  ],
+  "sources_quality": {
+    "anomaly": "本周 7 期日报未记录 RSS 源检查数，RSS 可用/失效数未核实，不沿用往期数字。",
+    "notes": [
+      "Databricks 年化收入跑道破 80 亿美元、Ramp 年化收入超 25 亿美元、Perplexity 企业收入占比 48%、Higgsfield 年化收入跑道破 15 亿美元与净收入留存超 280%、K2Lab 三个月 GMV 破 1000 万美元、Coinflow 支付量与收入跑道均为公司口径，未独立验证。",
+      "Clutch Security 收购金额约 5 亿美元为媒体口径，公司未披露，未核实；Anthropic 约 170 亿美元芯片债务为媒体报道，未签约、条款未核实；Physical Intelligence 融资超 15 亿美元为知情人士口径，公司未确认。",
+      "Ramp 企业支出与份额为其平台 8.5 万+美国企业样本口径，不代表全市场；Accenture 与 Micron 数字为财报口径；Zeno 对价与 ARR 为买方公告口径（ARR 为预计值）。",
+      "GitHub 星数以日报公开 API 实测为准，基线与终值日期逐项注明；freefall 以首次记录日为基线，openworker 后半周未记录写明未核实，不外推。",
+      "机会评分 0–100 为主观判断依据，不是真实市场统计数字；本周 TOP 10 按周内最高分排序，同分按证据强度与出现顺序。",
+      "ARTEX 标注规则：FBI FLASH-20261113-001 已确认其被用于真实入侵；原作者 Autumn-27 于 2026-10-08 停更、转闭源；本版每次出现均加注，不给评分、不作推荐。"
+    ],
+    "gaps": [
+      "本周日报未记录 RSS 检查数，来源覆盖的量化口径继续缺失，已在异常报告中明说。",
+      "Cyera、ClickHouse、Irregular、Goodfire、Doppel、LionsBot、Ajax 收入均未披露，不编造；软通动力/华为一体机价格与客户数未公布。",
+      "sculta 星增与提交节奏脱钩的原因未核实；freefall 用户留存与付费意愿无证据。",
+      "国内企业级 Agent 的可核查收入证据本周仍少，政企私有化交付的真实成交价未核实。"
+    ],
+    "rss_checks": {}
+  },
+  "top_opportunities": [
+    {
+      "title": "做中型企业的 Agent 数据权限盘点与运行时审批：先卖报告，再卖管控",
+      "score": 82,
+      "need": "企业 Agent 能读数据、调工具后，没人说清每个 Agent 能看什么、做过什么，出事无法追溯",
+      "who_pays": "已上线 Agent 的中型企业 IT 与安全部门；Cyera 称财富 50 强 40% 已合作（公司口径）",
+      "customer": "一个行业中已部署 Agent 的 3-5 家中型企业",
+      "mvp": "Agent 清单加数据可见范围盘点、越权场景测试与审批日志样板，先人工交付",
+      "cost": "人力为主；具体金额未核实",
+      "acquisition_pricing": "单次盘点费加季度复测与日志订阅；价格需首批客户验证",
+      "competitors": "Cyera、Irregular、Doppel 与云厂商内置护栏",
+      "big_company_threat": "中高：平台会内置管控，窗口在独立盘点与行业合规口径",
+      "china_vs_overseas": "国内需适配国产模型与数据合规；海外预算更成熟",
+      "solo_entry": "能：1 名安全工程师加 1 名 Agent 工程师起步",
+      "evidence_strength": "中强：融资与客户占比为公司公告口径，收入未披露",
+      "basis": "市场需求 35/40（Cyera 10 亿美元单轮、财富 50 强 40% 合作口径，叠加昨日三家 Agent 安全融资）；盈利潜力 25/30（盘点费加持续管控订阅）；执行难度 22/30（需安全与 Agent 工程经验，难度分越高越容易）"
+    },
+    {
+      "title": "做单一法域的律所 AI 研究与文书工作台：以 200 家付费客户为并购级目标",
+      "score": 82,
+      "need": "中小律所要带出处引用的法规检索、合同审阅与文书初稿，且数据不出境、结果可核查",
+      "who_pays": "律所按席位月付；Zeno 已证明 200 多家律所愿意为此付费（买方公告口径）",
+      "customer": "10 至 100 人规模的本地律所与企业法务部",
+      "mvp": "一个执业领域（如劳动法或公司法）的检索加引用核验工作台：上传案卷、输出带条文出处的备忘录初稿，人工复核按钮与审计日志齐全",
+      "cost": "现成模型 API 加法规语料整理，主要是语料清洗与引用对齐的人力；无自研模型成本",
+      "acquisition_pricing": "按席位订阅，先以单领域年费切入；用免费试用加律所协会渠道获客，目标先签 20 家再扩领域",
+      "competitors": "Wolters Kluwer Libra 与 Zeno 合并产品、通用法律 AI 平台、本地法律数据库厂商",
+      "big_company_threat": "高：内容巨头正用并购补齐产品线；防御靠本地语料深度、客户关系与可被收购的干净客户名单",
+      "china_vs_overseas": "海外已出现 10 倍 ARR 并购锚；国内律所付费意愿与数据合规要求并存，宜先做企业法务的合同审阅等低敏感场景",
+      "solo_entry": "能：1 至 5 人可做单领域工作台，难点在语料与销售，不在模型",
+      "evidence_strength": "强：并购对价、客户数与 ARR 均为买方公告数字",
+      "basis": "市场需求 34/40（Zeno 200 多家律所付费、ARR 预计超 300 万欧元为实证）；盈利潜力 26/30（订阅加按席位，最高 3000 万欧元退出价锚）；执行难度 22/30（需本地法规语料与引用核验，模型用现成 API）。合计 82/100，主观评分。"
+    },
+    {
+      "title": "做中小企业的 AI Agent 与密钥盘点审计：先交付清单，再卖季度复查",
+      "score": 82,
+      "need": "企业用了越来越多 Agent 与 API 密钥，却说不清有哪些、谁负责、能访问什么数据，出事无法追责。",
+      "who_pays": "已部署多个 Agent 的中小企业 IT 与安全负责人，审计与合规预算付费。",
+      "customer": "50 至 500 人、已用客服/销售/代码 Agent 的公司。",
+      "mvp": "只读扫描常用 SaaS 与代码仓的密钥与 Agent 清单，输出负责人、权限、最后使用时间与高风险项报告。",
+      "cost": "1 至 2 人、数周；主要成本是连接器与报告模板，推理成本低。",
+      "acquisition_pricing": "一次性盘点按系统数收费，季度复查订阅；先用免费高风险项摘要获客。",
+      "competitors": "Clutch（将被 Palo Alto 收购）、Cyera 等大平台，中小企业市场覆盖弱。",
+      "big_company_threat": "安全平台会把盘点打包进套件；靠本地服务、快速交付与中立清单立足。",
+      "china_vs_overseas": "海外并购已定价；国内企业 Agent 刚起步，盘点需求随等保与数据合规推进，窗口在教育客户。",
+      "solo_entry": "能。先做审计服务验证付费，再产品化扫描器。",
+      "evidence_strength": "中强：并购事件已公告，金额为媒体口径未核实。",
+      "basis": "市场需求 40% 权重得 34、盈利潜力 30% 得 24、执行难度 30% 得 24（难度越低得分越高），合计 82/100，主观评分。依据：Palo Alto 收购 Clutch（金额未披露、媒体报约 5 亿美元）证明盘点层有并购价值。"
+    },
+    {
+      "title": "做企业 Agent 的 FDE 驻场交付：按任务量与收入结构收费",
+      "score": 81,
+      "need": "企业买了通用 Agent 平台后，缺的是把流程接进自有系统、验收任务完成率的人",
+      "who_pays": "中大型企业的业务与 IT 部门；Perplexity 企业收入占比 48%（公司口径，2026-12-14）",
+      "customer": "一个行业的 3-5 家中型企业，先做一个高频流程",
+      "mvp": "驻场两周跑通一个流程，交付任务完成率、人工接管率与单任务成本三张表",
+      "cost": "人力为主；具体金额未核实",
+      "acquisition_pricing": "试点费加月度平台与驻场费；价格需首批客户验证",
+      "competitors": "Perplexity 等平台的 FDE 团队、大型集成商、行业软件商",
+      "big_company_threat": "高：平台方自建 FDE，窗口在行业纵深与本地系统对接",
+      "china_vs_overseas": "海外企业愿为驻场付费；国内需适配私有化与采购流程",
+      "solo_entry": "能：1 名行业顾问加 1 名工程师起步",
+      "evidence_strength": "中强：融资与收入结构为 CEO 披露，金额未披露",
+      "basis": "市场需求 34/40（Perplexity 企业收入占比 48%、财富 100 强 52 家为公司口径）；盈利潜力 24/30（驻场加平台费，客单价高）；执行难度 23/30（需行业流程与集成能力，难度分越高越容易）"
+    },
+    {
+      "title": "做按成交抽佣的垂直 Agent：零订阅、收入与结果挂钩",
+      "score": 80,
+      "need": "中小商家与达人不愿为 AI 工具预付订阅，但愿意为真实成交分佣；传统服务商靠人海只能服务头部客户",
+      "who_pays": "商家按增量销售额付佣金，达人零预付；K2Lab 称佣金已覆盖算力成本（公司口径，未独立核实，2026-12-13）",
+      "customer": "一个成交可归因的垂直场景：内容带货、本地生活招商、B2B 线索成交三选一先行",
+      "mvp": "人工加 Agent 半自动跑通 10 个客户的选品、内容与成交归因，结算规则书面化后再自动化",
+      "cost": "算力与内容试错成本由服务商先行承担；具体金额未核实，需按单客户成交额倒算可承受上限",
+      "acquisition_pricing": "以零预付、按成交抽佣获客；佣金比例需与首批客户验证，未核实",
+      "competitors": "K2Lab Moras、传统 MCN 与代运营服务商、平台官方带货工具",
+      "big_company_threat": "中高：平台会内置同类 Agent，但跨平台经营与中腰部客户服务仍是缝隙",
+      "china_vs_overseas": "海外内容电商归因链路成熟；国内要适配平台佣金规则与达人结算合规",
+      "solo_entry": "能：先服务一个品类、人工兜底，验证单客户经济模型后再产品化",
+      "evidence_strength": "中强：融资为媒体报道，GMV 与成本覆盖为公司口径",
+      "basis": "市场需求 33/40（K2Lab 半年三轮融资、三个月 GMV 破 1000 万美元为公司口径）；盈利潜力 24/30（抽佣随成交放大，但要自担算力与试错成本）；执行难度 23/30（需要成交归因与结算闭环，难度分越高越容易）"
+    },
+    {
+      "title": "做企业 Agent 上线前红队与隔离验收：按次收费卖风险清单",
+      "score": 80,
+      "need": "企业 Agent 能调用工具与数据后，上线前缺独立测试：越权、提示注入、数据外泄与冒充风险无人验收",
+      "who_pays": "已部署 Agent 的企业安全与 IT 部门；Irregular 客户含四家前沿实验室（公司口径）",
+      "customer": "一个行业中已上线 Agent 的 3-5 家中型企业",
+      "mvp": "20 个攻击场景的测试包加隔离环境与验收报告，先人工执行",
+      "cost": "人力为主；具体金额未核实",
+      "acquisition_pricing": "单次验收费加季度复测订阅；价格需首批客户验证",
+      "competitors": "Irregular、Doppel、Aurascape、安全厂商与集成商",
+      "big_company_threat": "中高：平台会内置护栏，窗口在独立验收与行业场景库",
+      "china_vs_overseas": "国内需适配国产模型与合规要求；海外预算更成熟",
+      "solo_entry": "能：1 名安全工程师加 1 名 Agent 工程师起步",
+      "evidence_strength": "中强：三轮融资为公司公告，收入均未披露",
+      "basis": "市场需求 34/40（Irregular 2 亿美元 B 轮、Doppel 1.5 亿美元 D 轮、Aurascape 5500 万美元 B 轮同日宣布）；盈利潜力 24/30（按次加持续监测）；执行难度 22/30（需安全与 Agent 工程经验，难度分越高越容易）"
+    },
+    {
+      "title": "做行业视频工作流聚合层：现成模型加模板、审核与批量交付",
+      "score": 80,
+      "need": "商家与机构要批量产出可用视频，单点生成工具解决不了模板、品牌一致性、审核与投放",
+      "who_pays": "电商、教育、本地生活等有持续视频需求的企业市场部；Higgsfield 企业客户为公司口径",
+      "customer": "一个行业里每月产出 50 条以上视频的 3-5 家企业",
+      "mvp": "单行业模板库加多模型路由、批量生成与人工审核台，先人工交付一周量",
+      "cost": "人力加模型调用（30 秒片段 API 成本 2.40 美元为公开锚）；具体金额未核实",
+      "acquisition_pricing": "月订阅含额度加超量计费，企业版按席位与用量扩容；价格需首批客户验证",
+      "competitors": "Higgsfield、Runway、剪映类工具与 Meta 原生应用",
+      "big_company_threat": "高：大厂降价与原生入口挤压，窗口在行业模板与交付闭环",
+      "china_vs_overseas": "国内模型与平台生态不同，需适配国产视频模型与投放渠道",
+      "solo_entry": "能：1 名产品加 1 名工程加兼职审核起步",
+      "evidence_strength": "中强：收入跑道与留存为公司口径未审计，API 定价为公开页口径",
+      "basis": "市场需求 34/40（Higgsfield 企业收入占比约 60%、净收入留存超 280%，Meta 把视频 API 打到 0.08 美元/秒）；盈利潜力 25/30（订阅加用量、企业扩容）；执行难度 21/30（不做模型，做工作流与客户成功）"
+    },
+    {
+      "title": "做专业服务自动工时记录：律所、咨询、代账的后台记账员",
+      "score": 80,
+      "need": "按工时收费的团队漏记工时等于漏收钱，手工补记耗时且不准。",
+      "who_pays": "律所、咨询、代账与设计公司合伙人，按席位付费。",
+      "customer": "10 至 200 人专业服务公司。",
+      "mvp": "读取日历、邮件与文档活动草拟工时条目，人工一键审核，导出到现有计费表。",
+      "cost": "1 至 3 人、1 至 2 个月；隐私与权限设计是主要成本。",
+      "acquisition_pricing": "按席位月费，试点两周用多捕获工时数证明价值后转付费。",
+      "competitors": "Ajax 及各行业计费软件自带计时功能。",
+      "big_company_threat": "计费平台可能内置；靠跨工具记录与经营分析差异化。",
+      "china_vs_overseas": "海外律所付费成熟；国内律所与咨询的工时计费占比低，先选已按工时收费的涉外与精品团队。",
+      "solo_entry": "能。先服务一个行业、一种计费方式。",
+      "evidence_strength": "中强：客户数与融资为公司公告口径，效果数字未独立核实。",
+      "basis": "市场需求 40% 得 33、盈利潜力 30% 得 25、执行难度 30% 得 22，合计 80/100，主观评分。依据：Ajax 300 多家律所客户、14 名客户参投 1300 万美元融资（公司口径）。"
+    },
+    {
+      "title": "做能源与公用事业现场巡检的可审计记录层：绑现有巡检队伍卖",
+      "score": 79,
+      "need": "巡检现场的照片、表单与缺陷记录要变成可审计、可追责的交付物，人工整理慢且易漏",
+      "who_pays": "巡检承包商与运营商按项目或按记录量付费；Savitar 模式证明软件绑服务一起卖得动",
+      "customer": "电力、燃气、水务的巡检与运维承包商，及园区设施团队",
+      "mvp": "移动端拍照加语音转结构化记录，自动生成缺陷分级与整改工单，导出合规报告；先支持一个资产类型（如燃气表或配电柜）",
+      "cost": "现成多模态 API 加模板配置；主要成本是跟现场跑通模板的人力",
+      "acquisition_pricing": "按点位或按记录条数收费，先以单个巡检项目打包试点价切入，再扩资产类型",
+      "competitors": "Savitar 类垂直整合商、通用工单 SaaS、运营商自研系统",
+      "big_company_threat": "中：大厂做通用平台，垂直证据链规范与现场模板是小团队的缝隙",
+      "china_vs_overseas": "海外老客户扩容模式已验证；国内电网与燃气巡检量大但采购周期长，先从民营承包商与园区切入",
+      "solo_entry": "能：只做记录层不养队伍，1 至 5 人可交付",
+      "evidence_strength": "中强：客户结构与增速为公司口径，收入绝对值未披露",
+      "basis": "市场需求 32/40（Savitar 服务美国前十运营商中五家、老客户占收入 90%）；盈利潜力 25/30（按项目扩容，单客户三年 2 亿美元预期为公司口径）；执行难度 22/30（需行业模板与证据链规范，无需自有队伍）。合计 79/100，主观评分。"
+    },
+    {
+      "title": "做高频核验电话的 Agent 外包：按成功核验次数收费",
+      "score": 78,
+      "need": "保险、医保、政务等后台每天大量重复核验电话，人工排队与记录成本高且可计量",
+      "who_pays": "医疗机构、保险服务商与外包运营商的运营部门；SuperDial 点名三家客户（公司口径）",
+      "customer": "一家每月核验电话量可统计的机构或外包商",
+      "mvp": "单类核验流程的语音 Agent 加结构化结果回填与人工兜底，先跑 1000 通对比成功率",
+      "cost": "人力加语音与模型调用成本；具体金额未核实",
+      "acquisition_pricing": "按成功核验次数收费，低于客户现单通人工成本定价；需首批数据验证",
+      "competitors": "SuperDial、呼叫中心厂商与机构自建团队",
+      "big_company_threat": "中：大厂做通用语音，行业规则库与机构关系是壁垒",
+      "china_vs_overseas": "国内医保商保规则本地化是优势；海外市场已被先行者教育",
+      "solo_entry": "能：2-3 人先做单流程，合规与录音留存须先行",
+      "evidence_strength": "中：通话量与客户为公司口径，收入与定价未披露",
+      "basis": "市场需求 33/40（SuperDial 超 1000 万通电话、3500 家机构，Guidewire 17 亿美元收购垂直承保 AI）；盈利潜力 24/30（按次收费与人工成本直接对比）；执行难度 21/30（语音质量、合规录音与机构规则库是门槛）"
+    }
+  ],
+  "trends": [
+    {
+      "direction": "加速",
+      "theme": "Agent 治理、权限与身份盘点：从概念变并购与大额融资",
+      "evidence": "Cyera 融资 10 亿美元、估值 200 亿美元做 Agent 数据权限与运行时审批，称财富 50 强客户占比 40%（公司口径，收入未披露）；Palo Alto Networks 宣布收购 Agent 身份盘点公司 Clutch Security，金额未披露、媒体报约 5 亿美元（未核实）；Irregular、Goodfire、Doppel 同日分别完成 2 亿、2 亿、1.5 亿美元融资做发布前安全测试、可解释性与防冒充（收入均未披露）。",
+      "source": "TechCrunch 12 月 16 日 / PR Newswire 12 月 17 日 / 各公司公告 12 月 15 日"
+    },
+    {
+      "direction": "加速",
+      "theme": "有收入跑道的平台继续拿走大钱",
+      "evidence": "Databricks 融资 40 亿美元、估值 2360 亿美元，年化收入跑道破 80 亿美元（公司口径）；Ramp 融资 30 亿美元、估值 780 亿美元，年化收入超 25 亿美元、10 万家企业客户（公司口径）；Accenture 一季度收入 194.4 亿美元、新订单 215 亿美元（财报口径）。",
+      "source": "WSJ 12 月 16 日 / PR Newswire 12 月 16 日 / Business Wire 12 月 17 日"
+    },
+    {
+      "direction": "加速",
+      "theme": "小而专的垂直产品出现清晰退出价",
+      "evidence": "荷兰法律 AI Zeno 服务 200 多家律所、2026 年末 ARR 预计超 300 万欧元，被 Wolters Kluwer 以最高 3000 万欧元收购（买方公告口径）；Ajax 300 多家律所客户、14 名客户参投 1300 万美元做自动记工时（公司公告口径，收入未披露）；Accurx 收购 NHS AI 记录员 TORTUS，50 份信托合同（公司口径，金额未披露）。",
+      "source": "GlobeNewswire 12 月 18 日 / Ajax 12 月 19 日 / Dealroom 12 月 18 日"
+    },
+    {
+      "direction": "加速",
+      "theme": "物理层与装机量定价：冷却、HBM、机器人运维",
+      "evidence": "三星约 145 亿美元收购数据中心冷却商 Modexus（预计 2027 年年中交割）；Micron 一季度收入 636.1 亿美元、同比增 366%，2027 年 HBM 已售罄（财报口径）；LionsBot 8000 台以上清洁机器人在 40 多国部署，获 8440 万美元 B2 轮（公司口径，收入未披露）；Halter 智能项圈累计卖出超 250 万个，估值 53 亿美元（公司口径）。",
+      "source": "SiliconAngle 12 月 8 日 / Zacks 12 月 18 日 / LionsBot 12 月 18 日 / GlobeNewswire 12 月 15 日"
+    },
+    {
+      "direction": "加速",
+      "theme": "按结果收费与聚合层：不卖订阅、卖成交与成片",
+      "evidence": "K2Lab 电商 Agent 不收订阅、只按成交抽佣，三个月 GMV 破 1000 万美元（公司口径，佣金覆盖算力成本未独立核实），半年三轮融资；Higgsfield 年化收入跑道破 15 亿美元（最近四周收入乘 13，未审计），企业客户约占收入 60%、净收入留存超 280%（公司口径）。",
+      "source": "Dealroom 12 月 11 日 / TechCrunch 12 月 16 日"
+    },
+    {
+      "direction": "加速",
+      "theme": "企业 Agent 任务化：收入占比与 token 结构转向任务",
+      "evidence": "Perplexity 以 350 亿美元估值完成新一轮融资（金额未披露），CEO 披露企业收入占比 48%、Agent 任务占 token 74%（公司口径）；Ramp 11 月数据（8.5 万+美国企业样本）显示模型厂商总支出环比仅增 0.6%，Anthropic 占 token 支出 60.7%、OpenAI 34.2%（平台样本口径）。",
+      "source": "TechCrunch 12 月 14 日 / Ramp AI Index 12 月版"
+    },
+    {
+      "direction": "减速或证伪",
+      "theme": "无付费闭环的消费级大流量证伪",
+      "evidence": "Character.AI 破产出售获批，现金 2470 万美元成交、总对价约 3200 万美元，月亏 800 万至 900 万美元（Reuters 与法院文件报道口径）；用户量没有换来可覆盖推理成本的付费闭环。",
+      "source": "Reuters 转述 12 月 19 日"
+    },
+    {
+      "direction": "减速或证伪",
+      "theme": "通用个人 Agent 被平台免费与高价两头夹击",
+      "evidence": "Google 12 月 14 日免费推出个人版 Gemini agent（四国先行）；OpenAI 同日把 Mac 电脑操作 Skydive 锁进 100 美元/月起的 Pro 档，Plus 不可用。独立通用产品只能靠垂直可靠性收费。",
+      "source": "CryptoBriefing 12 月 14 日 / OpenAI 社区 12 月 14 日"
+    },
+    {
+      "direction": "减速或证伪",
+      "theme": "企业模型支出零和化，总盘子降速",
+      "evidence": "Ramp 11 月数据：模型厂商总支出环比仅增 0.6%，Anthropic 增 5.5%、OpenAI 降 6.2%（平台样本口径）；份额在换手，不再是所有人一起涨。",
+      "source": "Ramp AI Index 12 月版"
+    },
+    {
+      "direction": "减速或证伪",
+      "theme": "算力下游融资成本高企",
+      "evidence": "Sharon AI 以 12.67% 固定利率借 4 亿美元 GPU 抵押债务（SEC 8-K 口径），集群利用率与客户合同金额未披露；Anthropic 据报谈约 170 亿美元债务买英伟达芯片（媒体口径，未签约、条款未核实）。卖铲子的拿走利润，租铲子的先付利息。",
+      "source": "PR Newswire 12 月 18 日 / Barron's 12 月 18 日"
+    },
+    {
+      "direction": "减速或证伪",
+      "theme": "无收入大轮次只标注、不作商业化证明",
+      "evidence": "Physical Intelligence 据报融资超 15 亿美元、估值 206 亿美元为知情人士口径，公司未确认，收入未披露；Karman 冷却系统 3.2 亿美元 B 轮、估值 16 亿美元但产品尚未出货、首批交付 2027 年夏季（公司口径）。",
+      "source": "Reuters 12 月 16 日 / GlobeNewswire 12 月 11 日"
+    }
+  ],
+  "new_tracks": [
+    "做中小企业的 AI Agent 与密钥盘点审计：先交付清单，再卖季度复查（82 分，本周新出现）",
+    "做单一法域的律所 AI 研究与文书工作台：以 200 家付费客户为并购级目标（82 分，本周新出现）",
+    "做专业服务自动工时记录：律所、咨询、代账的后台记账员（80 分，本周新出现）",
+    "做能源与公用事业现场巡检的可审计记录层：绑现有巡检队伍卖（79 分，本周新出现）",
+    "做高频核验电话的 Agent 外包：按成功核验次数收费（78 分，本周新出现）"
+  ],
+  "failures": [
+    {
+      "title": "Character.AI 破产出售：月亏 800 万至 900 万美元，现金 2470 万美元成交",
+      "reason": "大流量无付费闭环，推理成本无法被收入覆盖（Reuters 与法院文件报道口径）；通用消费级陪伴方向本周证伪。"
+    },
+    {
+      "title": "OpenAI 企业份额继续流失：11 月支出环比降 6.2%",
+      "reason": "Ramp 平台样本口径：token 支出份额 34.2% 对 Anthropic 60.7%，总盘子环比仅增 0.6%，企业预算零和化。"
+    },
+    {
+      "title": "通用个人 Agent 定价空间被清零",
+      "reason": "Google 个人版 Gemini agent 免费、OpenAI Skydive 锁进 100 美元/月起 Pro 档，独立通用产品两头受夹。"
+    },
+    {
+      "title": "算力下游高息债务：Sharon AI 12.67% 固定利率借 4 亿美元",
+      "reason": "SEC 8-K 口径；集群利用率与客户合同金额未披露，无已签约现金流的 GPU 债务风险暴露。"
+    },
+    {
+      "title": "无收入大轮次不作证明：Physical Intelligence 据报融资超 15 亿美元",
+      "reason": "知情人士口径、公司未确认，收入未披露；Karman 估值 16 亿美元但产品尚未出货。"
+    }
+  ],
+  "sources": [
+    "https://ramp.com/data/ai-index-dec-2026",
+    "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+    "https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html",
+    "https://dealroom.co/news/181345-k2lab-lands-third-raise-in-six-months-for-ai-commerce-agent/",
+    "https://www.ithome.com/1/041/172.htm",
+    "https://en.prnasia.com/story/560343-0.shtml",
+    "https://alternativekits.com/news/canva-cora-ai-agent/",
+    "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+    "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+    "https://cryptobriefing.com/google-gemini-ai-agent-launch/",
+    "https://dealroom.co/news/181464-gain-raises-150m-from-great-hill-to-scale-private-markets-ai/",
+    "https://netboxlabs.com/news/netbox-labs-85-million-series-c-funding/",
+    "https://news.pedaily.cn/202612/573183.shtml",
+    "https://www.globenewswire.com/news-release/2026/12/15/3421815/0/en/halter-at-5-3b-raises-us-255m-to-build-more-of-what-ranchers-ask-for.html",
+    "https://www.morningstar.com/news/accesswire/1552597msn/irregular-raises-200m-more-than-tripling-its-valuation-to-15b-as-frontier-ai-security-enters-a-new-era",
+    "https://cryptobriefing.com/goodfire-raises-200m-series-c-ai-interpretability/",
+    "https://www.doppel.com/company/press-releases/doppel-raises-150m-series-d-at-over-1b-valuation",
+    "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "https://www.eu-startups.com/2026/12/madrids-zinco-raises-e23-28-million-in-series-a-funding-to-expand-ai-powered-professional-services-for-european-smes/",
+    "https://ai.tomopix.com/en/news/news-20261214-c08f5c99.html",
+    "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1",
+    "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
+    "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
+    "https://www.guidewire.com/about/press-center/press-releases/20261216/guidewire-completes-acquisition-of-hyperexponential",
+    "https://www.morningstar.com/news/business-wire/20261216506929/coinflow-raises-42m-strategic-round-as-it-expands-global-payments-infrastructure",
+    "https://intelligence360.news/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams/",
+    "https://www.businesswire.com/news/home/20261217903480/en/Accenture-Reports-First-Quarter-Fiscal-2027-Results",
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+    "https://dealannouncements.com/articles/ellipsis-health-reports-8x-revenue-growth-as-sage-voice-ai-scales",
+    "https://dealannouncements.com/articles/kira-lands-35-million-series-b-led-by-nea-and-solari-capital",
+    "https://www.datacamp.com/blog/muse-video-2-muse-image-2",
+    "https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html",
+    "https://www.zacks.com/stock/news/3047710/mu-q1-earnings-call-highlights-ai-demand-supply-expansion",
+    "https://www.prnewswire.com/news-releases/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield-302971644.html",
+    "https://www.lionsbot.com/news/series-b2-freudenberg-2026",
+    "https://www.globenewswire.com/news-release/2026/12/18/3424367/0/en/savitar-enterprises-announces-us-45-million-investment-from-rmb-capitalworks-to-scale-its-ai-native-operating-system-for-energy-and-utilities.html",
+    "https://www.morningstar.com/news/globe-newswire/1001318959/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno",
+    "https://dealroom.co/news/182812-accurx-buys-british-ai-scribe-tortus-to-own-nhs-documentation-end-to-end/",
+    "https://corporate.truecaller.com/newsroom/press-release/truecaller-enters-into-an-agreement-to-acquire-taskgenie-pvt.-ltd-%2F-hirobin,-the-personal-ai-agent-for-your-calls?id=CD02231408967731",
+    "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+    "https://www.barrons.com/articles/anthropic-ai-chips-nvidia-3e5439bb",
+    "https://developers.openai.com/api/docs/pricing",
+    "https://9to5google.com/2026/12/18/gemini-helium/",
+    "https://aiincontext.com/articles/24-7-million-court-backs-character-ai-sale-over-40-million-rival-bid",
+    "https://www.edge-ai-vision.com/2026/12/qualcomm-completes-aimotive-acquisition-building-on-snapdragon-rides-comprehensive-adas-and-automated-driving-portfolio/",
+    "https://joinajax.com/raise"
+  ]
+}
