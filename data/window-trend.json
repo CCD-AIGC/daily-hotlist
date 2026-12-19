@@ -1,16 +1,125 @@
 {
   "description": "B站AI造物窗口关键数据趋势追踪，源自2026-12-19报告。每日更新，失败标注不编造。",
   "series": [
-    {"date": "2026-12-14", "metric": "s2_creators", "value": 7000, "note": "近7000，媒体转述官方黑马榜"},
-    {"date": "2026-12-14", "metric": "s2_submissions", "value": 15000, "note": "突破1.5万"},
-    {"date": "2026-12-18", "metric": "toy_works", "value": 15000, "note": "近1.5万件，每周新增2000+，二手口径"},
-    {"date": "2026-12-19", "metric": "contest_cutoff_announced", "value": 0, "note": "未见截稿公告，官方承诺提前>=30天"},
-    {"date": "2026-12-19", "metric": "followers_pangxie", "value": 128088, "note": "16:04监控轮"},
-    {"date": "2026-12-19", "metric": "followers_laigaojun", "value": 20140, "note": "16:44主页"},
-    {"date": "2026-12-19", "metric": "followers_makerjackie", "value": 11986, "note": "16:52主页"},
-    {"date": "2026-12-19", "metric": "followers_ours", "value": 1078, "note": "17:10主页"},
-    {"date": "2026-12-19", "metric": "lowfan_confirmed", "value": 24, "note": "12-19晨统计，S20/A4"},
-    {"date": "2026-12-19", "metric": "solo3a_accounts", "value": 169, "note": "含MakerJackie"},
-    {"date": "2026-12-19", "metric": "bombocat_followers", "value": 37458, "note": "12-19晨"}
+    {
+      "date": "2026-12-14",
+      "metric": "s2_creators",
+      "value": 7000,
+      "note": "近7000，媒体转述官方黑马榜"
+    },
+    {
+      "date": "2026-12-14",
+      "metric": "s2_submissions",
+      "value": 15000,
+      "note": "突破1.5万"
+    },
+    {
+      "date": "2026-12-18",
+      "metric": "toy_works",
+      "value": 15000,
+      "note": "近1.5万件，每周新增2000+，二手口径"
+    },
+    {
+      "date": "2026-12-19",
+      "metric": "contest_cutoff_announced",
+      "value": 0,
+      "note": "未见截稿公告，官方承诺提前>=30天"
+    },
+    {
+      "date": "2026-12-19",
+      "metric": "followers_pangxie",
+      "value": 128088,
+      "note": "16:04监控轮"
+    },
+    {
+      "date": "2026-12-19",
+      "metric": "followers_laigaojun",
+      "value": 20140,
+      "note": "16:44主页"
+    },
+    {
+      "date": "2026-12-19",
+      "metric": "followers_makerjackie",
+      "value": 11986,
+      "note": "16:52主页"
+    },
+    {
+      "date": "2026-12-19",
+      "metric": "followers_ours",
+      "value": 1078,
+      "note": "17:10主页"
+    },
+    {
+      "date": "2026-12-19",
+      "metric": "lowfan_confirmed",
+      "value": 24,
+      "note": "12-19晨统计，S20/A4"
+    },
+    {
+      "date": "2026-12-19",
+      "metric": "solo3a_accounts",
+      "value": 169,
+      "note": "含MakerJackie"
+    },
+    {
+      "date": "2026-12-19",
+      "metric": "bombocat_followers",
+      "value": 37458,
+      "note": "12-19晨"
+    },
+    {
+      "date": "2026-12-20",
+      "metric": "contest_cutoff_announced",
+      "value": 0,
+      "note": "搜索未见S2截稿公告（最新仍为12-14黑马榜报道），官方承诺提前>=30天"
+    },
+    {
+      "date": "2026-12-20",
+      "metric": "followers_pangxie",
+      "value": 175618,
+      "note": "07:10 relation/stat，UID5551432，较12-19 128088 +47530"
+    },
+    {
+      "date": "2026-12-20",
+      "metric": "followers_laigaojun",
+      "value": 29490,
+      "note": "07:10 relation/stat，较12-19 20140 +9350"
+    },
+    {
+      "date": "2026-12-20",
+      "metric": "followers_makerjackie",
+      "value": 12771,
+      "note": "07:10 relation/stat，较12-19 11986 +785"
+    },
+    {
+      "date": "2026-12-20",
+      "metric": "followers_ours",
+      "value": 1256,
+      "note": "07:10 relation/stat，较12-19 1078 +178"
+    },
+    {
+      "date": "2026-12-20",
+      "metric": "bombocat_followers",
+      "value": 37805,
+      "note": "07:10 relation/stat，较12-19 37458 +347"
+    },
+    {
+      "date": "2026-12-20",
+      "metric": "solo3a_accounts",
+      "value": 185,
+      "note": "06:05监控轮；分布<1k:97,1-10k:47,10-100k:24,>=100k:17"
+    },
+    {
+      "date": "2026-12-20",
+      "metric": "lowfan_confirmed",
+      "value": 36,
+      "note": "12-20早筛确认爆涨36（S28/A8），较12-19的24上升"
+    },
+    {
+      "date": "2026-12-20",
+      "metric": "notes",
+      "value": null,
+      "note": "趋势：截稿未公布窗口仍开；胖蟹/来搞君单日大幅涨粉头部加速，自有号+178稳步过千；低粉确认爆涨24->36、监控名单169->185，低粉供给仍旺。S2创作者/投稿/Toy量无新官方数据，未追加。"
+    }
   ]
 }
