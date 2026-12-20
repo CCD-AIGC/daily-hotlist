@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 18 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-20｜最值得研究（82分）：做中小企业的 AI Agent 与密钥盘点审计：先交付清单，再卖季度复查</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-20.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261220</guid>
+<pubDate>Sat, 19 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、Agent 的治理层开始被高价收编：Palo Alto Networks 收购做 Agent 身份盘点的 Clutch Security，金额未披露、媒体报约 5 亿美元；企业先为说清有哪些 Agent、拿着谁的钥匙付费，盘点与审计是小团队可切入的服务层。 2、算力与模型的真实成本继续金融化与精细化：Anthropic 据报谈 170 亿美元债务买英伟达芯片；GPT-Live-1.2 把实时视频指导定价到 0.07 美元/分钟（后端另计），Gemini Helium 同价靠少生成 token 降账单。按每任务总成本定价，不按牌价。 3、有付费闭环的小产品与无闭环的大流量分道扬镳：Ajax 300 多家律所客户、14 名客户参投 1300 万美元；Character.AI 月亏 800 万至 900 万美元，破产出售只值 2470 万美元现金。客户名单与计费单位比用户量值钱。 【最值得研究的机会（82分）】做中小企业的 AI Agent 与密钥盘点审计：先交付清单，再卖季度复查——企业用了越来越多 Agent 与 API 密钥，却说不清有哪些、谁负责、能访问什么数据，出事无法追责。 【赚钱案例】Ajax：律所 AI 工时记录平台，300 多家律所客户，1300 万美元融资含 14 名客户参投（公司公告口径） 【今日行动】今天做一次 Agent 盘点自查并验证付费：列出自己或一家目标客户在用的全部 Agent、API 密钥与自动化，逐项写负责人、能访问的数据、最后使用时间，标出无主与高权限项；把这张表做成一页样例，问 5 家已用 Agent 的中小企业愿不愿意为季度复查付费，3 家愿意就先卖审计服务。成本只有半天整理时间。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-20.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-19｜最值得研究（82分）：做单一法域的律所 AI 研究与文书工作台：以 200 家付费客户为并购级目标</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-19.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Sat, 21 Nov 2026 00:45:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、Anthropic 上市第二天跌回发行价附近：收盘 88.91 美元（-8.50%，Finnhub 口径），盘中最低 83.05 美元、距 83 美元发行价只差 5 美分，AI 股全线回调、纳斯达克抹去年内涨幅——首日 2 万亿美元的叙事只撑了一天，公开市场给 AI 实验室的估值锚快速下移，OpenAI 等后来者的 IPO 定价要按发行价附近重算，而不是按首日开盘价。 2、华盛顿同一天从供需两端收紧中国 AI：众议院报告披露 Cursor 正考虑逐步淘汰中国开源权重模型（其 Composer 2 基于月之暗面的 Kimi K2.5），特朗普威胁对海外建数据中心的美企征“重税”，商务部本周已限制东南亚芯片转口——开源模型与海外算力的“中国通道”同时被摆上台面，Qwen、DeepSeek、Kimi 等中国开源模型的海外商业化，要准备“合规版”与“去中国化”两条线。 3、AI 赚钱的证据继续向“替人干活”集中：Linear 靠 Agent 编排突破 1 亿美元 ARR（40,000+ 付费客户、净收入留存 177%，一半工作由 Agent 创建），ACE Music 用 18 个月登顶 AI 音乐榜首——共同点是先有真实工作流与专业数据沉淀，再让 Agent 或模型接手；反面是 Meta 为 AI 基建改写 2030 净零承诺（2025 年排放 +45%），算力扩张的真实成本正在摊到每一家大厂的账上。 【最值得研究的机会（74分）】Agent 技能包（Skills）商业化：把可复用的工作流做成可售卖的技能——GitHub Trending 日榜前 16 里 7 个与 Agent Skills 相关：Claude-BugHunter 日榜第 1（14,249 星，今日 +1,622）、superpowers 第 2（322,834 星，+890）、CLI-Anything 第 3（61,376 星，+773）、diagram-design 第 9（69,272 星，+636）、last30days-sk… 【赚钱案例】Linear：Agent 编排破 1 亿美元 ARR，40,000+ 付费客户，净收入留存 177% 【今日行动】今晚做两件小事（共约 1.5 小时）：1）去 acemusic.ai 免费试 ACE Music v1，用同一提示词生成一首歌，再用 Suno v6 生成同一首，盲听对比，判断 AI 音乐垂类是否值得跟进；2）把你每周重复做的一件事写成一个 Claude Code 技能包（SKILL.md + 脚本），在 Claude Code 里跑通 3 次并记下省下的时间——Trending 证明技能包是当下… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-21.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-20｜最值得研究（72分）：Agent 技能包（Skills）商业化：把可复用的工作流做成可售卖的技能</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-20.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261120</guid>
-<pubDate>Fri, 20 Nov 2026 00:40:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、Anthropic 首日收盘 97.17 美元（+17.07%），开盘 111.50 美元后回落 13%：IPO 定价锚落地，但市场不肯为 2 万亿美元买单——首日冲高回落把 AI 实验室的公开市场估值天花板钉在 1.7–1.8 万亿美元附近，OpenAI 后来者的 IPO 预期要按这个锚重算；同时 1560 亿美元慈善估算让“AI 赚钱为谁服务”第一次有了公开账本。 2、Agent 经济的基础设施层在同一天补齐两块拼图：AWS 让 Agent 能用美元按次买东西（x402 接入 Marketplace），苹果开始招人做通用电脑 Agent——Agent 从“帮你写代码”走向“帮你花钱办事”，权限、审计与责任服务随之有了付费理由；Meta Muse 同日曝出的串号事件是反面教材：Agent 越能干，越要先解决“它凭什么动你的钱和数据”。 3、中国 AI 赚钱的两个极端同时被验证：联想 AI 服务器储备订单 5300 亿元、单季营收首破 2000 亿元（卖铲子），Everful 靠 AI Agent 做跨境采购、年底 ARR 有望 1 亿美元（用 Agent 卖服务）；两头都有真金白银，中间层（只做模型、只做套壳）继续承压。 【最值得研究的机会（72分）】Agent 技能包（Skills）商业化：把可复用的工作流做成可售卖的技能——GitHub Trending 日榜前 16 里 6 个与 Agent Skills 相关：Claude-BugHunter 日榜第 1（+1,349）、superpowers 第 2（+2,028，322,073 星）、last30days-skill 第 10（+954）、stitch-skills 第 11（+302）、diagram-design 第 9（+271）、app-store-c… 【赚钱案例】Everful：A 轮 4850 万美元，AI Agent 做跨境采购，年底 ARR 有望 1 亿美元 【今日行动】今晚用 AWS 官方 agentcore-samples 示例跑一次 Agent 自主采购：让 Agent 自己在 Marketplace 发现 Tavily、按次付 0.01 美元买一次搜索，跑通“发现—报价—支付—CloudTrail 审计”全链路，记下真实成本与账单行项目；再决定你的 Agent 产品要不要接按次付费——不要先搭整套支付系统，先花 1 美分验证链路。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-20.html</description>
 </item>
 </channel>
 </rss>

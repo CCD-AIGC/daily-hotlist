@@ -1,129 +1,87 @@
 {
-  "date": "2026-12-19",
-  "fetched_at_cst": "2026-12-19 06:30",
+  "date": "2026-12-20",
+  "fetched_at_cst": "2026-12-20 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
-  "count": 20,
+  "count": 13,
   "items": [
     {
-      "title": "支持全双工视频的 GPT‑Live‑1.2",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "category": "模型/产品",
-      "source": "openai.com"
-    },
-    {
-      "title": "Gemini Helium in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "title": "0x4m4/hexstrike-ai — HexStrike AI MCP Agents（150+ 网安工具自主渗透）",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
       "category": "开发者工具",
-      "source": "blog.github.com"
+      "source": "github.com"
     },
     {
-      "title": "Google 2026 年度回顾：面向 Agent 时代的研究突破",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "category": "创业方向",
-      "source": "blog.google"
-    },
-    {
-      "title": "为 Code Scanning 添加自定义 CodeQL 查询",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：提示词语言为何重要",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "title": "DeepSeek-V4.1-Flash-1214——开放权重的 1M 上下文模型，支持并行工具调用",
+      "url": "https://www.producthunt.com/products/deepseek",
       "category": "模型/产品",
-      "source": "huggingface.co"
+      "source": "www.producthunt.com"
     },
     {
-      "title": "GitHub Copilot 部分模型将于 2026 年 12 月 18 日停用",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "我们如何在 ChatGPT 中打造智能界面",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "category": "模型/产品",
-      "source": "openai.com"
-    },
-    {
-      "title": "最强 Qwen4 harness 适配器：单个 LoRA 适配器即可覆盖各级推理水平，高效完成智能体编程",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "category": "模型/产品",
-      "source": "huggingface.co"
-    },
-    {
-      "title": "GitHub Apps 现将 Actions workflows 作为凭证予以信任",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+      "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+      "url": "https://github.com/the-shop/mitnc",
       "category": "风险/合规",
-      "source": "blog.github.com"
+      "source": "github.com"
     },
     {
-      "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 上的其他问题",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "保持在环：衡量人类对 Agent 参与的 AI 研究的监督",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "category": "风险/合规",
-      "source": "openai.com"
+      "source": "www.npr.org"
     },
     {
-      "title": "微调 NVIDIA Nemotron 3.5，用于决定 Agent 中的模型交接",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "category": "模型/产品",
-      "source": "huggingface.co"
-    },
-    {
-      "title": "Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证",
-      "url": "https://www.aibase.com/news/32989",
-      "category": "创业方向",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "GitHub Mobile 中的 Copilot 采用独立策略",
-      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "超出承受能力的营销",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "category": "企业变现",
-      "source": "openai.com"
-    },
-    {
-      "title": "Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证",
-      "url": "https://www.aibase.com/news/32988",
-      "category": "创业方向",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "AI Scan 新增弱加密与经典加密告警",
-      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "title": "Anthropic 正在成为对科学自由最大的威胁之一",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "category": "风险/合规",
-      "source": "blog.github.com"
+      "source": "twitter.com"
     },
     {
-      "title": "BestBlogs.dev Issue #126: The Judgement Bubble",
-      "url": "https://www.bestblogs.dev/en/newsletter/issue126",
+      "title": "大家都在离开 Anthropic，Claude 已经不可信 [视频]",
+      "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
       "category": "创业方向",
-      "source": "www.bestblogs.dev"
+      "source": "www.youtube.com"
     },
     {
-      "title": "ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用",
-      "url": "https://www.aibase.com/news/32984",
-      "category": "模型/产品",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "Copilot 使用指标中修正后的 VS Code agent 数量",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "title": "HiveForensics-AI/knolo-core — Agent 间共享知识的开放框架",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
       "category": "开发者工具",
-      "source": "blog.github.com"
+      "source": "github.com"
+    },
+    {
+      "title": "扩大我们在人工智能研究方面的保障措施",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "category": "风险/合规",
+      "source": "www.anthropic.com"
+    },
+    {
+      "title": "Anthropic 已验证的 Rattle 解析器中的三个漏洞",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "category": "风险/合规",
+      "source": "modulovalue.com"
+    },
+    {
+      "title": "Manifold 开源 Chicane，帮助抵御 AI 驱动的攻击",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "category": "风险/合规",
+      "source": "www.manifold.security"
+    },
+    {
+      "title": "Muse Glimmer 1.5发布30B本地开源模型，强化智能体与编程能力",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "category": "模型/产品",
+      "source": "dev.meta.ai"
+    },
+    {
+      "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "category": "创业方向",
+      "source": "twitter.com"
+    },
+    {
+      "title": "Show HN: ML News – 专注机器学习相关内容的 Hacker News",
+      "url": "https://mlnews.fyi",
+      "category": "创业方向",
+      "source": "mlnews.fyi"
     }
   ]
 }
