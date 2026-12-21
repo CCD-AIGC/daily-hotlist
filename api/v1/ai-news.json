@@ -1,87 +1,63 @@
 {
-  "date": "2026-12-20",
-  "fetched_at_cst": "2026-12-20 06:30",
+  "date": "2026-12-21",
+  "fetched_at_cst": "2026-12-21 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
-  "count": 13,
+  "count": 9,
   "items": [
     {
-      "title": "0x4m4/hexstrike-ai — HexStrike AI MCP Agents（150+ 网安工具自主渗透）",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "title": "Morgen MCP — 问问 Claude 或 ChatGPT，规划好你的一天",
+      "url": "https://www.producthunt.com/products/morgen",
       "category": "开发者工具",
-      "source": "github.com"
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1214——开放权重的 1M 上下文模型，支持并行工具调用",
-      "url": "https://www.producthunt.com/products/deepseek",
-      "category": "模型/产品",
       "source": "www.producthunt.com"
     },
     {
-      "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-      "url": "https://github.com/the-shop/mitnc",
-      "category": "风险/合规",
-      "source": "github.com"
-    },
-    {
-      "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "category": "风险/合规",
-      "source": "www.npr.org"
-    },
-    {
-      "title": "Anthropic 正在成为对科学自由最大的威胁之一",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "category": "风险/合规",
-      "source": "twitter.com"
-    },
-    {
-      "title": "大家都在离开 Anthropic，Claude 已经不可信 [视频]",
-      "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
-      "category": "创业方向",
-      "source": "www.youtube.com"
-    },
-    {
-      "title": "HiveForensics-AI/knolo-core — Agent 间共享知识的开放框架",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "title": "SnailSploit/Claude-Red — Claude 进攻性安全 Skills 库（SQLi 到 shellcode）",
+      "url": "https://github.com/SnailSploit/Claude-Red",
       "category": "开发者工具",
       "source": "github.com"
     },
     {
-      "title": "扩大我们在人工智能研究方面的保障措施",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "category": "风险/合规",
-      "source": "www.anthropic.com"
+      "title": "Ask HN: AI的未来？",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "category": "创业方向",
+      "source": "news.ycombinator.com"
     },
     {
-      "title": "Anthropic 已验证的 Rattle 解析器中的三个漏洞",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "title": "阻止 Anthropic 访问你的网站",
+      "url": "https://github.com/LEXUGE/robotic",
       "category": "风险/合规",
-      "source": "modulovalue.com"
+      "source": "github.com"
     },
     {
-      "title": "Manifold 开源 Chicane，帮助抵御 AI 驱动的攻击",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "title": "我搞到了所有人 Gemini 对话标题的实时信息流",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "category": "风险/合规",
-      "source": "www.manifold.security"
+      "source": "paul.koeck.dev"
     },
     {
-      "title": "Muse Glimmer 1.5发布30B本地开源模型，强化智能体与编程能力",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "title": "别按 Claude API 的费率付费",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "category": "创业方向",
+      "source": "lukasschwab.me"
+    },
+    {
+      "title": "在AI时代，档案馆还能保持开放吗？",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+      "category": "创业方向",
+      "source": "publicseminar.org"
+    },
+    {
+      "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
       "category": "模型/产品",
-      "source": "dev.meta.ai"
+      "source": "compute.cheap"
     },
     {
-      "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。",
-      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "category": "创业方向",
-      "source": "twitter.com"
-    },
-    {
-      "title": "Show HN: ML News – 专注机器学习相关内容的 Hacker News",
-      "url": "https://mlnews.fyi",
-      "category": "创业方向",
-      "source": "mlnews.fyi"
+      "title": "取消 Claude，保持 AI 研究开放",
+      "url": "https://dumpclaude.com",
+      "category": "风险/合规",
+      "source": "dumpclaude.com"
     }
   ]
 }

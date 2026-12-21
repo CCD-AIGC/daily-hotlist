@@ -1,9 +1,22 @@
 {
-  "generated_at": "2026-12-20T21:28:32+08:00",
+  "generated_at": "2026-12-21T21:28:26+08:00",
   "window_days": 30,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "count": 30,
   "items": [
+    {
+      "id": "ai-intel-daily-20261221",
+      "title": "AI商业情报日报 2026-12-21｜最值得研究（81分）：做线下对话采集加跟进闭环：销售拜访、咨询、培训场景的录音转行动",
+      "summary": "【今日 3 条关键结论】1、线下上下文成了可收费的入口：Pocket 60 多万台记录仪、年化收入跑道 2 亿美元（公司口径），软件占三到四成；采集动作先行，订阅与工作流 Agent 后收费。 2、Agent 的成本结构在改写：Cloudflare 86 亿美元七年协议里 79 亿美元买 CPU；enmacc 用 Agent 做能源询价、Replit 收购 Cline 后关停其付费层——通用算力、交易协调与分发比模型本身更先变现。 3、付费意愿的价格锚继续立住，但证据强弱分化：Sterling 30 美元/月研究订阅拿到 3000 万美元种子轮却无用户与留存披露；纽约时报把内容授权卖给 Google，金额未披露。先看计费单位与留存，再看估值。 【最值得研究的机会（81分）】做线下对话采集加跟进闭环：销售拜访、咨询、培训场景的录音转行动——线下拜访与咨询对话没被记录，跟进邮件、CRM 录入、待办靠人后补，漏跟进直接丢单。 【赚钱案例】Pocket：磁吸 AI 记录仪，60 多万台销量、年化收入跑道 2 亿美元（公司口径） 【今日行动】今天验证线下采集闭环的付费意愿：选一个高频线下沟通场景（销售拜访或咨询），用现成录音加转写做一页样例——摘要、异议、下一步动作、跟进话术，问 5 家小团队愿不愿意按席位付月费；3 家愿意就先卖人工审核版服务。成本只有半天整理与 API 调用。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-21.html",
+      "link": "https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-21.html",
+      "source_url": "",
+      "category": "AI商业情报日报",
+      "source": "ai-intel-daily",
+      "score": 81,
+      "verdict": null,
+      "published_at": "2026-12-21T05:30:00+08:00",
+      "date": "2026-12-21"
+    },
     {
       "id": "ai-intel-daily-20261220",
       "title": "AI商业情报日报 2026-12-20｜最值得研究（82分）：做中小企业的 AI Agent 与密钥盘点审计：先交付清单，再卖季度复查",
@@ -380,19 +393,6 @@
       "verdict": null,
       "published_at": "2026-11-22T08:50:00+08:00",
       "date": "2026-11-22"
-    },
-    {
-      "id": "ai-intel-daily-20261121",
-      "title": "AI商业情报日报 2026-11-21｜最值得研究（74分）：Agent 技能包（Skills）商业化：把可复用的工作流做成可售卖的技能",
-      "summary": "【今日 3 条关键结论】1、Anthropic 上市第二天跌回发行价附近：收盘 88.91 美元（-8.50%，Finnhub 口径），盘中最低 83.05 美元、距 83 美元发行价只差 5 美分，AI 股全线回调、纳斯达克抹去年内涨幅——首日 2 万亿美元的叙事只撑了一天，公开市场给 AI 实验室的估值锚快速下移，OpenAI 等后来者的 IPO 定价要按发行价附近重算，而不是按首日开盘价。 2、华盛顿同一天从供需两端收紧中国 AI：众议院报告披露 Cursor 正考虑逐步淘汰中国开源权重模型（其 Composer 2 基于月之暗面的 Kimi K2.5），特朗普威胁对海外建数据中心的美企征“重税”，商务部本周已限制东南亚芯片转口——开源模型与海外算力的“中国通道”同时被摆上台面，Qwen、DeepSeek、Kimi 等中国开源模型的海外商业化，要准备“合规版”与“去中国化”两条线。 3、AI 赚钱的证据继续向“替人干活”集中：Linear 靠 Agent 编排突破 1 亿美元 ARR（40,000+ 付费客户、净收入留存 177%，一半工作由 Agent 创建），ACE Music 用 18 个月登顶 AI 音乐榜首——共同点是先有真实工作流与专业数据沉淀，再让 Agent 或模型接手；反面是 Meta 为 AI 基建改写 2030 净零承诺（2025 年排放 +45%），算力扩张的真实成本正在摊到每一家大厂的账上。 【最值得研究的机会（74分）】Agent 技能包（Skills）商业化：把可复用的工作流做成可售卖的技能——GitHub Trending 日榜前 16 里 7 个与 Agent Skills 相关：Claude-BugHunter 日榜第 1（14,249 星，今日 +1,622）、superpowers 第 2（322,834 星，+890）、CLI-Anything 第 3（61,376 星，+773）、diagram-design 第 9（69,272 星，+636）、last30days-sk… 【赚钱案例】Linear：Agent 编排破 1 亿美元 ARR，40,000+ 付费客户，净收入留存 177% 【今日行动】今晚做两件小事（共约 1.5 小时）：1）去 acemusic.ai 免费试 ACE Music v1，用同一提示词生成一首歌，再用 Suno v6 生成同一首，盲听对比，判断 AI 音乐垂类是否值得跟进；2）把你每周重复做的一件事写成一个 Claude Code 技能包（SKILL.md + 脚本），在 Claude Code 里跑通 3 次并记下省下的时间——Trending 证明技能包是当下… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-21.html",
-      "link": "https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-21.html",
-      "source_url": "",
-      "category": "AI商业情报日报",
-      "source": "ai-intel-daily",
-      "score": 74,
-      "verdict": null,
-      "published_at": "2026-11-21T08:45:00+08:00",
-      "date": "2026-11-21"
     }
   ]
 }
