@@ -6,7 +6,15 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sun, 20 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 观望] Koji（koji.so）— AI 原生用户研究平台：在 Claude/ChatGPT/Cursor 里跑一支研究团队——写研究方案、招募用户、语音/聊天/电话访谈…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-22.html</link>
+<guid isPermaLink="false">indie-20261222-00</guid>
+<pubDate>Mon, 21 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 2 证据实、域名可打开、定位清晰（AI 访谈替代问卷）；但为 7 月建页的再发布、非全新站，付费转化与访谈质量未独立核实。观望其商业化与留存。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 观望] ZizkaDB（zizka.ai）— 给 AI Agent 用的开源合规数据库：用密码学哈希链与可验证时间戳记录每一次 Agent 动作，可调试行为、生成审计证据包…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-21.html</link>
@@ -398,14 +406,6 @@
 <pubDate>Tue, 01 Dec 2026 04:10:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 4；GEO（AI 搜索优化）是 2026 年电商新需求，免费扫描可直接试；注意团队 2020 年起做 SilFer Bots（1,500+ 店铺），本次为新产品线，非全新团队；AppSumo 买断价未在页面标出，需点进 AppSumo 查看。</description>
-</item>
-<item>
-<title>[新站 跟进] CrowdGPT（crowdgpt.net）— 众包训练 AI：用全球闲置游戏电脑（RTX 显卡）分布式训练一个共享开源模型，不建数据中心，$0 成本</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-01.html</link>
-<guid isPermaLink="false">indie-20261201-04</guid>
-<pubDate>Tue, 01 Dec 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>HN 350 分；“人人电脑训大模型”是新颖的分布式训练路线，客户端开源可直接装；注意训练质量与经济模型均未验证，属早期实验项目，观望其基准成绩再深入。</description>
 </item>
 </channel>
 </rss>

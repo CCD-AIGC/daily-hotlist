@@ -1,63 +1,129 @@
 {
-  "date": "2026-12-21",
-  "fetched_at_cst": "2026-12-21 06:30",
+  "date": "2026-12-22",
+  "fetched_at_cst": "2026-12-22 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
-  "count": 9,
+  "count": 20,
   "items": [
     {
-      "title": "Morgen MCP — 问问 Claude 或 ChatGPT，规划好你的一天",
-      "url": "https://www.producthunt.com/products/morgen",
+      "title": "OpenAI Voyager 已发布",
+      "url": "https://openai.com/index/voyager",
+      "category": "模型/产品",
+      "source": "openai.com"
+    },
+    {
+      "title": "从提示到行动：在 Isaac Sim 和 Jetson Orin Nano 上用智能体控制 Microduck",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "category": "开发者工具",
+      "source": "huggingface.co"
+    },
+    {
+      "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "category": "模型/产品",
+      "source": "openai.com"
+    },
+    {
+      "title": "GPT-Ada 现已在 GitHub Copilot 上开启私有预览",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "2026 年我们最实用的 70 条技巧和提示词",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "category": "创业方向",
+      "source": "blog.google"
+    },
+    {
+      "title": "这些是GitHub员工每天都在用的Copilot技能",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "借助 DFlash2 草稿模型，LFM3 在笔记本和手机上最高提速 4.5 倍",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "category": "模型/产品",
+      "source": "huggingface.co"
+    },
+    {
+      "title": "Issue 时间线预览默认开启及草稿 Issue 状态",
+      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "category": "模型/产品",
+      "source": "openai.com"
+    },
+    {
+      "title": "代码扫描 webhook：SARIF 上传完成后触发",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量",
+      "url": "https://www.aibase.com/news/33020",
+      "category": "模型/产品",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "Daybreak 推出 GPT‑6.2 Cyber 及网络安全关键模型",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "category": "风险/合规",
+      "source": "openai.com"
+    },
+    {
+      "title": "OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分",
+      "url": "https://www.aibase.com/news/33021",
+      "category": "创业方向",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”",
+      "url": "https://www.aibase.com/news/33017",
+      "category": "模型/产品",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
+      "url": "https://www.aibase.com/news/33016",
+      "category": "创业方向",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "英伟达开源 NOCA 框架，从外部给 AI 操作电脑上锁",
+      "url": "https://www.aibase.com/news/33018",
+      "category": "风险/合规",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "Screpy 推出 SEO MCP——在 ChatGPT、Claude、Cursor 和 Codex 中与你的 SEO 数据对话",
+      "url": "https://www.producthunt.com/products/screpy",
       "category": "开发者工具",
       "source": "www.producthunt.com"
     },
     {
-      "title": "SnailSploit/Claude-Red — Claude 进攻性安全 Skills 库（SQLi 到 shellcode）",
-      "url": "https://github.com/SnailSploit/Claude-Red",
-      "category": "开发者工具",
-      "source": "github.com"
-    },
-    {
-      "title": "Ask HN: AI的未来？",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "category": "创业方向",
-      "source": "news.ycombinator.com"
-    },
-    {
-      "title": "阻止 Anthropic 访问你的网站",
-      "url": "https://github.com/LEXUGE/robotic",
+      "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
+      "url": "https://www.aibase.com/news/33005",
       "category": "风险/合规",
-      "source": "github.com"
+      "source": "www.aibase.com"
     },
     {
-      "title": "我搞到了所有人 Gemini 对话标题的实时信息流",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "category": "风险/合规",
-      "source": "paul.koeck.dev"
-    },
-    {
-      "title": "别按 Claude API 的费率付费",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "category": "创业方向",
-      "source": "lukasschwab.me"
-    },
-    {
-      "title": "在AI时代，档案馆还能保持开放吗？",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-      "category": "创业方向",
-      "source": "publicseminar.org"
-    },
-    {
-      "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "category": "模型/产品",
-      "source": "compute.cheap"
-    },
-    {
-      "title": "取消 Claude，保持 AI 研究开放",
-      "url": "https://dumpclaude.com",
-      "category": "风险/合规",
-      "source": "dumpclaude.com"
+      "source": "www.ey.com"
     }
   ]
 }

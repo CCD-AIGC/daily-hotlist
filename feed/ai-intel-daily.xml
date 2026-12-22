@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sun, 20 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-22｜最值得研究（79分）：做 Agent 轨迹数据的合规采集与脱敏服务：帮团队把编码与客服记录变成可出售资产</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261222</guid>
+<pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、数据成了明码标价的采购品：micro1 以 1 亿美元以上收购 OpenHands，并用 100 美元额度向开发者收购 Agent 交互数据；开源入口的价值从分发延伸到轨迹供给。 2、平台开放发现、守住交易：Amazon 让 Instinct 推荐商品但结账留给自己，付费推广可进 Agent 推荐；商家的新成本项是 Agent 货架的可读性与广告位。 3、变现证据继续分化：Earendil 与 Desert Ant 都是定价结构先行、付费客户未披露或为零；Arctic Wolf 收购 RAD 说明 Agent 治理的退出路径是被安全平台收编。先看付费客户与参与率，再看融资额。 【最值得研究的机会（79分）】做 Agent 轨迹数据的合规采集与脱敏服务：帮团队把编码与客服记录变成可出售资产——团队的 Agent 使用记录散落在工具里，既怕泄密又不知道能卖钱；数据商缺的是授权干净、脱敏彻底的真实轨迹。 【赚钱案例】micro1 / OpenHands：1 亿美元以上收购开源编码 Agent，用 100 美元额度向开发者收购交互数据（公司公告与媒体报道） 【今日行动】今天验证 Agent 发现层优化的付费意愿：挑一个跨境卖家店铺，做一页 Agent 可读性体检（标题、属性、规格、评价的结构化完整度），问 5 个卖家愿不愿意为月度优化付费；3 个愿意就先卖人工版。成本只有半天整理。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-21｜最值得研究（81分）：做线下对话采集加跟进闭环：销售拜访、咨询、培训场景的录音转行动</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-21.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Mon, 23 Nov 2026 00:33:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、期权上市日撞上股价逼近发行价：Anthropic 期权今天（11 月 23 日）开始交易，做市商预计隐含波动率 100–150%，而上周五收盘 88.91 美元、盘中最低 83.05 美元，距 83 美元发行价只剩 5 美分，绿鞋护盘仓位已经耗尽；七位创始人上周合计套现约 19.5 亿美元，期权首日的波动会直接测出市场给 AI 龙头的真实价格发现区间。 2、银行与平台正在系统性地给第三方 Agent“关门”：富国、摩根大通、美银、花旗、PNC 五家大行集中改条款，把 AI Agent 的操作风险转给用户；Etsy 用 AI 训练条款逼走老卖家、亚马逊封禁 Meta Muse 代购——“拿用户账号密码登录”这条路正在被堵死，合规的官方 MCP 接入成了 Agent 创业者唯一的出路。 3、推理效率层成了并购主战场：亚马逊洽购以色列推理优化公司 Decart（约 75 亿美元，FT 11 月 21 日传闻、未官宣），与 DeepSeek Harness 插件生态（免 Key 用前沿模型的 dsh 插件 8.4 万星）同向印证——芯片越贵，让模型跑得更便宜的软件就越值钱；GitHub 上安全红队技能包（Claude-BugHunter 两日涨超 3,500 星）与自主渗透测试（ARTEX 七日涨 1.2 万星）是开源侧最热的变现方向。 【最值得研究的机会（72分）】银行合规 Agent 接入：五大行堵死凭证登录，官方 MCP 接入成唯一出路——五大行集中改条款，把第三方 Agent 的操作风险转给用户：用客户账号密码登录的 Agent 路径被系统性堵死，但用户对“Agent 帮我处理银行事”的需求没消失 【赚钱案例】Decart：以色列推理优化软件公司，亚马逊洽购约 75 亿美元（FT 传闻，未官宣） 【今日行动】今晚花 30 分钟做一件事：打开嘉信理财 11 月 12 日上线的 MCP 服务器文档，对照你自己在用的银行、券商与 AI Agent 流程，列出所有还在用账号密码登录的 Agent 环节——富国银行新条款 11 月 24 日生效后，这些环节一旦出事风险全部由你自己承担；能改官方 MCP 接入的改，不能改的先停用，再决定要不要跟“银行合规接入”这条机会线。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-23.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-22｜最值得研究（72分）：本地 Personal Agent 与本地推理服务：12GB 显卡跑 125B 模型，零 Token 费</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-22.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261122</guid>
-<pubDate>Sun, 22 Nov 2026 00:50:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、AI 股血崩周收官：纳斯达克周跌约 10%（2020 年 3 月以来最差一周）、抹去年内全部涨幅，标普 500 周五再跌 3.7% 进入技术性修正；Anthropic 上市第二天跌 8.5% 收 88.91 美元，盘中最低 83.05 美元、距 83 美元发行价只差 5 美分——IPO 非但没能止血，反而成了“卖消息”的节点，公开市场对 AI 的定价锚正从叙事转向现金流与单位算力回报，智谱、MiniMax 同日港股大跌 10.8% 与 7.17% 就是传导证据。 2、模型能力正直接变成机器人能力：GPT-6.2 Astra 在 XDOF 的 Ember-0 真机评测里 16 项任务成功率 41.2%，两个月较 GPT-6 Astra 的 19.6% 翻倍，打结、展开 T 恤首次通关；谷歌同日论文则给“递归自我改进”降温——改进的是外挂 harness 而不是模型权重，换代模型还可能倒退。具身落地的瓶颈正从模型智力转向评测、真机数据与 10 秒级延迟。 3、赚钱的中间层在洗牌：折扣 Token 转售商正在死亡——官方直销、聚合路由与封号收紧三面夹击，活下来的是收路由、信任与集成费的中间层；另一边，DeepSeek 系创业者 Tony Zhang 开源本地 Personal Agent Linger，12GB 显卡跑 125B 模型、零 Token 费——“本地＋开源”正在成为对抗云端定价权的另一条路。 【最值得研究的机会（72分）】本地 Personal Agent 与本地推理服务：12GB 显卡跑 125B 模型，零 Token 费——本地记忆＋操作电脑＋零 Token 费：不用把数据交给云端，也不用按量付费 【赚钱案例】Shortical：AI 微短剧＋肖像授权，订阅制赚钱，平台授权渠道尚无签约 【今日行动】今晚做两件小事（共约 1 小时）：1）打开量子位 Linger 一文找到开源地址，在备用机或旧显卡上先跑一次它推荐的小尺寸本地模型，验证“本地跑大模型、零 Token 费”在你手里是否成立，再决定要不要跟本地 Agent 这条线；2）读一遍 Cursor 官方 plugins 仓库的插件规范，对照你每周重复做的一件事，写一个最小可用的 skill（哪怕只有几十行提示词+脚本），先验证“技能包”这条… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-22.html</description>
 </item>
 </channel>
 </rss>
