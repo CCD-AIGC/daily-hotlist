@@ -1,0 +1,422 @@
+{
+ "title": "AI 内容雷达",
+ "tagline": "海外先火的 AI 视频格式，国内还没火之前先看到：每天找一个值得低成本试的拍法。",
+ "date": "2026-12-23",
+ "generated_at_cst": "2026-12-23 06:30",
+ "formats": [
+  {
+   "name": "圣诞浴缸圣诞老人 / Christmas Bathtub Santa",
+   "format_en": "Christmas Bathtub Santa",
+   "score": 84,
+   "scores": {
+    "heat": 36,
+    "ease": 27,
+    "novelty": 21
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "今日新上榜直接登顶第 1：36 个账号 24 小时内发 AI 版，为全榜最多。圣诞只剩 2 天，要试就今天发，过了 12-25 窗口即关。本土化切口：自家猫/自拍坐进圣诞浴缸、圣诞老人递礼物。标注 AI 生成。",
+   "overseas_heat": "TrendTemplate 2026-12-22 版：第 1 名（新上榜），24 小时内 36 个账号、合计约 10.2 万播放，AI 占比 75%，状态 New；最火一支约 47.9 万播放。",
+   "overseas_first_seen": "2026-12-22（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-23.json 为准，05:00 晨间快照 100 条复核）；抖音今日热搜 47 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外昨日刚出现即登顶，国内热榜暂未出现；圣诞窗口只剩约 2 天",
+   "recipe": {
+    "effect": "你（或你的猫）坐在圣诞主题浴缸里，圣诞老人从泡沫/礼物堆里探头递上礼物",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片）"
+   }
+  },
+  {
+   "name": "圣诞夫妇合影 / Mr And Mrs Claus AI Photo",
+   "format_en": "Mr And Mrs Claus AI Photo",
+   "score": 82,
+   "scores": {
+    "heat": 34,
+    "ease": 28,
+    "novelty": 20
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "今日新上榜第 2：30 个账号，AI 占比 91%。双人照片模板、制作最省，情侣/夫妻圣诞合影在小红书与抖音都有现成受众；同样卡 12-25 前发布。标注 AI 生成。",
+   "overseas_heat": "TrendTemplate 2026-12-22 版：第 2 名（新上榜），24 小时内 30 个账号、合计约 5.0 万播放，AI 占比 91%，状态 New；最火一支约 30.0 万播放。",
+   "overseas_first_seen": "2026-12-22（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-23.json 为准，05:00 晨间快照 100 条复核）；抖音今日热搜 47 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外昨日刚出现，国内热榜暂未出现；圣诞窗口只剩约 2 天",
+   "recipe": {
+    "effect": "两张照片变成圣诞老人与圣诞夫人的节日合影，壁炉与圣诞树背景",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（两张照片）"
+   }
+  },
+  {
+   "name": "告别 2026 迎接 2027 / Goodbye 2026 Welcome 2027",
+   "format_en": "Goodbye 2026 Welcome 2027",
+   "score": 85,
+   "scores": {
+    "heat": 36,
+    "ease": 27,
+    "novelty": 22
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "由昨日第 2 降至第 10，但仍有 23 个账号、24 小时约 25.3 万播放。跨年窗口剩约 8 天，是本期时效最宽的一个；圣诞两条发完就轮到它。本土化切口：点燃写着 2026 的日历/旧工牌，走进 2027。标注 AI 生成，注意用火画面别冒充真实事件。",
+   "overseas_heat": "TrendTemplate 2026-12-22 版：第 10 名（昨日第 2），24 小时内 23 个账号、合计约 25.3 万播放，AI 占比 95%，状态 Peaking；最火一支约 1,500 万播放。",
+   "overseas_first_seen": "2026-11-05（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-23.json 为准，05:00 晨间快照 100 条复核）；抖音今日热搜 47 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外 11 月出现、跨年前达峰，国内热榜暂未出现；窗口随跨年临近收窄",
+   "recipe": {
+    "effect": "你点燃巨型 2026 数字，从火焰中走出，2027 以烟火形式浮现",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片）"
+   }
+  },
+  {
+   "name": "猫咪剁肉舞 / Cat Chopping Meat Dance",
+   "format_en": "Cat Chopping Meat Dance",
+   "score": 84,
+   "scores": {
+    "heat": 34,
+    "ease": 27,
+    "novelty": 23
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "由昨日第 6 升至第 4：28 个账号。videosi 记该格式 12-09 起势：一只猫在厨房按剁肉节奏偷偷跳舞、另一只猫在厨师抬头时打掩护。猫+厨房+节奏舞，国内猫视频受众现成；用自家猫照片即可，标注 AI 生成。",
+   "overseas_heat": "TrendTemplate 2026-12-22 版：第 4 名（昨日第 6），24 小时内 28 个账号、合计约 7.5 万播放，AI 占比 87%，状态 Peaking；最火一支约 51.0 万播放。videosi 12-22 版仍列本周新趋势。",
+   "overseas_first_seen": "2026-12-09（TikTok；videosi 记录起势日，TrendTemplate 12-21 首次上榜）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-23.json 为准，05:00 晨间快照 100 条复核）；抖音今日热搜 47 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外 12 月中旬起势，国内热榜暂未出现；窗口正开",
+   "recipe": {
+    "effect": "你的猫在案板前按剁肉节奏扭动跳舞，另一只猫在人抬头时立刻装乖",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一至两张猫照片）"
+   }
+  },
+  {
+   "name": "Last Christmas Funk / 圣诞金曲放克版",
+   "format_en": "Last Christmas Funk",
+   "score": 81,
+   "scores": {
+    "heat": 32,
+    "ease": 27,
+    "novelty": 22
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "今日新上榜第 11：22 个账号。圣诞金曲 Last Christmas 的放克 remix 舞蹈版，音乐自带节日流量；注意原曲版权，国内平台用平台曲库版本。卡 12-25 前发布，标注 AI 生成。",
+   "overseas_heat": "TrendTemplate 2026-12-22 版：第 11 名（新上榜），24 小时内 22 个账号、合计约 4.1 万播放，AI 占比 77%，状态 New；最火一支约 66.7 万播放。",
+   "overseas_first_seen": "2026-12-22（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-23.json 为准，05:00 晨间快照 100 条复核）；抖音今日热搜 47 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外昨日刚出现，国内热榜暂未出现；圣诞窗口只剩约 2 天",
+   "recipe": {
+    "effect": "你的照片主角随 Last Christmas 放克 remix 节奏跳舞，圣诞场景背景",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片）"
+   }
+  },
+  {
+   "name": "靠近我 / Sini Dekat Aku",
+   "format_en": "Sini Dekat Aku",
+   "score": 80,
+   "scores": {
+    "heat": 38,
+    "ease": 18,
+    "novelty": 24
+   },
+   "verdict": "观望",
+   "verdict_note": "今日新上榜第 9：24 个账号、24 小时约 210 万播放为全榜最高，最火一支约 330 万；但格式具体画面本轮未核实（TrendTemplate 尚无模板页），且印尼语歌曲梗的本土化路径不明。观望：先看原视频确认画面结构再决定，不凭名字猜配方。",
+   "overseas_heat": "TrendTemplate 2026-12-22 版：第 9 名（新上榜），24 小时内 24 个账号、合计约 210 万播放，AI 占比 96%，状态 New；最火一支约 330 万播放。",
+   "overseas_first_seen": "2026-12-22（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-23.json 为准，05:00 晨间快照 100 条复核）；抖音今日热搜 47 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外昨日刚出现即爆量，国内热榜暂未出现；窗口正开但格式细节待核实",
+   "recipe": {
+    "effect": "把你的照片换进 Sini Dekat Aku 的主角位置（具体画面未核实）",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "中（原素材未核实）"
+   }
+  },
+  {
+   "name": "爱意计量情书 / Love Meter Letter",
+   "format_en": "Love Meter Letter",
+   "score": 80,
+   "scores": {
+    "heat": 36,
+    "ease": 19,
+    "novelty": 25
+   },
+   "verdict": "观望",
+   "verdict_note": "昨日登顶、今日第 3：28 个账号、24 小时约 35.6 万播放，状态 Peaking；但该格式的具体画面与动作连续第二天未核实（TrendTemplate 尚无模板页）。观望：先看原视频确认画面结构再决定，不凭名字猜配方。",
+   "overseas_heat": "TrendTemplate 2026-12-22 版：第 3 名（昨日第 1），24 小时内 28 个账号、合计约 35.6 万播放，AI 占比 73%，状态 Peaking；最火一支约 58.6 万播放。",
+   "overseas_first_seen": "2026-12-21（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-23.json 为准，05:00 晨间快照 100 条复核）；抖音今日热搜 47 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外 12-21 出现即登顶，国内热榜暂未出现；窗口正开但格式细节待核实",
+   "recipe": {
+    "effect": "把你的照片换进 Love Meter Letter 的主角位置（具体画面未核实）",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "中（原素材未核实）"
+   }
+  },
+  {
+   "name": "屋顶上的苏格兰人 / Scottish Man On The Roof",
+   "format_en": "Scottish Man On The Roof",
+   "score": 76,
+   "scores": {
+    "heat": 30,
+    "ease": 20,
+    "novelty": 26
+   },
+   "verdict": "观望",
+   "verdict_note": "今日新上榜第 8：25 个账号，AI 占比 98%，首次记录 12-18；具体画面本轮未核实，苏格兰文化梗本土化风险大。观望：确认画面结构与梗的来源后再评估。",
+   "overseas_heat": "TrendTemplate 2026-12-22 版：第 8 名（新上榜），24 小时内 25 个账号、合计约 4.3 万播放，AI 占比 98%，状态 New；最火一支约 14.9 万播放。",
+   "overseas_first_seen": "2026-12-18（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-23.json 为准，05:00 晨间快照 100 条复核）；抖音今日热搜 47 条未见同类；“未见”指今日热榜快照，不等于国内从未出现过。",
+   "lag": "海外 12-18 出现、今日进榜，国内热榜暂未出现；本土化风险待核实",
+   "recipe": {
+    "effect": "把你的照片换进 Scottish Man On The Roof 的主角位置（具体画面未核实）",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "中（原素材未核实）"
+   }
+  }
+ ],
+ "aihot_signals": [
+  {
+   "date": "2026-12-23",
+   "item": "Claude artifacts 支持调用摄像头和麦克风构建交互应用",
+   "signal": "新工具信号：12-23 05:08 发布。artifacts 可构建跟随动作、响应语音、对音乐作出反应的应用，网页与桌面端全方案开放（Enterprise 需主动开启）；可玩 Toy / 互动格式的制作门槛再降，国内可用性未核实。",
+   "source": "https://aihot.news/items/o0umggin4885g0xlny6v6tli7"
+  },
+  {
+   "date": "2026-12-23",
+   "item": "Zyphra 发布开源音频模型 ZONOS3-Small，整合 TTS、ASR 与音频理解",
+   "signal": "新模型信号：12-22 发布，MoE 总参数 61B、激活 3.9B，Apache 2.0 开源，单模型支持 TTS、ASR、语音翻译与音频问答；配音/翻唱类格式的音频环节可本地化降本，实际效果未核实。",
+   "source": "https://aihot.news/items/vitgwqtrqfi3svkpcyklcihnu"
+  },
+  {
+   "date": "2026-12-23",
+   "item": "OpenAI 通过 Voyager 向部分机构开放 GPT-Ada（当前热点第 9）",
+   "signal": "新模型信号：3 个信源，最新进展 12-23 06:01。GPT-Ada 仅邀请制有限预览（企业与研究机构），宣称覆盖动画游戏等领域，成果尚无第三方复现；3D/可玩格式先记信号，不据此改配方。",
+   "source": "https://aihot.news/items/j81rfugfqpj1yid3ik1ujxyt3"
+  }
+ ],
+ "domestic_today": {
+  "bilibili_ai": "Bilibili 今日前 50（05:00 快照）：标题直接提及 AI/GPT 的 9 条——#7《扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】》（3,454,756 播放）；#8《GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。》（971,008 播放）；#22《约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】》（3,519,393 播放）；#26《【明日方舟】我让AI指挥AI指挥AI打卫戍……》（726,959 播放）；#28《这将是你见过最震撼的宝可梦神兽对战！固拉多&盖欧卡VS烈空坐 宝可梦AI二创短片【年度动画巡礼】》（1,343,291 播放）；#35《⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】》（3,260,318 播放）；#45《GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！》（1,348,211 播放）；#47《当灭霸想请一天病假，贾维斯直接给他销户了【AI整活放映厅】》（1,305,159 播放）；#50《在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】》（2,785,433 播放）。本期 8 个格式今日均未进前 50。以上按标题与作者名转述，不据此认定制作方式。",
+  "douyin_ai": "抖音今日热搜 47 条（官方公开 API）：标题直接提及 AI 相关词的 0 条；榜首为《浏阳烟花厂爆炸事故更多细节披露》（热度约 1,153.3 万）。",
+  "note": "与昨日对比（TrendTemplate 12-22 版）：8 个新上榜（Christmas Bathtub Santa 直接登顶第 1、36 个账号；Mr And Mrs Claus AI Photo 第 2、30 个账号；Sini Dekat Aku 第 9、24 小时约 210 万播放全榜最高；Last Christmas Funk 第 11；Scottish Man On The Roof 第 8；Pimpwalk Entrance 回榜第 5；Arrest Filter 第 16；Sitting In The Corner Playing My Recorder 回榜第 17）；Love Meter Letter 由第 1 降至第 3（28 个账号）；Cat Chopping Meat Dance 由第 6 升至第 4（28 个账号）；Goodbye 2026 Welcome 2027 由第 2 降至第 10（23 个账号）；Don Moretti Mafia Boss Dance 第 6、La Bamba New York Subway 第 7。跌入降温榜：Soy Adicto al Peligro（昨日第 8，现 2 个账号）、Doorway Dance（昨日第 11，现 0 个）、Farewell 2026 Welcome 2027（昨日第 12，现 0 个）、Skibidi Babidi Boo Freestyle、Happywan。videosi 今日更新为 12-22 版：本周新趋势前三仍为 Snowball Fight AI、Cat Electrician AI、Car Transition。轮换出本期：Don Moretti Mafia Boss Dance / La Bamba New York Subway（连续多日 Peaking、账号数回落）、Snowball Fight AI / Cat Electrician AI（TrendTemplate 未进榜）、I Want A Hamburger Pet（第 15，账号数降至 16）。圣诞主题包揽新上榜前二，窗口卡 12-25。"
+ },
+ "backtest": {
+  "conclusion": "按格式级滞后约 4–5 周算，10 月初海外起势的 CCTV 历史 / 灵异版，本应在 11 月初就进入国内观察池；本雷达若当时已运行，武松打虎可提前约 1 个月进入“值得低成本试”名单，而不是等国内报道后再追。",
+  "note": "用户原说法“一个多月前在海外就开始火了”在格式层面成立：AI CCTV 格式 2025 年 7 月动物版已火，2026 年 10 月初历史 / 灵异版在海外起势；但武松打虎这一条本身海外出现（11-07）只比国内报道（11-09）早约 2 天。机会不在跟拍同一条，而在格式刚在海外起势时就搬运与本土化。",
+  "timeline": [
+   {
+    "date": "2025-07",
+    "event": "AI CCTV 动物版（兔子蹦床）TikTok 爆火，格式起源（KreatorFlow 指南）"
+   },
+   {
+    "date": "2026-10-07",
+    "event": "“CCTV AI Trend”教学贴发布（IG @naise_ai，Seedance 2.5 / Flow 工作流）"
+   },
+   {
+    "date": "2026-10-13",
+    "event": "特朗普与老虎 AI 视频（Truth Social @realDonaldTrump）"
+   },
+   {
+    "date": "2026-10-19",
+    "event": "约克郡老虎袭击疑似 AI 造假事件发酵"
+   },
+   {
+    "date": "2026-10-21",
+    "event": "多机位深夜 CCTV 灵异合集（IG，画面时间戳 10-21）"
+   },
+   {
+    "date": "2026-11-07",
+    "event": "武松打虎“CAM 05 景阳冈”剪辑出现在海外 FB / IG（检索到的最早海外帖）"
+   },
+   {
+    "date": "2026-11-09",
+    "event": "半月谈、新京报集中报道“古早监控”走红，国内出圈"
+   },
+   {
+    "date": "2026-11-10",
+    "event": "封面评论等持续跟进，讨论真假边界"
+   }
+  ],
+  "title": "武松打虎回测：格式级滞后约 4–5 周，单条滞后约 2 天"
+ },
+ "indie_sites": [
+  {
+   "domain": "usehonestly.com",
+   "name": "Shop Honestly",
+   "category": "垂直行业工具",
+   "industry": "电商与消费",
+   "what": "免费 Chrome 扩展：在任意电商商品页侧栏聚合 Reddit/TikTok/YouTube/Instagram 的真实用户讨论，并标注广告与 AI 生成内容；分类按其购物决策工具付费点（当前免费）、行业按服务消费者定。",
+   "maker": "Scott 等团队（站方自述）",
+   "viral_channel": "Product Hunt 日榜",
+   "viral_date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "traction": "Product Hunt 2026-12-22 日榜第 1；域名 usehonestly.com 今日打开返回 200；产品页 2026-02 已建、本次为更新再发布；第三方 ExtWise 记约 119 活跃用户（2026-12-22，未独立核实）",
+   "verification": "创始人自述",
+   "pricing": "完全免费（站方自述）；付费点未公布",
+   "model": "免费",
+   "verdict": "观望",
+   "verdict_note": "日榜第 1 证据实、域名可打开、切口清晰（跨平台真实评价对抗刷评）；但为 2 月建页的再发布、活跃用户量级小且为第三方数字，免费模式如何变现未公布。观望其留存与商业化。",
+   "sources": [
+    "https://www.producthunt.com/leaderboard/daily/2026/12/22/all",
+    "https://www.producthunt.com/products/honestly",
+    "https://usehonestly.com/"
+   ]
+  },
+  {
+   "domain": "tinct.ai",
+   "name": "Tinct",
+   "category": "Agent 与自动化",
+   "industry": "营销与获客",
+   "what": "AI 落地页生成：连接广告账户后按每个 campaign/广告组自动生成与广告承诺一致的品牌落地页，支持 Google Ads、ChatGPT Ads 与目标账户名单，也可经 MCP 在 Claude 里调用；分类按其 Agent 化页面生成付费点、行业按服务投放与获客团队定。",
+   "maker": "Aurélia Zambon、Antony Cohen、Jean Bonnenfant（联合创始人，站方自述；巴黎小团队）",
+   "viral_channel": "Product Hunt 日榜",
+   "viral_date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "traction": "Product Hunt 2026-12-22 日榜第 4；域名 tinct.ai 今日打开返回 200；产品页 2026-03 已建、本次为更新再发布",
+   "verification": "创始人自述",
+   "pricing": "每月 30 credits 免费（站方自述）；付费档 PH 优惠码首月/年 20% off 至 2027-01-04，具体定价未核实",
+   "model": "免费增值",
+   "verdict": "跟进",
+   "verdict_note": "日榜第 4 证据实、域名可打开；模式可复制且踩中 ChatGPT Ads 新渠道——广告点击落地页与承诺对齐是刚需，MCP 入口降低集成成本。付费转化未独立核实，跟进其定价与客户案例。",
+   "sources": [
+    "https://www.producthunt.com/leaderboard/daily/2026/12/22/all",
+    "https://www.producthunt.com/products/tinct-ai",
+    "https://www.tinct.ai/"
+   ]
+  }
+ ],
+ "indie_seed": [],
+ "method": {
+  "domestic_check": "国内状态以当日 repo 热榜 data/<date>.json 快照为准；“未见”指当日热榜前 50 未见，不等于国内从未出现过。",
+  "overseas_check": "海外热度来自公开指南、检索结果与平台公开帖的二手汇总；未直接读取 TikTok / Instagram 趋势页（需登录或地区限制），未编造任何播放量。本期工具侧：Claude artifacts 新增摄像头/麦克风、Zyphra ZONOS3-Small 开源音频模型；格式配方仍以 Seedance 2.6 / Kling 3.0 为主；Sora 网页与 App 已于 2026-04-26 停服、API 于 2026-09-24 关闭（11-25 更正沿用）。",
+  "scoring": "三维度：海外热度 40 / 复刻容易度 30 / 新颖度 30；评分是主观判断，依据写在每条理由里，不是真实市场统计数字。",
+  "verdicts": [
+   "值得低成本试：海外已验证、国内热榜未见、单条成本低",
+   "观望：已传入正热但成本高，或本土化风险大",
+   "已传入别追了：国内已爆，跟拍同一条无窗口（模板可迁移）"
+  ]
+ },
+ "channel_health": {
+  "Bilibili / 抖音热榜（repo data）": "正常：data/2026-12-23.json（Bilibili 50，05:00 快照；抖音 47 条，官方公开 API，今日 0 条 AI 标题）",
+  "Bilibili 晨间快照（shared-snapshots）": "采用：bilibili-popular-morning.json（05:00 CST 快照，100 条，出刊时约 90 分钟内）",
+  "GitHub 共享快照（shared-snapshots）": "正常：github-pool-snapshot.json 抓取于 06:00 CST，出刊时 <90 分钟；池内以代码仓库为主、无独立站域名，未入表",
+  "Hacker News 前页": "正常：前页 ≥300 分条目中无 AI 独立站新条目（Ask HN 换工具讨论 1,207 分、Mistral Discovery 1,123 分、Claude Opus 5.6 数据保留 584 分等均为大厂发布/新闻/讨论），未入表",
+  "Product Hunt 日榜": "正常（browser.open 读取）：12-22 日榜；第 1 Shop Honestly、第 4 Tinct 入表；第 2 Claude Opus 5.6、第 7 GPT-Ada 为大厂条目排除，其余未凑数",
+  "V2EX 分享创造": "失败：/go/creative curl 返回 200 但未解析出帖子列表（约 20KB 正文，0 个 topic-link），连续第二十八日未从 V2EX 猎取",
+  "videosi.io/trending": "正常：今日更新为 12-22 版（browser.open 读取）；本周新趋势前三仍为 Snowball Fight AI、Cat Electrician AI、Car Transition",
+  "TrendTemplate": "正常（browser.open 读取）：2026-12-22 版已定榜；Christmas Bathtub Santa 登顶、Mr And Mrs Claus AI Photo 第 2 等 8 个新上榜；Soy Adicto al Peligro 等跌入降温榜",
+  "日报 REST（/api/v1/agent*）": "正常：/api/v1/agent/hot、latest 与 latest?category=ai-products 均返回 200（需带压缩请求头）；热点第 1 Claude Opus 5.6/Sonnet 5.6、第 9 GPT-Ada 开放；精选·产品 24 小时 2 条",
+  "日报 RSS（feed.xml / feed/daily.xml）": "未拉取：本期以 REST 热点与最新为准"
+ },
+ "sources": [
+  "当前热点（/api/v1/agent/hot，2026-12-23 核实：Claude Opus 5.6/Sonnet 5.6 第 1、Kimi K3.2 Flash 第 2、GPT-Ada 开放第 9）",
+  "日报最新 24 小时（/api/v1/agent/latest，2026-12-23 核实：20 条）",
+  "精选·产品 24 小时（/api/v1/agent/latest?category=ai-products，2026-12-23 核实：2 条，含 Claude artifacts 摄像头/麦克风）",
+  "Claude artifacts 摄像头与麦克风（AIHOT item 页，2026-12-23 核实）",
+  "Zyphra ZONOS3-Small 开源音频模型（AIHOT item 页，2026-12-23 核实）",
+  "GPT-Ada 向部分机构开放（AIHOT item 页，2026-12-23 核实）",
+  "repo data/2026-12-23.json（Bilibili 50，05:00 快照；抖音 47 条，官方公开 API，今日 0 条 AI 标题；B站晨间快照 100 条复核）",
+  "trendtemplate.com/tiktok-ai-trends（2026-12-22 核实：Christmas Bathtub Santa 第 1、Mr And Mrs Claus AI Photo 第 2、Love Meter Letter 第 3、Cat Chopping Meat Dance 第 4、Sini Dekat Aku 第 9）",
+  "videosi.io/trending/（12-22 版，2026-12-23 读取：Snowball Fight AI、Cat Electrician AI、Car Transition 为本周新趋势前三）",
+  "Product Hunt 日榜 2026-12-22（Shop Honestly 第 1、Tinct 第 4；2026-12-23 读取；入表 2 站）",
+  "usehonestly.com（2026-12-23 打开返回 200）",
+  "tinct.ai（2026-12-23 打开返回 200）",
+  "Hacker News 前页（2026-12-23 读取：无 ≥300 分的 AI 独立站新条目）",
+  "V2EX /go/creative（2026-12-23 读取：curl 返回 200 但未解析出帖子列表，连续第二十八日未从 V2EX 猎取）",
+  "GitHub 共享快照（shared-snapshots/2026-12-23/github-pool-snapshot.json，抓取于 06:00 CST；池内以代码仓库为主、无独立站域名，未入表）"
+ ]
+}
