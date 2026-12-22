@@ -21,6 +21,7 @@ https://ccd-aigc.github.io/daily-hotlist/feed/content-radar.xml # AI 内容雷�
 https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml   # 新爆款 AI 独立站，每天 0–5 个首次发现
 https://ccd-aigc.github.io/daily-hotlist/feed/executives.xml    # 上市公司高管追踪，每天约 09:31
 https://ccd-aigc.github.io/daily-hotlist/feed/daily.xml         # 一天一条，各系列条数汇总
+https://ccd-aigc.github.io/daily-hotlist/feed/bilibili.xml      # B站AI监控专用，每天一条近7天汇总（不在主源里）
 ```
 
 展示页（给人看的订阅入口）：https://ccd-aigc.github.io/daily-hotlist/feed.html
@@ -36,6 +37,7 @@ https://ccd-aigc.github.io/daily-hotlist/api/v1/ai-news.json           # 最新�
 https://ccd-aigc.github.io/daily-hotlist/api/v1/executives.json        # 上市公司高管追踪：近 30 天条目
 https://ccd-aigc.github.io/daily-hotlist/api/v1/ai-intel-daily.json    # AI 商业情报日报推送文案：近 30 天，一天一条
 https://ccd-aigc.github.io/daily-hotlist/api/v1/index.json             # 端点目录 + 各系列最新数据文件链接
+https://ccd-aigc.github.io/daily-hotlist/api/v1/bilibili-7d.json       # B站AI监控近7天精简包（Top50，约23KB，agent读这个）
 ```
 
 **诚实说明：这是静态文件托管，没有服务器。** `?limit=` / `?window=` / `?q=` 不是服务器端参数——
@@ -85,6 +87,23 @@ curl -s https://ccd-aigc.github.io/daily-hotlist/api/v1/search.json | python3 -c
 # 订阅主源
 curl -s https://ccd-aigc.github.io/daily-hotlist/feed.xml | head -20
 ```
+
+## B站 AI 监控近7天（给 agent 的读法）
+
+单人3A/AI账号监控（每2小时粉丝快照）不在主源 feed.xml 里，单独给一个近7天精简包，
+别的 agent 只读这一个文件就够，不要抓全量索引或逐日大文件：
+
+```
+https://ccd-aigc.github.io/daily-hotlist/api/v1/bilibili-7d.json
+```
+
+字段：generated_at、window（from/to/rounds/accounts）、layer_counts（<1k / 1k-10k / 10k-100k / 100k+，
+按窗口末粉丝分层）、special（ours=CCD-AI女团工作室、laigaojun=来搞君、makerjackie=MakerJackie）、
+layer_top5（每层涨幅前5）、top50_by_window_delta（近7天涨幅前50）。
+每行含 name/uid/first_time/first_followers/last_followers/max_2h_delta/rounds/window_delta/window_pct/layer/url。
+中途入池账号基线较短，看 first_time/rounds，不要当完整7天。每天约 08:30 更新。
+全量版（全部监控账号）：https://ccd-aigc.github.io/daily-hotlist/data/bilibili-monitor-7d-full.json
+RSS（每天一条汇总）：https://ccd-aigc.github.io/daily-hotlist/feed/bilibili.xml
 
 ## 原始数据（只链，不复制内容）
 
