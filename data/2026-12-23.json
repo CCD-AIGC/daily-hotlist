@@ -1,0 +1,932 @@
+{
+  "date": "2026-12-23",
+  "edition": "daily",
+  "fetched_at_cst": "2026-12-23 约 05:00",
+  "snapshot_at_cst": "2026-12-23 05:00 CST",
+  "daily_summary": {
+    "bilibili": "榜首「根本没有这样的联动方式！！！！！」（作者浑身头疼口牙，昨日第5位升至第1位）187.0万播放；播放量最高的是第13位「“雨爱，但是冻雨”」，794.8万播放；升幅最大的是第14位「「原神全角色手书」能与你们相遇真的太好了【原神旅途正长 × bilibilionly】」（昨日第43位升至第14位，升29位）；榜单新进26条，标题直接提及 AI/GPT 的9条（第7位「扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】」345.5万播放、第8位「GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。」97.1万播放、第22位「约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】」351.9万播放、第26位「【明日方舟】我让AI指挥AI指挥AI打卫戍……」72.7万播放、第28位「这将是你见过最震撼的宝可梦神兽对战！固拉多&盖欧卡VS烈空坐 宝可梦AI二创短片【年度动画巡礼】」134.3万播放、第35位「⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】」326.0万播放、第45位「GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！」134.8万播放、第47位「当灭霸想请一天病假，贾维斯直接给他销户了【AI整活放映厅】」130.5万播放、第50位「在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】」278.5万播放）。",
+    "douyin": "榜首「浏阳烟花厂爆炸事故更多细节披露」热度1153.3万、新进；第2位「耐克终止与杜兰特合作」热度1112.7万、新进；第3位「雪假带热北方多地冬季旅游」热度1112.0万、新进；第4位「星舰第16次试飞发射成功」热度1111.9万、新进；第5位「浏阳烟花厂爆炸事故调查报告发布」热度1055.7万、新进；第6位「京东决定向追觅科技注资」热度1055.5万、新进；今日接口返回47条（昨日50条），新进40条，标题直接提及 AI 相关词的0条。"
+  },
+  "sources": [
+    {
+      "platform": "bilibili",
+      "name": "B站实时热门榜 API",
+      "updated": "2026-12-23 05:00 CST（快照时间）",
+      "note": "B站实时热门榜 API https://api.bilibili.com/x/web-interface/ranking/v2 直接返回（04:59:50 CST 抓取），取前50条按源站原顺序抄录，未按播放量重排；播放量取 stat.view；本版为 05:00 快照，不再等 996Token 日版。",
+      "status": "ok"
+    },
+    {
+      "platform": "douyin",
+      "name": "抖音官方热榜接口",
+      "updated": "2026-12-23 约 05:00（抓取时间，实时接口无存档更新时间）",
+      "note": "抖音官方热榜接口 https://www.douyin.com/aweme/v1/web/hot/search/list/ 直接返回，data.word_list 今日 47 条（1-47 位），position 为排名、word 为标题、hot_value 为热度值。",
+      "status": "ok"
+    }
+  ],
+  "is_baseline": false,
+  "diff": {
+    "bilibili": {
+      "new": 26,
+      "up_ge10": 8,
+      "dropped": 26
+    },
+    "douyin": {
+      "new": 40,
+      "up_ge10": 0,
+      "dropped": 43
+    }
+  },
+  "highlights": [
+    {
+      "platform": "bilibili",
+      "rank": 7,
+      "title": "扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】",
+      "note": "作者邱哥爱剪辑，昨日第9位升至第7位，345.5万播放，按标题与作者名转述，不据此认定其制作方式。"
+    },
+    {
+      "platform": "bilibili",
+      "rank": 8,
+      "title": "GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。",
+      "note": "作者NAMIsk，昨日第23位升至第8位，97.1万播放，按标题与作者名转述，不据此认定其制作方式。"
+    },
+    {
+      "platform": "bilibili",
+      "rank": 22,
+      "title": "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】",
+      "note": "作者王与也行，昨日第22位、今日仍第22位，351.9万播放，按标题与作者名转述，不据此认定其制作方式。"
+    },
+    {
+      "platform": "bilibili",
+      "rank": 26,
+      "title": "【明日方舟】我让AI指挥AI指挥AI打卫戍……",
+      "note": "作者朝阳逆光，新进，72.7万播放，按标题与作者名转述，不据此认定其制作方式。"
+    },
+    {
+      "platform": "bilibili",
+      "rank": 28,
+      "title": "这将是你见过最震撼的宝可梦神兽对战！固拉多&盖欧卡VS烈空坐 宝可梦AI二创短片【年度动画巡礼】",
+      "note": "作者凌晨三点秋名山，新进，134.3万播放，按标题与作者名转述，不据此认定其制作方式。"
+    },
+    {
+      "platform": "bilibili",
+      "rank": 35,
+      "title": "⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】",
+      "note": "作者抽乐个大象，昨日第16位降至第35位，326.0万播放，按标题与作者名转述，不据此认定其制作方式。"
+    },
+    {
+      "platform": "bilibili",
+      "rank": 45,
+      "title": "GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！",
+      "note": "作者大咖视野，昨日第31位降至第45位，134.8万播放，按标题与作者名转述，不据此认定其制作方式。"
+    },
+    {
+      "platform": "bilibili",
+      "rank": 47,
+      "title": "当灭霸想请一天病假，贾维斯直接给他销户了【AI整活放映厅】",
+      "note": "作者头条号1960765322160，新进，130.5万播放，按标题与作者名转述，不据此认定其制作方式。"
+    },
+    {
+      "platform": "bilibili",
+      "rank": 50,
+      "title": "在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】",
+      "note": "作者CZKP，昨日第19位降至第50位，278.5万播放，按标题与作者名转述，不据此认定其制作方式。"
+    }
+  ],
+  "notes": [
+    "与2026-12-22同一来源、同一口径按标题精确比对；B站精确新进26条、排名上升≥10位8条（升幅最大的：「原神全角色手书」能与你们相遇真的太好了【原神旅途正长 × bilibilionly】（昨日第43位 → 今日第14位）；《子弹般の拳头》（昨日第40位 → 今日第18位）；隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！（昨日第32位 → 今日第15位）；GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。（昨日第23位 → 今日第8位）；我在一个县城环球旅行！被狂加微信（昨日第26位 → 今日第11位）；复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】（昨日第24位 → 今日第10位）；脑婆，你带我走吧带我走吧！！！【泛式】（昨日第34位 → 今日第20位）；“谁的蓝牙耳机掉这了？”（昨日第46位 → 今日第32位））；昨日、今日B站均为50条，掉出前50共26条）；抖音精确新进40条、排名上升≥10位0条（无；昨日50条、今日47条，掉出昨日榜单共43条）。",
+    "今日值得看仅列标题直接相关的条目：B站9条（含作者名带 AIGC/AI 的0条）、抖音0条，均按标题转述；今日B站无标题直接提及 DeepSeek 的条目。"
+  ],
+  "bilibili": [
+    {
+      "rank": 1,
+      "title": "根本没有这样的联动方式！！！！！",
+      "author": "浑身头疼口牙",
+      "category": "单机游戏",
+      "views": 1870370,
+      "play": 1870370,
+      "url": "https://www.bilibili.com/video/BV1QWUxzaEam",
+      "rank_change": 4
+    },
+    {
+      "rank": 2,
+      "title": "《万家一巷》第一回｜一根面，三百里",
+      "author": "令狐本狐ovo",
+      "category": "影视剪辑",
+      "views": 2861935,
+      "play": 2861935,
+      "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
+      "rank_change": null
+    },
+    {
+      "rank": 3,
+      "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
+      "author": "崩坏星穹铁道",
+      "category": "手机游戏",
+      "views": 3151418,
+      "play": 3151418,
+      "url": "https://www.bilibili.com/video/BV1WGUpzVEkW",
+      "rank_change": 1
+    },
+    {
+      "rank": 4,
+      "title": "小时候我就这样打架",
+      "author": "乐吔chckW7X",
+      "category": "综合",
+      "views": 2756956,
+      "play": 2756956,
+      "url": "https://www.bilibili.com/video/BV168U7zxEkC",
+      "rank_change": -1
+    },
+    {
+      "rank": 5,
+      "title": "我们拍到了蓝鲸！",
+      "author": "亿点点不一样",
+      "category": "科学科普",
+      "views": 2574072,
+      "play": 2574072,
+      "url": "https://www.bilibili.com/video/BV1dAUJzQEUs",
+      "rank_change": 5
+    },
+    {
+      "rank": 6,
+      "title": "妈妈，只求你平安喜乐：",
+      "author": "龙女仆加的小林酱",
+      "category": "MAD·AMV",
+      "views": 2725686,
+      "play": 2725686,
+      "url": "https://www.bilibili.com/video/BV1EsUozAE2E",
+      "rank_change": null
+    },
+    {
+      "rank": 7,
+      "title": "扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】",
+      "author": "邱哥爱剪辑",
+      "category": "日常",
+      "views": 3454756,
+      "play": 3454756,
+      "url": "https://www.bilibili.com/video/BV1ovUBzkEGa",
+      "rank_change": 2
+    },
+    {
+      "rank": 8,
+      "title": "GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。",
+      "author": "NAMIsk",
+      "category": "日常",
+      "views": 971008,
+      "play": 971008,
+      "url": "https://www.bilibili.com/video/BV1TsUHzjE4g",
+      "rank_change": 15
+    },
+    {
+      "rank": 9,
+      "title": "《七界梦谭》公测定档1月8日 | 请神赴会，此生无忧",
+      "author": "七界梦谭",
+      "category": "网络游戏",
+      "views": 4370915,
+      "play": 4370915,
+      "url": "https://www.bilibili.com/video/BV1X4SwzKEKT",
+      "rank_change": null
+    },
+    {
+      "rank": 10,
+      "title": "复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】",
+      "author": "Nero_闪灵",
+      "category": "预告·资讯",
+      "views": 2184592,
+      "play": 2184592,
+      "url": "https://www.bilibili.com/video/BV1WSUnzgEZP",
+      "rank_change": 14
+    },
+    {
+      "rank": 11,
+      "title": "我在一个县城环球旅行！被狂加微信",
+      "author": "-欣小萌-",
+      "category": "出行",
+      "views": 2943420,
+      "play": 2943420,
+      "url": "https://www.bilibili.com/video/BV16qUJzbEb2",
+      "rank_change": 15
+    },
+    {
+      "rank": 12,
+      "title": "做题王 你这招我真得请教了",
+      "author": "Xin8a",
+      "category": "日常",
+      "views": 2118504,
+      "play": 2118504,
+      "url": "https://www.bilibili.com/video/BV1rpUVzyENc",
+      "rank_change": 2
+    },
+    {
+      "rank": 13,
+      "title": "“雨爱，但是冻雨”",
+      "author": "十五的月亮廿九圆",
+      "category": "日常",
+      "views": 7948239,
+      "play": 7948239,
+      "url": "https://www.bilibili.com/video/BV1kcUvzuEuW",
+      "rank_change": -11
+    },
+    {
+      "rank": 14,
+      "title": "「原神全角色手书」能与你们相遇真的太好了【原神旅途正长 × bilibilionly】",
+      "author": "提瓦特同人协会",
+      "category": "手机游戏",
+      "views": 623975,
+      "play": 623975,
+      "url": "https://www.bilibili.com/video/BV12LCDzjEYy",
+      "rank_change": 29
+    },
+    {
+      "rank": 15,
+      "title": "隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！",
+      "author": "手艺人-隋坡",
+      "category": "美食制作",
+      "views": 1157540,
+      "play": 1157540,
+      "url": "https://www.bilibili.com/video/BV1MPUpzSEiU",
+      "rank_change": 17
+    },
+    {
+      "rank": 16,
+      "title": "根本就没有这样的至冬女仆长!",
+      "author": "橙岚ck",
+      "category": "同人·手书",
+      "views": 1620784,
+      "play": 1620784,
+      "url": "https://www.bilibili.com/video/BV1NiU5zRE6f",
+      "rank_change": null
+    },
+    {
+      "rank": 17,
+      "title": "结局！假如每过一天，你家附近就会出现一只怪物，第二十天",
+      "author": "烟墨JIMOJI",
+      "category": "单机游戏",
+      "views": 1299883,
+      "play": 1299883,
+      "url": "https://www.bilibili.com/video/BV15PU7z5ERK",
+      "rank_change": -4
+    },
+    {
+      "rank": 18,
+      "title": "《子弹般の拳头》",
+      "author": "伤心欲茄222",
+      "category": "日常",
+      "views": 2791878,
+      "play": 2791878,
+      "url": "https://www.bilibili.com/video/BV1TwUnzVESh",
+      "rank_change": 22
+    },
+    {
+      "rank": 19,
+      "title": "STN 收钱办事游戏大奖",
+      "author": "STN工作室",
+      "category": "综艺",
+      "views": 992457,
+      "play": 992457,
+      "url": "https://www.bilibili.com/video/BV1EQSFzGEZS",
+      "rank_change": null
+    },
+    {
+      "rank": 20,
+      "title": "脑婆，你带我走吧带我走吧！！！【泛式】",
+      "author": "泛式",
+      "category": "手机游戏",
+      "views": 2768334,
+      "play": 2768334,
+      "url": "https://www.bilibili.com/video/BV1XjUWzbEbT",
+      "rank_change": 14
+    },
+    {
+      "rank": 21,
+      "title": "超人嘘嘘模拟器",
+      "author": "拧不动啊真拧不动",
+      "category": "单机游戏",
+      "views": 5381267,
+      "play": 5381267,
+      "url": "https://www.bilibili.com/video/BV1LnUjzCEvf",
+      "rank_change": 0
+    },
+    {
+      "rank": 22,
+      "title": "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】",
+      "author": "王与也行",
+      "category": "鬼畜剧场",
+      "views": 3519393,
+      "play": 3519393,
+      "url": "https://www.bilibili.com/video/BV1YkULzzEPD",
+      "rank_change": 0
+    },
+    {
+      "rank": 23,
+      "title": "捡的石头，雕刻完，希望能助我激活系统",
+      "author": "小梨家的和田玉",
+      "category": "手工",
+      "views": 1796320,
+      "play": 1796320,
+      "url": "https://www.bilibili.com/video/BV1TmUpzJEQC",
+      "rank_change": null
+    },
+    {
+      "rank": 24,
+      "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
+      "author": "见新咯",
+      "category": "MAD·AMV",
+      "views": 825115,
+      "play": 825115,
+      "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
+      "rank_change": null
+    },
+    {
+      "rank": 25,
+      "title": "《天下第一刀》【年度动画巡礼】",
+      "author": "Flicker2045",
+      "category": "短片",
+      "views": 2143067,
+      "play": 2143067,
+      "url": "https://www.bilibili.com/video/BV17mUGzzEYD",
+      "rank_change": null
+    },
+    {
+      "rank": 26,
+      "title": "【明日方舟】我让AI指挥AI指挥AI打卫戍……",
+      "author": "朝阳逆光",
+      "category": "单机游戏",
+      "views": 726959,
+      "play": 726959,
+      "url": "https://www.bilibili.com/video/BV1ckUWzkEEP",
+      "rank_change": null
+    },
+    {
+      "rank": 27,
+      "title": "巡演，提瓦特！！【原神旅途正长 × bilibilionly】",
+      "author": "叶玲秋雨",
+      "category": "手机游戏",
+      "views": 801362,
+      "play": 801362,
+      "url": "https://www.bilibili.com/video/BV1RXC1z1Egp",
+      "rank_change": -9
+    },
+    {
+      "rank": 28,
+      "title": "这将是你见过最震撼的宝可梦神兽对战！固拉多&盖欧卡VS烈空坐 宝可梦AI二创短片【年度动画巡礼】",
+      "author": "凌晨三点秋名山",
+      "category": "小剧场",
+      "views": 1343291,
+      "play": 1343291,
+      "url": "https://www.bilibili.com/video/BV1gpUWzxEb4",
+      "rank_change": null
+    },
+    {
+      "rank": 29,
+      "title": "⚡️原谅我这一生哈撒给给已废废⚡️——《海阔天空》",
+      "author": "Dieorite",
+      "category": "鬼畜剧场",
+      "views": 1301837,
+      "play": 1301837,
+      "url": "https://www.bilibili.com/video/BV117ULzdEpU",
+      "rank_change": null
+    },
+    {
+      "rank": 30,
+      "title": "不通关……就永远无法逃离这场噩梦……",
+      "author": "老番茄",
+      "category": "单机游戏",
+      "views": 1879958,
+      "play": 1879958,
+      "url": "https://www.bilibili.com/video/BV17SUvziE6f",
+      "rank_change": -18
+    },
+    {
+      "rank": 31,
+      "title": "第一眼：纸飞机有什么难的，我也会。看完后：这是……战机？等我找张纸",
+      "author": "新华社",
+      "category": "日常",
+      "views": 1181026,
+      "play": 1181026,
+      "url": "https://www.bilibili.com/video/BV1ivULz5Eko",
+      "rank_change": 7
+    },
+    {
+      "rank": 32,
+      "title": "“谁的蓝牙耳机掉这了？”",
+      "author": "我是县里人",
+      "category": "搞笑",
+      "views": 4557800,
+      "play": 4557800,
+      "url": "https://www.bilibili.com/video/BV1oBUBz6EgJ",
+      "rank_change": 14
+    },
+    {
+      "rank": 33,
+      "title": "《鸣潮》共鸣者「安娜」PV | 筹码",
+      "author": "鸣潮",
+      "category": "单机游戏",
+      "views": 1943204,
+      "play": 1943204,
+      "url": "https://www.bilibili.com/video/BV1JpUpziE3v",
+      "rank_change": null
+    },
+    {
+      "rank": 34,
+      "title": "军人吃太甜的不好? 应该开发无糖低脂? 为啥末日硬通货都不太健康?【鉴定网络军事言论】",
+      "author": "装甲车Machinegun",
+      "category": "人文历史",
+      "views": 1141190,
+      "play": 1141190,
+      "url": "https://www.bilibili.com/video/BV1AkU5zDEx2",
+      "rank_change": null
+    },
+    {
+      "rank": 35,
+      "title": "⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】",
+      "author": "抽乐个大象",
+      "category": "音乐综合",
+      "views": 3260318,
+      "play": 3260318,
+      "url": "https://www.bilibili.com/video/BV1FLU8zsEkD",
+      "rank_change": -19
+    },
+    {
+      "rank": 36,
+      "title": "天理看好了，打个响指你不炸了么？",
+      "author": "白银新手",
+      "category": "单机游戏",
+      "views": 1123241,
+      "play": 1123241,
+      "url": "https://www.bilibili.com/video/BV11bUHzkEn4",
+      "rank_change": null
+    },
+    {
+      "rank": 37,
+      "title": "当我准备睡前听个野史",
+      "author": "高本祝",
+      "category": "亲子",
+      "views": 2332731,
+      "play": 2332731,
+      "url": "https://www.bilibili.com/video/BV1fQU5zCE3n",
+      "rank_change": null
+    },
+    {
+      "rank": 38,
+      "title": "不存在的“公车上书”！营销大师康有为卑鄙的一生",
+      "author": "啊粥粥啊粥",
+      "category": "人文历史",
+      "views": 1168170,
+      "play": 1168170,
+      "url": "https://www.bilibili.com/video/BV1JxUozaExV",
+      "rank_change": null
+    },
+    {
+      "rank": 39,
+      "title": "得了癌症，我们医生可能死的最快，因为太过了解，所以对它的恐惧远超普通人",
+      "author": "摩的司机徐师傅",
+      "category": "出行",
+      "views": 1831446,
+      "play": 1831446,
+      "url": "https://www.bilibili.com/video/BV1CtCRz9EZa",
+      "rank_change": null
+    },
+    {
+      "rank": 40,
+      "title": "【冬至】这是我第七年发《葡萄成熟时》了！又是一年冬至",
+      "author": "音乐私藏馆",
+      "category": "MV",
+      "views": 769371,
+      "play": 769371,
+      "url": "https://www.bilibili.com/video/BV1NwSwzWEFd",
+      "rank_change": null
+    },
+    {
+      "rank": 41,
+      "title": "一杆大枪，练的是周身整劲，￼守的是心底定力",
+      "author": "郭大侠",
+      "category": "日常",
+      "views": 1409437,
+      "play": 1409437,
+      "url": "https://www.bilibili.com/video/BV1ccUWzrELR",
+      "rank_change": null
+    },
+    {
+      "rank": 42,
+      "title": "【复联5】做实验一定要做好防护！！！【假如...死侍拯救了复联5?】",
+      "author": "鸽鸠子Studio",
+      "category": "影视剪辑",
+      "views": 792914,
+      "play": 792914,
+      "url": "https://www.bilibili.com/video/BV1vRUWzYE9Q",
+      "rank_change": null
+    },
+    {
+      "rank": 43,
+      "title": "从暗黑童谣到嘲讽小调！全世界熊孩子共同的BGM，到底是谁发明的？",
+      "author": "琛哥音乐电台",
+      "category": "音乐综合",
+      "views": 1068217,
+      "play": 1068217,
+      "url": "https://www.bilibili.com/video/BV19FULzME5e",
+      "rank_change": null
+    },
+    {
+      "rank": 44,
+      "title": "单曲循环 | 《call your name》雪化了怎么办？说明东方的太阳升起了。",
+      "author": "啊6阿6",
+      "category": "音乐综合",
+      "views": 1382012,
+      "play": 1382012,
+      "url": "https://www.bilibili.com/video/BV1kEUVz7EDC",
+      "rank_change": null
+    },
+    {
+      "rank": 45,
+      "title": "GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！",
+      "author": "大咖视野",
+      "category": "日常",
+      "views": 1348211,
+      "play": 1348211,
+      "url": "https://www.bilibili.com/video/BV1VxU8zmEXE",
+      "rank_change": -14
+    },
+    {
+      "rank": 46,
+      "title": "低配导师碰上低配学生",
+      "author": "迂磨二公子",
+      "category": "搞笑",
+      "views": 1394544,
+      "play": 1394544,
+      "url": "https://www.bilibili.com/video/BV1KmUpzJEfV",
+      "rank_change": null
+    },
+    {
+      "rank": 47,
+      "title": "当灭霸想请一天病假，贾维斯直接给他销户了【AI整活放映厅】",
+      "author": "头条号1960765322160",
+      "category": "搞笑",
+      "views": 1305159,
+      "play": 1305159,
+      "url": "https://www.bilibili.com/video/BV1AKSwzDEug",
+      "rank_change": null
+    },
+    {
+      "rank": 48,
+      "title": "【萌黄一槽】自来也[妖怪奇谭]全技能爆料！这集“水很深”？！",
+      "author": "火影忍者手游情报君",
+      "category": "手机游戏",
+      "views": 1573182,
+      "play": 1573182,
+      "url": "https://www.bilibili.com/video/BV1awUfzdEJt",
+      "rank_change": null
+    },
+    {
+      "rank": 49,
+      "title": "冷艳黑长裙",
+      "author": "小雨桑ovo",
+      "category": "国风舞蹈",
+      "views": 719157,
+      "play": 719157,
+      "url": "https://www.bilibili.com/video/BV1ncUWz6ERY",
+      "rank_change": null
+    },
+    {
+      "rank": 50,
+      "title": "在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】",
+      "author": "CZKP",
+      "category": "日常",
+      "views": 2785433,
+      "play": 2785433,
+      "url": "https://www.bilibili.com/video/BV1V1U4zTEuS",
+      "rank_change": -31
+    }
+  ],
+  "douyin": [
+    {
+      "rank": 1,
+      "title": "浏阳烟花厂爆炸事故更多细节披露",
+      "word": "浏阳烟花厂爆炸事故更多细节披露",
+      "hot_value": 11532831,
+      "rank_change": null
+    },
+    {
+      "rank": 2,
+      "title": "耐克终止与杜兰特合作",
+      "word": "耐克终止与杜兰特合作",
+      "hot_value": 11126771,
+      "rank_change": null
+    },
+    {
+      "rank": 3,
+      "title": "雪假带热北方多地冬季旅游",
+      "word": "雪假带热北方多地冬季旅游",
+      "hot_value": 11120465,
+      "rank_change": null
+    },
+    {
+      "rank": 4,
+      "title": "星舰第16次试飞发射成功",
+      "word": "星舰第16次试飞发射成功",
+      "hot_value": 11119494,
+      "rank_change": null
+    },
+    {
+      "rank": 5,
+      "title": "浏阳烟花厂爆炸事故调查报告发布",
+      "word": "浏阳烟花厂爆炸事故调查报告发布",
+      "hot_value": 10557373,
+      "rank_change": null
+    },
+    {
+      "rank": 6,
+      "title": "京东决定向追觅科技注资",
+      "word": "京东决定向追觅科技注资",
+      "hot_value": 10554697,
+      "rank_change": null
+    },
+    {
+      "rank": 7,
+      "title": "周雨两次摔拍出言不逊遭禁赛",
+      "word": "周雨两次摔拍出言不逊遭禁赛",
+      "hot_value": 9416522,
+      "rank_change": null
+    },
+    {
+      "rank": 8,
+      "title": "杨瀚森复出砍4分2篮板2助攻",
+      "word": "杨瀚森复出砍4分2篮板2助攻",
+      "hot_value": 9373106,
+      "rank_change": null
+    },
+    {
+      "rank": 9,
+      "title": "VCTCN启点赛抽签结果出炉",
+      "word": "VCTCN启点赛抽签结果出炉",
+      "hot_value": 9371489,
+      "rank_change": null
+    },
+    {
+      "rank": 10,
+      "title": "2026无畏之夜",
+      "word": "2026无畏之夜",
+      "hot_value": 9343306,
+      "rank_change": null
+    },
+    {
+      "rank": 11,
+      "title": "喜羊羊与灰太狼的年终回信",
+      "word": "喜羊羊与灰太狼的年终回信",
+      "hot_value": 9307409,
+      "rank_change": null
+    },
+    {
+      "rank": 12,
+      "title": "鸣潮新联邦上线",
+      "word": "鸣潮新联邦上线",
+      "hot_value": 9189871,
+      "rank_change": null
+    },
+    {
+      "rank": 13,
+      "title": "2026敬每一个认真生活的你",
+      "word": "2026敬每一个认真生活的你",
+      "hot_value": 9136208,
+      "rank_change": null
+    },
+    {
+      "rank": 14,
+      "title": "哈兰德喊你参加包饺子大赛",
+      "word": "哈兰德喊你参加包饺子大赛",
+      "hot_value": 9109455,
+      "rank_change": null
+    },
+    {
+      "rank": 15,
+      "title": "新聊斋倒反天罡人拿捏神仙",
+      "word": "新聊斋倒反天罡人拿捏神仙",
+      "hot_value": 9069491,
+      "rank_change": null
+    },
+    {
+      "rank": 16,
+      "title": "你不买别摸我的霉豆腐",
+      "word": "你不买别摸我的霉豆腐",
+      "hot_value": 9025620,
+      "rank_change": null
+    },
+    {
+      "rank": 17,
+      "title": "冬至饺子版本又更新了",
+      "word": "冬至饺子版本又更新了",
+      "hot_value": 8831516,
+      "rank_change": null
+    },
+    {
+      "rank": 18,
+      "title": "跨年夜神图就这样美美预制",
+      "word": "跨年夜神图就这样美美预制",
+      "hot_value": 8826383,
+      "rank_change": null
+    },
+    {
+      "rank": 19,
+      "title": "当我把毛茸茸融入韩系穿搭",
+      "word": "当我把毛茸茸融入韩系穿搭",
+      "hot_value": 8489637,
+      "rank_change": null
+    },
+    {
+      "rank": 20,
+      "title": "晚安神将府队火影阵营赛夺冠",
+      "word": "晚安神将府队火影阵营赛夺冠",
+      "hot_value": 8418994,
+      "rank_change": null
+    },
+    {
+      "rank": 21,
+      "title": "杨幂大同旅行随手拍",
+      "word": "杨幂大同旅行随手拍",
+      "hot_value": 8393043,
+      "rank_change": null
+    },
+    {
+      "rank": 22,
+      "title": "抖音创作者年终集结传递善意",
+      "word": "抖音创作者年终集结传递善意",
+      "hot_value": 8372882,
+      "rank_change": null
+    },
+    {
+      "rank": 23,
+      "title": "全民进入大回忆时代",
+      "word": "全民进入大回忆时代",
+      "hot_value": 8345162,
+      "rank_change": null
+    },
+    {
+      "rank": 24,
+      "title": "新聊斋互为软肋也是铠甲",
+      "word": "新聊斋互为软肋也是铠甲",
+      "hot_value": 8288796,
+      "rank_change": null
+    },
+    {
+      "rank": 25,
+      "title": "跳错埃及舞的人模仿挑战",
+      "word": "跳错埃及舞的人模仿挑战",
+      "hot_value": 8161365,
+      "rank_change": null
+    },
+    {
+      "rank": 26,
+      "title": "我给喜羊羊与灰太狼做了新春视频",
+      "word": "我给喜羊羊与灰太狼做了新春视频",
+      "hot_value": 7983842,
+      "rank_change": null
+    },
+    {
+      "rank": 27,
+      "title": "抖王杯生死战鹤止朱雀对决",
+      "word": "抖王杯生死战鹤止朱雀对决",
+      "hot_value": 7969500,
+      "rank_change": null
+    },
+    {
+      "rank": 28,
+      "title": "申请查看年度P图时长",
+      "word": "申请查看年度P图时长",
+      "hot_value": 7801734,
+      "rank_change": null
+    },
+    {
+      "rank": 29,
+      "title": "2026年最燃闪身步",
+      "word": "2026年最燃闪身步",
+      "hot_value": 7800797,
+      "rank_change": null
+    },
+    {
+      "rank": 30,
+      "title": "河南原副处级干部王铁严重违法",
+      "word": "河南原副处级干部王铁严重违法",
+      "hot_value": 7787772,
+      "rank_change": null
+    },
+    {
+      "rank": 31,
+      "title": "许飞工作室称遭恶意抹黑将报案",
+      "word": "许飞工作室称遭恶意抹黑将报案",
+      "hot_value": 7770603,
+      "rank_change": null
+    },
+    {
+      "rank": 32,
+      "title": "三岁萌娃背出师表忘自我介绍",
+      "word": "三岁萌娃背出师表忘自我介绍",
+      "hot_value": 7759019,
+      "rank_change": null
+    },
+    {
+      "rank": 33,
+      "title": "有太多话想说",
+      "word": "有太多话想说",
+      "hot_value": 7743242,
+      "rank_change": null
+    },
+    {
+      "rank": 34,
+      "title": "冬至和青稚一起摇起来",
+      "word": "冬至和青稚一起摇起来",
+      "hot_value": 7742614,
+      "rank_change": null
+    },
+    {
+      "rank": 35,
+      "title": "跟着文王解锁年度户外穿搭",
+      "word": "跟着文王解锁年度户外穿搭",
+      "hot_value": 7741152,
+      "rank_change": 2
+    },
+    {
+      "rank": 36,
+      "title": "豹纹水饺在冬至拿到了大结果",
+      "word": "豹纹水饺在冬至拿到了大结果",
+      "hot_value": 7737249,
+      "rank_change": null
+    },
+    {
+      "rank": 37,
+      "title": "一起开冬至饺子盲盒",
+      "word": "一起开冬至饺子盲盒",
+      "hot_value": 7730337,
+      "rank_change": null
+    },
+    {
+      "rank": 38,
+      "title": "谁懂这一口冬至汤圆的含金量",
+      "word": "谁懂这一口冬至汤圆的含金量",
+      "hot_value": 7729896,
+      "rank_change": null
+    },
+    {
+      "rank": 39,
+      "title": "送一杯奶茶给2026收个官",
+      "word": "送一杯奶茶给2026收个官",
+      "hot_value": 7728361,
+      "rank_change": -34
+    },
+    {
+      "rank": 40,
+      "title": "2026年度记忆生成中",
+      "word": "2026年度记忆生成中",
+      "hot_value": 7727869,
+      "rank_change": -31
+    },
+    {
+      "rank": 41,
+      "title": "年末聚会穿搭没有对手",
+      "word": "年末聚会穿搭没有对手",
+      "hot_value": 7725861,
+      "rank_change": -37
+    },
+    {
+      "rank": 42,
+      "title": "冬日古早韩系穿搭",
+      "word": "冬日古早韩系穿搭",
+      "hot_value": 7718595,
+      "rank_change": -12
+    },
+    {
+      "rank": 43,
+      "title": "跟午餐肉小姐学取名",
+      "word": "跟午餐肉小姐学取名",
+      "hot_value": 7713761,
+      "rank_change": null
+    },
+    {
+      "rank": 44,
+      "title": "高级感韩系出片穿搭",
+      "word": "高级感韩系出片穿搭",
+      "hot_value": 7713026,
+      "rank_change": -28
+    },
+    {
+      "rank": 45,
+      "title": "再别康桥作曲者不收李健版权费",
+      "word": "再别康桥作曲者不收李健版权费",
+      "hot_value": 7709489,
+      "rank_change": null
+    },
+    {
+      "rank": 46,
+      "title": "左奇函带突突cha功夫小狗",
+      "word": "左奇函带突突cha功夫小狗",
+      "hot_value": 7704449,
+      "rank_change": null
+    },
+    {
+      "rank": 47,
+      "title": "围巾万能百搭系法",
+      "word": "围巾万能百搭系法",
+      "hot_value": 7703343,
+      "rank_change": -13
+    }
+  ]
+}
