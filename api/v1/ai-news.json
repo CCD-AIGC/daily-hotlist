@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-22",
-  "fetched_at_cst": "2026-12-22 06:30",
+  "date": "2026-12-23",
+  "fetched_at_cst": "2026-12-23 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 20,
   "items": [
     {
-      "title": "OpenAI Voyager 已发布",
-      "url": "https://openai.com/index/voyager",
+      "title": "新版金融服务专用 ChatGPT 借助 GPT-6.3 Astra 变得更智能",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "category": "模型/产品",
       "source": "openai.com"
     },
     {
-      "title": "从提示到行动：在 Isaac Sim 和 Jetson Orin Nano 上用智能体控制 Microduck",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "category": "开发者工具",
-      "source": "huggingface.co"
+      "title": "Secret scanning 新增针对 Confluent 的检测器",
+      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+      "category": "风险/合规",
+      "source": "blog.github.com"
     },
     {
-      "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "category": "模型/产品",
-      "source": "openai.com"
-    },
-    {
-      "title": "GPT-Ada 现已在 GitHub Copilot 上开启私有预览",
-      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "title": "如果你的数据分析 Agent 能在请求间隙学习，会怎样？",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
       "category": "开发者工具",
       "source": "blog.github.com"
     },
     {
-      "title": "2026 年我们最实用的 70 条技巧和提示词",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
-      "category": "创业方向",
-      "source": "blog.google"
+      "title": "为 AI Agent 带来实时安全监管",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "category": "风险/合规",
+      "source": "deepmind.google"
     },
     {
-      "title": "这些是GitHub员工每天都在用的Copilot技能",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "title": "公共监控新增通用模式告警",
+      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
       "category": "开发者工具",
       "source": "blog.github.com"
     },
     {
-      "title": "借助 DFlash2 草稿模型，LFM3 在笔记本和手机上最高提速 4.5 倍",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "category": "模型/产品",
-      "source": "huggingface.co"
-    },
-    {
-      "title": "Issue 时间线预览默认开启及草稿 Issue 状态",
-      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "Highlights from Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "category": "模型/产品",
-      "source": "openai.com"
-    },
-    {
-      "title": "代码扫描 webhook：SARIF 上传完成后触发",
-      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量",
-      "url": "https://www.aibase.com/news/33020",
-      "category": "模型/产品",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "Daybreak 推出 GPT‑6.2 Cyber 及网络安全关键模型",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "OpenAI 安全案例方法的最新进展",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "category": "风险/合规",
       "source": "openai.com"
     },
     {
-      "title": "OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分",
-      "url": "https://www.aibase.com/news/33021",
-      "category": "创业方向",
-      "source": "www.aibase.com"
+      "title": "GitHub Copilot 现已上线 Claude Opus 5.6 和 Claude Sonnet 5.6",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+      "category": "开发者工具",
+      "source": "blog.github.com"
     },
     {
-      "title": "免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”",
-      "url": "https://www.aibase.com/news/33017",
-      "category": "模型/产品",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
-      "url": "https://www.aibase.com/news/33016",
-      "category": "创业方向",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "英伟达开源 NOCA 框架，从外部给 AI 操作电脑上锁",
-      "url": "https://www.aibase.com/news/33018",
+      "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+      "url": "https://www.aibase.com/news/33045",
       "category": "风险/合规",
       "source": "www.aibase.com"
     },
     {
-      "title": "Screpy 推出 SEO MCP——在 ChatGPT、Claude、Cursor 和 Codex 中与你的 SEO 数据对话",
-      "url": "https://www.producthunt.com/products/screpy",
+      "title": "OpenAI在加拿大开设办公室",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "category": "创业方向",
+      "source": "openai.com"
+    },
+    {
+      "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
+      "url": "https://www.aibase.com/news/33049",
+      "category": "创业方向",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "github.com 的邮件通知问题已修复",
+      "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
+      "category": "开发者工具",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+      "url": "https://www.aibase.com/news/33046",
+      "category": "创业方向",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
+      "url": "https://www.aibase.com/news/33047",
+      "category": "模型/产品",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
+      "url": "https://www.aibase.com/news/33050",
+      "category": "创业方向",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "Claude 3D Builds — 描述一个物体，就能得到可直接打印的 3D 模型",
+      "url": "https://www.producthunt.com/products/claude",
       "category": "开发者工具",
       "source": "www.producthunt.com"
     },
     {
-      "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-      "url": "https://www.aibase.com/news/33005",
-      "category": "风险/合规",
+      "title": "Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 允许它们为你工作",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "category": "模型/产品",
+      "source": "simonwillison.net"
+    },
+    {
+      "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+      "url": "https://www.aibase.com/news/33042",
+      "category": "模型/产品",
       "source": "www.aibase.com"
     },
     {
-      "title": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "title": "AI对气候的影响比此前所知的更糟",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "category": "风险/合规",
+      "source": "skepticalscience.com"
+    },
+    {
+      "title": "Tinct AI——同样的广告，更高的转化。Tinct 负责搭建页面。",
+      "url": "https://www.producthunt.com/products/tinct-ai",
       "category": "创业方向",
-      "source": "www.ey.com"
+      "source": "www.producthunt.com"
+    },
+    {
+      "title": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "category": "开发者工具",
+      "source": "www.garygitton.com"
     }
   ]
 }

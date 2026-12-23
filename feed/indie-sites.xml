@@ -6,7 +6,23 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Mon, 21 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 观望] Shop Honestly（usehonestly.com）— 免费 Chrome 扩展：在任意电商商品页侧栏聚合 Reddit/TikTok/YouTube/In…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-23.html</link>
+<guid isPermaLink="false">indie-20261223-00</guid>
+<pubDate>Tue, 22 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 1 证据实、域名可打开、切口清晰（跨平台真实评价对抗刷评）；但为 2 月建页的再发布、活跃用户量级小且为第三方数字，免费模式如何变现未公布。观望其留存与商业化。（创始人自述，未独立核实）</description>
+</item>
+<item>
+<title>[新站 跟进] Tinct（tinct.ai）— AI 落地页生成：连接广告账户后按每个 campaign/广告组自动生成与广告承诺一致的品牌落地页，支持 Google Ads、C…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-23.html</link>
+<guid isPermaLink="false">indie-20261223-01</guid>
+<pubDate>Tue, 22 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 4 证据实、域名可打开；模式可复制且踩中 ChatGPT Ads 新渠道——广告点击落地页与承诺对齐是刚需，MCP 入口降低集成成本。付费转化未独立核实，跟进其定价与客户案例。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 观望] Koji（koji.so）— AI 原生用户研究平台：在 Claude/ChatGPT/Cursor 里跑一支研究团队——写研究方案、招募用户、语音/聊天/电话访谈…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-22.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Tue, 01 Dec 2026 04:10:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 2；从 brief 到上线 + 测试的全链路是营销人的真痛点，免费计划可直接试；注意 PH 上线于 2026-11-23，近 7 天内，仍算新站；付费价未公开，实际转化提升待实测。</description>
-</item>
-<item>
-<title>[新站 观望] fastn（fastn.ai）— AI agent 给 SaaS 产品内置集成：1,000+ 现成集成或一句话描述新建，客户自助定制，API 变更后 agent 自…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-01.html</link>
-<guid isPermaLink="false">indie-20261201-02</guid>
-<pubDate>Tue, 01 Dec 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 3；嵌入式集成是 SaaS 的真痛点，免费 3 连接可直接试；注意产品自 2024-07 已上线，本次为再次上线，非新站；HP 降本 75%、Belami 降本 50% 为创始人自述，未独立核实。</description>
-</item>
-<item>
-<title>[新站 跟进] AEOsome（aeosome.com）— 让电商店铺的产品被 AI 助手推荐：监测 ChatGPT 等助手是否推荐自家产品，审计、给修复建议、再验证，支持 Sho…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-01.html</link>
-<guid isPermaLink="false">indie-20261201-03</guid>
-<pubDate>Tue, 01 Dec 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 4；GEO（AI 搜索优化）是 2026 年电商新需求，免费扫描可直接试；注意团队 2020 年起做 SilFer Bots（1,500+ 店铺），本次为新产品线，非全新团队；AppSumo 买断价未在页面标出，需点进 AppSumo 查看。</description>
 </item>
 </channel>
 </rss>

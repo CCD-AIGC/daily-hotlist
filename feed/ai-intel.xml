@@ -6,7 +6,87 @@
 <description>每天 08:30 的 AI 商业情报 TOP7 与机会。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Mon, 21 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>SAP 与 Pigment 进入独家收购谈判：企业规划平台 ARR 破 1 亿美元后被巨头整栈买入：SAP 与法国 Pi…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-23.html</link>
+<guid isPermaLink="false">ai-intel-20261223-00</guid>
+<pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>企业软件的收购锚再次落在真实 ARR 与大客户名单上：规划这类跨财务、供应链、人力与销售的系统一旦成为预算中枢，替换成本极高，巨头宁可买入也不自研追赶。</description>
+</item>
+<item>
+<title>以色列与 Nebius 签 6 年 7.8 亿美元算力协议：国家买的是使用权，不是芯片：以色列国家 AI 局与财政部 1…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-23.html</link>
+<guid isPermaLink="false">ai-intel-20261223-01</guid>
+<pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>主权 AI 的采购形态成形：政府不囤硬件，按年买算力使用权，把折旧与运维风险转给云厂商。对算力商这是长约收入，对政府这是把供给锁定在合同里。</description>
+</item>
+<item>
+<title>Pickle 累计融资 7300 万美元、韩国月活破 100 万：个人 Agent 撞上平台封锁墙：个人 AI Agen…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-23.html</link>
+<guid isPermaLink="false">ai-intel-20261223-02</guid>
+<pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>个人 Agent 的增长证据与准入风险同日出现：用户愿意让 Agent 打电话、订座、购物，但平台不愿意让 Agent 以用户身份登录。身份验证与平台合作从合规项变成生死线。</description>
+</item>
+<item>
+<title>Mujin 完成 1.68 亿美元 D 轮扩展：7000 万股权加 9800 万债务，工厂机器人软件靠合同借钱：日本工业…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-23.html</link>
+<guid isPermaLink="false">ai-intel-20261223-03</guid>
+<pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>债务占近六成是关键信号：银行愿意借钱给机器人软件公司，说明其客户合同被当作可承保的现金流，而非纯风险投资叙事。物理 AI 的融资结构开始向基础设施靠拢。</description>
+</item>
+<item>
+<title>SurfOS 拿下 Flexjet 母公司企业协议：首期 3 年最高 2700 万美元，Palantir 底座转售成行：…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-23.html</link>
+<guid isPermaLink="false">ai-intel-20261223-04</guid>
+<pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>垂直行业运营平台的变现样本：不自研底座，把 Palantir 能力包装成航空业运营系统，按年收企业软件费。行业知识加现成底座，比通用 Agent 更容易签下大额长约。</description>
+</item>
+<item>
+<title>Fortra 收购 Shinobi Security：AI 渗透测试从单点工具并入安全平台：Fortra 12 月 22…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-23.html</link>
+<guid isPermaLink="false">ai-intel-20261223-05</guid>
+<pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>继 Agent 治理被安全平台连续买入后，AI 渗透测试也进入收编期：买家要的是持续测试与复测闭环，单点扫描工具的独立空间被压缩。</description>
+</item>
+<item>
+<title>Sterling 融资 3000 万美元：每月 30 美元先卖研究，AI 代客交易尚未上线：AI 投资平台 Sterli…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-23.html</link>
+<guid isPermaLink="false">ai-intel-20261223-06</guid>
+<pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>受监管场景的变现顺序值得学：先卖合规的研究订阅建立付费关系，再把代客执行作为第二层收费。定价结构把订阅与计算用量拆开，避免重度用户吃掉毛利。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 78分] 做中型企业的 AI 规划落地服务：预算滚动预测与经营数据治理打包卖</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-23.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261223-00</guid>
+<pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>中型企业预算靠 Excel 拼表，财务、销售、供应链口径不一致，老板问一个数要等一周；大平台太贵太重，通用聊天工具接不进经营数据。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 77分] 做商家与平台侧的 Agent 准入服务：身份验证、权限分级与访问审计</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-23.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261223-01</guid>
+<pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>平台怕 Agent 冒充用户刷单与爬数据，商家怕错杀真实订单；双方缺一套能区分本人、授权 Agent 与恶意自动化的准入规则。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 74分] 做中小 SaaS 的持续 AI 渗透测试与复测订阅：按发布节奏收费</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-23.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261223-02</guid>
+<pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>中小 SaaS 一年做一次渗透测试，版本每周发布，客户安全问卷却问持续测试证据；传统人工测试贵且排期长。</description>
+</item>
 <item>
 <title>micro1 拟以 1 亿美元以上收购 OpenHands：用 100 美元额度换开发者的 Agent 交互数据：mic…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</link>
@@ -326,86 +406,6 @@
 <pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
 <category>AI商业情报</category>
 <description>商场、机场、医院买了清洁机器人后缺运营：排班、耗材、故障响应与清洁效果验收没人管</description>
-</item>
-<item>
-<title>Accenture 2027 财年一季度：收入 194.4 亿美元、新订单 215 亿美元：Accenture 12 月…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-18.html</link>
-<guid isPermaLink="false">ai-intel-20261218-00</guid>
-<pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>大企业 AI 预算的真实水位：订单先于收入，安全与数据底座是刚性项；同时管理层承认全权委托类咨询支出未明显改善，钱只流向必做项。</description>
-</item>
-<item>
-<title>Higgsfield 年化收入跑道破 15 亿美元：企业客户占收入约 60%：TechCrunch 12 月 16 日访…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-18.html</link>
-<guid isPermaLink="false">ai-intel-20261218-01</guid>
-<pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>AI 视频最强的收入证据：聚合多模型、订阅加用量、企业扩张三段变现，留存数字说明企业一旦嵌入工作流就持续加购。</description>
-</item>
-<item>
-<title>Crux 1 亿美元 C 轮：给 AI 算力背后的能源项目做融资平台：Crux 12 月 17 日宣布 1 亿美元 C …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-18.html</link>
-<guid isPermaLink="false">ai-intel-20261218-02</guid>
-<pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>AI 基建的钱先流向电力与融资撮合：交易量与数据集是壁垒，Agent 在尽调与建模环节降本，收费点在交易达成。</description>
-</item>
-<item>
-<title>Ellipsis Health 7000 万美元 B 轮：语音 AI 照护经理收入增 8 倍：Ellipsis Heal…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-18.html</link>
-<guid isPermaLink="false">ai-intel-20261218-03</guid>
-<pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>继昨日的 SuperDial 后，医疗电话流程再获大额融资，且付款方（CVS）亲自领投并成为客户，需求侧证据强。</description>
-</item>
-<item>
-<title>Kira 3500 万美元 B 轮：教育 AI 平台 ARR 八个月增 5 倍：Kira 12 月 17 日宣布 350…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-18.html</link>
-<guid isPermaLink="false">ai-intel-20261218-04</guid>
-<pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>教育 AI 的付费方是机构而非个人：试点扩容路径清晰，学习管理系统加评估引擎打包卖给学区与部委。</description>
-</item>
-<item>
-<title>Meta Muse Video 2 与 Image 2 上线 API：视频 0.08 美元/秒、图片 0.01 美元/张…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-18.html</link>
-<guid isPermaLink="false">ai-intel-20261218-05</guid>
-<pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>大厂把视频生成 API 价格打到可预算水平：30 秒成片 2.40 美元的成本锚，直接压低所有视频聚合商的毛利空间，价值转向工作流与分发。</description>
-</item>
-<item>
-<title>Cellebrite 6000 万美元现金收购 Vetric：网页与视频情报补进调查平台：Cellebrite 12 月…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-18.html</link>
-<guid isPermaLink="false">ai-intel-20261218-06</guid>
-<pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>数据供给层被平台收购的又一例：调查平台买的不是模型，而是持续更新的网页与视频数据入口及合作伙伴网络。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 80分] 做行业视频工作流聚合层：现成模型加模板、审核与批量交付</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-18.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261218-00</guid>
-<pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>商家与机构要批量产出可用视频，单点生成工具解决不了模板、品牌一致性、审核与投放</description>
-</item>
-<item>
-<title>[AI商业情报 机会 77分] 做慢病随访与复查提醒的语音外联：按成功触达收费</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-18.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261218-01</guid>
-<pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>医疗机构随访与提醒靠人工打电话，触达率低且记录不结构化</description>
-</item>
-<item>
-<title>[AI商业情报 机会 75分] 做企业 AI 必做项的单点交付：数据底座整理与 Agent 安全部署</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-18.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261218-02</guid>
-<pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>大企业 AI 预算只流向必做项，中型企业同样缺数据整理与 Agent 安全部署的人手</description>
 </item>
 </channel>
 </rss>
