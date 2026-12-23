@@ -6,7 +6,15 @@
 <description>单人3A/AI账号监控（每2小时快照）每日汇总：近7天涨幅Top、我们账号粉丝；精简包JSON供agent直接读。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/bilibili.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 22 Dec 2026 00:53:45 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 00:41:09 +0000</lastBuildDate>
+<item>
+<title>B站AI监控近7天 2026-12-23：胖蟹工坊 +256680，我们账号 1665粉</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/api/v1/bilibili-7d.json</link>
+<guid isPermaLink="false">bilibili-20261223</guid>
+<pubDate>Wed, 23 Dec 2026 00:41:09 +0000</pubDate>
+<category>B站AI监控</category>
+<description>近7天窗口 2026-12-17 至 2026-12-23，监控 523 个账号（1k-10k层 193、10k-100k层 110）。涨幅前5：胖蟹工坊 +256680（350338粉）；阿青做游戏 +47577（132630粉）；土豆味小哲 +42197（732640粉）；来搞君 +37926（42897粉）；桃天帝不差 +16093（217364粉）。 我们账号 CCD-AI女团工作室 1665粉，窗口 +1184。 精简包（Top50，agent读这个）：https://ccd-aigc.github.io/daily-hotlist/api/v1/bilibili-7d.json</description>
+</item>
 <item>
 <title>B站AI监控近7天 2026-12-22：胖蟹工坊 +231539，我们账号 1562粉</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/api/v1/bilibili-7d.json</link>
@@ -15,5 +23,6 @@
 <category>B站AI监控</category>
 <description>近7天窗口 2026-12-16 至 2026-12-22，监控 421 个账号（1k-10k层 165、10k-100k层 96）。涨幅前5：胖蟹工坊 +231539（301915粉）；阿青做游戏 +44761（129814粉）；土豆味小哲 +42902（729494粉）；来搞君 +35651（40622粉）；桃天帝不差 +14074（215345粉）。 我们账号 CCD-AI女团工作室 1562粉，窗口 +1291。 精简包（Top50，agent读这个）：https://ccd-aigc.github.io/daily-hotlist/api/v1/bilibili-7d.json</description>
 </item>
+
 </channel>
 </rss>
