@@ -1,0 +1,483 @@
+{
+ "date": "2026-12-24",
+ "generated_at_cst": "2026-12-24 06:01",
+ "top_potential": [
+  {
+   "repo": "NVIDIA/NOCA",
+   "stars": 11024,
+   "category": "Agent/编程助手",
+   "score": 93,
+   "what": "NVIDIA 官方 computer-use agent 与 CLI，在隔离目标机上跑桌面/浏览器/终端工作流",
+   "setup": "官方仓，隔离机部署，门槛中",
+   "basis": "P1已确认（AF73 报警）；约24h +2,557（基线核实），Trending 第 1 位；fork 率约 8.3%"
+  },
+  {
+   "repo": "21ar/open-ui",
+   "stars": 3542,
+   "category": "Skills 生态",
+   "score": 92,
+   "what": "2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent 参考",
+   "setup": "无许可证无安装包，克隆取素材，门槛低",
+   "basis": "P1已确认（AF72 报警）；约24h +962（基线核实）；fork 率约 10.8% 健康；创建 2026-12-21"
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "stars": 11511,
+   "category": "AI 视频/内容生成",
+   "score": 91,
+   "what": "编码 Agent 动效设计 Skill：写脚本/动画/卡音乐剪辑，产出电影级产品发布片并交付源代码",
+   "setup": "Claude Code/Codex 插件接入，配 Remotion/HyperFrames，门槛中低",
+   "basis": "P1已确认；约24h +1,168（基线核实），Trending 今日 +1,287（UTC 日口径）；ossradar 今日 +1.2k"
+  },
+  {
+   "repo": "PopostAI/popost",
+   "stars": 9903,
+   "category": "AI 视频/内容生成",
+   "score": 89,
+   "what": "贴链接复刻 TikTok/小红书等爆款视频与图文为可编辑工程，Skill 接入 20+ Agent",
+   "setup": "Skill 接入 Codex/Claude Code 等，门槛中低",
+   "basis": "P1已确认；约24h +1,091（基线核实）；ossradar 今日 +1k"
+  },
+  {
+   "repo": "openhackai/OpenHack",
+   "stars": 5718,
+   "category": "安全",
+   "score": 88,
+   "what": "本地 AI 渗透 harness：源码扫描加 Docker 沙箱渗透，第二 Agent 复现加 PoC 才计数",
+   "setup": "Docker 沙箱 + 模型 key，门槛中",
+   "basis": "P1已确认（AF65）；约24h +837（基线核实），Trending 第 10 位今日 +821；fork 率约 14.8%"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "stars": 8476,
+   "category": "Agent/编程助手",
+   "score": 87,
+   "what": "把任意网站逆向成类型化 API 客户端，兼容 Claude Code/Codex/Cursor/OpenCode",
+   "setup": "Agent Skill 接入，门槛中低",
+   "basis": "P1已确认（AF73 报警）；约24h +821（基线核实），Trending 第 4 位；fork 率约 10.0%"
+  },
+  {
+   "repo": "google/GNM",
+   "stars": 8932,
+   "category": "AI 视频/内容生成",
+   "score": 86,
+   "what": "Google 参数化 3D 人头/人体模型生态，身份/表情/姿态解耦，含眼球牙齿舌头",
+   "setup": "Python 生态、Apache 2.0，门槛中",
+   "basis": "P1已确认（AF61）；约24h +797（基线核实）；Trending 第 2 位"
+  },
+  {
+   "repo": "PycKamil/skyfall",
+   "stars": 1744,
+   "category": "Agent/编程助手",
+   "score": 85,
+   "what": "本地优先 macOS computer-use agent，Gemma 驱动",
+   "setup": "macOS 本地运行，门槛中低",
+   "basis": "P1待确认（AF76 新立）：12-23 20:00 分片 736→本轮 1,744，约10h +1,008，二次差分维持，待 velocity 轮确认报警；fork 率约 5.8% 偏低待观察；创建 2026-12-19"
+  },
+  {
+   "repo": "sai2fast/zword",
+   "stars": 6066,
+   "category": "安全",
+   "score": 84,
+   "what": "给 AI Agent 的逆向引擎：整二进制反编译，答案带原始字节证据，MCP 一次调用查函数/调用者/交叉引用",
+   "setup": "MCP 接入 Agent，门槛中",
+   "basis": "P1已确认（AF65）；约24h +916（基线核实）；ossradar 今日 +953；fork 率约 12.4%"
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "stars": 13782,
+   "category": "生产力/自动化",
+   "score": 83,
+   "what": "本地优先 AI 会议笔记，Granola 开源替代：不派机器人进会、设备音频转录、笔记存本地 SQLite、BYOK",
+   "setup": "macOS 15+，brew install --cask anarlog，门槛低",
+   "basis": "P1已确认（AF60）；约24h +584（基线核实）；Trending 第 15 位"
+  }
+ ],
+ "fastest_24h": [
+  {
+   "repo": "stablyai/orca",
+   "stars": 207639,
+   "delta": "约24h +2,910（基线核实）",
+   "status": "P1已确认；D档对照；ossradar 今日 +2.9k"
+  },
+  {
+   "repo": "NVIDIA/NOCA",
+   "stars": 11024,
+   "delta": "约24h +2,557（基线核实）",
+   "status": "P1已确认（AF73 报警）；Trending 第 1 位"
+  },
+  {
+   "repo": "the-shop/mitnc",
+   "stars": 23396,
+   "delta": "约24h +1,528（基线核实）",
+   "status": "P0已确认（AF62 报警）；未达单日 +10,000 重报线；MIT+NO CLAUDE 许可证仓，非 AI 工具、不推荐"
+  },
+  {
+   "repo": "walidboulanouar/freefall",
+   "stars": 41524,
+   "delta": "约24h +1,428（基线核实）",
+   "status": "P0已确认续观；ossradar 今日 +1.6k；未达单日 +10,000 重报线"
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "stars": 11511,
+   "delta": "约24h +1,168（基线核实）；Trending UTC 日 +1,287 口径不同分开标注",
+   "status": "P1已确认"
+  },
+  {
+   "repo": "PopostAI/popost",
+   "stars": 9903,
+   "delta": "约24h +1,091（基线核实）",
+   "status": "P1已确认；ossradar 今日 +1k"
+  },
+  {
+   "repo": "morluto/rea",
+   "stars": 508873,
+   "delta": "约24h +1,053（基线核实）",
+   "status": "D档对照；ossradar 今日 +1.1k"
+  },
+  {
+   "repo": "BaaRai/ARTEX",
+   "stars": 50716,
+   "delta": "约24h +987（基线核实）；ossradar 今日 +1k",
+   "status": "FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐"
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "stars": 71299,
+   "delta": "约24h +983（基线核实）",
+   "status": "P1已确认；D档对照"
+  },
+  {
+   "repo": "21ar/open-ui",
+   "stars": 3542,
+   "delta": "约24h +962（基线核实）",
+   "status": "P1已确认（AF72 报警）；创建 2026-12-21"
+  }
+ ],
+ "new_projects": [
+  {
+   "repo": "21ar/open-ui",
+   "stars": 3542,
+   "created": "2026-12-21",
+   "score": 92,
+   "what": "真实 App 交互录屏 + DESIGN.md 设计参考库；P1已确认（AF72），约24h +962"
+  },
+  {
+   "repo": "PycKamil/skyfall",
+   "stars": 1744,
+   "created": "2026-12-19",
+   "score": 85,
+   "what": "本地优先 macOS computer-use agent（Gemma 驱动）；P1待确认，约10h +1,008，fork 率约 5.8% 偏低"
+  },
+  {
+   "repo": "Bndrwe/bob",
+   "stars": 3453,
+   "created": "2026-12-18",
+   "score": 81,
+   "what": "agent 用 3D 建模/光照/路径追踪引擎，单文件约1.1 MB；P1已确认，约24h +422"
+  },
+  {
+   "repo": "qybaihe/skyphone",
+   "stars": 971,
+   "created": "2026-12-20",
+   "score": 80,
+   "what": "安卓屏推 Skydive 语音操控，单文件 Rust CLI；P1已确认（AF72），约24h +203"
+  },
+  {
+   "repo": "RitOnchain/opentick",
+   "stars": 1453,
+   "created": "2026-12-19",
+   "score": 78,
+   "what": "用 Anthropic rattle 写的 TradingView 替代，零依赖单二进制；P1已确认（AF65），约24h +102"
+  }
+ ],
+ "revived": [
+  {
+   "repo": "openhackai/OpenHack",
+   "stars": 5718,
+   "age": "创建于 2026-05-23",
+   "status": "老仓复活；约24h +837，Trending 第 10 位今日 +821"
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "stars": 12891,
+   "age": "创建于 2023-05-10",
+   "status": "P1已确认（AF70）；约24h +407；Trending 第 7 位"
+  },
+  {
+   "repo": "stablyai/orca",
+   "stars": 207639,
+   "age": "创建于 2026-03-17",
+   "status": "约24h +2,910，D档对照"
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "stars": 71299,
+   "age": "创建于 2026-10-25",
+   "status": "约24h +983，D档对照"
+  },
+  {
+   "repo": "morluto/rea",
+   "stars": 508873,
+   "age": "创建于 2026-04-14",
+   "status": "约24h +1,053，D档对照"
+  }
+ ],
+ "trending_major": [
+  {
+   "repo": "NVIDIA/NOCA",
+   "stars": 11024,
+   "today_gain": "第 1 位",
+   "what": "NVIDIA 官方 computer-use agent；约24h +2,557"
+  },
+  {
+   "repo": "google/GNM",
+   "stars": 8932,
+   "today_gain": "第 2 位",
+   "what": "参数化人体模型生态；P1已确认，约24h +797"
+  },
+  {
+   "repo": "deepseek-ai/3FS",
+   "stars": 12522,
+   "today_gain": "第 3 位",
+   "what": "高性能分布式文件系统（AI 训练/推理）；org 分片核实星数"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "stars": 8476,
+   "today_gain": "第 4 位",
+   "what": "网站逆向成类型化 API 客户端；P1已确认（AF73），约24h +821"
+  },
+  {
+   "repo": "google/skills",
+   "stars": 27133,
+   "today_gain": "第 5 位",
+   "what": "Google 产品 Agent Skills；约24h +449"
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "stars": 43104,
+   "today_gain": "第 6 位",
+   "what": "个人交易 Agent；约24h +746"
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "stars": 12891,
+   "today_gain": "第 7 位",
+   "what": "LLM 漏洞扫描/红队；P1已确认（AF70）"
+  },
+  {
+   "repo": "openhackai/OpenHack",
+   "stars": 5718,
+   "today_gain": "第 10 位；今日 +821",
+   "what": "本地 AI 渗透 harness；P1已确认"
+  },
+  {
+   "repo": "MengTo/Skills",
+   "stars": 13643,
+   "today_gain": "第 11 位",
+   "what": "设计/构建 Agent Skills；P1已确认（AF70），约24h +546"
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "stars": 23948,
+   "today_gain": "第 12 位",
+   "what": "Rust 编程 Agent harness；约24h +235"
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "stars": 13782,
+   "today_gain": "第 15 位",
+   "what": "本地优先 AI 会议笔记；P1已确认"
+  },
+  {
+   "repo": "Jakubantalik/transitions.dev",
+   "stars": 7879,
+   "today_gain": "第 17 位",
+   "what": "UI 动效 Skill 库；P1待确认，pace 已回落 C档 500 线下，fork 率约 4.7% 偏低"
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "stars": 11511,
+   "today_gain": "第 19 位；今日 +1,287",
+   "what": "编码 Agent 动效设计 Skill；P1已确认"
+  }
+ ],
+ "yesterday_alerts": [
+  {
+   "repo": "NVIDIA/NOCA",
+   "stars": 11024,
+   "follow": "P1已确认（AF73 报警）；约24h +2,557，Trending 第 1 位"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "stars": 8476,
+   "follow": "P1已确认（AF73 报警）；约24h +821"
+  },
+  {
+   "repo": "21ar/open-ui",
+   "stars": 3542,
+   "follow": "P1已确认（AF72 报警）；约24h +962"
+  },
+  {
+   "repo": "qybaihe/skyphone",
+   "stars": 971,
+   "follow": "P1已确认（AF72 报警）；约24h +203"
+  },
+  {
+   "repo": "stencil-hq/tern",
+   "stars": 3023,
+   "follow": "P1已确认（AF71 报警）；约24h +173"
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "stars": 12891,
+   "follow": "P1已确认（AF70 报警）；约24h +407"
+  },
+  {
+   "repo": "MengTo/Skills",
+   "stars": 13643,
+   "follow": "P1已确认（AF70 报警）；约24h +546"
+  },
+  {
+   "repo": "scenario-labs/skills",
+   "stars": 6011,
+   "follow": "P1已确认（AF70 报警）；约24h +49，增速回落"
+  },
+  {
+   "repo": "sai2fast/zword",
+   "stars": 6066,
+   "follow": "P1已确认（AF65 报警）；约24h +916"
+  },
+  {
+   "repo": "openhackai/OpenHack",
+   "stars": 5718,
+   "follow": "P1已确认（AF65 报警）；约24h +837"
+  },
+  {
+   "repo": "the-shop/mitnc",
+   "stars": 23396,
+   "follow": "P0已确认（AF62 报警）；约24h +1,528，未达单日 +10,000 重报线"
+  },
+  {
+   "repo": "BaaRai/ARTEX",
+   "stars": 50716,
+   "follow": "约24h +987（基线核实），ossradar 今日 +1k；FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐"
+  }
+ ],
+ "entrepreneur_top3": [
+  {
+   "repo": "21ar/open-ui",
+   "stars": 3542,
+   "category": "Skills 生态",
+   "score": 92,
+   "what": "真实 App 交互录屏 + DESIGN.md 设计参考库，喂 AI 编程 Agent 做 UI",
+   "setup": "克隆取素材，门槛低；无许可证商用须谨慎",
+   "basis": "约24h +962，P1已确认（AF72）"
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "stars": 11511,
+   "category": "AI 视频/内容生成",
+   "score": 91,
+   "what": "编码 Agent 动效设计 Skill，产出电影级发布片并交付源代码",
+   "setup": "Claude Code/Codex 插件接入，门槛中低",
+   "basis": "约24h +1,168，Trending 今日 +1,287"
+  },
+  {
+   "repo": "PycKamil/skyfall",
+   "stars": 1744,
+   "category": "Agent/编程助手",
+   "score": 85,
+   "what": "本地优先 macOS computer-use agent，Gemma 驱动，不上云",
+   "setup": "macOS 本地运行，门槛中低",
+   "basis": "约10h +1,008，P1待确认二次差分已维持；fork 率约 5.8% 偏低待观察"
+  }
+ ],
+ "rea_backtest": {
+  "conclusion": "按日度数据，P2/P1 理论最早在 10-03（累计 540 星），P0 在 10-04（累计 2,962 星）。但候选发现未验证：没有任何证据表明系统能在 10-03 当天实际把它从候选池中捞出来——created 搜索必然漏掉（创建于 2026-04-14），Trending 到 10-07 才第 8 名（累计已 1.7 万星），最早可验证传播信号是 10-04 的 X @_vmlops 首发帖（当天已是 P0 级），HN 主帖 10-10 已是滞后信号。纯日度监测相对小时级快照监测晚约半天到 1 天。",
+  "daily": [
+   {
+    "cum": 414,
+    "date": "10-02",
+    "gain": 11
+   },
+   {
+    "cum": 540,
+    "date": "10-03",
+    "gain": 126
+   },
+   {
+    "cum": 2962,
+    "date": "10-04",
+    "gain": 2422
+   },
+   {
+    "cum": 6107,
+    "date": "10-05",
+    "gain": 3145
+   },
+   {
+    "cum": 10388,
+    "date": "10-06",
+    "gain": 4281
+   },
+   {
+    "cum": 17113,
+    "date": "10-07",
+    "gain": 6725
+   },
+   {
+    "cum": 30493,
+    "date": "10-08",
+    "gain": 13380
+   },
+   {
+    "cum": 53408,
+    "date": "10-09",
+    "gain": 22915
+   },
+   {
+    "cum": 78344,
+    "date": "10-10",
+    "gain": 24936
+   },
+   {
+    "cum": 118211,
+    "date": "10-11",
+    "gain": 39867
+   },
+   {
+    "cum": 172189,
+    "date": "10-12",
+    "gain": 53978
+   }
+  ],
+  "first_trigger": {
+   "p0": "2026-10-04（24h +2,422），小时级 1h≥100/6h≥150 规则在 10-04 白天发酵后数小时内即可触发，日度确认比真实小时级晚约 6–12 小时。",
+   "p1": "日度代理下与 P2 同日 10-03；真实小时级下很可能要到 10-04 白天（6h 新增随 @_vmlops 帖冲上 ≥50）才触发，比日度代理晚约 12–24 小时。",
+   "p2": "2026-10-03（24h +126，前 24h 11，11.45 倍），累计 540 星；真实小时级下 P2 很可能在 10-03 下午触发，比日度确认早约 6–12 小时。"
+  },
+  "source": "官方 Star History API（全量求和 434,921，与当前星数一致）+ 仓库详情 API + 公开搜索。换算：week 均为周日 00:00 UTC，days[0]=周日；UTC 日后 8 小时属北京时间次日，日度桶有约 ±1/3 天时区不确定性。",
+  "title": "REA 回测：2026-09-25 至 2026-10-12",
+  "trigger": "10-03 无明确公开引爆点，只有 3.2.0/3.2.1 发布（此前沉寂近 2 个月）；10-04 X @_vmlops 首发帖（315,000 浏览）；10-07/08 Replit CEO 帖 + Matthew Berman“Software is done”（2.8M 浏览）第二波放大。",
+  "warning": "2026-08-13 单日 +117 星后次日即衰减至 +8 星：单日峰值不等于趋势，需连续两日确认；P1 误报多来自单日峰值。"
+ },
+ "levels_today": {
+  "p0_new": "本版新增P0 0 个（mitnc P0已确认续观约24h +1,528、freefall P0续观约24h +1,428，均未达单日 +10,000 重报线）。",
+  "p1_confirmed_new": "本版新增P1已确认 0 个（昨日至今已确认报警：AF73 NOCA、reverse-api-engineer，均已发雷达专聊）。P1已确认共 80 个。",
+  "p1_pending": "P1待确认 17 个（AF76 口径）：skyfall 二次差分已维持（约10h +1,008，fork 率约 5.8% 偏低），待 velocity 轮确认报警；blood 约4h +594、ossradar repo of the day 今日 +3.6k，但 fork 率约 3.0% 异常低且非 AI 主线，不确认；transitions.dev pace 回落 C档 500 线下；其余 linker、apksim、clipy（fork 率约 96.9% 异常未解除）、shift、k-graph-saas、divemakeup、lowb、AI-IAM、phonebox、sleepytoken、icode-dive、tear（fork 率约 3.2% 刷星嫌疑未解除）、universal-brain、ffmpeg-skill 均在线下不确认。P2 保持 25 个。"
+ },
+ "channel_health": {
+  "trending": "本版（2026-12-23 22:00 UTC 抓取）：NOCA 第 1、GNM 第 2、deepseek-ai/3FS 第 3、reverse-api-engineer 第 4、google/skills 第 5、Vibe-Trading 第 6、garak 第 7、harness2 第 8、alibaba/open-code-review 第 9、OpenHack 第 10（今日 +821）、MengTo/Skills 第 11、jcode 第 12、bootstrap 第 13（非 AI 主线）、ui-ux-pro-max-skill 第 14、anarlog 第 15、pi 第 16、transitions.dev 第 17、vite 第 18、cinetic 第 19（今日 +1,287）、Deep-Live-Cam 第 20。",
+  "ossradar": "2026-12-23 17:27 UTC 版（与 AF76 同版，未刷新）：blood repo of the day 今日 +3.6k、orca +2.9k、freefall +1.6k、cinetic +1.2k、tailremote +1.2k、rea +1.1k、popost +1k、zword +953、sculta +797、bob +407；BaaRai/ARTEX 今日 +1k（FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐）。"
+ },
+ "method": {
+  "thresholds_v1_revised": [],
+  "note": "本版快照窗口约24小时（2026-12-23 约06:00 → 2026-12-24 约06:00 CST，skyfall/blood/transitions.dev 等基线为 AF75/AF76 并已标注）；GitHub 连接器直核 46 仓 + 新仓分片 1 次（created>2026-12-17 stars:20..5000，total 2,261，头部 open-ui/bob/pretrain-index/skyfall/opentick 已知，3uFPSync 非 AI 主线排除，ChipCell/robotic/phonelink 只记线索，artex-arsenal-kit 为 ARTEX 生态仓只记线索不推荐）+ 复活分片 1 次（total 13,241，头部均为常规老仓、无新面孔）+ org:deepseek-ai 1 次（total 47，3FS 在 Trending 第 3 位，无新仓发布关注点，下轮轮换 org:openai）；Trending 2026-12-23 22:00 UTC 抓取；ossradar 2026-12-23 17:27 UTC 版；池子状态（本版后）：热池 24 个、温池 76 个、冷池 0 个，共 100 个；新入池 0 个，降级 0 个，移出 0 个（池满，入池排队）；ACE-Music 星数约24h -376（7,641→7,265），疑平台清理，移出 TOP10 续观。"
+ },
+ "archive_note": "本版快照窗口约24小时（2026-12-23 约06:00 → 2026-12-24 约06:00 CST）；连接器直核 46 仓 + 新仓/复活/org 三路分片；池子热 24、温 76、冷 0，共 100；新入池 0、降级 0、移出 0。",
+ "scores_note": "评分是主观判断，不是真实市场统计数字；星数只代表关注度，不代表可用性与收入。“上手”只写一句话部署门槛。",
+ "spam_note": "反刷星：clipy fork 率约 96.9% 异常未解除，观察不确认；blood fork 率约 3.0%、skyfall 约 5.8%、transitions.dev 约 4.7% 偏低，待观察；tear 约 3.2% 刷星嫌疑未解除，不进 TOP 榜；新仓分片头部 3uFPSync 非 AI 主线排除，artex-arsenal-kit 为 ARTEX 生态仓只记线索不推荐；open-ui 约 10.8%、OpenHack 约 14.8%、NOCA 约 8.3% 健康；rattle/mitnc 为官方/许可证仓不推荐；ACE-Music 星数约24h -376 疑平台清理。"
+}
