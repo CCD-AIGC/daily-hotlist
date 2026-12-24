@@ -6,7 +6,87 @@
 <description>每天 08:30 的 AI 商业情报 TOP7 与机会。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 22 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>Palo Alto Networks 拟收购 Terra Security：成立两年、累计融资 3800 万美元的 AI…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</link>
+<guid isPermaLink="false">ai-intel-20261224-00</guid>
+<pubDate>Wed, 23 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>继昨日 Fortra 收购 Shinobi 后，AI 渗透测试连续被平台买入：买家要的是持续攻击验证加修复闭环并入安全运营平台，独立单点工具的窗口在收窄。</description>
+</item>
+<item>
+<title>Cohere 与 Aleph Alpha 完成合并：主权 AI 成为可销售的部署形态：Cohere 12 月 23 日宣…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</link>
+<guid isPermaLink="false">ai-intel-20261224-01</guid>
+<pubDate>Wed, 23 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>模型能力之外，数据主权与部署形态被单独定价：政府与监管行业客户愿意为可控部署付费，这是通用 API 厂商难以复制的销售理由。</description>
+</item>
+<item>
+<title>英伟达 2026 年对外投资至少 700 亿美元：芯片商同时是 AI 行业的融资引擎：CNBC 12 月 23 日统计，…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</link>
+<guid isPermaLink="false">ai-intel-20261224-02</guid>
+<pubDate>Wed, 23 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>供应商投资客户、客户再买供应商芯片的循环已经规模化：融资可得性与算力供给绑定，创业公司选芯片生态等于选融资生态。</description>
+</item>
+<item>
+<title>中国移动第二批 AI 超节点集采约 266.56 亿元：52,160 张加速卡全归华为昇腾生态伙伴：TechNode 1…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</link>
+<guid isPermaLink="false">ai-intel-20261224-03</guid>
+<pubDate>Wed, 23 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>运营商把算力采购标准化：同一芯片架构加多家整机厂比价分产能，模型适配一次全生态可用。国产算力的商业模式从卖卡变成卖可交付的集群与服务。</description>
+</item>
+<item>
+<title>Mistral 推出 Vibe Max 每月 74.99 美元：重度用户档位按用量线性定价：Mistral AI 12 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</link>
+<guid isPermaLink="false">ai-intel-20261224-04</guid>
+<pubDate>Wed, 23 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>编码 Agent 的订阅分层继续细化：5 倍价格换 5 倍用量、不打折，说明重度用户需求真实且价格敏感度低；75 美元档位卡在 100 至 200 美元竞品档之下。</description>
+</item>
+<item>
+<title>Crunchbase 年终数据：2026 年 AI 拿走全球风投多数，前沿实验室融资 3250 亿美元：Crunchba…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</link>
+<guid isPermaLink="false">ai-intel-20261224-05</guid>
+<pubDate>Wed, 23 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>资本极端集中意味着应用层融资要靠收入证据而非叙事；同时巨头实验室的生态支出（API、合作、收购）成为应用公司最现实的收入来源。</description>
+</item>
+<item>
+<title>Claude Opus 5.6 与 Sonnet 5.6 维持原价：旗舰 API 每百万 token 输入 4 美元、输…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</link>
+<guid isPermaLink="false">ai-intel-20261224-06</guid>
+<pubDate>Wed, 23 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>旗舰模型同价升级成为常态，应用层的成本结构可预测性提高；竞争从单价转向用量额度、速度档与缓存定价，成本治理本身成为可售服务。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 79分] 做企业 Agent 动作成本审计：在平台按动作计费前先算清账单</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261224-00</guid>
+<pubDate>Wed, 23 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>企业不知道自己的 Agent 每月触发多少次高级动作，一次普通更新若触发自动化流程就按 10 倍计价，预算无法预估。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 76分] 做强监管行业的私有部署 AI 落地服务：合规部署分层打包卖</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261224-01</guid>
+<pubDate>Wed, 23 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>金融、政务、医疗机构想用 AI 又不能把数据送出内网，通用 API 方案过不了合规审查，内部团队缺部署与审计经验。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 74分] 做团队 AI 用量分层与成本治理：把订阅档位与 API 账单一起管</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261224-02</guid>
+<pubDate>Wed, 23 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>团队同时买多个 AI 订阅与 API，重度用户撞限额、轻度用户浪费席位，财务看不清每人每月真实成本。</description>
+</item>
 <item>
 <title>SAP 与 Pigment 进入独家收购谈判：企业规划平台 ARR 破 1 亿美元后被巨头整栈买入：SAP 与法国 Pi…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-23.html</link>
@@ -326,86 +406,6 @@
 <pubDate>Sat, 19 Dec 2026 21:30:00 +0000</pubDate>
 <category>AI商业情报</category>
 <description>现场人员需要专家远程看实物指导，专家排班贵、到场慢。</description>
-</item>
-<item>
-<title>Micron 2027 财年一季度：收入 636.1 亿美元，同比增 366%，2027 年 HBM 已售罄：Micro…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-19.html</link>
-<guid isPermaLink="false">ai-intel-20261219-00</guid>
-<pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>AI 资本开支最硬的利润证据：内存从周期品变成 AI 数据中心的定价权资产，合同价 2027 年 1 月 1 日重置。下游所有推理与云服务的成本底座被上游锁价。</description>
-</item>
-<item>
-<title>Sharon AI 4 亿美元 GPU 抵押债务：固定利率 12.67%，悉尼 8000 张 B300 已部署：Shar…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-19.html</link>
-<guid isPermaLink="false">ai-intel-20261219-01</guid>
-<pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>neocloud 的真实资金成本被公开定价：12.67% 利率加月度还本，意味着 GPU 必须立刻有付费利用率，闲置即失血。这是算力生意与软件生意的分界线。</description>
-</item>
-<item>
-<title>LionsBot 8440 万美元 B2 轮：8000 台以上清洁机器人在 40 多国部署：新加坡 LionsBot 1…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-19.html</link>
-<guid isPermaLink="false">ai-intel-20261219-02</guid>
-<pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>具身 AI 里少见的先有装机量再讲人形的顺序：清洁是已付费的刚需工种，装机数据与物业客户关系是扩张到卫生间、酒店等场景的跳板。</description>
-</item>
-<item>
-<title>Savitar 4500 万美元：能源公用事业 AI 操作系统，老客户占收入 90%：Savitar Enterpris…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-19.html</link>
-<guid isPermaLink="false">ai-intel-20261219-03</guid>
-<pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>AI 加现场服务的复合成交样本：软件不单独卖，而是绑巡检人力与可审计记录一起卖，扩容来自同一客户加项目，不是拉新。</description>
-</item>
-<item>
-<title>Wolters Kluwer 最高 3000 万欧元收购法律 AI Zeno：200 多家律所、ARR 预计超 300 …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-19.html</link>
-<guid isPermaLink="false">ai-intel-20261219-04</guid>
-<pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>垂直 AI 的并购定价锚：约 300 万欧元 ARR、200 多家付费律所，卖出最高 10 倍 ARR；买方买的是客户名单、本地法律语料适配与团队，不是模型。</description>
-</item>
-<item>
-<title>Accurx 收购 NHS AI 记录员 TORTUS：50 份信托合同、三分之一全科诊所活跃使用：英国 Accurx …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-19.html</link>
-<guid isPermaLink="false">ai-intel-20261219-05</guid>
-<pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>渠道方反向收购技术方：分发与合规认证比记录模型本身更值钱，医疗 AI 的护城河是进入临床工作流的资格与合同。</description>
-</item>
-<item>
-<title>Truecaller 同意收购电话 Agent hiRobin：下载超 100 万，金额未披露：Truecaller 1…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-19.html</link>
-<guid isPermaLink="false">ai-intel-20261219-06</guid>
-<pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>电话 Agent 从企业外呼转向消费者代打：当企业都在用 AI 打电话，消费者侧需要自己的 Agent 接招，通讯平台用并购补齐这一层。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 82分] 做单一法域的律所 AI 研究与文书工作台：以 200 家付费客户为并购级目标</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-19.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261219-00</guid>
-<pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>中小律所要带出处引用的法规检索、合同审阅与文书初稿，且数据不出境、结果可核查</description>
-</item>
-<item>
-<title>[AI商业情报 机会 79分] 做能源与公用事业现场巡检的可审计记录层：绑现有巡检队伍卖</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-19.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261219-01</guid>
-<pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>巡检现场的照片、表单与缺陷记录要变成可审计、可追责的交付物，人工整理慢且易漏</description>
-</item>
-<item>
-<title>[AI商业情报 机会 76分] 做清洁机器人装机后的运维与效果验收服务：按点位月费</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-19.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261219-02</guid>
-<pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>商场、机场、医院买了清洁机器人后缺运营：排班、耗材、故障响应与清洁效果验收没人管</description>
 </item>
 </channel>
 </rss>

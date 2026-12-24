@@ -1,9 +1,22 @@
 {
-  "generated_at": "2026-12-23T21:28:24+08:00",
+  "generated_at": "2026-12-24T21:28:27+08:00",
   "window_days": 30,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "count": 30,
   "items": [
+    {
+      "id": "ai-intel-daily-20261224",
+      "title": "AI商业情报日报 2026-12-24｜最值得研究（79分）：做企业 Agent 动作成本审计：在平台按动作计费前先算清账单",
+      "summary": "【今日 3 条关键结论】1、安全平台一周内连买两家：Palo Alto 12 月 17 日买 Clutch、12 月 23 日拟收购 Terra Security，条款未披露、约 5.5 亿美元为 Calcalist 报道未确认；AI 渗透测试从单点工具变成平台标配，继昨日 Fortra 收购 Shinobi 后再证一次。 2、主权 AI 从口号变成合并实体：Cohere 与 Aleph Alpha 12 月 23 日完成业务合并，条款未披露，卖点是政府与强监管行业的私有与气隙部署；企业买 AI 时数据主权开始单独计价。 3、钱的集中度再创新高：Crunchbase 年终数据称 2026 年截至 12 月 7 日前沿实验室融资 3250 亿美元，OpenAI 与 Anthropic 占 2280 亿美元（70%）；英伟达 2026 年对外投资至少 700 亿美元（CNBC 统计）。小团队的机会不在拼模型，在平台计费与合规的缝隙里。 【最值得研究的机会（79分）】做企业 Agent 动作成本审计：在平台按动作计费前先算清账单——企业不知道自己的 Agent 每月触发多少次高级动作，一次普通更新若触发自动化流程就按 10 倍计价，预算无法预估。 【赚钱案例】Terra Security：成立两年、累计融资 3800 万美元的 AI 渗透测试公司被 Palo Alto Networks 拟收购（官方公告，价格为媒体报道未确认） 【今日行动】今天验证 Agent 动作成本审计的付费意愿：找 3 位正在用企业 Agent 或 CRM 自动化的运营负责人，问他们是否算过平台按动作计费开启后的月账单、愿不愿意为一份动作分类与优化清单付固定价；2 位愿意就先拿日志做人工版。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html",
+      "link": "https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html",
+      "source_url": "",
+      "category": "AI商业情报日报",
+      "source": "ai-intel-daily",
+      "score": 79,
+      "verdict": null,
+      "published_at": "2026-12-24T05:30:00+08:00",
+      "date": "2026-12-24"
+    },
     {
       "id": "ai-intel-daily-20261223",
       "title": "AI商业情报日报 2026-12-23｜最值得研究（78分）：做中型企业的 AI 规划落地服务：预算滚动预测与经营数据治理打包卖",
@@ -380,19 +393,6 @@
       "verdict": null,
       "published_at": "2026-11-25T08:36:00+08:00",
       "date": "2026-11-25"
-    },
-    {
-      "id": "ai-intel-daily-20261124",
-      "title": "AI商业情报日报 2026-11-24｜最值得研究（74分）：银行合规 Agent 接入：富国条款今日生效，官方 MCP 接入成唯一出路",
-      "summary": "【今日 3 条关键结论】1、黄仁勋复职一日扭转英伟达：股价 +31.48%、收 165.05 美元，单日市值增加约 9520 亿美元、史上最大单日增长，纳指跟涨 6.5%——但董事会调查仍在进行、黄仁勋下周赴参议院作证，市场押的是“老黄回来”，不是“调查结束”。 2、亚马逊 75 亿美元确认拿下 Decart：推理效率层从传闻变成已签约的并购，Trainium 对外销售在即；同一天 Anthropic 推 Claude Ship、OpenAI 与思科开源 Shirudo——Agent 的“写代码—审代码—守内核”三段在同一天商业化。 3、州政府开始当 AI 监管者：弗吉尼亚、俄勒冈首诉 SpaceX/Grok，富国银行新条款今日生效——合规接入（MCP）与安全审计是当前最确定的 Agent 创业方向；Anthropic“缓存税”分析则说明，推理成本结构本身就是模型公司的利润中心。 【最值得研究的机会（74分）】银行合规 Agent 接入：富国条款今日生效，官方 MCP 接入成唯一出路——富国银行新客户协议今日（11 月 24 日）生效，明确“使用任何 AI Agent 的风险自担”；摩根大通、美银、花旗、PNC 已在 10 月下旬至 11 月集中改条款。五大行把第三方 Agent 的操作风险系统性转给用户，但用户对“Agent 帮我处理银行事”的需求没消失 【赚钱案例】Anthropic 的“缓存税”：KV 缓存读取是模型公司的利润中心（新智元 11 月 23 日分析，数字为第三方估算、非官方披露） 【今日行动】今晚花 20 分钟做一件事：在你的主力仓库建一个 .claude/approvals.yml 政策文件，先写一条最保守的规则——只允许 Claude 自动批准文档与测试类改动，把 Claude Ship 开在 observe 模式跑一周；同时把每月 PR 量 × 15–25 美元（单次 Code Review 均价）算出来，超过预算就先不开自动批准，只开 Code Review。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html",
-      "link": "https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html",
-      "source_url": "",
-      "category": "AI商业情报日报",
-      "source": "ai-intel-daily",
-      "score": 74,
-      "verdict": null,
-      "published_at": "2026-11-24T08:35:00+08:00",
-      "date": "2026-11-24"
     }
   ]
 }

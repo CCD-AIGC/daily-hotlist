@@ -6,7 +6,23 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 22 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] Playyy（playyy.ai）— AI 创意画布：一份 brief 生成整套协调的营销视觉（社媒图、产品图、幻灯片、落地页），生成后仍可按图层改字换图，粘贴官网…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-24.html</link>
+<guid isPermaLink="false">indie-20261224-00</guid>
+<pubDate>Wed, 23 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 1 证据实、域名可打开；切口是生成后可编辑+品牌一致性，正对营销团队改稿痛点，模式可复制。付费转化未独立核实，跟进其定价与客户案例。（创始人自述，未独立核实）</description>
+</item>
+<item>
+<title>[新站 观望] RunEvr（runevr.com）— 创意团队协作工作区：Collaborative Boards 汇集视频/图片/3D 等素材，同步观看、语音讨论、AI 会议纪…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-24.html</link>
+<guid isPermaLink="false">indie-20261224-01</guid>
+<pubDate>Wed, 23 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 3 证据实、域名可打开，MCP 入口是差异点；但为 6 月建页的再发布，协作工具留存与付费均未核实。观望其团队采用与商业化。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 观望] Shop Honestly（usehonestly.com）— 免费 Chrome 扩展：在任意电商商品页侧栏聚合 Reddit/TikTok/YouTube/In…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-23.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 4；100% 开源、无账号即装即用，20 个流行开源仓库实测“400 个通过修复仅 172 个（43%）可合入”、Vue 仓库可合入率 23%→49% 的数据具体；注意数据为创始人自述的自家实测，未独立核实。</description>
-</item>
-<item>
-<title>[新站 跟进] Fere AI 2.0（fereai.xyz）— AI 交易 agent：选现成 agent，用 plain English 策略说明 + 完整回测，自动交易美股、…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-01.html</link>
-<guid isPermaLink="false">indie-20261201-00</guid>
-<pubDate>Tue, 01 Dec 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 1；现成 agent + 完整回测 + Coinbase 托管钱包，模式清晰可直接小额试；注意 1.0 自 2026-04-30 已上线，本次为 2.0 上线，非全新首发；真金白银交易有风险，创始人自己也建议先小额观察几周。分类备注：12 行业无金融 / 投资类，最接近为电商与消费（面向散户的消费级投资产品）。</description>
-</item>
-<item>
-<title>[新站 跟进] Episode（useepisode.com）— 给营销人的 AI 建站平台：把 URL、Figma、Claude Design 或提示词变成品牌落地页 + 配套广…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-01.html</link>
-<guid isPermaLink="false">indie-20261201-01</guid>
-<pubDate>Tue, 01 Dec 2026 04:10:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 2；从 brief 到上线 + 测试的全链路是营销人的真痛点，免费计划可直接试；注意 PH 上线于 2026-11-23，近 7 天内，仍算新站；付费价未公开，实际转化提升待实测。</description>
 </item>
 </channel>
 </rss>

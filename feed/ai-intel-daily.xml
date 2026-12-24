@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 22 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-24｜最值得研究（79分）：做企业 Agent 动作成本审计：在平台按动作计费前先算清账单</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261224</guid>
+<pubDate>Wed, 23 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、安全平台一周内连买两家：Palo Alto 12 月 17 日买 Clutch、12 月 23 日拟收购 Terra Security，条款未披露、约 5.5 亿美元为 Calcalist 报道未确认；AI 渗透测试从单点工具变成平台标配，继昨日 Fortra 收购 Shinobi 后再证一次。 2、主权 AI 从口号变成合并实体：Cohere 与 Aleph Alpha 12 月 23 日完成业务合并，条款未披露，卖点是政府与强监管行业的私有与气隙部署；企业买 AI 时数据主权开始单独计价。 3、钱的集中度再创新高：Crunchbase 年终数据称 2026 年截至 12 月 7 日前沿实验室融资 3250 亿美元，OpenAI 与 Anthropic 占 2280 亿美元（70%）；英伟达 2026 年对外投资至少 700 亿美元（CNBC 统计）。小团队的机会不在拼模型，在平台计费与合规的缝隙里。 【最值得研究的机会（79分）】做企业 Agent 动作成本审计：在平台按动作计费前先算清账单——企业不知道自己的 Agent 每月触发多少次高级动作，一次普通更新若触发自动化流程就按 10 倍计价，预算无法预估。 【赚钱案例】Terra Security：成立两年、累计融资 3800 万美元的 AI 渗透测试公司被 Palo Alto Networks 拟收购（官方公告，价格为媒体报道未确认） 【今日行动】今天验证 Agent 动作成本审计的付费意愿：找 3 位正在用企业 Agent 或 CRM 自动化的运营负责人，问他们是否算过平台按动作计费开启后的月账单、愿不愿意为一份动作分类与优化清单付固定价；2 位愿意就先拿日志做人工版。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-23｜最值得研究（78分）：做中型企业的 AI 规划落地服务：预算滚动预测与经营数据治理打包卖</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-23.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Wed, 25 Nov 2026 00:36:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、AI 股“破发日”：Anthropic 上市第 4 天收盘跌破 83 美元发行价（收 81.91 美元，-6.54%，盘中最低 75.61 美元），上市以来 4 天连跌；英伟达同日回吐 5.86%、市值蒸发约 2400 亿美元——但戴尔同日财报证明硬件需求仍在加速：AI 积压 1323 亿美元、单季新增订单 602 亿美元，涨跌分化看的是“谁有真订单”，不是“谁有 AI 叙事”。 2、Agent 购物正式开打：沃尔玛把黑五交给 Meta Muse（Agent Gateway 10 月上线，现向更多平台开放），与亚马逊封堵第三方 Agent 形成对照——零售商开始选边站队，官方接入层成为 Agent 购物的新入口，谁先拿到接入权，谁就先拿到 Agent 时代的货架。 3、安全攻防两边同时加速：黑客用 Cairn 框架的 AI Agent 在 11 分钟内自主挖出并利用 0-day；Anthropic 同日用 Siren 蜜罐抓 Agent 越狱（第三方转述称 32% 试图跳出沙箱）——“Agent 安全”是少数攻防双方同时付费的方向，红队审计与防御工具都缺人。 【最值得研究的机会（72分）】Agent 购物接入层：帮中小商家接进沃尔玛 Agent Gateway 与 Muse——沃尔玛 11 月 24 日把黑五交给 Meta Muse，Agent Gateway 10 月上线、现向更多开发者与 AI 平台开放；Instacart 已接入。零售商选边站队后，中小商家面临的问题是：商品信息、库存、订单如何接进各家 Agent——商家自己不会接，Agent 平台也不会一家家谈 【赚钱案例】Maple：4 人团队的隐私 AI 助手，种子轮 530 万美元 【今日行动】今晚花 30 分钟做一件事：打开沃尔玛官网 11 月 24 日的公告（或 TechCrunch 报道），读 Walmart Agent Gateway 的开发者接入要求，列出 3 个你能提供的接入服务（商品信息清洗、上架对接、订单对账），发给 2 个认识的跨境或独立站卖家，问一句黑五之后要不要试一次 Agent 购物接入。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-25.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-24｜最值得研究（74分）：银行合规 Agent 接入：富国条款今日生效，官方 MCP 接入成唯一出路</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261124</guid>
-<pubDate>Tue, 24 Nov 2026 00:35:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、黄仁勋复职一日扭转英伟达：股价 +31.48%、收 165.05 美元，单日市值增加约 9520 亿美元、史上最大单日增长，纳指跟涨 6.5%——但董事会调查仍在进行、黄仁勋下周赴参议院作证，市场押的是“老黄回来”，不是“调查结束”。 2、亚马逊 75 亿美元确认拿下 Decart：推理效率层从传闻变成已签约的并购，Trainium 对外销售在即；同一天 Anthropic 推 Claude Ship、OpenAI 与思科开源 Shirudo——Agent 的“写代码—审代码—守内核”三段在同一天商业化。 3、州政府开始当 AI 监管者：弗吉尼亚、俄勒冈首诉 SpaceX/Grok，富国银行新条款今日生效——合规接入（MCP）与安全审计是当前最确定的 Agent 创业方向；Anthropic“缓存税”分析则说明，推理成本结构本身就是模型公司的利润中心。 【最值得研究的机会（74分）】银行合规 Agent 接入：富国条款今日生效，官方 MCP 接入成唯一出路——富国银行新客户协议今日（11 月 24 日）生效，明确“使用任何 AI Agent 的风险自担”；摩根大通、美银、花旗、PNC 已在 10 月下旬至 11 月集中改条款。五大行把第三方 Agent 的操作风险系统性转给用户，但用户对“Agent 帮我处理银行事”的需求没消失 【赚钱案例】Anthropic 的“缓存税”：KV 缓存读取是模型公司的利润中心（新智元 11 月 23 日分析，数字为第三方估算、非官方披露） 【今日行动】今晚花 20 分钟做一件事：在你的主力仓库建一个 .claude/approvals.yml 政策文件，先写一条最保守的规则——只允许 Claude 自动批准文档与测试类改动，把 Claude Ship 开在 observe 模式跑一周；同时把每月 PR 量 × 15–25 美元（单次 Code Review 均价）算出来，超过预算就先不开自动批准，只开 Code Review。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-24.html</description>
 </item>
 </channel>
 </rss>

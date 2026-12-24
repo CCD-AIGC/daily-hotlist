@@ -6,7 +6,111 @@
 <description>每天 08:30 的 GitHub 早期爆款雷达 TOP10。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/repo-radar.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 22 Dec 2026 22:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 22:01:00 +0000</lastBuildDate>
+<item>
+<title>[GitHub雷达 93分] NVIDIA/NOCA — NVIDIA 官方 computer-use agent 与 CLI，在隔离目标机上跑桌面/浏览器/终端工作流</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-20261224-00</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>11024★ · P1已确认（AF73 报警）；约24h +2,557（基线核实），Trending 第 1 位；fork 率约 8.3% · 上手：官方仓，隔离机部署，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 92分] 21ar/open-ui — 2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-20261224-01</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>3542★ · P1已确认（AF72 报警）；约24h +962（基线核实）；fork 率约 10.8% 健康；创建 2026-12-21 · 上手：无许可证无安装包，克隆取素材，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 91分] Leonxlnx/cinetic — 编码 Agent 动效设计 Skill：写脚本/动画/卡音乐剪辑，产出电影级产品发布片并交付源代码</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-20261224-02</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>11511★ · P1已确认；约24h +1,168（基线核实），Trending 今日 +1,287（UTC 日口径）；ossradar 今日 +1.2k · 上手：Claude Code/Codex 插件接入，配 Remotion/HyperFrames，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 89分] PopostAI/popost — 贴链接复刻 TikTok/小红书等爆款视频与图文为可编辑工程，Skill 接入 20+ Agent</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-20261224-03</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>9903★ · P1已确认；约24h +1,091（基线核实）；ossradar 今日 +1k · 上手：Skill 接入 Codex/Claude Code 等，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 88分] openhackai/OpenHack — 本地 AI 渗透 harness：源码扫描加 Docker 沙箱渗透，第二 Agent 复现加 PoC 才…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-20261224-04</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>5718★ · P1已确认（AF65）；约24h +837（基线核实），Trending 第 10 位今日 +821；fork 率约 14.8% · 上手：Docker 沙箱 + 模型 key，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 87分] kalil0321/reverse-api-engineer — 把任意网站逆向成类型化 API 客户端，兼容 Claude Code/Codex/C…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-20261224-05</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>8476★ · P1已确认（AF73 报警）；约24h +821（基线核实），Trending 第 4 位；fork 率约 10.0% · 上手：Agent Skill 接入，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 86分] google/GNM — Google 参数化 3D 人头/人体模型生态，身份/表情/姿态解耦，含眼球牙齿舌头</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-20261224-06</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>8932★ · P1已确认（AF61）；约24h +797（基线核实）；Trending 第 2 位 · 上手：Python 生态、Apache 2.0，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 85分] PycKamil/skyfall — 本地优先 macOS computer-use agent，Gemma 驱动</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-20261224-07</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>1744★ · P1待确认（AF76 新立）：12-23 20:00 分片 736→本轮 1,744，约10h +1,008，二次差分维持，待 velocity 轮确认报警；fork 率约 5.8% 偏低待观察；创建 2026-12-19 · 上手：macOS 本地运行，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 84分] sai2fast/zword — 给 AI Agent 的逆向引擎：整二进制反编译，答案带原始字节证据，MCP 一次调用查函数/调用者/交叉引用</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-20261224-08</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>6066★ · P1已确认（AF65）；约24h +916（基线核实）；ossradar 今日 +953；fork 率约 12.4% · 上手：MCP 接入 Agent，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 83分] fastrepl/anarlog — 本地优先 AI 会议笔记，Granola 开源替代：不派机器人进会、设备音频转录、笔记存本地 SQLite、BY…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-20261224-09</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>13782★ · P1已确认（AF60）；约24h +584（基线核实）；Trending 第 15 位 · 上手：macOS 15+，brew install --cask anarlog，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 81分] Bndrwe/bob — agent 用 3D 建模/光照/路径追踪引擎，单文件约1.1 MB；P1已确认，约24h +422</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-new-20261224-02</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>agent 用 3D 建模/光照/路径追踪引擎，单文件约1.1 MB；P1已确认，约24h +422</description>
+</item>
+<item>
+<title>[GitHub雷达 80分] qybaihe/skyphone — 安卓屏推 Skydive 语音操控，单文件 Rust CLI；P1已确认（AF72），约24h +203</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-new-20261224-03</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>安卓屏推 Skydive 语音操控，单文件 Rust CLI；P1已确认（AF72），约24h +203</description>
+</item>
+<item>
+<title>[GitHub雷达 78分] RitOnchain/opentick — 用 Anthropic rattle 写的 TradingView 替代，零依赖单二进制；P1已确认（AF…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-24.html</link>
+<guid isPermaLink="false">repo-radar-new-20261224-04</guid>
+<pubDate>Wed, 23 Dec 2026 22:01:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>用 Anthropic rattle 写的 TradingView 替代，零依赖单二进制；P1已确认（AF65），约24h +102</description>
+</item>
 <item>
 <title>[GitHub雷达 93分] 21ar/open-ui — 2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent …</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-23.html</link>
@@ -302,110 +406,6 @@
 <pubDate>Sun, 20 Dec 2026 22:00:00 +0000</pubDate>
 <category>GitHub早期爆款</category>
 <description>11523★ · P1已确认（AF60）；约20h +481（AF64 02:00 核实）；Trending 第 10 位 · 上手：macOS 15+，brew install --cask anarlog，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 78分] RitOnchain/opentick — 用 rattle 写的 TradingView 替代单文件原生应用；P1待确认单源线索（ossradar …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-21.html</link>
-<guid isPermaLink="false">repo-radar-new-20261221-02</guid>
-<pubDate>Sun, 20 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>用 rattle 写的 TradingView 替代单文件原生应用；P1待确认单源线索（ossradar 今日 +898 估算）</description>
-</item>
-<item>
-<title>[GitHub雷达 65分] anthropics/rattle — 官方组织新仓、无简介无法分类；约24h +5,020；不推荐</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-21.html</link>
-<guid isPermaLink="false">repo-radar-new-20261221-04</guid>
-<pubDate>Sun, 20 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>官方组织新仓、无简介无法分类；约24h +5,020；不推荐</description>
-</item>
-<item>
-<title>[GitHub雷达 94分] walidboulanouar/freefall — OpenAI Skydive 的开源替代：macOS 语音+屏幕 agent，说话它就点，可换任…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-20.html</link>
-<guid isPermaLink="false">repo-radar-20261220-00</guid>
-<pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>33612★ · P0已确认续观；24h +3,289（基线核实），未达单日 +10,000 重报线；ossradar repo of the day 24h +3.1k 佐证；创建 2026-12-15 · 上手：macOS 应用，配模型 API key 即可，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 90分] PopostAI/popost — 贴链接复刻 TikTok/小红书等爆款视频与图文为可编辑工程，Skill 接入 20+ Agent</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-20.html</link>
-<guid isPermaLink="false">repo-radar-20261220-01</guid>
-<pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>6066★ · P1已确认；24h +1,410，增速反超昨日；ossradar 今日 +1.3k 佐证；fork 率约 7.5% 健康 · 上手：Skill 接入 Codex/Claude Code 等，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 89分] Leonxlnx/cinetic — 编码 Agent 动效设计 Skill：写脚本/动画/卡音乐剪辑，产出电影级产品发布片并交付源代码</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-20.html</link>
-<guid isPermaLink="false">repo-radar-20261220-02</guid>
-<pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>5185★ · P1已确认；24h +1,283（基线核实），Trending 第 2 位今日 +1,319；fork 率约 6.4% · 上手：Claude Code/Codex 插件接入，配 Remotion/HyperFrames，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 88分] lymvista/DeskDive — 约17 MB Rust 版 Skydive 开源替代：三平台，支持 DeepSeek/Gemini Live/…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-20.html</link>
-<guid isPermaLink="false">repo-radar-20261220-03</guid>
-<pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>3959★ · P1已确认；24h +746，连续三日高增；fork 率约 10.8% 健康；创建 2026-12-15 · 上手：下载二进制配模型 key，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 86分] wrong-nebula/sculta — 1.2 MB 纯 Rust 3D 建模引擎，供 AI agent 调用：B-rep 建模 + CLI + …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-20.html</link>
-<guid isPermaLink="false">repo-radar-20261220-04</guid>
-<pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>33105★ · P1已确认；24h +871（基线核实）；ossradar 今日 +793 佐证；创建 2026-12-02 · 上手：cargo 安装或下载预编译包，MCP 一键接入，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 85分] ACE-Music/ACE-Music-V1-Flash — 本地文本生成整首歌曲，流式生成快于播放，8GB 显存可跑</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-20.html</link>
-<guid isPermaLink="false">repo-radar-20261220-05</guid>
-<pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>5412★ · P1已确认；24h +789；创建 2026-12-11 · 上手：桌面安装包，约 13GB 磁盘，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 84分] saadkamal/opensky — OpenAI Skydive 的实验性开源替代：macOS/Windows/Linux 语音或文字操控桌面</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-20.html</link>
-<guid isPermaLink="false">repo-radar-20261220-06</guid>
-<pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>6154★ · P1已确认；24h +527；Skydive 替代生态簇；创建 2026-12-14 · 上手：跨平台桌面应用，配模型 key，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 84分] fastrepl/anarlog — 本地优先 AI 会议笔记，Granola 开源替代：不派机器人进会、设备音频转录、笔记存本地 SQLite、BY…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-20.html</link>
-<guid isPermaLink="false">repo-radar-20261220-07</guid>
-<pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>11042★ · P1已确认（AF60 报警）；24h +532 过 C档 500 线；Trending 第 7 位；fork 率约 8.2% 健康 · 上手：macOS 15+，brew install --cask anarlog，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 83分] google-gemini/gemini-skills — Gemini API/SDK 与模型/Agent 交互的 Skills 包（README …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-20.html</link>
-<guid isPermaLink="false">repo-radar-20261220-08</guid>
-<pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>7042★ · P1已确认；24h +503，再过 C档 500 线；Trending 第 13 位；fork 率约 10.1% 健康 · 上手：按 Skills 方式装入 Agent 即可，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 82分] Bndrwe/bob — 为 AI agent 造的 3D 建模/光照/路径追踪引擎，单文件 1.02 MB，自称比 Blender 快至 497 倍</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-20.html</link>
-<guid isPermaLink="false">repo-radar-20261220-09</guid>
-<pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>1088★ · P1待确认（本版新立）：创建 2026-12-18，ossradar 今日 +857（单源线索，本轮直核 1,088，fork 率约 8.7% 健康），待下轮差分二次确认；与 sculta 同为 agent 3D 引擎赛道 · 上手：单文件下载即用，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 65分] anthropics/rattle — 官方组织新仓、无简介无法分类；24h +13,958，AF59 已单日破万重报，fork 率约 6.8%；不推…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-20.html</link>
-<guid isPermaLink="false">repo-radar-new-20261220-02</guid>
-<pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>官方组织新仓、无简介无法分类；24h +13,958，AF59 已单日破万重报，fork 率约 6.8%；不推荐</description>
 </item>
 </channel>
 </rss>

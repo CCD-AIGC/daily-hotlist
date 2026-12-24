@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-23",
-  "fetched_at_cst": "2026-12-23 06:30",
+  "date": "2026-12-24",
+  "fetched_at_cst": "2026-12-24 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 20,
   "items": [
     {
-      "title": "新版金融服务专用 ChatGPT 借助 GPT-6.3 Astra 变得更智能",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "密钥扫描新增 CrowdStrike 和 GoDaddy 检测器",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+      "category": "风险/合规",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "Codex CLI 0.180.0",
+      "url": "https://developers.openai.com/codex/changelog",
+      "category": "开发者工具",
+      "source": "developers.openai.com"
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
       "category": "模型/产品",
       "source": "openai.com"
     },
     {
-      "title": "Secret scanning 新增针对 Confluent 的检测器",
-      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-      "category": "风险/合规",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "如果你的数据分析 Agent 能在请求间隙学习，会怎样？",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "为 AI Agent 带来实时安全监管",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "category": "风险/合规",
-      "source": "deepmind.google"
-    },
-    {
-      "title": "公共监控新增通用模式告警",
-      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "OpenAI 安全案例方法的最新进展",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "category": "风险/合规",
-      "source": "openai.com"
-    },
-    {
-      "title": "GitHub Copilot 现已上线 Claude Opus 5.6 和 Claude Sonnet 5.6",
-      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-      "url": "https://www.aibase.com/news/33045",
-      "category": "风险/合规",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "OpenAI在加拿大开设办公室",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "category": "创业方向",
-      "source": "openai.com"
-    },
-    {
-      "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-      "url": "https://www.aibase.com/news/33049",
-      "category": "创业方向",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "github.com 的邮件通知问题已修复",
-      "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
-      "category": "开发者工具",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
-      "url": "https://www.aibase.com/news/33046",
-      "category": "创业方向",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
-      "url": "https://www.aibase.com/news/33047",
+      "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+      "url": "https://www.aibase.com/news/33071",
       "category": "模型/产品",
       "source": "www.aibase.com"
     },
     {
-      "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-      "url": "https://www.aibase.com/news/33050",
+      "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+      "url": "https://www.aibase.com/news/33070",
+      "category": "模型/产品",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+      "url": "https://www.aibase.com/news/33068",
       "category": "创业方向",
       "source": "www.aibase.com"
     },
     {
-      "title": "Claude 3D Builds — 描述一个物体，就能得到可直接打印的 3D 模型",
-      "url": "https://www.producthunt.com/products/claude",
+      "title": "Anthropic的AI Agent“影子公司”揭示了未来职场能有多离奇",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "category": "创业方向",
+      "source": "the-decoder.com"
+    },
+    {
+      "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+      "url": "https://www.aibase.com/news/33073",
+      "category": "风险/合规",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+      "url": "https://www.aibase.com/news/33069",
+      "category": "模型/产品",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+      "url": "https://www.aibase.com/news/33066",
+      "category": "模型/产品",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "Things MCP — 让你的 AI 助手在 Things 里安排待办事项",
+      "url": "https://www.producthunt.com/products/things",
       "category": "开发者工具",
       "source": "www.producthunt.com"
     },
     {
-      "title": "Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 允许它们为你工作",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-      "category": "模型/产品",
-      "source": "simonwillison.net"
+      "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+      "category": "风险/合规",
+      "source": "www.theatlantic.com"
     },
     {
-      "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-      "url": "https://www.aibase.com/news/33042",
-      "category": "模型/产品",
+      "title": "解读 Anthropic 抛售加密货币",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+      "category": "创业方向",
+      "source": "symbolic.software"
+    },
+    {
+      "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "category": "开发者工具",
+      "source": "www.adriankrebs.ch"
+    },
+    {
+      "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
+      "url": "https://www.aibase.com/news/33067",
+      "category": "创业方向",
       "source": "www.aibase.com"
     },
     {
-      "title": "AI对气候的影响比此前所知的更糟",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "category": "风险/合规",
-      "source": "skepticalscience.com"
-    },
-    {
-      "title": "Tinct AI——同样的广告，更高的转化。Tinct 负责搭建页面。",
-      "url": "https://www.producthunt.com/products/tinct-ai",
-      "category": "创业方向",
+      "title": "Axiom MCP——Agent 原生的机器数据可观测性",
+      "url": "https://www.producthunt.com/products/axiomhq",
+      "category": "开发者工具",
       "source": "www.producthunt.com"
     },
     {
-      "title": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+      "url": "https://github.com/erfanzar/inferrex",
       "category": "开发者工具",
-      "source": "www.garygitton.com"
+      "source": "github.com"
+    },
+    {
+      "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "category": "模型/产品",
+      "source": "www.notebookcheck.net"
+    },
+    {
+      "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "category": "开发者工具",
+      "source": "news.ycombinator.com"
+    },
+    {
+      "title": "Firecracker 对比 GVisor：AI Agent 沙箱",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "category": "开发者工具",
+      "source": "e2b.dev"
     }
   ]
 }
