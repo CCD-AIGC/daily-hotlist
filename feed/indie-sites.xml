@@ -6,7 +6,23 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Wed, 23 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 观望] 21st（21st.dev）— 给编码 Agent 的设计品味库：收藏喜欢的应用/落地页/组件并写明理由，Agent 设计前先读品味、在画布上给方向并按评论出下一版…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-25.html</link>
+<guid isPermaLink="false">indie-20261225-00</guid>
+<pubDate>Thu, 24 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 1 证据实、域名可打开，但不是新站（第 4 次发布、用户数为自述）；新切口是把设计品味喂给编码 Agent，模式可借鉴，付费转化未独立核实，先观望其定价与留存。（创始人自述，未独立核实）</description>
+</item>
+<item>
+<title>[新站 观望] Fastdive（fastdive.velofy.co）— Mac 语音桌面 Agent：常驻小指针听指令、看屏幕后在当前应用里点击打字完成操作，还能在应用上圈画讲…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-25.html</link>
+<guid isPermaLink="false">indie-20261225-01</guid>
+<pubDate>Thu, 24 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜前五证据实、域名可打开；但仅支持 macOS 26 + Apple 芯片且未经 Apple 公证，安装门槛高，变现靠外围电话线服务；先观望公证与付费转化。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 跟进] Playyy（playyy.ai）— AI 创意画布：一份 brief 生成整套协调的营销视觉（社媒图、产品图、幻灯片、落地页），生成后仍可按图层改字换图，粘贴官网…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-24.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 1；“软件工厂 + 责任险”是 agent 编码的新卖点，$199/座起已有明确付费档；注意创始人称“首个无人审批 PR 责任险”为自述，未独立核实，且 $1K 用量为限时试用权益。</description>
-</item>
-<item>
-<title>[新站 跟进] One（withone.ai）— AI agent 的信任层：一次接好应用，agent 经 MCP / CLI 调用 1100+ 平台的 16 万+ 工具，按 ag…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-02.html</link>
-<guid isPermaLink="false">indie-20261202-01</guid>
-<pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 2；“agent 权限管控 + 全程留日志”是 agent 落地的真痛点，免费起步可直接试；注意 16 万+ 工具、1100+ 平台为创始人自述，未独立核实。</description>
-</item>
-<item>
-<title>[新站 跟进] RELAI Agent Eval Loop（relai.ai）— 开源 coding agent 评测循环插件：用团队已合入 PR 建评测，按通过率 / 可合入度 …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-02.html</link>
-<guid isPermaLink="false">indie-20261202-02</guid>
-<pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 4；100% 开源、无账号即装即用，20 个流行开源仓库实测“400 个通过修复仅 172 个（43%）可合入”、Vue 仓库可合入率 23%→49% 的数据具体；注意数据为创始人自述的自家实测，未独立核实。</description>
 </item>
 </channel>
 </rss>

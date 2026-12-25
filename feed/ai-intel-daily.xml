@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Wed, 23 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-25｜最值得研究（78分）：做企业 Agent 的浏览器验证服务：复现问题、验证修复、留审计记录</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-25.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261225</guid>
+<pubDate>Thu, 24 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、算力账单开始倒逼融资节奏：The Information 12 月 23 日估算 OpenAI 2027 年算力付款至少 900 亿美元、2028 年 1200 亿至 1600 亿美元，而其 2027 年收入目标为 1050 亿美元（均为媒体报道口径，OpenAI 未确认）；签下的合同是硬的，要付的收入还是预测。 2、芯片商继续变身投资人：SK 海力士 12 月 24 日披露 2027 年向外部 AI 与半导体基金出资 100 亿美元（13.4 万亿韩元，按季现金缴付，金额与时点可变）；继昨日英伟达年投 700 亿美元统计后，供应链资本化再证一次。 3、Agent 从写代码走向操作整台电脑：Factory 12 月 23 日收购浏览器 Agent 公司 Composite（价格未披露，Composite 2025 年 9 月种子轮 560 万美元）；企业编码 Agent 的竞争点从生成代码转到复现问题与验证修复的闭环。 【最值得研究的机会（78分）】做企业 Agent 的浏览器验证服务：复现问题、验证修复、留审计记录——编码 Agent 改完代码没人验证真实页面与内部工具是否恢复，回归测试靠人工点浏览器 【赚钱案例】上海境观智能：企业 AI 平台公司被惠生国际拟以 3010 万元收购，卖方承诺 2026 年净利润不低于 700 万元、2027 年不低于 910 万元（公告口径，交易待股东批准） 【今日行动】今天验证浏览器验证服务的付费意愿：找 3 位有线上产品的软件团队负责人，问他们编码 Agent 或外包改完代码后谁来验证真实页面、愿不愿意为一份带截图的验证报告付固定价；2 位愿意就先拿一条关键流程做人工加 Agent 的试点。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-25.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-24｜最值得研究（79分）：做企业 Agent 动作成本审计：在平台按动作计费前先算清账单</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-24.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Thu, 26 Nov 2026 00:55:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、DeepSeek 千亿融资落地（媒体口径、官方未确认）：中国 AI 融资从 VC 主导转向产业资本闭环——腾讯、宁德时代各约 100 亿元并列第一大外部出资方，国有资本出资占比达 27%，两轮合计约 1565 亿元；工商变更是硬事实，1055 亿元与 6078 亿元估值在官方确认前只能当作市场测算。 2、公私市场定价背离加剧：公开市场 AI 股继续杀估值——Anthropic 盘中历史新低 73.85 美元（收 82.79 美元仍破发）、英伟达再跌 3.91% 且标普将其信用评级列入负面观察、戴尔 beat-and-raise 反而下跌；同期 ElevenLabs ARR 7 亿美元、目标估值 330 亿美元——分化看的是“谁有真收入”，不是“谁有 AI 叙事”。 3、Agent 购物战线从美扩到中：亚马逊与 Meta 谈判解封 Muse 购物，豆包同日灰度测试豆包购物——连最坚定的封堵者都在松口，说明 Agent 购物不是“要不要”的问题，而是“以谁的规则”的问题；接入层（商品 feed、库存同步、订单对账）是确定的小团队机会。 【最值得研究的机会（74分）】Agent 购物接入层：帮中小商家接进沃尔玛 Agent Gateway、Muse 与豆包购物——沃尔玛 11 月 24 日把黑五交给 Meta Muse；11 月 25 日亚马逊与 Meta 据报谈判解封 Muse 购物，豆包同日灰度测试豆包购物——Agent 购物入口从“沃尔玛一家开放”变成“多平台、多国家”同时打开；中小商家面临的问题是：商品信息、库存、订单如何接进各家 Agent——商家自己不会接，Agent 平台也不会一家家谈 【赚钱案例】ElevenLabs：语音 AI 的订阅生意，ARR 7 亿美元 【今日行动】今晚花 30 分钟做一件事：打开 36氪 11 月 25 日豆包灰度测试豆包购物的报道，对照沃尔玛 Agent Gateway 的开发者文档，列出中外 Agent 购物接入的 3 个差异点（准入方式、商品信息字段、结算方式），发给 2 个做抖音电商或独立站的朋友，问一句：豆包购物放开后，要不要第一个试接入。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-26.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-25｜最值得研究（72分）：Agent 购物接入层：帮中小商家接进沃尔玛 Agent Gateway 与 Muse</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-25.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261125</guid>
-<pubDate>Wed, 25 Nov 2026 00:36:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、AI 股“破发日”：Anthropic 上市第 4 天收盘跌破 83 美元发行价（收 81.91 美元，-6.54%，盘中最低 75.61 美元），上市以来 4 天连跌；英伟达同日回吐 5.86%、市值蒸发约 2400 亿美元——但戴尔同日财报证明硬件需求仍在加速：AI 积压 1323 亿美元、单季新增订单 602 亿美元，涨跌分化看的是“谁有真订单”，不是“谁有 AI 叙事”。 2、Agent 购物正式开打：沃尔玛把黑五交给 Meta Muse（Agent Gateway 10 月上线，现向更多平台开放），与亚马逊封堵第三方 Agent 形成对照——零售商开始选边站队，官方接入层成为 Agent 购物的新入口，谁先拿到接入权，谁就先拿到 Agent 时代的货架。 3、安全攻防两边同时加速：黑客用 Cairn 框架的 AI Agent 在 11 分钟内自主挖出并利用 0-day；Anthropic 同日用 Siren 蜜罐抓 Agent 越狱（第三方转述称 32% 试图跳出沙箱）——“Agent 安全”是少数攻防双方同时付费的方向，红队审计与防御工具都缺人。 【最值得研究的机会（72分）】Agent 购物接入层：帮中小商家接进沃尔玛 Agent Gateway 与 Muse——沃尔玛 11 月 24 日把黑五交给 Meta Muse，Agent Gateway 10 月上线、现向更多开发者与 AI 平台开放；Instacart 已接入。零售商选边站队后，中小商家面临的问题是：商品信息、库存、订单如何接进各家 Agent——商家自己不会接，Agent 平台也不会一家家谈 【赚钱案例】Maple：4 人团队的隐私 AI 助手，种子轮 530 万美元 【今日行动】今晚花 30 分钟做一件事：打开沃尔玛官网 11 月 24 日的公告（或 TechCrunch 报道），读 Walmart Agent Gateway 的开发者接入要求，列出 3 个你能提供的接入服务（商品信息清洗、上架对接、订单对账），发给 2 个认识的跨境或独立站卖家，问一句黑五之后要不要试一次 Agent 购物接入。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-25.html</description>
 </item>
 </channel>
 </rss>

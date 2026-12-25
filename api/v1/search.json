@@ -1,7 +1,217 @@
 {
-  "generated_at": "2026-12-24T21:28:27+08:00",
-  "count": 1512,
+  "generated_at": "2026-12-25T21:28:17+08:00",
+  "count": 1542,
   "items": [
+    {
+      "id": "content-radar-20261225-00",
+      "title": "[内容雷达 88分] 告别 2026 迎接 2027 / Goodbye 2026 Welcome 2027 — 值得低成本试",
+      "summary": "由昨日第 4 升至第 1、全榜最大趋势：35 个账号、主音轨约 844 条新视频/天。跨年窗口只剩一周，国内版（告别 2026）可直接本土化，宜速试。",
+      "category": "AI内容格式",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "content-radar-20261225-01",
+      "title": "[内容雷达 86分] 猫咪剁肉舞 / Cat Chopping Meat Dance — 值得低成本试",
+      "summary": "昨日第 1 今日第 2，仍在峰值：31 个账号、主音轨约 276 条/天。猫+厨房+节奏舞，国内猫视频受众现成；用自家猫照片即可，标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "content-radar-20261225-02",
+      "title": "[内容雷达 84分] Lalala Pipipi 萌音舞 / Lalala Pipipi — 值得低成本试",
+      "summary": "今日新上榜第 7：21 个账号 24 小时合计约 45.4 万播放为全榜最高，主音轨约 4,700 条/天。萌音+简单舞步易本土化；具体动作模板未核实，先看最火一支再复刻。",
+      "category": "AI内容格式",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "content-radar-20261225-03",
+      "title": "[内容雷达 82分] 角落竖笛独奏 / Sitting In The Corner Playing My Recorder — 值得低成本试",
+      "summary": "今日新上榜第 5：23 个账号、主音轨约 1,400 条/天。自嘲式角落独奏反差感强、无需剧情；国内可换唢呐/二胡本土化。",
+      "category": "AI内容格式",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "content-radar-20261225-04",
+      "title": "[内容雷达 80分] 黑帮大佬共舞 / Don Moretti Mafia Boss Dance — 值得低成本试",
+      "summary": "第 6 名、主音轨约 6,900 条/天为全榜最高之一，最火一支约 1,000 万播放。豪华酒店走廊与大佬并肩跳舞，模板已现成；注意肖像与黑帮题材尺度。",
+      "category": "AI内容格式",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "indie-20261225-00",
+      "title": "[新站 观望] 21st（21st.dev）— 给编码 Agent 的设计品味库：收藏喜欢的应用/落地页/组件并写明理由，Agent 设计前先读品味、在画布上给方向并按评论出下一版…",
+      "summary": "日榜第 1 证据实、域名可打开，但不是新站（第 4 次发布、用户数为自述）；新切口是把设计品味喂给编码 Agent，模式可借鉴，付费转化未独立核实，先观望其定价与留存。（创始人自述，未独立核实）",
+      "category": "AI独立站",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "indie-20261225-01",
+      "title": "[新站 观望] Fastdive（fastdive.velofy.co）— Mac 语音桌面 Agent：常驻小指针听指令、看屏幕后在当前应用里点击打字完成操作，还能在应用上圈画讲…",
+      "summary": "日榜前五证据实、域名可打开；但仅支持 macOS 26 + Apple 芯片且未经 Apple 公证，安装门槛高，变现靠外围电话线服务；先观望公证与付费转化。（创始人自述，未独立核实）",
+      "category": "AI独立站",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-20261225-00",
+      "title": "[GitHub雷达 92分] anomalyco/blood — OpenCode 母公司 Anomaly 自举编译系统语言，带给 coding agent 的 skill 文件",
+      "summary": "9538★ · P1已确认（AF77 报警）；约24h +2,474（基线核实 7,064→9,538），ossradar 今日 +2.1k；fork 率约 3.4% 偏低；非 AI 工具主线 · 上手：pre-alpha，尝鲜门槛中高",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-20261225-01",
+      "title": "[GitHub雷达 91分] kalil0321/reverse-api-engineer — 把任意网站逆向成类型化 API 客户端，兼容 Claude Code/Codex/C…",
+      "summary": "9867★ · P1已确认（AF73）；约24h +1,391（基线核实），Trending 第 7 位；fork 率约 9.4% 健康 · 上手：Agent Skill 接入，门槛中低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-20261225-02",
+      "title": "[GitHub雷达 90分] NVIDIA/NOCA — NVIDIA 官方 computer-use agent 与 CLI，在隔离目标机上跑桌面/浏览器/终端工作流",
+      "summary": "12193★ · P1已确认（AF73）；约24h +1,169（基线核实），Trending 第 4 位；fork 率约 8.4% · 上手：官方仓，隔离机部署，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-20261225-03",
+      "title": "[GitHub雷达 89分] PycKamil/skyfall — 本地优先 macOS computer-use agent，Gemma 驱动、动作预览、带 MCP",
+      "summary": "2623★ · P1已确认（AF77 报警）；约24h +879（基线核实）；fork 率约 6.4% 偏低待观察；创建 2026-12-19 · 上手：仅 Apple silicon + macOS，首装约 3.2GB 模型，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-20261225-04",
+      "title": "[GitHub雷达 88分] Leonxlnx/cinetic — 编码 Agent 动效设计 Skill：写脚本/动画/卡音乐剪辑，产出电影级产品发布片并交付源代码",
+      "summary": "12278★ · P1已确认；约24h +767（基线核实） · 上手：Claude Code/Codex 插件接入，配 Remotion/HyperFrames，门槛中低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-20261225-05",
+      "title": "[GitHub雷达 87分] PopostAI/popost — 贴链接复刻 TikTok/小红书等爆款视频与图文为可编辑工程，Skill 接入 20+ Agent",
+      "summary": "10566★ · P1已确认；约24h +663（基线核实）；ossradar 今日 +576 · 上手：Skill 接入 Codex/Claude Code 等，门槛中低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-20261225-06",
+      "title": "[GitHub雷达 86分] 21ar/open-ui — 2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent …",
+      "summary": "4187★ · P1已确认（AF72）；约24h +645（基线核实）；fork 率约 10.2% 健康；创建 2026-12-21 · 上手：无许可证无安装包，克隆取素材，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-20261225-07",
+      "title": "[GitHub雷达 85分] google-gemini/demolab — Gemini 团队官方 Agent Skills 库：deep-research、gemini-fro…",
+      "summary": "9322★ · P1已确认（AF80 报警）；Trending 第 2 位今日 +550（UTC 日口径）；fork 率约 6.3% · 上手：npx skills add 按需装，Apache-2.0，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-20261225-08",
+      "title": "[GitHub雷达 84分] LewisOrton/tailremote — 0.5MB 原生远程桌面宿主，macOS/Windows/Linux、Tailscale 与局域网、浏…",
+      "summary": "16192★ · P1已确认（AF79 报警）；ossradar 今日 +1.1k；fork 率约 8.4% 健康 · 上手：免装查看端，AGPL-3.0，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-20261225-09",
+      "title": "[GitHub雷达 83分] google/GNM — Google 参数化 3D 人头/人体模型生态，身份/表情/姿态解耦，含眼球牙齿舌头",
+      "summary": "9405★ · P1已确认（AF61）；约24h +473（基线核实） · 上手：Python 生态、Apache 2.0，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-new-20261225-02",
+      "title": "[GitHub雷达 82分] Bndrwe/bob — agent 用 3D 建模/光照/渲染引擎，单文件约1.16 MB 零依赖，带 MCP 与 Skill；P1已确认（AF78…",
+      "summary": "agent 用 3D 建模/光照/渲染引擎，单文件约1.16 MB 零依赖，带 MCP 与 Skill；P1已确认（AF78），约24h +359",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-new-20261225-03",
+      "title": "[GitHub雷达 80分] erfanzar/inferrax — Rust+Metal Apple Silicon LLM 推理引擎，主打约 23GiB 跑 95B MoE（未…",
+      "summary": "Rust+Metal Apple Silicon LLM 推理引擎，主打约 23GiB 跑 95B MoE（未经独立复现）；P1已确认（AF79），ossradar 今日 +321",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "repo-radar-new-20261225-04",
+      "title": "[GitHub雷达 79分] qybaihe/skyphone — 安卓屏推 Skydive 语音操控，单文件 Rust CLI；P1已确认（AF72），约24h +114",
+      "summary": "安卓屏推 Skydive 语音操控，单文件 Rust CLI；P1已确认（AF72），约24h +114",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "ai-intel-20261225-00",
+      "title": "OpenAI 2027 年算力账单被估至少 900 亿美元：合同已签，收入未到：The Information 12 月…",
+      "summary": "900 亿美元约为其 2027 年收入目标的 86%：前沿实验室的商业模式本质是先签算力长约、再用收入与融资去填，供应商（Oracle、微软、AWS、CoreWeave 等）的积压订单与 OpenAI 现金流深度绑定。",
+      "category": "AI商业情报",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "ai-intel-20261225-01",
+      "title": "SK 海力士 2027 年向外部 AI 基金出资 100 亿美元：存储巨头把利润再投回生态：SK 海力士 12 月 24…",
+      "summary": "HBM 利润直接变成生态投资弹药：芯片商既卖铲子又买矿，与英伟达的对外投资同一逻辑，创业公司融资时要意识到战略资本背后是供应链绑定。",
+      "category": "AI商业情报",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "ai-intel-20261225-02",
+      "title": "Intel 中国 AI 芯片承诺超 200 万张：英伟达暂停发货留下的空位有人抢：路透 12 月 22 日援引三名知情人…",
+      "summary": "推理芯片的中国市场出现第二供应商窗口：价格低于英伟达同类约 11400 美元报价，但交付要等 2027 年量产，且出口许可与法案走向都是变量。",
+      "category": "AI商业情报",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "ai-intel-20261225-03",
+      "title": "Factory 收购 Composite：企业编码 Agent 补上浏览器操作与验证闭环：Factory 12 月 23…",
+      "summary": "编码 Agent 的付费理由从写代码扩展到复现 bug、验证修复：能操作浏览器与内部工具的 Agent 才能交付完整任务，这也是企业客户续费的依据。",
+      "category": "AI商业情报",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "ai-intel-20261225-04",
+      "title": "Waymo 被拟罚 250 万美元：无人车载未成年人，合规成本显形：加州公共事业委员会（CPUC）工作人员 12 月 2…",
+      "summary": "自动驾驶的商业化成本不只在车辆与算力，年龄验证、账户治理与合规报告都是持续支出；规则不统一的州际市场让同一功能在一地合法、另一地违规。",
+      "category": "AI商业情报",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "ai-intel-20261225-05",
+      "title": "SEC 让 Anthropic 招股书写入超级智能：上市披露的用词也要过监管关：12 月 23 日公开的 SEC 往来函…",
+      "summary": "前沿实验室上市后，风险披露的措辞直接影响监管与投资者关系；政府客户占比高的 AI 公司，用词与官方口径对齐本身就是商业成本。",
+      "category": "AI商业情报",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "ai-intel-20261225-06",
+      "title": "惠生国际拟 3010 万元收购上海境观智能：卖方承诺两年净利润 700 万与 910 万元：惠生国际 12 月 24 日…",
+      "summary": "小体量 AI 公司被上市公司收购时，价格锚是利润承诺而非收入故事：3010 万元对应 700 万元年利润承诺，约 4.3 倍承诺利润，卖方用现金补足条款为业绩背书。",
+      "category": "AI商业情报",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "ai-intel-opp-20261225-00",
+      "title": "[AI商业情报 机会 78分] 做企业 Agent 的浏览器验证服务：复现问题、验证修复、留审计记录",
+      "summary": "编码 Agent 改完代码没人验证真实页面与内部工具是否恢复，回归测试靠人工点浏览器",
+      "category": "AI商业情报",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "ai-intel-opp-20261225-01",
+      "title": "[AI商业情报 机会 75分] 做 AI 算力与订阅承诺审计：帮企业算清长约与用量账单",
+      "summary": "企业同时买订阅席位、API 额度与云算力承诺，没人算总账，续约时才发现浪费或超支",
+      "category": "AI商业情报",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "ai-intel-opp-20261225-02",
+      "title": "[AI商业情报 机会 71分] 做面向未成年人的 AI 产品合规包：年龄验证与监护人同意流程",
+      "summary": "AI 陪伴、教育、游戏产品要区分未成年人、拿监护人同意、留合规记录，各家重复造轮子",
+      "category": "AI商业情报",
+      "date": "2026-12-25"
+    },
     {
       "id": "content-radar-20261224-00",
       "title": "[内容雷达 87分] 猫咪剁肉舞 / Cat Chopping Meat Dance — 值得低成本试",
