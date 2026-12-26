@@ -1,0 +1,742 @@
+{
+  "date": "2026-12-27",
+  "fetched_at_cst": "2026-12-27 07:10",
+  "week_window": "2026-12-21 至 2026-12-27",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "coverage": "本周报基于 2026-12-21 至 2026-12-27 的 7 期日报（均为 05:30 早版），7 天齐全、无缺期。日报证据含近 7 天窗口内事件，均已在日报中标注实际日期；圣诞假期新闻量低，12-25 至 12-27 版含 12-21 至 12-25 日重要事件。GitHub 星数以 12-20 日报公开 API 实测值为基线、12-27 日报实测值为终值，12-27 因 API 限流未复测的仓库沿用 12-26 数并已注明；本周新纳入者以首次出现日为基线。机会评分为主观判断，不是市场统计；公司口径与媒体转述数字均已标注，未经独立验证者写明未核实。",
+  "daily_editions": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "conclusions": [
+    "本周最值钱的资产形态是计划与报价工作流：SAP 12-22 与 ARR 破 1 亿美元（公司口径）的 Pigment 进入独家收购谈判，约 30 亿美元价格为媒体引述未确认；日本 H2 同周以建筑报价 AI 完成 23 亿日元 A 轮。通用版被巨头整栈买、垂直版被资本追，小团队的切口在单一行业的报价单整条链，本周该方向 80 分。",
+    "钱继续流向确定性卡位与已验证收入：Pocket 60 多万台记录仪、年化收入跑道 2 亿美元（公司口径）为本周最高分机会（81 分，线下对话采集加跟进闭环）；micro1 以 1 亿美元以上收购 OpenHands 并用 100 美元额度收购 Agent 轨迹数据；Crunchbase 统计 2026 年已披露价格收购超 3200 亿美元、同比增 40.5%，但被收购公司数 2509 家少于 2025 年全年 2631 家——钱集中、面不宽。",
+    "准入与合规成为 Agent 的新瓶颈：Pickle 月活破 100 万（公司口径）被平台限制、Meta AI 眼镜在荷兰被法院禁售、Cline 付费层收购后停服、Desert Ant 付费客户为零。没有平台放行与付费闭环，增长与融资都不作数；主权私有部署（80 分）与 Agent 准入、动作成本审计（79 分）因此升温。"
+  ],
+  "trends_accelerating": [
+    {
+      "theme": "计划与报价工作流：通用版被巨头买、垂直版被资本追",
+      "evidence": "SAP 12-22 与 Pigment 进入独家收购谈判（Pigment ARR 破 1 亿美元为公司口径，约 30 亿美元价格为媒体引述未确认）；日本 H2 12-25 以建筑报价 AI 完成 23 亿日元 A 轮（公司公告口径，ARR 十倍为公司自报未审计）。",
+      "source": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+    },
+    {
+      "theme": "线下上下文采集：硬件入口加软件订阅",
+      "evidence": "Pocket 12-17 披露卖出 60 多万台 AI 记录仪、年化收入跑道 2 亿美元、软件占 30% 至 40%（均为公司口径，退货率与订阅留存未核实）。",
+      "source": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+    },
+    {
+      "theme": "Agent 数据与轨迹成为明码标价的采购品",
+      "evidence": "micro1 12-21 拟以 1 亿美元以上收购 OpenHands，并以 100 美元额度向开发者收购 Agent 交互数据（公司公告与媒体报道，参与率与数据单价未披露）。",
+      "source": "https://www.micro1.ai/blog/micro1-acquires-openhands"
+    },
+    {
+      "theme": "主权与私有部署：从口号变成合并实体与可售资产",
+      "evidence": "Cohere 与 Aleph Alpha 12-23 完成业务合并（条款未披露）；Open Innovation AI 被报道探索以约 30 亿美元估值出售少数股权（FT 12-23，早期阶段、未确认）；以色列与 Nebius 签 6 年约 7.8 亿美元算力使用协议（路透社口径）。",
+      "source": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/"
+    },
+    {
+      "theme": "AI 安全与渗透测试被平台收编",
+      "evidence": "Fortra 12-22 收购 Shinobi、Palo Alto Networks 12-23 拟收购 Terra Security（条款未披露，约 5.5 亿美元为 Calcalist 报道未确认）、Arctic Wolf 12-21 拟收购 RAD Security（金额未披露）——一周三起。",
+      "source": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
+    },
+    {
+      "theme": "垂直 B2B 交易协调：询价与货运的中间层被 Agent 吃掉",
+      "evidence": "enmacc 获 7500 万欧元 C 轮、740 多家公司用 Agent 询价交易能源（公司公告口径，收入未核实）；Freight Company 2000 万美元种子轮后开始跑单，承运商按成交付费（费率与单量未披露）。",
+      "source": "https://sixthstreet.com/newsroom/enmacc-announces-eur75-million-strategic-series-c-investment-led-by-sixth-street"
+    }
+  ],
+  "trends_decelerating": [
+    {
+      "theme": "通用个人 Agent 的平台准入风险",
+      "evidence": "Pickle 韩国月活破 100 万（公司口径未独立核实）同时被 Naver 与 Coupang 限制；没有平台放行，增长越快封锁越快。收入与付费用户未披露。",
+      "source": "https://en.sedaily.com/business/2026/12/22/ai-assistant-startup-pickle-raises-73-million"
+    },
+    {
+      "theme": "独立编码 Agent 付费层被收购后关停",
+      "evidence": "Replit 收购 Cline 后，付费积分与 ClinePass 2027-01-15 停服（Cline 过渡文档口径）；开源扩展保留、付费层清零。",
+      "source": "https://siliconpost.tech/articles/replit-acquires-cline-what-changes/"
+    },
+    {
+      "theme": "端侧小模型：定价结构先行、付费客户为零",
+      "evidence": "Desert Ant Labs 2100 万欧元种子轮，免费线 10 万月活设备，付费客户为零（公司口径）。",
+      "source": "https://dealroom.co/news/183641-desert-ant-labs-raises-21m-seed-to-run-ai-on-your-phone/"
+    },
+    {
+      "theme": "AI 硬件隐私合规第一次以禁售定价",
+      "evidence": "阿姆斯特丹法院 12-24 禁 Meta AI 眼镜在荷兰销售并禁止无合法依据处理录音录像训练，罚金 10 万欧元/天起算（法院裁定报道口径，上诉结果未核实）。",
+      "source": "https://www.notebookcheck.net/Netherlands-bans-sales-of-Ray-Ban-Meta-glasses-What-it-means.1488339.0.html"
+    },
+    {
+      "theme": "无用户披露的订阅融资不作付费证明",
+      "evidence": "Sterling 3000 万美元种子轮、30 美元/月研究订阅，用户数、收入、留存均未披露，官网仍显示候补名单（投资方与媒体口径）。",
+      "source": "https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors/"
+    }
+  ],
+  "cost_trend": {
+    "verdict": "模型侧继续降价与开源，算力与订阅账单侧继续涨价分层：便宜的是 token，贵的是已签的算力长约与重度用量档位。",
+    "evidence": [
+      "蚂蚁 Ling-3.3-flash 12-25 MIT 开源，API 输入 2.2 元/百万 token（模型卡与官方价目表口径，API 全面开放时间未核实）。",
+      "Claude Opus 5.6 维持原价：输入 4 美元、输出 20 美元/百万 token（官方定价口径，12-21 日报）。",
+      "Mistral Vibe Max 12-23 推出每月 74.99 美元重度档（官方定价页口径，用量上限数字未公布）；Anthropic 假期用量半价计数至 2027-01-03（官方页口径）。",
+      "Cloudflare 86 亿美元七年协议中 79 亿美元买 CPU（公司公告口径）；The Information 估算 OpenAI 2027 年算力付款至少 900 亿美元（媒体估算，OpenAI 未确认）。"
+    ]
+  },
+  "competition": [
+    {
+      "company": "SAP / Pigment",
+      "action": "12-22 进入独家收购谈判，预期 2027 年上半年交割；条款未披露，约 30 亿美元为媒体引述未确认",
+      "impact": "企业规划层成为 ERP 巨头的必争之地，独立规划工具的退出价被已验证 ARR 决定",
+      "source_url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+    },
+    {
+      "company": "micro1 / OpenHands",
+      "action": "12-21 拟以 1 亿美元以上收购开源编码 Agent，并以 100 美元额度收购开发者交互数据",
+      "impact": "开源入口价值从分发延伸到轨迹供给，数据采集与脱敏成为可售服务",
+      "source_url": "https://www.micro1.ai/blog/micro1-acquires-openhands"
+    },
+    {
+      "company": "Amazon / Instinct",
+      "action": "12-21 向第三方 Agent 开放数亿件商品目录，发现归 Agent、结账留给 Amazon，付费推广可进推荐",
+      "impact": "平台开放发现、守住交易；商家新增 Agent 货架可读性与广告位成本",
+      "source_url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+    },
+    {
+      "company": "Palo Alto Networks / Terra、Fortra / Shinobi、Arctic Wolf / RAD",
+      "action": "一周三起 AI 安全收购：渗透测试与员工 AI 使用治理并入安全平台，金额均未披露或为媒体报道未确认",
+      "impact": "AI 安全单点工具的退出路径是被平台收编，独立订阅须靠持续复测节奏收费",
+      "source_url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
+    },
+    {
+      "company": "Cohere / Aleph Alpha",
+      "action": "12-23 完成业务合并，以 Cohere 品牌主打政府与强监管行业私有与气隙部署，条款未披露",
+      "impact": "数据主权开始单独计价，私有部署实施与运维成为可销售的最后一公里",
+      "source_url": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/"
+    },
+    {
+      "company": "Replit / Cline",
+      "action": "收购后关停 Cline 付费积分与 ClinePass，2027-01-15 停服，开源扩展保留",
+      "impact": "独立编码 Agent 付费层可被收购清零；迁移与密钥网关出现限时窗口",
+      "source_url": "https://siliconpost.tech/articles/replit-acquires-cline-what-changes/"
+    },
+    {
+      "company": "Factory / Composite",
+      "action": "12-23 收购浏览器 Agent 公司 Composite，价格未披露",
+      "impact": "企业编码 Agent 竞争点从生成代码转到复现问题与验证修复闭环",
+      "source_url": "https://factory.com/news/composite"
+    },
+    {
+      "company": "英伟达与 SK 海力士",
+      "action": "英伟达 2026 年对外投资至少 700 亿美元（CNBC 统计，非审计口径）；SK 海力士披露 2027 年向外部 AI 基金出资 100 亿美元（承诺上限口径）",
+      "impact": "芯片商同时是行业融资引擎，供应链资本化继续，算力承诺审计需求上升",
+      "source_url": "https://www.thehindubusinessline.com/info-tech/south-koreas-sk-hynix-to-invest-10-billion-in-ai-semiconductors/article71851311.ece"
+    }
+  ],
+  "github_weekly": {
+    "hot": [
+      {
+        "project": "stablyai/orca",
+        "repo_url": "https://github.com/stablyai/orca",
+        "change_2d": "12-20 196,527 → 12-26 213,241（12-27 API 限流沿用昨日数），六日 +16,714，本周绝对增量最大",
+        "solves": "Agent IDE 内的 bot 舰队：用自己的订阅跑多 bot 并行",
+        "verdict": "一份订阅多 bot 并行的算力复用需求继续放量，编码 Agent 入口之争主战场"
+      },
+      {
+        "project": "walidboulanouar/freefall",
+        "repo_url": "https://github.com/walidboulanouar/freefall",
+        "change_2d": "12-20 33,579 → 12-27 44,409，七日 +10,830",
+        "solves": "语音加屏幕的 macOS Agent：说话即可点击操作，兼容多模型（仓库描述口径）",
+        "verdict": "电脑操作 Agent 开源替代继续高增，但用户留存与付费意愿仍无证据"
+      },
+      {
+        "project": "pingdotgg/t3code",
+        "repo_url": "https://github.com/pingdotgg/t3code",
+        "change_2d": "12-20 105,714 → 12-27 113,250，七日 +7,536",
+        "solves": "从任何电脑或手机控制 Claude Code、Codex 等 Agent 的工具（仓库描述口径）",
+        "verdict": "Agent 远程控制台需求稳固，个人与小团队订阅制工具候选"
+      },
+      {
+        "project": "wrong-nebula/sculta",
+        "repo_url": "https://github.com/wrong-nebula/sculta",
+        "change_2d": "12-20 33,096 → 12-27 39,458，七日 +6,362",
+        "solves": "纯 Rust 无头 3D 引擎：Agent 用 CLI/WASM/MCP 生成 3D 模型（README 口径）",
+        "verdict": "Agent 原生工具（为 Agent 而非人设计的接口）连续高增"
+      },
+      {
+        "project": "BaaRai/ARTEX",
+        "repo_url": "https://github.com/BaaRai/ARTEX",
+        "change_2d": "12-20 46,776 → 12-26 52,702（12-27 API 限流沿用昨日数），六日 +5,926",
+        "solves": "FBI FLASH-20261113-001 已确认其被用于真实入侵（11 月初 1600+ 公开暴露控制台），Talos 与 F5 确认犯罪组织和 APT 在用；原作者 Autumn-27 于 2026-10-08 停更、转闭源，BaaRai/ARTEX 是同日出现的英文翻译版、非 GitHub fork。只作安全新闻记录，不评分、不推荐。",
+        "verdict": "FBI FLASH-20261113-001 已确认其被用于真实入侵，Talos 与 F5 确认犯罪组织和 APT 在用；原作者 Autumn-27 于 2026-10-08 停更转闭源，本仓库为同日出现的英文翻译版、非 GitHub fork。不给评分、不作推荐，仅作安全新闻记录。"
+      }
+    ],
+    "monitored": [
+      {
+        "project": "morluto/rea",
+        "repo_url": "https://github.com/morluto/rea",
+        "change_2d": "12-20 504,741 → 12-26 510,764（12-27 沿用昨日数，+6,023）"
+      },
+      {
+        "project": "mattpocock/skills",
+        "repo_url": "https://github.com/mattpocock/skills",
+        "change_2d": "12-20 352,962 → 12-26 357,456（12-27 沿用昨日数，+4,494）"
+      },
+      {
+        "project": "jesdga95/basalt",
+        "repo_url": "https://github.com/jesdga95/basalt",
+        "change_2d": "12-20 8,603 → 12-26 9,992（12-27 沿用昨日数，+1,389）"
+      },
+      {
+        "project": "earendil-works/pi",
+        "repo_url": "https://github.com/earendil-works/pi",
+        "change_2d": "12-22 128,058（本周首次记录）→ 12-26 129,668（+1,610）"
+      },
+      {
+        "project": "OpenHands/OpenHands",
+        "repo_url": "https://github.com/OpenHands/OpenHands",
+        "change_2d": "12-22 96,033（本周首次记录）→ 12-26 96,378（+345）"
+      }
+    ],
+    "note": "星数以日报 GitHub 公开 API 实测为准：基线 12-20 日报实测值，终值 12-27 日报实测值（约 05:30）；12-27 因 API 限流仅 freefall、t3code、sculta 三仓复测成功，其余沿用 12-26 数并已注明。pi 与 OpenHands 本周首次记录，以 12-22 为基线。storytold/craft-anything 与 HKUDS/Game-Anything 本周后半未再记录，未核实，不外推。ARTEX 每次出现均加 FBI 定性与作者停更标注，不给评分、不作推荐。星增只代表关注度，不代表收入。",
+    "releases": [
+      "earendil-works/pi 与 OpenHands/OpenHands 本周新纳入日报跟踪（12-22 起记录）；Earendil 12-21 发布 Pi Roam 并完成 2500 万美元种子轮，开源 harness 靠付费推理服务 Radius 变现，定价与付费客户未披露。",
+      "蚂蚁 Ling-3.3-flash 12-25 MIT 开源（560B 参数为模型卡口径），API 输入 2.2 元/百万 token。",
+      "Mistral 12-22 推出 Discovery 研究团队，12-23 推出 Vibe Max 每月 74.99 美元档位（官方口径）。"
+    ]
+  },
+  "re_ratings": [
+    {
+      "title": "垂直行业报价与计划工作流 AI",
+      "prev_score": 78,
+      "new_score": 80,
+      "change": "上调",
+      "reason": "通用规划层被 SAP 独家谈判收购、垂直报价被 H2 的 A 轮验证，同一周两端都有资本动作",
+      "evidence": "SAP/Pigment 独家谈判（官方公告，价格未确认）；H2 23 亿日元 A 轮（公司公告口径）"
+    },
+    {
+      "title": "强监管行业私有部署实施与运维",
+      "prev_score": 76,
+      "new_score": 80,
+      "change": "上调",
+      "reason": "Cohere 合并、主权 AI 资产定价、以色列长约买算力使用权，一周三证",
+      "evidence": "Cohere/Aleph Alpha 合并（官方公告）；Open Innovation AI 约 30 亿美元估值售股为媒体报道未确认"
+    },
+    {
+      "title": "线下对话采集加跟进闭环",
+      "prev_score": 0,
+      "new_score": 81,
+      "change": "本周新出现，本周最高分",
+      "reason": "硬件销量与软件收入占比同时披露，是本周证据最完整的付费闭环",
+      "evidence": "Pocket 60 多万台、年化收入跑道 2 亿美元、软件占 30% 至 40%（公司口径，留存未核实）"
+    },
+    {
+      "title": "Agent 治理与准入（身份、权限、审计）",
+      "prev_score": 82,
+      "new_score": 79,
+      "change": "下调",
+      "reason": "方向继续被收购验证，但付费金额仍未披露，且平台封锁显示准入权在平台手里",
+      "evidence": "Arctic Wolf/RAD、Fortra/Shinobi、Palo Alto/Terra 金额未披露；Pickle 被 Naver 与 Coupang 限制（媒体报道）"
+    },
+    {
+      "title": "通用个人 Agent 与端侧小模型订阅",
+      "prev_score": 74,
+      "new_score": 60,
+      "change": "下调",
+      "reason": "付费客户为零与平台封锁同周出现，定价结构不等于付费需求",
+      "evidence": "Desert Ant 付费客户为零（公司口径）；Pickle 收入与付费用户未披露"
+    },
+    {
+      "title": "独立编码 Agent 付费订阅",
+      "prev_score": 76,
+      "new_score": 70,
+      "change": "下调",
+      "reason": "被收购后付费层停服，独立订阅的存续风险被实证；迁移服务窗口反而打开",
+      "evidence": "ClinePass 2027-01-15 停服（Cline 过渡文档口径）"
+    }
+  ],
+  "new_opportunities": [
+    {
+      "title": "做 Agent 轨迹数据的合规采集与脱敏服务：帮团队把编码与客服记录变成可出售资产",
+      "score": 79,
+      "need": "团队的 Agent 使用记录散落在工具里，既怕泄密又不知道能卖钱；数据商缺的是授权干净、脱敏彻底的真实轨迹。",
+      "who_pays": "micro1 用 100 美元额度向开发者收购交互数据（媒体报道）；数据商再卖给模型厂商，价格未披露。",
+      "customer": "有编码 Agent 使用量的中小软件团队、客服外包与标注公司。",
+      "mvp": "接入一个编码 Agent 的日志导出，自动脱敏密钥与客户信息，生成授权清单与数据质量报告，先人工审核后交付。",
+      "cost": "脱敏规则与存储为主要成本，一名开发可做首版；合规文本需律师审一版，费用未核实。",
+      "acquisition_pricing": "按团队收整理费加数据集成交抽成；先找一家数据商谈收购标准再反向获客。",
+      "competitors": "micro1 等数据商自建采集、OpenHands 的官方 opt-in 计划。",
+      "big_company_threat": "平台方把 opt-in 做成默认入口后，第三方只能吃合规与垂直场景的剩余价值。",
+      "china_vs_overseas": "海外已有明码标价的额度收购；国内数据出境与个人信息合规更严，先做境内买家与脱敏工具。",
+      "solo_entry": "能：先卖整理与脱敏服务验证买家标准，再决定是否做交易平台。",
+      "evidence_strength": "中强：收购与额度为公司公告加媒体报道，参与率与数据单价未披露。",
+      "basis": "市场需求 40%：micro1 以 1 亿美元以上收购 OpenHands 并用 100 美元额度收购数据，证明轨迹数据有买家；盈利潜力 30%：按数据集或按团队抽成，买家是数据商与模型厂商；执行难度 30%：脱敏、授权与质量标注是成熟工程，难在合规文本与买家渠道。综合 79。"
+    },
+    {
+      "title": "做企业 Agent 的浏览器验证服务：复现问题、验证修复、留审计记录",
+      "score": 78,
+      "need": "编码 Agent 改完代码没人验证真实页面与内部工具是否恢复，回归测试靠人工点浏览器",
+      "who_pays": "有线上产品的软件团队与外包交付方，按验证任务或月订阅付费",
+      "customer": "20 至 200 人软件团队、SaaS 厂商的质量与支持部门",
+      "mvp": "接一个客户的预发环境，用浏览器 Agent 跑 10 条关键流程，出带截图与录像的验证报告，人工复核兜底",
+      "cost": "浏览器自动化加模型 API 按量付费，初期主要是人力；不买算力长约",
+      "acquisition_pricing": "从已有开发客户切入；按月订阅加超量任务计费，先卖固定价试点包",
+      "competitors": "Factory、Devin 等平台自带验证，大厂测试平台",
+      "big_company_threat": "平台把验证做成标配后单点价值被压缩，要靠垂直流程模板与审计记录差异化",
+      "china_vs_overseas": "海外平台先行；国内企业内部系统多、无 API 场景多，浏览器操作需求更强",
+      "solo_entry": "1 至 5 人可进入，先做服务后产品化；难点在稳定性与客户系统权限",
+      "evidence_strength": "中：收购事件为官方公告，付费意愿待验证",
+      "basis": "Factory 收购 Composite 证明平台在补验证闭环；中小软件团队买不起整套平台，单点验证可按次收费。市场需求 8、盈利潜力 7、执行难度 6（主观评分）"
+    },
+    {
+      "title": "做商家与平台侧的 Agent 准入服务：身份验证、权限分级与访问审计",
+      "score": 77,
+      "need": "平台怕 Agent 冒充用户刷单与爬数据，商家怕错杀真实订单；双方缺一套能区分本人、授权 Agent 与恶意自动化的准入规则。",
+      "who_pays": "KT 与 Pickle 的合作备忘录把 Agent 验证列为方向（媒体报道）；商家与平台为此付费的金额未披露，未核实。",
+      "customer": "电商、订座、票务等被 Agent 高频访问的平台与中型商家，及需要合规接入的 Agent 开发者。",
+      "mvp": "给一个商家站点做 Agent 访问体检：识别现有 Agent 流量、标注风险动作、给出分级放行与人工确认规则清单。",
+      "cost": "日志分析与规则配置为主，一名开发可做首版；平台合作谈判是主要时间成本。",
+      "acquisition_pricing": "体检固定价，月度监测与规则维护订阅；从已被 Agent 流量困扰的商家切入。",
+      "competitors": "平台自建风控、Cloudflare 等机器人管理产品、运营商的验证方案。",
+      "big_company_threat": "大平台会自建标准，第三方吃中型商家与跨平台一致性需求。",
+      "china_vs_overseas": "韩国先出现封锁与验证合作；国内平台规则更严，先做商家侧审计与申诉材料，不做绕过封锁。",
+      "solo_entry": "能：先卖体检与规则服务，不碰绕过平台限制的灰色做法。",
+      "evidence_strength": "中：封锁与合作备忘录为媒体报道，付费金额未披露。",
+      "basis": "市场需求 40%：Pickle 月活破 100 万同时被 Naver 与 Coupang 封锁，KT 合作内容含 Agent 身份验证；盈利潜力 30%：按商家或平台月费加调用量收费；执行难度 30%：验证与审计是成熟工程，难在平台规则谈判。综合 77。"
+    },
+    {
+      "title": "做商家侧 Agent 发现层优化：让商品目录先被购物 Agent 读懂",
+      "score": 76,
+      "need": "购物 Agent 读不懂的商品不会被推荐；商家不知道自己的目录在 Agent 眼里长什么样，也没有针对 Agent 的推广打法。",
+      "who_pays": "Amazon 卖家已为站内推广付费，该推广可延伸进 Instinct 推荐（媒体报道）；商家为新渠道优化付费的意愿未核实。",
+      "customer": "Amazon 与独立站的中型卖家、代运营服务商。",
+      "mvp": "给一家店铺做 Agent 可读性体检：标题、属性、规格、评价的结构化完整度报告加改写建议，按月复查。",
+      "cost": "以人工加模型调用为主，首版无平台开发成本。",
+      "acquisition_pricing": "体检低价获客，月度优化订阅收费；从现有代运营客户里转化。",
+      "competitors": "传统电商 SEO 与代运营、平台官方广告工具。",
+      "big_company_threat": "Amazon 若推出官方 Agent 优化工具，第三方只剩跨平台与中文卖家服务。",
+      "china_vs_overseas": "海外规则先行；中国跨境卖家是现成客户群，国内平台跟进后可复用方法。",
+      "solo_entry": "能：先卖体检报告验证付费，再产品化监测。",
+      "evidence_strength": "中：合作与推广延伸为媒体报道，商家付费意愿未核实。",
+      "basis": "市场需求 40%：Amazon 向 Instinct 开放目录且付费推广可进推荐，商家有了新货架；盈利潜力 30%：按店铺月费加推广托管；执行难度 30%：商品结构化与 MCP 兼容是工程活，难在平台规则变化。综合 76。"
+    },
+    {
+      "title": "做编程 Agent 迁移与密钥网关服务：赶在 1 月 15 日 Cline 停服前",
+      "score": 76,
+      "need": "用 Cline 积分与 ClinePass 的团队须切换到自带密钥、网关或本地模型，并重设用量上限与权限。",
+      "who_pays": "原 ClinePass 9.99 美元/月用户（媒体口径）证明编程 Agent 托管层有人付费；迁移服务本身尚无公开成交价，未核实。",
+      "customer": "5 至 50 人开发团队、独立开发者工作室、外包公司。",
+      "mvp": "一页迁移清单加代切换服务：导出配置、接多模型网关、设预算告警、验证旧任务可跑；半天交付。",
+      "cost": "主要是人力时间，网关可用开源方案自托管。",
+      "acquisition_pricing": "按团队一次性迁移费加可选月度网关托管费；在开发者社区与 Cline 用户聚集处获客。",
+      "competitors": "Replit 自有平台、各模型网关与聚合 API 服务商。",
+      "big_company_threat": "大平台会提供一键迁移；小团队卖的是跨供应商中立与预算治理，不是单一平台绑定。",
+      "china_vs_overseas": "海外停服日期明确；国内团队用海外编程工具的同样面临密钥与支付问题，可打包解决。",
+      "solo_entry": "能：窗口只有约三周，先卖服务验证，再决定是否做长期网关产品。",
+      "evidence_strength": "中：停服日期与条款为 Cline 过渡文档口径，迁移付费意愿未核实。",
+      "basis": "市场需求 40%：Cline 付费层 2027 年 1 月 15 日停服，存量用户必须迁移；盈利潜力 30%：按团队收迁移费加网关月费；执行难度 30%：技术成熟、窗口短。综合 76。"
+    }
+  ],
+  "top3": [
+    {
+      "title": "做线下对话采集加跟进闭环：销售拜访、咨询、培训场景的录音转行动",
+      "score": 81,
+      "need": "线下拜访与咨询对话没被记录，跟进邮件、CRM 录入、待办靠人后补，漏跟进直接丢单。",
+      "who_pays": "Pocket 用户为设备加 19.99 美元/月的 Pro 订阅付费（官网口径）；企业版尚在计划中，未核实企业付费。",
+      "customer": "地推销售团队、留学与职业咨询、教培顾问、房产中介等高频线下沟通的小团队。",
+      "mvp": "手机录音上传后自动出摘要、客户异议、下一步动作，一键同步到飞书或 CRM 并生成跟进话术；先人工审核后发送。",
+      "cost": "转写与模型 API 按分钟计费，首版只需一名开发加现成云服务；具体单价随供应商而定，未核实固定成本。",
+      "acquisition_pricing": "按席位订阅加录音分钟包；先卖给 5 家团队做付费试点，用漏跟进挽回数证明价值。",
+      "competitors": "Pocket、Plaud 等硬件厂商与通用会议纪要工具。",
+      "big_company_threat": "硬件厂商正把 Agent 动作做进自有软件（Pocket 计划 CES 推出）；垂直场景的行业话术与 CRM 集成是差异点。",
+      "china_vs_overseas": "海外硬件加订阅已跑通；国内录音合规与微信生态跟进是本地化机会，须先取得被录方同意。",
+      "solo_entry": "能：不碰硬件，先做单行业的采集加跟进服务，验证续费再产品化。",
+      "evidence_strength": "强：销量与收入跑道为公司口径经 TechCrunch 报道，退货与留存未核实。",
+      "basis": "市场需求 40%：Pocket 60 多万台与 2 亿美元年化跑道证明付费（公司口径）；盈利潜力 30%：软件占收入 30% 至 40%、Pro 19.99 美元/月；执行难度 30%：不做硬件、用现成录音与转写 API，难度低。综合 81。"
+    },
+    {
+      "title": "给垂直行业做报价与计划工作流 AI：从图纸/需求到报价单整条链",
+      "score": 80,
+      "need": "建材、装修、制造、贸易等行业的算量报价靠人工读图与查价，慢且易错，报价速度直接决定中标率",
+      "who_pays": "行业内的厂商、经销商与服务商，按年订阅加用量付费",
+      "customer": "有专职报价岗位的中型企业，先选一个品类切入",
+      "mvp": "选一个品类：上传图纸或需求单，输出带明细的报价单草稿，人工确认后发出；先不接 ERP，验证准确率与省时",
+      "cost": "模型 API 按量费用加行业数据整理人力；不自建模型",
+      "acquisition_pricing": "从行业社群与展会切入；按报价单量或席位订阅，先卖省时再卖自动化",
+      "competitors": "Pigment 等通用计划平台、H2 等垂直玩家、ERP 厂商自带模块",
+      "big_company_threat": "ERP 巨头收购垂直玩家后打包进套件，独立工具须靠行业深度与本地服务差异化",
+      "china_vs_overseas": "海外垂直报价已跑出 A 轮与收购；国内行业数据更分散，服务层溢价更高",
+      "solo_entry": "2 至 8 人可进入，先做一个品类的报价副驾驶；难点在行业数据与准确率背书",
+      "evidence_strength": "中：收购谈判与融资为已披露事件，国内付费意愿需用试点验证",
+      "basis": "SAP 独家谈判收购 Pigment（10 月估值 23 亿美元）与 H2 23 亿日元 A 轮同周出现，计划与报价工作流被大厂与资本同时定价。市场需求 8、盈利潜力 8、执行难度 6（主观评分）"
+    },
+    {
+      "title": "给强监管行业做 AI 私有部署实施与运维：主权 AI 落地的最后一公里",
+      "score": 80,
+      "need": "银行、政务、医疗等机构要在自有基础设施跑 AI，但缺部署、权限、审计与持续运维的人手",
+      "who_pays": "机构的信息化部门，按项目实施费加年度运维订阅付费",
+      "customer": "地方银行、医院、政务信息化集成商的下游交付方",
+      "mvp": "选一个开源模型加推理框架，在客户内网完成部署、单点登录、日志审计与用量报表，交付可复现的部署手册",
+      "cost": "主要是人力与客户现场时间；模型与框架用开源，不买算力长约",
+      "acquisition_pricing": "从集成商分包切入；固定价试点加年运维费，先卖一次部署再续约",
+      "competitors": "云厂商私有化团队、Open Innovation AI 与 Cohere 等平台商",
+      "big_company_threat": "平台商把实施打包进合同后独立实施空间被压缩，要靠本地响应与行业合规经验差异化",
+      "china_vs_overseas": "海外主权 AI 先行；国内信创与数据安全要求使私有部署需求更刚性",
+      "solo_entry": "3 至 10 人可进入，先做集成商的分包交付；难点在客户准入与资质",
+      "evidence_strength": "中：资本事件为媒体报道，付费需求由客户结构推断，待试点验证",
+      "basis": "Open Innovation AI 30 亿美元询价与 Cohere 合并同周出现，私有部署需求被资本定价；实施运维是小团队能切的层。市场需求 8、盈利潜力 8、执行难度 6（主观评分）"
+    }
+  ],
+  "avoid": {
+    "title": "暂缓：新做通用个人 Agent / 无付费闭环的端侧与硬件订阅",
+    "reason": "Pickle 月活破 100 万（公司口径）仍被平台限制且收入未披露；Desert Ant 免费线 10 万月活设备、付费客户为零（公司口径）；Meta AI 眼镜在荷兰被法院禁售、罚金 10 万欧元/天起算。增长、融资、硬件出货都不等于可收费，准入与合规先于功能。",
+    "alternative": "改做有计费单位的垂直层：线下对话采集加跟进闭环（81 分）、垂直报价与计划工作流（80 分）、强监管私有部署实施（80 分）——先卖人工审核版服务与清单交付，再产品化。"
+  },
+  "action": "本周做两件小事（共约半天）：第一，选一个高频线下沟通场景（销售拜访或咨询），用现成录音加转写做一页样例——摘要、异议、下一步动作、跟进话术，问 5 家小团队愿不愿意按席位付月费，3 家愿意就先卖人工审核版（81 分机会的验证动作）；第二，找 3 位做建材、装修或贸易报价的朋友，问一份报价单从接需求到发出要多久、最怕错在哪一步，2 位愿意试点就先选一个品类做报价单草稿演示（80 分机会）。两件都不先写完整产品。",
+  "watchlist": [
+    "SAP/Pigment 独家谈判进展与交割价格是否披露",
+    "Pocket 企业产品上线与订阅留存披露",
+    "micro1/OpenHands 数据收购参与率与单价",
+    "Cohere 合并后私有部署客户与定价",
+    "Palo Alto/Terra、Fortra/Shinobi、Arctic Wolf/RAD 交割与产品整合",
+    "Pickle 平台封锁是否解除、运营商身份验证合作落地",
+    "Cline 2027-01-15 停服前的迁移需求",
+    "OpenAI 算力付款与融资节奏（媒体估算待公司确认）",
+    "orca 与 freefall 星增是否延续，电脑操作 Agent 开源替代的付费证据",
+    "羲禾科技上市后订单与 Brahma AI 客户披露"
+  ],
+  "sources_quality": {
+    "anomaly": "本周 7 期日报未记录 RSS 源检查数，RSS 可用/失效数未核实，不沿用往期数字。12-27 日报 GitHub API 限流，仅三仓复测成功，其余沿用 12-26 数并已注明。",
+    "notes": [
+      "Pocket 销量与收入跑道、Pigment ARR、Pickle 月活、enmacc 网络规模、众联世纪 5000 家客户、Petrichor ARR 均为公司口径，未独立验证。",
+      "SAP/Pigment 约 30 亿美元、Palo Alto/Terra 约 5.5 亿美元、Open Innovation AI 约 30 亿美元估值、Intel 中国 200 万张承诺、OpenAI 900 亿美元算力账单均为媒体报道或估算，未经公司确认。",
+      "Crunchbase 收购与融资统计只含已披露价格交易，口径与其他机构不可直接混用；英伟达 700 亿美元对外投资为 CNBC 统计，非审计口径。",
+      "GitHub 星数以日报公开 API 实测为准，基线与终值日期逐项注明；未记录者写明未核实，不外推。",
+      "机会评分 0–100 为主观判断依据，不是真实市场统计数字；本周 TOP 10 按周内最高分排序，同分按证据强度与出现顺序。",
+      "ARTEX 标注规则：FBI FLASH-20261113-001 已确认其被用于真实入侵；原作者 Autumn-27 于 2026-10-08 停更、转闭源；本版每次出现均加注，不给评分、不作推荐。"
+    ],
+    "gaps": [
+      "本周日报未记录 RSS 检查数，来源覆盖的量化口径继续缺失，已在异常报告中明说。",
+      "Terra、Shinobi、RAD、Composite、境观智能的收入与客户数均未披露，不编造；Sterling 与 Pickle 的付费用户未披露。",
+      "圣诞假期新闻量低，12-25 至 12-27 版含此前数日事件，已逐条标注实际日期；国内企业级 Agent 可核查收入证据本周仍少。"
+    ],
+    "rss_checks": {}
+  },
+  "top_opportunities": [
+    {
+      "title": "做线下对话采集加跟进闭环：销售拜访、咨询、培训场景的录音转行动",
+      "score": 81,
+      "need": "线下拜访与咨询对话没被记录，跟进邮件、CRM 录入、待办靠人后补，漏跟进直接丢单。",
+      "who_pays": "Pocket 用户为设备加 19.99 美元/月的 Pro 订阅付费（官网口径）；企业版尚在计划中，未核实企业付费。",
+      "customer": "地推销售团队、留学与职业咨询、教培顾问、房产中介等高频线下沟通的小团队。",
+      "mvp": "手机录音上传后自动出摘要、客户异议、下一步动作，一键同步到飞书或 CRM 并生成跟进话术；先人工审核后发送。",
+      "cost": "转写与模型 API 按分钟计费，首版只需一名开发加现成云服务；具体单价随供应商而定，未核实固定成本。",
+      "acquisition_pricing": "按席位订阅加录音分钟包；先卖给 5 家团队做付费试点，用漏跟进挽回数证明价值。",
+      "competitors": "Pocket、Plaud 等硬件厂商与通用会议纪要工具。",
+      "big_company_threat": "硬件厂商正把 Agent 动作做进自有软件（Pocket 计划 CES 推出）；垂直场景的行业话术与 CRM 集成是差异点。",
+      "china_vs_overseas": "海外硬件加订阅已跑通；国内录音合规与微信生态跟进是本地化机会，须先取得被录方同意。",
+      "solo_entry": "能：不碰硬件，先做单行业的采集加跟进服务，验证续费再产品化。",
+      "evidence_strength": "强：销量与收入跑道为公司口径经 TechCrunch 报道，退货与留存未核实。",
+      "basis": "市场需求 40%：Pocket 60 多万台与 2 亿美元年化跑道证明付费（公司口径）；盈利潜力 30%：软件占收入 30% 至 40%、Pro 19.99 美元/月；执行难度 30%：不做硬件、用现成录音与转写 API，难度低。综合 81。"
+    },
+    {
+      "title": "给强监管行业做 AI 私有部署实施与运维：主权 AI 落地的最后一公里",
+      "score": 80,
+      "need": "银行、政务、医疗等机构要在自有基础设施跑 AI，但缺部署、权限、审计与持续运维的人手",
+      "who_pays": "机构的信息化部门，按项目实施费加年度运维订阅付费",
+      "customer": "地方银行、医院、政务信息化集成商的下游交付方",
+      "mvp": "选一个开源模型加推理框架，在客户内网完成部署、单点登录、日志审计与用量报表，交付可复现的部署手册",
+      "cost": "主要是人力与客户现场时间；模型与框架用开源，不买算力长约",
+      "acquisition_pricing": "从集成商分包切入；固定价试点加年运维费，先卖一次部署再续约",
+      "competitors": "云厂商私有化团队、Open Innovation AI 与 Cohere 等平台商",
+      "big_company_threat": "平台商把实施打包进合同后独立实施空间被压缩，要靠本地响应与行业合规经验差异化",
+      "china_vs_overseas": "海外主权 AI 先行；国内信创与数据安全要求使私有部署需求更刚性",
+      "solo_entry": "3 至 10 人可进入，先做集成商的分包交付；难点在客户准入与资质",
+      "evidence_strength": "中：资本事件为媒体报道，付费需求由客户结构推断，待试点验证",
+      "basis": "Open Innovation AI 30 亿美元询价与 Cohere 合并同周出现，私有部署需求被资本定价；实施运维是小团队能切的层。市场需求 8、盈利潜力 8、执行难度 6（主观评分）"
+    },
+    {
+      "title": "给中小企业做模型聚合与成本安全包：一个入口管多家模型账单",
+      "score": 80,
+      "need": "中小企业同时用多家模型 API，账单分散、密钥乱放、敏感数据直发外部接口，缺统一管控",
+      "who_pays": "有 AI 应用的中小企业，按月订阅加用量服务费付费",
+      "customer": "20 至 500 人企业的信息化负责人与 AI 应用团队",
+      "mvp": "做统一网关：多模型路由、密钥托管、敏感词与数据脱敏、按部门用量报表，先接 3 家模型",
+      "cost": "网关开发与服务器成本低，模型费用客户自付或代收代付",
+      "acquisition_pricing": "从已有企业客户切入；月订阅固定价加超量计费，先卖成本报表验证价值",
+      "competitors": "OpenRouter 等聚合平台、云厂商模型网关、众联世纪等交付商",
+      "big_company_threat": "聚合平台下沉企业功能后纯网关价值被压缩，要绑交付与行业模板",
+      "china_vs_overseas": "海外聚合平台成熟；国内企业更需要合规与本地交付，服务层有溢价",
+      "solo_entry": "1 至 5 人可进入，先做工具加人工报表；难点在信任与数据安全背书",
+      "evidence_strength": "中：客户基数为公司通稿口径，付费意愿需用试点验证",
+      "basis": "众联世纪以 ZLHub 聚合平台加营销交付拿到战略投资并推进 Pre-IPO，证明聚合加交付有人付费。市场需求 8、盈利潜力 7、执行难度 5（主观评分）"
+    },
+    {
+      "title": "给垂直行业做报价与计划工作流 AI：从图纸/需求到报价单整条链",
+      "score": 80,
+      "need": "建材、装修、制造、贸易等行业的算量报价靠人工读图与查价，慢且易错，报价速度直接决定中标率",
+      "who_pays": "行业内的厂商、经销商与服务商，按年订阅加用量付费",
+      "customer": "有专职报价岗位的中型企业，先选一个品类切入",
+      "mvp": "选一个品类：上传图纸或需求单，输出带明细的报价单草稿，人工确认后发出；先不接 ERP，验证准确率与省时",
+      "cost": "模型 API 按量费用加行业数据整理人力；不自建模型",
+      "acquisition_pricing": "从行业社群与展会切入；按报价单量或席位订阅，先卖省时再卖自动化",
+      "competitors": "Pigment 等通用计划平台、H2 等垂直玩家、ERP 厂商自带模块",
+      "big_company_threat": "ERP 巨头收购垂直玩家后打包进套件，独立工具须靠行业深度与本地服务差异化",
+      "china_vs_overseas": "海外垂直报价已跑出 A 轮与收购；国内行业数据更分散，服务层溢价更高",
+      "solo_entry": "2 至 8 人可进入，先做一个品类的报价副驾驶；难点在行业数据与准确率背书",
+      "evidence_strength": "中：收购谈判与融资为已披露事件，国内付费意愿需用试点验证",
+      "basis": "SAP 独家谈判收购 Pigment（10 月估值 23 亿美元）与 H2 23 亿日元 A 轮同周出现，计划与报价工作流被大厂与资本同时定价。市场需求 8、盈利潜力 8、执行难度 6（主观评分）"
+    },
+    {
+      "title": "做 Agent 轨迹数据的合规采集与脱敏服务：帮团队把编码与客服记录变成可出售资产",
+      "score": 79,
+      "need": "团队的 Agent 使用记录散落在工具里，既怕泄密又不知道能卖钱；数据商缺的是授权干净、脱敏彻底的真实轨迹。",
+      "who_pays": "micro1 用 100 美元额度向开发者收购交互数据（媒体报道）；数据商再卖给模型厂商，价格未披露。",
+      "customer": "有编码 Agent 使用量的中小软件团队、客服外包与标注公司。",
+      "mvp": "接入一个编码 Agent 的日志导出，自动脱敏密钥与客户信息，生成授权清单与数据质量报告，先人工审核后交付。",
+      "cost": "脱敏规则与存储为主要成本，一名开发可做首版；合规文本需律师审一版，费用未核实。",
+      "acquisition_pricing": "按团队收整理费加数据集成交抽成；先找一家数据商谈收购标准再反向获客。",
+      "competitors": "micro1 等数据商自建采集、OpenHands 的官方 opt-in 计划。",
+      "big_company_threat": "平台方把 opt-in 做成默认入口后，第三方只能吃合规与垂直场景的剩余价值。",
+      "china_vs_overseas": "海外已有明码标价的额度收购；国内数据出境与个人信息合规更严，先做境内买家与脱敏工具。",
+      "solo_entry": "能：先卖整理与脱敏服务验证买家标准，再决定是否做交易平台。",
+      "evidence_strength": "中强：收购与额度为公司公告加媒体报道，参与率与数据单价未披露。",
+      "basis": "市场需求 40%：micro1 以 1 亿美元以上收购 OpenHands 并用 100 美元额度收购数据，证明轨迹数据有买家；盈利潜力 30%：按数据集或按团队抽成，买家是数据商与模型厂商；执行难度 30%：脱敏、授权与质量标注是成熟工程，难在合规文本与买家渠道。综合 79。"
+    },
+    {
+      "title": "做企业 Agent 动作成本审计：在平台按动作计费前先算清账单",
+      "score": 79,
+      "need": "企业不知道自己的 Agent 每月触发多少次高级动作，一次普通更新若触发自动化流程就按 10 倍计价，预算无法预估。",
+      "who_pays": "Salesforce 定价框架已公布（公司口径）；企业为审计付费的单价未核实，需访谈验证。",
+      "customer": "已在用或计划用企业 Agent 的中型公司 IT 与运营负责人。",
+      "mvp": "拿一家客户一个月的 Agent 调用日志，分类标准与高级动作，算出计费开启后的月账单与可优化项清单。",
+      "cost": "以顾问与脚本分析为主，首版不开发平台；客户日志导出权限是前提。",
+      "acquisition_pricing": "审计固定价获客，月度成本监测订阅；用可避免的账单金额锚定价格。",
+      "competitors": "平台自带用量看板、传统 Salesforce 实施伙伴、FinOps 工具商。",
+      "big_company_threat": "平台看板上线后基础统计会被免费覆盖，第三方吃跨平台与流程改造建议。",
+      "china_vs_overseas": "海外先有明确计费规则；国内平台计费规则未明，先做用量盘点与预算模型。",
+      "solo_entry": "能：一名顾问加脚本即可交付首单。",
+      "evidence_strength": "中强：计费规则为公司公布口径，付费意愿未核实。",
+      "basis": "市场需求 40%：Salesforce 已公布 Agent 按动作计费（标准动作 0.01 美元、高级动作 0.10 美元，2026 年 12 月 2 日公布，企业 Agent 目标 2027 年 2 月上线，计费开始前至少提前 30 天通知）；盈利潜力 30%：审计固定价加月度成本监测；执行难度 30%：日志分析与流程改造是成熟工程。综合 79。"
+    },
+    {
+      "title": "做垂直 B2B 询价 Agent：化工、建材、物流的找对手方与比价协调",
+      "score": 78,
+      "need": "非标品类询价靠电话与微信逐个问，报价口径不一、比价耗时，成交确认仍需人拍板。",
+      "who_pays": "enmacc 会员付接入费加每兆瓦时交易费（媒体口径）；收入与估值未披露。",
+      "customer": "区域贸易商、工厂采购、物流货代等有高频询价的中小企业。",
+      "mvp": "结构化询价单加自动分发给已确认的供应商名单、回收报价自动比价表、人工确认成交；先在一个品类一个区域跑。",
+      "cost": "消息通道与模型调用成本低，主要成本是供应商名单的商务拓展时间。",
+      "acquisition_pricing": "按询价单或成交额抽佣，先免费帮跑 20 单证明省时，再谈月费加抽佣。",
+      "competitors": "行业 B2B 平台、传统贸易商与微信群撮合。",
+      "big_company_threat": "大平台会把 Agent 询价做成标配；小团队靠区域与品类的供应商关系和响应速度生存。",
+      "china_vs_overseas": "欧洲能源市场已验证；国内化工、建材、废料等非标品类询价仍高度人工，是本地机会。",
+      "solo_entry": "能以服务形态进入：先当询价助理收费，量起来再做平台。",
+      "evidence_strength": "中强：融资与网络规模为公司公告口径，收费结构为媒体口径，收入未核实。",
+      "basis": "市场需求 40%：enmacc 740 多家公司、2600 多名交易员在平台交易；盈利潜力 30%：接入费加按量收费（媒体口径）；执行难度 30%：交易网络冷启动难，先做服务降难度。综合 78。"
+    },
+    {
+      "title": "做中型企业的 AI 规划落地服务：预算滚动预测与经营数据治理打包卖",
+      "score": 78,
+      "need": "中型企业预算靠 Excel 拼表，财务、销售、供应链口径不一致，老板问一个数要等一周；大平台太贵太重，通用聊天工具接不进经营数据。",
+      "who_pays": "Pigment 客户含 Unilever、Siemens、Anthropic 等，ARR 破 1 亿美元（公司口径）；中型企业的付费意愿未核实，需访谈验证。",
+      "customer": "年营收数亿至数十亿、已有 ERP 但规划靠表格的制造、零售与连锁企业财务负责人。",
+      "mvp": "选一家企业一个部门，把月度预算与实际差异做成自动更新的滚动预测表加异常解释，先人工加模型交付，跑满两个月结周期。",
+      "cost": "以顾问时间与模型调用为主，首版不开发平台；数据接入视 ERP 开放程度而定，费用未核实。",
+      "acquisition_pricing": "诊断低价获客，落地项目收费，月度陪跑订阅；用月结省下的人天锚定价格。",
+      "competitors": "SAP 与 Pigment 等大平台的实施伙伴、传统 BI 咨询、Anaplan 等规划软件渠道。",
+      "big_company_threat": "SAP 交割后会把 Pigment 推向其存量客户，中型企业市场仍靠本地伙伴交付，服务层空间保留。",
+      "china_vs_overseas": "海外验证的是大企业规划付费；国内中型企业 ERP 数据质量参差，先卖治理加模板，不卖平台。",
+      "solo_entry": "能：先卖一家企业的单部门结果，验证后再模板化。",
+      "evidence_strength": "中强：收购谈判与 ARR 为官方公告加公司口径，中型企业付费意愿未核实。",
+      "basis": "市场需求 40%：Pigment ARR 破 1 亿美元且 SAP 进入独家收购谈判，证明规划层有大额付费；盈利潜力 30%：项目费加年度陪跑，中型企业买不起大平台实施但需要结果；执行难度 30%：难在数据口径统一与财务流程，不在模型。综合 78。"
+    },
+    {
+      "title": "做企业 Agent 的浏览器验证服务：复现问题、验证修复、留审计记录",
+      "score": 78,
+      "need": "编码 Agent 改完代码没人验证真实页面与内部工具是否恢复，回归测试靠人工点浏览器",
+      "who_pays": "有线上产品的软件团队与外包交付方，按验证任务或月订阅付费",
+      "customer": "20 至 200 人软件团队、SaaS 厂商的质量与支持部门",
+      "mvp": "接一个客户的预发环境，用浏览器 Agent 跑 10 条关键流程，出带截图与录像的验证报告，人工复核兜底",
+      "cost": "浏览器自动化加模型 API 按量付费，初期主要是人力；不买算力长约",
+      "acquisition_pricing": "从已有开发客户切入；按月订阅加超量任务计费，先卖固定价试点包",
+      "competitors": "Factory、Devin 等平台自带验证，大厂测试平台",
+      "big_company_threat": "平台把验证做成标配后单点价值被压缩，要靠垂直流程模板与审计记录差异化",
+      "china_vs_overseas": "海外平台先行；国内企业内部系统多、无 API 场景多，浏览器操作需求更强",
+      "solo_entry": "1 至 5 人可进入，先做服务后产品化；难点在稳定性与客户系统权限",
+      "evidence_strength": "中：收购事件为官方公告，付费意愿待验证",
+      "basis": "Factory 收购 Composite 证明平台在补验证闭环；中小软件团队买不起整套平台，单点验证可按次收费。市场需求 8、盈利潜力 7、执行难度 6（主观评分）"
+    },
+    {
+      "title": "做商家与平台侧的 Agent 准入服务：身份验证、权限分级与访问审计",
+      "score": 77,
+      "need": "平台怕 Agent 冒充用户刷单与爬数据，商家怕错杀真实订单；双方缺一套能区分本人、授权 Agent 与恶意自动化的准入规则。",
+      "who_pays": "KT 与 Pickle 的合作备忘录把 Agent 验证列为方向（媒体报道）；商家与平台为此付费的金额未披露，未核实。",
+      "customer": "电商、订座、票务等被 Agent 高频访问的平台与中型商家，及需要合规接入的 Agent 开发者。",
+      "mvp": "给一个商家站点做 Agent 访问体检：识别现有 Agent 流量、标注风险动作、给出分级放行与人工确认规则清单。",
+      "cost": "日志分析与规则配置为主，一名开发可做首版；平台合作谈判是主要时间成本。",
+      "acquisition_pricing": "体检固定价，月度监测与规则维护订阅；从已被 Agent 流量困扰的商家切入。",
+      "competitors": "平台自建风控、Cloudflare 等机器人管理产品、运营商的验证方案。",
+      "big_company_threat": "大平台会自建标准，第三方吃中型商家与跨平台一致性需求。",
+      "china_vs_overseas": "韩国先出现封锁与验证合作；国内平台规则更严，先做商家侧审计与申诉材料，不做绕过封锁。",
+      "solo_entry": "能：先卖体检与规则服务，不碰绕过平台限制的灰色做法。",
+      "evidence_strength": "中：封锁与合作备忘录为媒体报道，付费金额未披露。",
+      "basis": "市场需求 40%：Pickle 月活破 100 万同时被 Naver 与 Coupang 封锁，KT 合作内容含 Agent 身份验证；盈利潜力 30%：按商家或平台月费加调用量收费；执行难度 30%：验证与审计是成熟工程，难在平台规则谈判。综合 77。"
+    }
+  ],
+  "trends": [
+    {
+      "direction": "加速",
+      "theme": "计划与报价工作流：通用版被巨头买、垂直版被资本追",
+      "evidence": "SAP 12-22 与 Pigment 进入独家收购谈判（Pigment ARR 破 1 亿美元为公司口径，约 30 亿美元价格为媒体引述未确认）；日本 H2 12-25 以建筑报价 AI 完成 23 亿日元 A 轮（公司公告口径，ARR 十倍为公司自报未审计）。",
+      "source": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+    },
+    {
+      "direction": "加速",
+      "theme": "线下上下文采集：硬件入口加软件订阅",
+      "evidence": "Pocket 12-17 披露卖出 60 多万台 AI 记录仪、年化收入跑道 2 亿美元、软件占 30% 至 40%（均为公司口径，退货率与订阅留存未核实）。",
+      "source": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+    },
+    {
+      "direction": "加速",
+      "theme": "Agent 数据与轨迹成为明码标价的采购品",
+      "evidence": "micro1 12-21 拟以 1 亿美元以上收购 OpenHands，并以 100 美元额度向开发者收购 Agent 交互数据（公司公告与媒体报道，参与率与数据单价未披露）。",
+      "source": "https://www.micro1.ai/blog/micro1-acquires-openhands"
+    },
+    {
+      "direction": "加速",
+      "theme": "主权与私有部署：从口号变成合并实体与可售资产",
+      "evidence": "Cohere 与 Aleph Alpha 12-23 完成业务合并（条款未披露）；Open Innovation AI 被报道探索以约 30 亿美元估值出售少数股权（FT 12-23，早期阶段、未确认）；以色列与 Nebius 签 6 年约 7.8 亿美元算力使用协议（路透社口径）。",
+      "source": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/"
+    },
+    {
+      "direction": "加速",
+      "theme": "AI 安全与渗透测试被平台收编",
+      "evidence": "Fortra 12-22 收购 Shinobi、Palo Alto Networks 12-23 拟收购 Terra Security（条款未披露，约 5.5 亿美元为 Calcalist 报道未确认）、Arctic Wolf 12-21 拟收购 RAD Security（金额未披露）——一周三起。",
+      "source": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
+    },
+    {
+      "direction": "加速",
+      "theme": "垂直 B2B 交易协调：询价与货运的中间层被 Agent 吃掉",
+      "evidence": "enmacc 获 7500 万欧元 C 轮、740 多家公司用 Agent 询价交易能源（公司公告口径，收入未核实）；Freight Company 2000 万美元种子轮后开始跑单，承运商按成交付费（费率与单量未披露）。",
+      "source": "https://sixthstreet.com/newsroom/enmacc-announces-eur75-million-strategic-series-c-investment-led-by-sixth-street"
+    },
+    {
+      "direction": "减速或证伪",
+      "theme": "通用个人 Agent 的平台准入风险",
+      "evidence": "Pickle 韩国月活破 100 万（公司口径未独立核实）同时被 Naver 与 Coupang 限制；没有平台放行，增长越快封锁越快。收入与付费用户未披露。",
+      "source": "https://en.sedaily.com/business/2026/12/22/ai-assistant-startup-pickle-raises-73-million"
+    },
+    {
+      "direction": "减速或证伪",
+      "theme": "独立编码 Agent 付费层被收购后关停",
+      "evidence": "Replit 收购 Cline 后，付费积分与 ClinePass 2027-01-15 停服（Cline 过渡文档口径）；开源扩展保留、付费层清零。",
+      "source": "https://siliconpost.tech/articles/replit-acquires-cline-what-changes/"
+    },
+    {
+      "direction": "减速或证伪",
+      "theme": "端侧小模型：定价结构先行、付费客户为零",
+      "evidence": "Desert Ant Labs 2100 万欧元种子轮，免费线 10 万月活设备，付费客户为零（公司口径）。",
+      "source": "https://dealroom.co/news/183641-desert-ant-labs-raises-21m-seed-to-run-ai-on-your-phone/"
+    },
+    {
+      "direction": "减速或证伪",
+      "theme": "AI 硬件隐私合规第一次以禁售定价",
+      "evidence": "阿姆斯特丹法院 12-24 禁 Meta AI 眼镜在荷兰销售并禁止无合法依据处理录音录像训练，罚金 10 万欧元/天起算（法院裁定报道口径，上诉结果未核实）。",
+      "source": "https://www.notebookcheck.net/Netherlands-bans-sales-of-Ray-Ban-Meta-glasses-What-it-means.1488339.0.html"
+    },
+    {
+      "direction": "减速或证伪",
+      "theme": "无用户披露的订阅融资不作付费证明",
+      "evidence": "Sterling 3000 万美元种子轮、30 美元/月研究订阅，用户数、收入、留存均未披露，官网仍显示候补名单（投资方与媒体口径）。",
+      "source": "https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors/"
+    }
+  ],
+  "new_tracks": [
+    "做线下对话采集加跟进闭环：销售拜访、咨询、培训场景的录音转行动（81 分，本周新出现）",
+    "给强监管行业做 AI 私有部署实施与运维：主权 AI 落地的最后一公里（80 分，本周新出现）",
+    "给中小企业做模型聚合与成本安全包：一个入口管多家模型账单（80 分，本周新出现）",
+    "给垂直行业做报价与计划工作流 AI：从图纸/需求到报价单整条链（80 分，本周新出现）",
+    "做 Agent 轨迹数据的合规采集与脱敏服务：帮团队把编码与客服记录变成可出售资产（79 分，本周新出现）"
+  ],
+  "failures": [
+    {
+      "title": "Cline 付费层被收购后关停",
+      "reason": "Replit 收购后付费积分与 ClinePass 2027-01-15 停服（Cline 过渡文档口径）；独立编码 Agent 订阅存续被平台收购清零。"
+    },
+    {
+      "title": "Desert Ant 端侧小模型付费客户为零",
+      "reason": "2100 万欧元种子轮、免费线 10 万月活设备，付费客户为零（公司口径）；定价结构不等于付费需求。"
+    },
+    {
+      "title": "Pickle 个人 Agent 撞平台封锁墙",
+      "reason": "月活破 100 万（公司口径）同时被 Naver 与 Coupang 限制，收入与付费用户未披露；准入权在平台手里。"
+    },
+    {
+      "title": "Meta AI 眼镜荷兰禁售",
+      "reason": "阿姆斯特丹法院 12-24 禁售并禁止无合法依据处理录音录像训练，罚金 10 万欧元/天起算（法院裁定报道口径）。"
+    },
+    {
+      "title": "Sterling 订阅融资无用户证据",
+      "reason": "3000 万美元种子轮、30 美元/月，用户数、收入、留存均未披露，官网仍显示候补名单；不作付费证明。"
+    }
+  ],
+  "sources": [
+    "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "https://www.morningstar.com/news/business-wire/20261208189720/cloudflare-announces-86-billion-agreement-with-leading-ai-company",
+    "https://sixthstreet.com/newsroom/enmacc-announces-eur75-million-strategic-series-c-investment-led-by-sixth-street",
+    "https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors/",
+    "https://siliconpost.tech/articles/replit-acquires-cline-what-changes/",
+    "https://www.terraytx.ai/news/terray-series-c-157million/",
+    "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
+    "https://www.micro1.ai/blog/micro1-acquires-openhands",
+    "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
+    "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
+    "https://dealroom.co/news/183641-desert-ant-labs-raises-21m-seed-to-run-ai-on-your-phone/",
+    "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+    "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+    "https://www.calcalistech.com/ctechnews/article/h60nlehil",
+    "https://en.sedaily.com/business/2026/12/22/ai-assistant-startup-pickle-raises-73-million",
+    "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+    "https://www.businesswire.com/news/home/20261221138868/en/Surf-Air-Mobility-Announces-SurfOS-Enterprise-Agreement-with-Flexjet-and-its-Portfolio-of-Companies-Worth-Up-To-%2451-Million",
+    "https://www.unite.ai/fortra-acquires-shinobi-security-to-expand-ai-penetration-testing/",
+    "https://WWW.GLOBENEWSWIRE.COM/news-release/2026/12/21/3425579/0/en/sterling-raises-30-million-to-put-an-ai-run-portfolio-in-every-investor-s-account.html",
+    "https://www.pigment.com/ai-info-about-pigment",
+    "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+    "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/",
+    "https://longbridge.com/en/news/309559593",
+    "https://technode.com/2026/12/22/china-mobile-places-3-9-billion-order-for-52000-ai-chips-all-from-huaweis-ascend-ecosystem/",
+    "https://aitamer.news/posts/mistral-ai-vibe-max-plan-74-99-5x-usage/",
+    "https://www.ctol.digital/news/ai-capital-concentration-crunchbase-cohere-aleph-alpha-antler-2027/",
+    "https://www.techrepublic.com/article/news-claude-opus-sonnet-5-6-upgrade-checklist/",
+    "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+    "https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/",
+    "https://www.thehindubusinessline.com/info-tech/south-koreas-sk-hynix-to-invest-10-billion-in-ai-semiconductors/article71851311.ece",
+    "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/",
+    "https://factory.com/news/composite",
+    "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations",
+    "https://chipdispatch.com/articles/27-mentions-sec-letter-pushed-super-intelligence-into-anthropic-s-prospectus",
+    "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26122400576",
+    "https://api.github.com/repos/stablyai/orca",
+    "https://thecitingcompany.com/news/startup-acquisitions-320-billion-2026-crunchbase-ai-deals",
+    "https://dealroom.co/news/184158-quantum-systems-extends-series-d-at-11b-valuation-on-path-to-ipo/",
+    "https://dealroom.co/news/other-176x8hf-abu-dhabi-ai-start-up-seeks-valuation-of-3bn/",
+    "https://aibizpost.com/news/767",
+    "https://news.pedaily.cn/202612/573621.shtml",
+    "https://www.chinaventure.com.cn/news/114-20261225-394635.html",
+    "https://mistral.ai/news/mistral-discovery/",
+    "https://news.10jqka.com.cn/20261226/c683303756.shtml",
+    "https://aipost.in/news/brahma-ai-first-closing-65-million-multiples/",
+    "https://1k.com.cn/news/2026-12-26-ling-3-3-flash-mit-560b/",
+    "https://dealroom.co/news/184903-japan-s-h2-raises-14-2m-series-a-for-construction-ai/",
+    "https://www.notebookcheck.net/Netherlands-bans-sales-of-Ray-Ban-Meta-glasses-What-it-means.1488339.0.html",
+    "https://trypetrichor.com/blog/petrichor-raises-2-6m-pre-seed",
+    "https://api.github.com/repos/pingdotgg/t3code"
+  ]
+}
