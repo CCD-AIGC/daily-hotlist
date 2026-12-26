@@ -1,0 +1,432 @@
+{
+ "date": "2026-12-27",
+ "generated_at_cst": "2026-12-27 05:57",
+ "top_potential": [
+  {
+   "repo": "anomalyco/bloodshot",
+   "stars": 2730,
+   "category": "AI 视频/内容生成",
+   "score": 92,
+   "what": "用 Blood 写的 code-first 影视工作室：3D 建模、路径追踪、合成、剪辑、声音合成同一份代码，整部影片编译成约 5MB 单文件原生程序，agent 可逐帧校验",
+   "setup": "v0.1.0 无向后兼容承诺，硬件路径追踪偏 Apple Silicon，门槛中高",
+   "basis": "P1已确认（AF88 报警）；12-25 创建，AF87 首核 1,464→AF88 2,360→本版 2,730，约4h +370；fork 率约 3.8% 偏低但 fork 同步增长"
+  },
+  {
+   "repo": "context-dot-dev/blood-browser",
+   "stars": 1950,
+   "category": "MCP/协议与工具",
+   "score": 90,
+   "what": "用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwright/Puppeteer/Selenium/MCP 单文件",
+   "setup": "pre-alpha，厂商性能数字未经独立复现，门槛中",
+   "basis": "P1已确认（AF87 报警）；12-25 创建，AF88 1,667→本版 1,950，约4h +283；ossradar 今日 +1.7k 第 4 位；fork 率约 6.2% 健康"
+  },
+  {
+   "repo": "yetone/alma",
+   "stars": 6120,
+   "category": "Agent/编程助手",
+   "score": 93,
+   "what": "跨桌面/手机 AI agent harness + herdr 图形客户端，把 Claude Code/Codex/pi 会话变可读对话、手机可回话控电脑",
+   "setup": "有现成安装包、自备 Key，MIT，门槛低",
+   "basis": "P1已确认（AF82）；约24h +1,378；ossradar 今日 +1.4k；fork 率约 15.8% 健康"
+  },
+  {
+   "repo": "21ar/open-ui",
+   "stars": 4960,
+   "category": "Skills 生态",
+   "score": 86,
+   "what": "2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent 参考",
+   "setup": "无许可证无安装包，克隆取素材，门槛低",
+   "basis": "约24h +382；新仓分片头部；fork 率约 10.1% 健康"
+  },
+  {
+   "repo": "pingdotgg/t3os",
+   "stars": 1302,
+   "category": "Agent/编程助手",
+   "score": 85,
+   "what": "把闲置 PC 变成专供 Claude Code/Codex/T3 Code 的无头 Ubuntu 工作机，agent 全权控制",
+   "setup": "早期 alpha 且擦除整盘，只适合闲置 Intel/AMD PC，门槛高",
+   "basis": "P1已确认（AF87 报警）；AF88 1,236→本版 1,302，约4h +66，增速回落；fork 率约 6.8% 健康"
+  },
+  {
+   "repo": "PycKamil/skyfall",
+   "stars": 3065,
+   "category": "Agent/编程助手",
+   "score": 80,
+   "what": "本地优先 macOS computer-use agent，Gemma 驱动、动作预览、带 MCP",
+   "setup": "仅 Apple silicon + macOS，首装约 3.2GB 模型，门槛中",
+   "basis": "约24h +162，增速回落；fork 率约 7.4% 健康"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "stars": 12764,
+   "category": "Agent/编程助手",
+   "score": 89,
+   "what": "把任意网站逆向成类型化 API 客户端，兼容 Claude Code/Codex/Cursor/OpenCode",
+   "setup": "Agent Skill 接入，门槛中低",
+   "basis": "约24h +1,372；Trending 第 5 位；fork 率约 9.2% 健康"
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "stars": 10731,
+   "category": "Skills 生态",
+   "score": 87,
+   "what": "Gemini 团队官方 Agent Skills 库：deep-research、gemini-frontend-design、nano-banana-parallax 等演示 Skills/提示词/脚本",
+   "setup": "npx skills add 按需装，Apache-2.0，门槛低",
+   "basis": "P1已确认（AF80）；约24h +610；Trending 第 9 位今日 +736（UTC 日口径）"
+  },
+  {
+   "repo": "LewisOrton/tailremote",
+   "stars": 17508,
+   "category": "生产力/自动化",
+   "score": 85,
+   "what": "0.5MB 原生远程桌面宿主，macOS/Windows/Linux、Tailscale 与局域网、浏览器控制",
+   "setup": "免装查看端，AGPL-3.0，门槛低",
+   "basis": "约24h +773；ossradar 今日 +725"
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "stars": 13659,
+   "category": "AI 视频/内容生成",
+   "score": 84,
+   "what": "编码 Agent 动效设计 Skill：写脚本/动画/卡音乐剪辑，产出电影级产品发布片并交付源代码",
+   "setup": "Claude Code/Codex 插件接入，配 Remotion/HyperFrames，门槛中低",
+   "basis": "约24h +805"
+  }
+ ],
+ "fastest_24h": [
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "stars": 79857,
+   "delta": "约24h +2,348（基线核实）；ossradar 今日 +2.3k 第 1 位（口径不同）",
+   "status": "基线核实增量与第三方今日增量口径不同，分开标注"
+  },
+  {
+   "repo": "anomalyco/blood",
+   "stars": 13526,
+   "delta": "约24h +2,079（基线核实）；ossradar 今日 +2k 第 2 位",
+   "status": "基线核实增量与第三方今日增量口径不同，分开标注"
+  },
+  {
+   "repo": "stablyai/orca",
+   "stars": 215160,
+   "delta": "约24h +1,900（基线核实）；ossradar 今日 +1.9k",
+   "status": "基线核实增量与第三方今日增量口径不同，分开标注"
+  },
+  {
+   "repo": "Thysrael/Horizon",
+   "stars": 19484,
+   "delta": "约24h +1,564（基线核实）；Trending 第 1 位",
+   "status": "基线核实增量与第三方今日增量口径不同，分开标注"
+  },
+  {
+   "repo": "yetone/alma",
+   "stars": 6120,
+   "delta": "约24h +1,378（基线核实）；ossradar 今日 +1.4k",
+   "status": "基线核实增量与第三方今日增量口径不同，分开标注"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "stars": 12764,
+   "delta": "约24h +1,372（基线核实）；Trending 第 5 位",
+   "status": "基线核实增量与第三方今日增量口径不同，分开标注"
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 172890,
+   "delta": "约24h +1,245（基线核实）；Trending 第 3 位",
+   "status": "基线核实增量与第三方今日增量口径不同，分开标注"
+  },
+  {
+   "repo": "BaaRai/ARTEX",
+   "stars": 53753,
+   "delta": "约24h +1,025（基线核实）；ossradar 今日 +992；FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐",
+   "status": "基线核实增量与第三方今日增量口径不同，分开标注"
+  },
+  {
+   "repo": "morluto/rea",
+   "stars": 511670,
+   "delta": "约24h +898（基线核实）；ossradar 今日 +880",
+   "status": "基线核实增量与第三方今日增量口径不同，分开标注"
+  },
+  {
+   "repo": "walidboulanouar/freefall",
+   "stars": 44429,
+   "delta": "约24h +826（基线核实）；P0已确认续观",
+   "status": "基线核实增量与第三方今日增量口径不同，分开标注"
+  }
+ ],
+ "new_projects": [
+  {
+   "repo": "anomalyco/bloodshot",
+   "stars": 2730,
+   "created": "2026-12-25",
+   "score": 92,
+   "what": "用 Blood 写的 code-first 影视工作室：3D 建模、路径追踪、合成、剪辑、声音合成同一份代码，整部影片编译成约 5MB 单文件原生程序，agent 可逐帧校验；P1已确认（AF88）"
+  },
+  {
+   "repo": "context-dot-dev/blood-browser",
+   "stars": 1950,
+   "created": "2026-12-25",
+   "score": 90,
+   "what": "用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwright/Puppeteer/Selenium/MCP 单文件；P1已确认（AF87）"
+  },
+  {
+   "repo": "pingdotgg/t3os",
+   "stars": 1302,
+   "created": "2026-12-21",
+   "score": 85,
+   "what": "把闲置 PC 变成专供 Claude Code/Codex/T3 Code 的无头 Ubuntu 工作机，agent 全权控制；P1已确认（AF87）"
+  },
+  {
+   "repo": "yetone/alma",
+   "stars": 6120,
+   "created": "2026-12-24",
+   "score": 93,
+   "what": "跨桌面/手机 AI agent harness + herdr 图形客户端；约24h +1,378"
+  },
+  {
+   "repo": "21ar/open-ui",
+   "stars": 4960,
+   "created": "2026-12-21",
+   "score": 86,
+   "what": "2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent 参考；约24h +382"
+  }
+ ],
+ "revived": [
+  {
+   "repo": "google-gemini/demolab",
+   "stars": 10731,
+   "age": "创建于 2026-10-20",
+   "status": "老仓复活；P1已确认（AF80），约24h +610"
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "stars": 13350,
+   "age": "创建于 2023-05-10",
+   "status": "P1已确认（AF70）；约24h +211，约24h +0"
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "stars": 14653,
+   "age": "创建于 2024-12-09",
+   "status": "P1已确认；约24h +336，约24h +0"
+  },
+  {
+   "repo": "stablyai/orca",
+   "stars": 215160,
+   "age": "创建于 2026-03-17",
+   "status": "约24h +2,654，D档对照，ossradar repo of the day，约24h +1,900"
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "stars": 79857,
+   "age": "创建于 2026-10-25",
+   "status": "约24h +2,266，D档对照，Trending 第 2 位，约24h +2,348"
+  }
+ ],
+ "trending_major": [
+  {
+   "repo": "Thysrael/Horizon",
+   "stars": 19484,
+   "today_gain": "第 1 位",
+   "what": "AI 新闻雷达，生成中英双语每日简报；本版首核单快照"
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "stars": 7976,
+   "today_gain": "第 2 位，今日 +519",
+   "what": "把需求变成 2D 游戏美术/可玩浏览器游戏的 Agent Skills；本版首核单快照"
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 172890,
+   "today_gain": "第 3 位",
+   "what": "UI/UX 设计智能 Skill；约24h +1,771，D档对照"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "stars": 12764,
+   "today_gain": "第 5 位",
+   "what": "网站逆向成类型化 API 客户端；约24h +1,525"
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "stars": 61847,
+   "today_gain": "第 8 位",
+   "what": "阿里开源混合架构代码审查工具（确定性流水线 + LLM Agent）；D档对照，本版首核单快照"
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "stars": 10731,
+   "today_gain": "第 9 位，今日 +736",
+   "what": "Gemini 团队演示 Skills 库；P1已确认（AF80）"
+  },
+  {
+   "repo": "mlflow/mlflow",
+   "stars": 30523,
+   "today_gain": "第 14 位",
+   "what": "开源 AI 工程平台（agent/LLM/ML 评测与可观测）；本版首核单快照"
+  }
+ ],
+ "yesterday_alerts": [
+  {
+   "repo": "anomalyco/bloodshot",
+   "stars": 2730,
+   "follow": "P1已确认（AF88 报警）；AF88 2,360→本版 2,730，约4h +370，续涨"
+  },
+  {
+   "repo": "pingdotgg/t3os",
+   "stars": 1302,
+   "follow": "P1已确认（AF87）；约4h +66，增速回落"
+  },
+  {
+   "repo": "context-dot-dev/blood-browser",
+   "stars": 1950,
+   "follow": "P1已确认（AF87）；约4h +283，ossradar 今日 +1.7k"
+  },
+  {
+   "repo": "yetone/alma",
+   "stars": 6120,
+   "follow": "P1已确认（AF82）；约24h +1,378"
+  },
+  {
+   "repo": "KettuAI/Kettu",
+   "stars": 2750,
+   "follow": "P1已确认（AF83）；约24h +187"
+  },
+  {
+   "repo": "dream-num/openworkspace",
+   "stars": 1298,
+   "follow": "P1已确认（AF83）；约24h +201，ossradar 今日 +200"
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "stars": 10731,
+   "follow": "P1已确认（AF80）；约24h +610，Trending 今日 +736"
+  },
+  {
+   "repo": "anomalyco/blood",
+   "stars": 13526,
+   "follow": "约24h +2,079，ossradar 今日 +2k"
+  },
+  {
+   "repo": "BaaRai/ARTEX",
+   "stars": 53753,
+   "follow": "约24h +1,025，ossradar 今日 +992；FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐"
+  }
+ ],
+ "entrepreneur_top3": [
+  {
+   "repo": "anomalyco/bloodshot",
+   "stars": 2730,
+   "category": "AI 视频/内容生成",
+   "score": 92,
+   "what": "用 Blood 写的 code-first 影视工作室：3D 建模、路径追踪、合成、剪辑、声音合成同一份代码，整部影片编译成约 5MB 单文件原生程序，agent 可逐帧校验",
+   "setup": "v0.1.0 无向后兼容承诺，硬件路径追踪偏 Apple Silicon，门槛中高",
+   "basis": "P1已确认（AF88 报警）；12-25 创建，AF87 首核 1,464→AF88 2,360→本版 2,730，约4h +370；fork 率约 3.8% 偏低但 fork 同步增长"
+  },
+  {
+   "repo": "context-dot-dev/blood-browser",
+   "stars": 1950,
+   "category": "MCP/协议与工具",
+   "score": 90,
+   "what": "用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwright/Puppeteer/Selenium/MCP 单文件",
+   "setup": "pre-alpha，厂商性能数字未经独立复现，门槛中",
+   "basis": "P1已确认（AF87 报警）；12-25 创建，AF88 1,667→本版 1,950，约4h +283；ossradar 今日 +1.7k 第 4 位；fork 率约 6.2% 健康"
+  },
+  {
+   "repo": "yetone/alma",
+   "stars": 6120,
+   "category": "Agent/编程助手",
+   "score": 93,
+   "what": "跨桌面/手机 AI agent harness + herdr 图形客户端，把 Claude Code/Codex/pi 会话变可读对话、手机可回话控电脑",
+   "setup": "有现成安装包、自备 Key，MIT，门槛低",
+   "basis": "约24h +1,378，P1已确认（AF82）；fork 率约 15.8% 健康"
+  }
+ ],
+ "rea_backtest": {
+  "conclusion": "按日度数据，P2/P1 理论最早在 10-03（累计 540 星），P0 在 10-04（累计 2,962 星）。但候选发现未验证：没有任何证据表明系统能在 10-03 当天实际把它从候选池中捞出来——created 搜索必然漏掉（创建于 2026-04-14），Trending 到 10-07 才第 8 名（累计已 1.7 万星），最早可验证传播信号是 10-04 的 X @_vmlops 首发帖（当天已是 P0 级），HN 主帖 10-10 已是滞后信号。纯日度监测相对小时级快照监测晚约半天到 1 天。",
+  "daily": [
+   {
+    "cum": 414,
+    "date": "10-02",
+    "gain": 11
+   },
+   {
+    "cum": 540,
+    "date": "10-03",
+    "gain": 126
+   },
+   {
+    "cum": 2962,
+    "date": "10-04",
+    "gain": 2422
+   },
+   {
+    "cum": 6107,
+    "date": "10-05",
+    "gain": 3145
+   },
+   {
+    "cum": 10388,
+    "date": "10-06",
+    "gain": 4281
+   },
+   {
+    "cum": 17113,
+    "date": "10-07",
+    "gain": 6725
+   },
+   {
+    "cum": 30493,
+    "date": "10-08",
+    "gain": 13380
+   },
+   {
+    "cum": 53408,
+    "date": "10-09",
+    "gain": 22915
+   },
+   {
+    "cum": 78344,
+    "date": "10-10",
+    "gain": 24936
+   },
+   {
+    "cum": 118211,
+    "date": "10-11",
+    "gain": 39867
+   },
+   {
+    "cum": 172189,
+    "date": "10-12",
+    "gain": 53978
+   }
+  ],
+  "first_trigger": {
+   "p0": "2026-10-04（24h +2,422），小时级 1h≥100/6h≥150 规则在 10-04 白天发酵后数小时内即可触发，日度确认比真实小时级晚约 6–12 小时。",
+   "p1": "日度代理下与 P2 同日 10-03；真实小时级下很可能要到 10-04 白天（6h 新增随 @_vmlops 帖冲上 ≥50）才触发，比日度代理晚约 12–24 小时。",
+   "p2": "2026-10-03（24h +126，前 24h 11，11.45 倍），累计 540 星；真实小时级下 P2 很可能在 10-03 下午触发，比日度确认早约 6–12 小时。"
+  },
+  "source": "官方 Star History API（全量求和 434,921，与当前星数一致）+ 仓库详情 API + 公开搜索。换算：week 均为周日 00:00 UTC，days[0]=周日；UTC 日后 8 小时属北京时间次日，日度桶有约 ±1/3 天时区不确定性。",
+  "title": "REA 回测：2026-09-25 至 2026-10-12",
+  "trigger": "10-03 无明确公开引爆点，只有 3.2.0/3.2.1 发布（此前沉寂近 2 个月）；10-04 X @_vmlops 首发帖（315,000 浏览）；10-07/08 Replit CEO 帖 + Matthew Berman“Software is done”（2.8M 浏览）第二波放大。",
+  "warning": "2026-08-13 单日 +117 星后次日即衰减至 +8 星：单日峰值不等于趋势，需连续两日确认；P1 误报多来自单日峰值。"
+ },
+ "levels_today": {
+  "p0_new": "本版新增P0 0 个（freefall P0已确认续观约24h +826、mitnc P0续观约24h +475，均未达单日 +10,000 重报线）。",
+  "p1_confirmed_new": "本版新增P1已确认 0 个（昨日版后已确认报警 3 个：AF87 t3os/blood-browser、AF88 bloodshot，均已发雷达专聊）。P1已确认共 92 个。",
+  "p1_pending": "P1待确认 20 个（AF88 口径）：omega 约24h pace 过 C档线但 fork 率约 2.2% 异常未解除不确认、clipy fork 率约 87.4% 异常未解除不确认、tear 约 3.5% 刷星嫌疑未解除、LokoSpace-AI-Desktop 连接器搜索连续五轮未收录无新鲜差分；paywall-expert 本版 1,217 增速回落；其余 clara、usb-rea、transitions.dev、linker、apksim、shift、k-graph-saas、divemakeup、lowb、AI-IAM、phonebox、sleepytoken、icode-dive、universal-brain、ffmpeg-skill 均在线下不确认。P2 保持 25 个。"
+ },
+ "channel_health": {
+  "trending": "本版（2026-12-26 21:57 UTC 抓取）：Horizon 第 1、agent-sprite-forge 第 2（今日 +519）、ui-ux-pro-max-skill 第 3、or-tools 第 4、reverse-api-engineer 第 5、claude-code-action 第 6、openui 第 7、open-code-review 第 8、demolab 第 9（今日 +736）、future-agi 第 10、linkedin-skills 第 11、astryx 第 12、Rxinns-video-museum 第 13、MinerU 第 14、pi-web 第 15。",
+  "ossradar": "2026-12-26 18:56 UTC 版：smooth 今日 +3.8k 非 AI 主线排除、dsh-Go +2.3k、blood +2k、orca +1.9k、blood-browser +1.7k、alma +1.4k、Agent-Reach +1.3k、sculta +1.1k、ARTEX +992（FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐）、rea +880、ECC +819、tailremote +725、popost +545、omega +514、nekodrop +245、bob +206、openworkspace +200。"
+ },
+ "method": {
+  "thresholds_v1_revised": [],
+  "note": "本版快照窗口约24小时（2026-12-26 约06:00 → 2026-12-27 约06:00 CST，bloodshot/blood-browser/t3os 基线为 AF87–AF88 并已标注）；GitHub 连接器直核 57 仓 + 新仓分片 1 次（created>2026-12-20 stars:20..5000，total 2,470，头部 open-ui/bloodshot/blood-browser/t3os 已知，ai-image-video-generators-no-filter 与 codex-jailbreak 模板/异常排除，ai-pentest fork 率约 1.3% 疑似异常只记线索，ChipCell/hybrid-cls-v2/webxtract/inferrax 只记线索）+ 复活分片 1 次（total 13,090，头部均为常规老仓、无新面孔）+ org:openai 1 次（total 251，常规仓居前，无新仓发布关注点，下轮轮换 org:anthropic）；Trending 2026-12-26 21:57 UTC 抓取；ossradar 2026-12-26 18:56 UTC 版；池子状态（本版后）：热池 24 个、温池 76 个、冷池 0 个，共 100 个；新入池 0 个，降级 0 个，移出 0 个（池满，入池排队）。"
+ },
+ "archive_note": "本版快照窗口约24小时（2026-12-26 约06:00 → 2026-12-27 约06:00 CST）；连接器直核 57 仓 + 新仓/复活/org 三路分片；池子热 24、温 76、冷 0，共 100；新入池 0、降级 0、移出 0。",
+ "scores_note": "评分是主观判断，不是真实市场统计数字；星数只代表关注度，不代表可用性与收入。“上手”只写一句话部署门槛。",
+ "spam_note": "反刷星：clipy fork 率约 87.4% 异常未解除，观察不确认；future-agi/omega 约 2.2%、blood 约 3.8%、bloodshot 约 3.8%、transitions.dev 约 4.6% 偏低，待观察；tear 约 3.5% 刷星嫌疑未解除，不进 TOP 榜；新仓分片头部 ai-image-video-generators-no-filter/codex-jailbreak 模板异常排除，smooth 非 AI 主线排除，ai-pentest 只记线索；alma 约 15.8%、open-ui 约 10.1%、reverse-api-engineer 约 9.2%、blood-browser 约 6.2% 健康。"
+}
