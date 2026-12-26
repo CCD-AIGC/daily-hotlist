@@ -6,7 +6,15 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Thu, 24 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 观望] Fermion Research / Neutrino-2（fermionresearch.com）— 把 26.4B 推理模型 Neutrino-2 压缩到 4.…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-26.html</link>
+<guid isPermaLink="false">indie-20261226-00</guid>
+<pubDate>Fri, 25 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜前 5 证据实、域名可打开，本地小体积大模型切口真实；但全部关键数字为厂商自测、无 GGUF 兼容、许可分层未核实，先观望独立复现再决定是否跟进本地部署。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 观望] 21st（21st.dev）— 给编码 Agent 的设计品味库：收藏喜欢的应用/落地页/组件并写明理由，Agent 设计前先读品味、在画布上给方向并按评论出下一版…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-25.html</link>
@@ -398,14 +406,6 @@
 <pubDate>Thu, 03 Dec 2026 04:00:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 4；“agent 推理缺可信数据”是真痛点，免费 credits 可直接测；注意 8 亿+ 人、4000 万+ 公司为创始人自述，未独立核实。</description>
-</item>
-<item>
-<title>[新站 跟进] Obvious（obvious.ai）— 软件工程 autopilot：自建软件工厂，agent 按标准写代码、逐项 QA 并附录像 / 测试 / 风险矩阵作证明，…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-02.html</link>
-<guid isPermaLink="false">indie-20261202-00</guid>
-<pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 1；“软件工厂 + 责任险”是 agent 编码的新卖点，$199/座起已有明确付费档；注意创始人称“首个无人审批 PR 责任险”为自述，未独立核实，且 $1K 用量为限时试用权益。</description>
 </item>
 </channel>
 </rss>
