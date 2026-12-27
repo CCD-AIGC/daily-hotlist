@@ -6,7 +6,87 @@
 <description>每天 08:30 的 AI 商业情报 TOP7 与机会。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 25 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>SAP 与 Pigment 进入独家谈判：AI 原生企业计划平台被 ERP 巨头盯上：SAP 与巴黎公司 Pigment…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-00</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>企业计划（财务、供应链、人力、销售的预测与预算）是 Excel 长期占据的刚需岗位，AI 原生重做一遍就值 23 亿美元估值起步、被 ERP 巨头独家谈判收购。</description>
+</item>
+<item>
+<title>羲禾科技科创板上市首日涨 197%：硅光芯片募资 28.87 亿元：羲禾科技（688815）12 月 25 日在上交所科…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-01</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>AI 算力集群的瓶颈从 GPU 扩散到光互连：光模块核心器件厂商五年上市、超募近六成，产业链上每个卡位都在被资本定价。</description>
+</item>
+<item>
+<title>Brahma AI 1.5 亿美元轮首笔 6500 万美元到账：企业视听 AI 拿到私募股权的钱：Prime Focus…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-02</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>私募股权（不是风投）给企业视听 AI 下 1.5 亿美元，说明这类平台已被当作能产生现金流的生意定价，而不是早期押注。</description>
+</item>
+<item>
+<title>蚂蚁百灵开源 Ling-3.3-flash：560B 参数 MIT 许可，API 输入 2.2 元/百万 token：蚂…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-03</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>国产开源模型把价格打到输入 2.2 元/百万 token 且 MIT 商用免费：应用层的模型成本继续下行，靠转售模型差价的生意空间被压缩，靠工作流与交付收费的空间变大。</description>
+</item>
+<item>
+<title>日本 H2Corporation 完成 23 亿日元 A 轮：建筑材料算量报价 AI 扩美澳：东京 H2Corporat…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-04</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>垂直行业报价是教科书级的付费岗位：算量报价慢一天就丢一单，AI 把图纸到报价单整条链自动化，客户按效率付费的理由不需要教育。</description>
+</item>
+<item>
+<title>阿姆斯特丹法院禁售 Meta AI 眼镜：荷兰市场即日停售，训练数据被禁：阿姆斯特丹地方法院 12 月 24 日在简易程…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-05</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>AI 硬件的合规成本第一次以禁售形式显形：旁观者隐私与训练数据合法依据不是法务细节，是能不能卖货的前提。</description>
+</item>
+<item>
+<title>Petrichor 完成 260 万欧元 pre-seed：九周做到 30 万美元 ARR 的销售记忆层：贝尔格莱德 P…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-06</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>销售团队的客户记忆是分散在各系统里的存量痛点：先做记忆层再做 Agent 执行，九周 30 万美元 ARR 说明付费验证可以很快。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 80分] 给垂直行业做报价与计划工作流 AI：从图纸/需求到报价单整条链</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261227-00</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>建材、装修、制造、贸易等行业的算量报价靠人工读图与查价，慢且易错，报价速度直接决定中标率</description>
+</item>
+<item>
+<title>[AI商业情报 机会 70分] 做销售团队的客户记忆层加下一步动作：先 ARR 后平台</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261227-01</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>客户信息散在 CRM、邮件、通话与会议记录里，销售跟进靠个人记忆，交接即丢失</description>
+</item>
+<item>
+<title>[AI商业情报 机会 60分] 做 AI 硬件与采集应用的隐私合规审查服务：禁售风险前置排查</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261227-02</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>带摄像头、麦克风的 AI 硬件与采集类应用出海时，旁观者隐私、数据合法依据与告知设计缺位，可能被禁售或罚款</description>
+</item>
 <item>
 <title>Crunchbase 年终统计：2026 年创业公司收购超 3200 亿美元，四笔 AI 交易占 886 亿：Crunc…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-26.html</link>
@@ -326,86 +406,6 @@
 <pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
 <category>AI商业情报</category>
 <description>中小 SaaS 一年做一次渗透测试，版本每周发布，客户安全问卷却问持续测试证据；传统人工测试贵且排期长。</description>
-</item>
-<item>
-<title>micro1 拟以 1 亿美元以上收购 OpenHands：用 100 美元额度换开发者的 Agent 交互数据：mic…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</link>
-<guid isPermaLink="false">ai-intel-20261222-00</guid>
-<pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>开源 Agent 的真实工作轨迹成了可交易资产：免费额度是采购价，数据再卖给模型厂商做训练与评测。分发入口加数据回流，比单纯卖 seat 多一条收入线。</description>
-</item>
-<item>
-<title>Amazon 向第三方 Agent Instinct 开放商品目录：发现归 Agent，结账与客户仍归 Amazon：A…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</link>
-<guid isPermaLink="false">ai-intel-20261222-01</guid>
-<pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>Agent 商务的分成模板成形：平台开放发现层换流量与广告位，守住结账、支付与客户关系。第三方 Agent 拿到的是导购位，不是交易位。</description>
-</item>
-<item>
-<title>Earendil 发布 Pi Roam 并完成 2500 万美元种子轮：开源 harness 靠付费推理服务 Radiu…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</link>
-<guid isPermaLink="false">ai-intel-20261222-02</guid>
-<pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>开源 harness 的变现路径再添一例：框架免费占生态，托管运行与推理收费。企业要的是不被单一模型与厂商锁定的可定制层。</description>
-</item>
-<item>
-<title>Arctic Wolf 拟收购 RAD Security：把员工 AI 使用治理做成平台第四条产品线：Arctic Wo…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</link>
-<guid isPermaLink="false">ai-intel-20261222-03</guid>
-<pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>继 Palo Alto Networks 收购 Clutch 后，Agent 身份与使用治理连续被大平台买入：这条赛道的退出路径是被安全平台收编，而非独立长大。</description>
-</item>
-<item>
-<title>Freight Company 2000 万美元种子轮后开始跑单：货主免费、承运商按成交付费，去掉货运经纪中间层：Fre…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</link>
-<guid isPermaLink="false">ai-intel-20261222-04</guid>
-<pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>AI 在这里不是卖点而是异常处理器：确定性软件吃掉经纪的常规工作，收费点落在成交抽成。潜在业务额是公司口径，真实单量未披露。</description>
-</item>
-<item>
-<title>Desert Ant Labs 2100 万欧元种子轮：端侧小模型免费到 10 万月活设备，尚无付费客户：阿姆斯特丹的 …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</link>
-<guid isPermaLink="false">ai-intel-20261222-05</guid>
-<pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>端侧推理卖的是云成本替代：转写、音频清理、个人数据脱敏这类常规任务搬回设备，按设备固定费对冲按 token 计费。定价结构清楚，收入还没开始。</description>
-</item>
-<item>
-<title>Anthropic 假期用量翻倍至 2027 年 1 月 3 日：付费计划用量按一半计数，另给一次限额重置：Anthro…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</link>
-<guid isPermaLink="false">ai-intel-20261222-06</guid>
-<pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>订阅制 AI 的竞争从降价转到限额慷慨度：假期翻倍是获客与防流失的定价动作，成本由厂商承担，换的是新年续费与口碑。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 79分] 做 Agent 轨迹数据的合规采集与脱敏服务：帮团队把编码与客服记录变成可出售资产</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261222-00</guid>
-<pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>团队的 Agent 使用记录散落在工具里，既怕泄密又不知道能卖钱；数据商缺的是授权干净、脱敏彻底的真实轨迹。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 76分] 做商家侧 Agent 发现层优化：让商品目录先被购物 Agent 读懂</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261222-01</guid>
-<pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>购物 Agent 读不懂的商品不会被推荐；商家不知道自己的目录在 Agent 眼里长什么样，也没有针对 Agent 的推广打法。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 74分] 做端侧推理降本审计：把常规 AI 任务从云端 API 迁到设备与本地</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-22.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261222-02</guid>
-<pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>转写、脱敏、分类等高频常规任务按 token 付费，量大后账单失控；团队不知道哪些任务能搬到端侧且不掉质量。</description>
 </item>
 </channel>
 </rss>

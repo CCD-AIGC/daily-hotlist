@@ -6,7 +6,215 @@
 <description>每天的原创筛选，不是转载聚合：AI商业情报TOP7、GitHub 24h快涨仓库、海外先火国内未火的AI视频格式、新爆款AI独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 25 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[内容雷达 88分] 时装秀滤镜 / Fashion Show Filter — 值得低成本试</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-27.html</link>
+<guid isPermaLink="false">content-radar-20261227-00</guid>
+<pubDate>Sat, 26 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI内容格式</category>
+<description>新上榜直接登顶第 1：31 个账号、AI 占比 90%。本人/猫走 T 台的换装秀无文化门槛，宠物与角色版都成立，国内热榜未见，宜速试。</description>
+</item>
+<item>
+<title>[内容雷达 84分] 告别 2026 迎接 2027 / Goodbye 2026 Welcome 2027 — 值得低成本试</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-27.html</link>
+<guid isPermaLink="false">content-radar-20261227-01</guid>
+<pubDate>Sat, 26 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI内容格式</category>
+<description>昨日判 Cooling，今日强势反弹至第 2 并转 Rising：28 个账号、合计约 150 万播放、最火一支约 2,070 万。国内抖音热搜第 2 已是《庆祝2026的每一个时刻》，跨年情绪已热、但该格式本身热榜未见，12-31 前是最后窗口，速试。</description>
+</item>
+<item>
+<title>[内容雷达 82分] 地铁大合唱 / La Bamba New York Subway — 值得低成本试</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-27.html</link>
+<guid isPermaLink="false">content-radar-20261227-02</guid>
+<pubDate>Sat, 26 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI内容格式</category>
+<description>第 3 名 Rising：25 个账号。带头在地铁车厢大合唱的群像快乐可本土化为北京/上海地铁版，换一首国内人人会唱的歌即可，国内热榜未见。</description>
+</item>
+<item>
+<title>[内容雷达 80分] 爱意计量信 / Love Meter Letter — 值得低成本试</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-27.html</link>
+<guid isPermaLink="false">content-radar-20261227-03</guid>
+<pubDate>Sat, 26 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI内容格式</category>
+<description>第 7 名 Rising：21 个账号、最火一支约 55.14 万播放。情书+爱意百分比的表白格式适合情人节前预埋与宠物版（猫对主人的爱意值），成本低。</description>
+</item>
+<item>
+<title>[新站 跟进] Second Brain for AI 4.2（www.thesecondbrain.dev）— 给 Claude/ChatGPT/Cursor 等 MCP 客户端…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-27.html</link>
+<guid isPermaLink="false">indie-20261227-00</guid>
+<pubDate>Sat, 26 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 2 证据实、域名可打开、MIT 开源可自托管，跨工具共享记忆是真实痛点且模式可复制；下载量为自述，先跟进试装验证中文记忆效果。（创始人自述，未独立核实）</description>
+</item>
+<item>
+<title>[新站 观望] SolidCraft（solidcraft.io）— 免费开源参数化 3D CAD（桌面/浏览器），人手动改尺寸、编码智能体经 MCP 接力建模；分类按其 CAD …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-27.html</link>
+<guid isPermaLink="false">indie-20261227-01</guid>
+<pubDate>Sat, 26 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜前 5 证据实、域名可打开，人+智能体双向编辑同一参数模型切口独特；但 0.x 早期、文件格式仍在变、工程图纸/CAM 未完，先观望成熟度。（创始人自述，未独立核实）</description>
+</item>
+<item>
+<title>[GitHub雷达 92分] anomalyco/bloodshot — 用 Blood 写的 code-first 影视工作室：3D 建模、路径追踪、合成、剪辑、声音合成同一份代…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
+<guid isPermaLink="false">repo-radar-20261227-00</guid>
+<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>2730★ · P1已确认（AF88 报警）；12-25 创建，AF87 首核 1,464→AF88 2,360→本版 2,730，约4h +370；fork 率约 3.8% 偏低但 fork 同步增长 · 上手：v0.1.0 无向后兼容承诺，硬件路径追踪偏 Apple Silicon，门槛中高</description>
+</item>
+<item>
+<title>[GitHub雷达 90分] context-dot-dev/blood-browser — 用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwri…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
+<guid isPermaLink="false">repo-radar-20261227-01</guid>
+<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>1950★ · P1已确认（AF87 报警）；12-25 创建，AF88 1,667→本版 1,950，约4h +283；ossradar 今日 +1.7k 第 4 位；fork 率约 6.2% 健康 · 上手：pre-alpha，厂商性能数字未经独立复现，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 93分] yetone/alma — 跨桌面/手机 AI agent harness + herdr 图形客户端，把 Claude Code/Codex/pi …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
+<guid isPermaLink="false">repo-radar-20261227-02</guid>
+<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>6120★ · P1已确认（AF82）；约24h +1,378；ossradar 今日 +1.4k；fork 率约 15.8% 健康 · 上手：有现成安装包、自备 Key，MIT，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 86分] 21ar/open-ui — 2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
+<guid isPermaLink="false">repo-radar-20261227-03</guid>
+<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>4960★ · 约24h +382；新仓分片头部；fork 率约 10.1% 健康 · 上手：无许可证无安装包，克隆取素材，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 85分] pingdotgg/t3os — 把闲置 PC 变成专供 Claude Code/Codex/T3 Code 的无头 Ubuntu 工作机，agent…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
+<guid isPermaLink="false">repo-radar-20261227-04</guid>
+<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>1302★ · P1已确认（AF87 报警）；AF88 1,236→本版 1,302，约4h +66，增速回落；fork 率约 6.8% 健康 · 上手：早期 alpha 且擦除整盘，只适合闲置 Intel/AMD PC，门槛高</description>
+</item>
+<item>
+<title>[GitHub雷达 80分] PycKamil/skyfall — 本地优先 macOS computer-use agent，Gemma 驱动、动作预览、带 MCP</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
+<guid isPermaLink="false">repo-radar-20261227-05</guid>
+<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>3065★ · 约24h +162，增速回落；fork 率约 7.4% 健康 · 上手：仅 Apple silicon + macOS，首装约 3.2GB 模型，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 89分] kalil0321/reverse-api-engineer — 把任意网站逆向成类型化 API 客户端，兼容 Claude Code/Codex/C…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
+<guid isPermaLink="false">repo-radar-20261227-06</guid>
+<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>12764★ · 约24h +1,372；Trending 第 5 位；fork 率约 9.2% 健康 · 上手：Agent Skill 接入，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 87分] google-gemini/demolab — Gemini 团队官方 Agent Skills 库：deep-research、gemini-fro…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
+<guid isPermaLink="false">repo-radar-20261227-07</guid>
+<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>10731★ · P1已确认（AF80）；约24h +610；Trending 第 9 位今日 +736（UTC 日口径） · 上手：npx skills add 按需装，Apache-2.0，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 85分] LewisOrton/tailremote — 0.5MB 原生远程桌面宿主，macOS/Windows/Linux、Tailscale 与局域网、浏…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
+<guid isPermaLink="false">repo-radar-20261227-08</guid>
+<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>17508★ · 约24h +773；ossradar 今日 +725 · 上手：免装查看端，AGPL-3.0，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 84分] Leonxlnx/cinetic — 编码 Agent 动效设计 Skill：写脚本/动画/卡音乐剪辑，产出电影级产品发布片并交付源代码</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
+<guid isPermaLink="false">repo-radar-20261227-09</guid>
+<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>13659★ · 约24h +805 · 上手：Claude Code/Codex 插件接入，配 Remotion/HyperFrames，门槛中低</description>
+</item>
+<item>
+<title>SAP 与 Pigment 进入独家谈判：AI 原生企业计划平台被 ERP 巨头盯上：SAP 与巴黎公司 Pigment…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-00</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>企业计划（财务、供应链、人力、销售的预测与预算）是 Excel 长期占据的刚需岗位，AI 原生重做一遍就值 23 亿美元估值起步、被 ERP 巨头独家谈判收购。</description>
+</item>
+<item>
+<title>羲禾科技科创板上市首日涨 197%：硅光芯片募资 28.87 亿元：羲禾科技（688815）12 月 25 日在上交所科…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-01</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>AI 算力集群的瓶颈从 GPU 扩散到光互连：光模块核心器件厂商五年上市、超募近六成，产业链上每个卡位都在被资本定价。</description>
+</item>
+<item>
+<title>Brahma AI 1.5 亿美元轮首笔 6500 万美元到账：企业视听 AI 拿到私募股权的钱：Prime Focus…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-02</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>私募股权（不是风投）给企业视听 AI 下 1.5 亿美元，说明这类平台已被当作能产生现金流的生意定价，而不是早期押注。</description>
+</item>
+<item>
+<title>蚂蚁百灵开源 Ling-3.3-flash：560B 参数 MIT 许可，API 输入 2.2 元/百万 token：蚂…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-03</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>国产开源模型把价格打到输入 2.2 元/百万 token 且 MIT 商用免费：应用层的模型成本继续下行，靠转售模型差价的生意空间被压缩，靠工作流与交付收费的空间变大。</description>
+</item>
+<item>
+<title>日本 H2Corporation 完成 23 亿日元 A 轮：建筑材料算量报价 AI 扩美澳：东京 H2Corporat…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-04</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>垂直行业报价是教科书级的付费岗位：算量报价慢一天就丢一单，AI 把图纸到报价单整条链自动化，客户按效率付费的理由不需要教育。</description>
+</item>
+<item>
+<title>阿姆斯特丹法院禁售 Meta AI 眼镜：荷兰市场即日停售，训练数据被禁：阿姆斯特丹地方法院 12 月 24 日在简易程…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-05</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>AI 硬件的合规成本第一次以禁售形式显形：旁观者隐私与训练数据合法依据不是法务细节，是能不能卖货的前提。</description>
+</item>
+<item>
+<title>Petrichor 完成 260 万欧元 pre-seed：九周做到 30 万美元 ARR 的销售记忆层：贝尔格莱德 P…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-20261227-06</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>销售团队的客户记忆是分散在各系统里的存量痛点：先做记忆层再做 Agent 执行，九周 30 万美元 ARR 说明付费验证可以很快。</description>
+</item>
+<item>
+<title>[AI商业情报 机会 80分] 给垂直行业做报价与计划工作流 AI：从图纸/需求到报价单整条链</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261227-00</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>建材、装修、制造、贸易等行业的算量报价靠人工读图与查价，慢且易错，报价速度直接决定中标率</description>
+</item>
+<item>
+<title>[AI商业情报 机会 70分] 做销售团队的客户记忆层加下一步动作：先 ARR 后平台</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261227-01</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>客户信息散在 CRM、邮件、通话与会议记录里，销售跟进靠个人记忆，交接即丢失</description>
+</item>
+<item>
+<title>[AI商业情报 机会 60分] 做 AI 硬件与采集应用的隐私合规审查服务：禁售风险前置排查</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-opp-20261227-02</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报</category>
+<description>带摄像头、麦克风的 AI 硬件与采集类应用出海时，旁观者隐私、数据合法依据与告知设计缺位，可能被禁售或罚款</description>
+</item>
 <item>
 <title>[内容雷达 87分] 角落竖笛独奏 / Sitting In The Corner Playing My Recorder — 值得低成本试</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-26.html</link>
@@ -198,214 +406,6 @@
 <pubDate>Fri, 25 Dec 2026 21:30:00 +0000</pubDate>
 <category>AI商业情报</category>
 <description>量子硬件路线未定，软件适配层先拿钱：跨设备编译与调度是硬件商与用户之间的必经层，与 AI 侧的模型路由同一逻辑。</description>
-</item>
-<item>
-<title>Mistral 推出 Discovery 研究团队：用开放科学换机构客户与人才：Mistral AI 12 月 22 日…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-26.html</link>
-<guid isPermaLink="false">ai-intel-20261226-06</guid>
-<pubDate>Fri, 25 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>开放科学是欧洲实验室的获客与招人打法：机构伙伴的难题喂模型，模型与工具再卖回工业客户，ASML 同时是其股东与客户。</description>
-</item>
-<item>
-<title>[AI商业情报 机会 80分] 给强监管行业做 AI 私有部署实施与运维：主权 AI 落地的最后一公里</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-26.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261226-00</guid>
-<pubDate>Fri, 25 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>银行、政务、医疗等机构要在自有基础设施跑 AI，但缺部署、权限、审计与持续运维的人手</description>
-</item>
-<item>
-<title>[AI商业情报 机会 80分] 给中小企业做模型聚合与成本安全包：一个入口管多家模型账单</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-26.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261226-01</guid>
-<pubDate>Fri, 25 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>中小企业同时用多家模型 API，账单分散、密钥乱放、敏感数据直发外部接口，缺统一管控</description>
-</item>
-<item>
-<title>[AI商业情报 机会 60分] 做睡眠与健康硬件的数据服务层：报告、解读与随访订阅</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-26.html</link>
-<guid isPermaLink="false">ai-intel-opp-20261226-02</guid>
-<pubDate>Fri, 25 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>睡眠硬件采集了整夜数据，用户看不懂报告，厂商缺持续解读与健康随访能力</description>
-</item>
-<item>
-<title>[内容雷达 88分] 告别 2026 迎接 2027 / Goodbye 2026 Welcome 2027 — 值得低成本试</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-25.html</link>
-<guid isPermaLink="false">content-radar-20261225-00</guid>
-<pubDate>Thu, 24 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI内容格式</category>
-<description>由昨日第 4 升至第 1、全榜最大趋势：35 个账号、主音轨约 844 条新视频/天。跨年窗口只剩一周，国内版（告别 2026）可直接本土化，宜速试。</description>
-</item>
-<item>
-<title>[内容雷达 86分] 猫咪剁肉舞 / Cat Chopping Meat Dance — 值得低成本试</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-25.html</link>
-<guid isPermaLink="false">content-radar-20261225-01</guid>
-<pubDate>Thu, 24 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI内容格式</category>
-<description>昨日第 1 今日第 2，仍在峰值：31 个账号、主音轨约 276 条/天。猫+厨房+节奏舞，国内猫视频受众现成；用自家猫照片即可，标注 AI 生成。</description>
-</item>
-<item>
-<title>[内容雷达 84分] Lalala Pipipi 萌音舞 / Lalala Pipipi — 值得低成本试</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-25.html</link>
-<guid isPermaLink="false">content-radar-20261225-02</guid>
-<pubDate>Thu, 24 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI内容格式</category>
-<description>今日新上榜第 7：21 个账号 24 小时合计约 45.4 万播放为全榜最高，主音轨约 4,700 条/天。萌音+简单舞步易本土化；具体动作模板未核实，先看最火一支再复刻。</description>
-</item>
-<item>
-<title>[内容雷达 82分] 角落竖笛独奏 / Sitting In The Corner Playing My Recorder — 值得低成本试</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-25.html</link>
-<guid isPermaLink="false">content-radar-20261225-03</guid>
-<pubDate>Thu, 24 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI内容格式</category>
-<description>今日新上榜第 5：23 个账号、主音轨约 1,400 条/天。自嘲式角落独奏反差感强、无需剧情；国内可换唢呐/二胡本土化。</description>
-</item>
-<item>
-<title>[内容雷达 80分] 黑帮大佬共舞 / Don Moretti Mafia Boss Dance — 值得低成本试</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-25.html</link>
-<guid isPermaLink="false">content-radar-20261225-04</guid>
-<pubDate>Thu, 24 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI内容格式</category>
-<description>第 6 名、主音轨约 6,900 条/天为全榜最高之一，最火一支约 1,000 万播放。豪华酒店走廊与大佬并肩跳舞，模板已现成；注意肖像与黑帮题材尺度。</description>
-</item>
-<item>
-<title>[新站 观望] 21st（21st.dev）— 给编码 Agent 的设计品味库：收藏喜欢的应用/落地页/组件并写明理由，Agent 设计前先读品味、在画布上给方向并按评论出下一版…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-25.html</link>
-<guid isPermaLink="false">indie-20261225-00</guid>
-<pubDate>Thu, 24 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>日榜第 1 证据实、域名可打开，但不是新站（第 4 次发布、用户数为自述）；新切口是把设计品味喂给编码 Agent，模式可借鉴，付费转化未独立核实，先观望其定价与留存。（创始人自述，未独立核实）</description>
-</item>
-<item>
-<title>[新站 观望] Fastdive（fastdive.velofy.co）— Mac 语音桌面 Agent：常驻小指针听指令、看屏幕后在当前应用里点击打字完成操作，还能在应用上圈画讲…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-25.html</link>
-<guid isPermaLink="false">indie-20261225-01</guid>
-<pubDate>Thu, 24 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>日榜前五证据实、域名可打开；但仅支持 macOS 26 + Apple 芯片且未经 Apple 公证，安装门槛高，变现靠外围电话线服务；先观望公证与付费转化。（创始人自述，未独立核实）</description>
-</item>
-<item>
-<title>[GitHub雷达 92分] anomalyco/blood — OpenCode 母公司 Anomaly 自举编译系统语言，带给 coding agent 的 skill 文件</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-20261225-00</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>9538★ · P1已确认（AF77 报警）；约24h +2,474（基线核实 7,064→9,538），ossradar 今日 +2.1k；fork 率约 3.4% 偏低；非 AI 工具主线 · 上手：pre-alpha，尝鲜门槛中高</description>
-</item>
-<item>
-<title>[GitHub雷达 91分] kalil0321/reverse-api-engineer — 把任意网站逆向成类型化 API 客户端，兼容 Claude Code/Codex/C…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-20261225-01</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>9867★ · P1已确认（AF73）；约24h +1,391（基线核实），Trending 第 7 位；fork 率约 9.4% 健康 · 上手：Agent Skill 接入，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 90分] NVIDIA/NOCA — NVIDIA 官方 computer-use agent 与 CLI，在隔离目标机上跑桌面/浏览器/终端工作流</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-20261225-02</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>12193★ · P1已确认（AF73）；约24h +1,169（基线核实），Trending 第 4 位；fork 率约 8.4% · 上手：官方仓，隔离机部署，门槛中</description>
-</item>
-<item>
-<title>[GitHub雷达 89分] PycKamil/skyfall — 本地优先 macOS computer-use agent，Gemma 驱动、动作预览、带 MCP</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-20261225-03</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>2623★ · P1已确认（AF77 报警）；约24h +879（基线核实）；fork 率约 6.4% 偏低待观察；创建 2026-12-19 · 上手：仅 Apple silicon + macOS，首装约 3.2GB 模型，门槛中</description>
-</item>
-<item>
-<title>[GitHub雷达 88分] Leonxlnx/cinetic — 编码 Agent 动效设计 Skill：写脚本/动画/卡音乐剪辑，产出电影级产品发布片并交付源代码</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-20261225-04</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>12278★ · P1已确认；约24h +767（基线核实） · 上手：Claude Code/Codex 插件接入，配 Remotion/HyperFrames，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 87分] PopostAI/popost — 贴链接复刻 TikTok/小红书等爆款视频与图文为可编辑工程，Skill 接入 20+ Agent</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-20261225-05</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>10566★ · P1已确认；约24h +663（基线核实）；ossradar 今日 +576 · 上手：Skill 接入 Codex/Claude Code 等，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 86分] 21ar/open-ui — 2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-20261225-06</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>4187★ · P1已确认（AF72）；约24h +645（基线核实）；fork 率约 10.2% 健康；创建 2026-12-21 · 上手：无许可证无安装包，克隆取素材，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 85分] google-gemini/demolab — Gemini 团队官方 Agent Skills 库：deep-research、gemini-fro…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-20261225-07</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>9322★ · P1已确认（AF80 报警）；Trending 第 2 位今日 +550（UTC 日口径）；fork 率约 6.3% · 上手：npx skills add 按需装，Apache-2.0，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 84分] LewisOrton/tailremote — 0.5MB 原生远程桌面宿主，macOS/Windows/Linux、Tailscale 与局域网、浏…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-20261225-08</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>16192★ · P1已确认（AF79 报警）；ossradar 今日 +1.1k；fork 率约 8.4% 健康 · 上手：免装查看端，AGPL-3.0，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 83分] google/GNM — Google 参数化 3D 人头/人体模型生态，身份/表情/姿态解耦，含眼球牙齿舌头</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-20261225-09</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>9405★ · P1已确认（AF61）；约24h +473（基线核实） · 上手：Python 生态、Apache 2.0，门槛中</description>
-</item>
-<item>
-<title>[GitHub雷达 82分] Bndrwe/bob — agent 用 3D 建模/光照/渲染引擎，单文件约1.16 MB 零依赖，带 MCP 与 Skill；P1已确认（AF78…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-new-20261225-02</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>agent 用 3D 建模/光照/渲染引擎，单文件约1.16 MB 零依赖，带 MCP 与 Skill；P1已确认（AF78），约24h +359</description>
-</item>
-<item>
-<title>[GitHub雷达 80分] erfanzar/inferrax — Rust+Metal Apple Silicon LLM 推理引擎，主打约 23GiB 跑 95B MoE（未…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-new-20261225-03</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>Rust+Metal Apple Silicon LLM 推理引擎，主打约 23GiB 跑 95B MoE（未经独立复现）；P1已确认（AF79），ossradar 今日 +321</description>
-</item>
-<item>
-<title>[GitHub雷达 79分] qybaihe/skyphone — 安卓屏推 Skydive 语音操控，单文件 Rust CLI；P1已确认（AF72），约24h +114</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-25.html</link>
-<guid isPermaLink="false">repo-radar-new-20261225-04</guid>
-<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>安卓屏推 Skydive 语音操控，单文件 Rust CLI；P1已确认（AF72），约24h +114</description>
-</item>
-<item>
-<title>OpenAI 2027 年算力账单被估至少 900 亿美元：合同已签，收入未到：The Information 12 月…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-25.html</link>
-<guid isPermaLink="false">ai-intel-20261225-00</guid>
-<pubDate>Thu, 24 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>900 亿美元约为其 2027 年收入目标的 86%：前沿实验室的商业模式本质是先签算力长约、再用收入与融资去填，供应商（Oracle、微软、AWS、CoreWeave 等）的积压订单与 OpenAI 现金流深度绑定。</description>
-</item>
-<item>
-<title>SK 海力士 2027 年向外部 AI 基金出资 100 亿美元：存储巨头把利润再投回生态：SK 海力士 12 月 24…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-25.html</link>
-<guid isPermaLink="false">ai-intel-20261225-01</guid>
-<pubDate>Thu, 24 Dec 2026 21:30:00 +0000</pubDate>
-<category>AI商业情报</category>
-<description>HBM 利润直接变成生态投资弹药：芯片商既卖铲子又买矿，与英伟达的对外投资同一逻辑，创业公司融资时要意识到战略资本背后是供应链绑定。</description>
 </item>
 </channel>
 </rss>

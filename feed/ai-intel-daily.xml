@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 25 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-27｜最值得研究（80分）：给垂直行业做报价与计划工作流 AI：从图纸/需求到报价单整条链</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261227</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、计划与报价工作流成为本周最值钱的 AI 资产形态：SAP 12 月 22 日与 Pigment 进入独家收购谈判（Pigment 10 月估值 23 亿美元，价格媒体报 30 亿美元未确认），日本 H2 同周以建筑报价 AI 完成 23 亿日元 A 轮——通用版被巨头买、垂直版被资本追。 2、钱继续流向确定性卡位：羲禾科技 12 月 25 日科创板上市募资 28.87 亿元、首日涨 197%；Brahma AI 企业视听平台 1.5 亿美元私募股权轮首笔 6500 万美元到账。模型侧则继续降价，蚂蚁 Ling-3.3-flash MIT 开源、API 输入 2.2 元/百万 token。 3、合规第一次以禁售形式给 AI 硬件定价：阿姆斯特丹法院 12 月 24 日禁 Meta AI 眼镜在荷兰销售并禁止无合法依据处理录音录像训练，罚金 10 万欧元/天起算。 【最值得研究的机会（80分）】给垂直行业做报价与计划工作流 AI：从图纸/需求到报价单整条链——建材、装修、制造、贸易等行业的算量报价靠人工读图与查价，慢且易错，报价速度直接决定中标率 【赚钱案例】Petrichor：贝尔格莱德 AI 销售记忆层，2026 年 10 月创立，12 月 22 日完成 260 万欧元 pre-seed，公司称上线九周 ARR 30 万美元（公司口径，未审计） 【今日行动】今天验证垂直报价的付费意愿：找 3 位做建材、装修或贸易报价的朋友，问他们一份报价单从接需求到发出要多久、最怕错在哪一步、愿不愿意用 AI 草稿加人工确认的工具试点；2 位愿意就先选一个品类做报价单草稿演示。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-26｜最值得研究（80分）：给强监管行业做 AI 私有部署实施与运维：主权 AI 落地的最后一公里</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-26.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、算力租赁市场出现降价信号：SpaceX 把 Blackwell 小集群现货价下调 20–35%（约 15.5 美元→10–12 美元/卡·小时），Anthropic 约 5 万卡 H200 不续租、SpaceX 以约 5 美元/卡·小时对外重租——叠加美国 BIS 远程算力新规，2027 年现货租金可能继续下探；买算力的一方议价权在上升，囤卡出租的一方要重新算账。 2、免费 AI 的账单时代来了：DeepSeek 在聊天框里亮出每轮对话的 Token 账单（按 V4.1-Flash 空闲价计费），聊天仍免费、收费方案未官宣；同一周 OpenAI 被曝收紧 GPT-6.2 用量、德国消保机构因退订难起诉 OpenAI——免费层正在从“无限量”变成“有价目、有上限”，订阅与按量计费的边界正在重划。 3、AI 陪伴赛道一周内连遭三记重击：苹果全球下架 MiniMax Talkie（约 1100 万月活，订阅占 MiniMax 2024 年收入 60% 以上）、弗吉尼亚与俄勒冈州检察长起诉 SpaceX/Grok、Character.AI 2100 万用户私聊 12 月 1 日待拍遭 42 州反对——未成年人保护与数据处置正在变成陪伴类产品的生死线，不是功能问题。 【最值得研究的机会（68分）】AI 陪伴合规化改造：给陪伴类应用做年龄核验、内容护栏与数据处置审计——一周内三起执法动作指向同一缺口：苹果全球下架 Talkie（11 月 25 日）、弗吉尼亚与俄勒冈州检察长起诉 Grok（11 月 23 日）、42 州联盟反对 Character.AI 拍卖 2100 万用户私聊（11 月 24 日）；叠加纽约州 5 年 AI 玩具聊天禁令与中国 7 月整顿——陪伴类应用突然发现，年龄核验、内容护栏、数据删除流程不是“上线后再补”的功能，而是决定生死的合规底座；… 【赚钱案例】MiniMax Talkie：AI 陪伴订阅生意，1100 万月活，订阅占 2024 年收入 60% 以上，如今被苹果全球下架 【今日行动】今晚花 30 分钟做一件事：打开 DeepSeek APP，对你教师日报里的 5 个真实任务各跑一轮，点开每轮对话下方的账单图标，记下每千次问答的 Token 成本（对照 V4.1-Flash 空闲价：输入缓存命中 0.02 元/百万 Token、未命中 1 元、输出 4 元）；再把这个数字和你现在用的 API 月账单对比——如果教师日报的生成成本能压到每千次问答几分钱，免费层就有定价空间；把对比… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-27｜最值得研究（72分）：本地小模型部署服务：帮中小企业把 AI 装进自己的电脑与内网</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-27.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261127</guid>
-<pubDate>Fri, 27 Nov 2026 00:34:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、安全并购进入“Agent 控制面”整合期：CrowdStrike 439 亿美元全股票收购 Zscaler（网络安全史上最大并购），同月 Palo Alto 45 亿美元收购 Applied Compute、Five9 3.25 亿美元完成收购 Level AI——并购逻辑从“买收入”变成“买 Agent 时代的控制面”：端点、网络与客服入口正在被大厂一次性收走；独立安全/Agent 创业公司的退出路径在收窄。 2、出口管制从“卖不卖芯片”升级到“远程算力也要管”：英伟达被曝暂停向东南亚四国发运服务器，堵的是中国公司远程租用当地数据中心的口子（智库估计这类远程算力占中国 AI 算力的 24%）；叠加标普把英伟达列入负面观察、12 月 1 日与 3 日国会作证在即——算力供给侧的合规成本正在变成所有人的成本，本地部署与合规算力的需求同步上升。 3、客服 Agent 的估值锚立起来了：Sierra 半年估值翻倍到 300 亿美元、ARR 破 4 亿美元，按解决收费（约 1.5 美元/次）对人工 10–20 美元/通；ElevenLabs ARR 7 亿美元、目标估值 330 亿美元是同一逻辑——市场只给“有收入增速证明”的 Agent 公司高价；美股感恩节休市，ANT 与 NVDA 无新收盘价，11 月 30 日 MSCI 纳入 ANT 是下一个变量。 【最值得研究的机会（72分）】本地小模型部署服务：帮中小企业把 AI 装进自己的电脑与内网——11 月 26 日一天之内三条线同时指向本地部署：微软发布 Aion——23 亿参数开源模型、专为在 Windows 本地运行设计；LM Studio 把阿里 Qwen3.5-9B 带到 Apple Silicon，6GB 显存就能跑；llm.asm 用纯汇编跑 Qwen3，比 llama.cpp 快 35%。叠加 OpenAI 11 月 25 日收紧 ChatGPT 重度用户限额、dsh-our… 【赚钱案例】Sierra：企业客服 Agent 的按结果收费生意，ARR 破 4 亿美元 【今日行动】今晚花 30 分钟做一件事：在自己的电脑上用 LM Studio 装一个 Qwen3.5-9B（约 6GB，Mac 可跑），接一个本地知识库跑 10 个真实业务问题，记下 3 个数字——回答延迟、内存占用、和你现在用的云端 API 相比每千次问答的成本差；把这 3 个数字发给 1 个做企业 IT 或中小企业主的朋友，问一句：如果数据不出内网、按这个成本，你愿不愿意把客服问答先搬一半到本地。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-27.html</description>
 </item>
 </channel>
 </rss>

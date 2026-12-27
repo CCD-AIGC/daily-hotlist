@@ -6,7 +6,23 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 25 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] Second Brain for AI 4.2（www.thesecondbrain.dev）— 给 Claude/ChatGPT/Cursor 等 MCP 客户端…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-27.html</link>
+<guid isPermaLink="false">indie-20261227-00</guid>
+<pubDate>Sat, 26 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 2 证据实、域名可打开、MIT 开源可自托管，跨工具共享记忆是真实痛点且模式可复制；下载量为自述，先跟进试装验证中文记忆效果。（创始人自述，未独立核实）</description>
+</item>
+<item>
+<title>[新站 观望] SolidCraft（solidcraft.io）— 免费开源参数化 3D CAD（桌面/浏览器），人手动改尺寸、编码智能体经 MCP 接力建模；分类按其 CAD …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-27.html</link>
+<guid isPermaLink="false">indie-20261227-01</guid>
+<pubDate>Sat, 26 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜前 5 证据实、域名可打开，人+智能体双向编辑同一参数模型切口独特；但 0.x 早期、文件格式仍在变、工程图纸/CAM 未完，先观望成熟度。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 观望] Fermion Research / Neutrino-2（fermionresearch.com）— 把 26.4B 推理模型 Neutrino-2 压缩到 4.…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-26.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Thu, 03 Dec 2026 04:00:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 2；“记住你答应过什么”是手机助理的真痛点，免费下载可直接试；注意 1000+ 工具为发帖方说法，未独立核实。</description>
-</item>
-<item>
-<title>[新站 跟进] Thrivea（thrivea.com）— AI 招聘与 HR 平台：招聘免费无限发岗位、候选人邮件自动跟进，入职后自动转员工档案，AI 助手 POPs 可搭入职流…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-03.html</link>
-<guid isPermaLink="false">indie-20261203-02</guid>
-<pubDate>Thu, 03 Dec 2026 04:00:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 3；招聘永久免费 + 30 人以下核心 HR 免费，免费档已够小团队直接用；注意“24 项入职清单缩成 1 个流程”为创始人自述的自家客户案例，未独立核实。</description>
-</item>
-<item>
-<title>[新站 跟进] Landbase（landbase.com）— 给 AI agent 用的商业数据层：8 亿+ 人、4000 万+ 公司、1500+ 字段，可搜索、补全、刷新与筛查…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-03.html</link>
-<guid isPermaLink="false">indie-20261203-03</guid>
-<pubDate>Thu, 03 Dec 2026 04:00:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 4；“agent 推理缺可信数据”是真痛点，免费 credits 可直接测；注意 8 亿+ 人、4000 万+ 公司为创始人自述，未独立核实。</description>
 </item>
 </channel>
 </rss>

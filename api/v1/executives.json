@@ -1,9 +1,61 @@
 {
-  "generated_at": "2026-12-26T21:28:25+08:00",
+  "generated_at": "2026-12-27T21:28:17+08:00",
   "window_days": 30,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "count": 50,
   "items": [
+    {
+      "id": "executives-20261227-00",
+      "title": "段永平（独立投资人）：段永平评茅台代售赛马佣金：机制可能有bug，不管销量多少佣金都应一样",
+      "summary": "【言论】12月26日晚段永平在雪球回应茅台2027年代售制新政（渠道商佣金最高达8%、按超额累进的赛马机制提成）：他认为这个机制可能会有bug，最好的办法是不管销量多少佣金都一样，不然会有很多人为因素干扰；随后被问台阶激励弊端时反问基数谁来订、怎么订。基线对照：确认——延续其对激励机制扭曲行为的一贯警惕，关注点在制度设计而非销量数字本身；未提及茅台持仓变化。（来源：阿段笔记（整理段永平雪球发言））",
+      "link": "https://learnduan.com/posts/2026.html",
+      "source_url": "https://learnduan.com/posts/2026.html",
+      "category": "上市公司高管",
+      "source": "executives",
+      "score": null,
+      "verdict": "言论",
+      "published_at": "2026-12-27T09:31:00+08:00",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "executives-20261227-01",
+      "title": "马斯克（SpaceX/xAI）：马斯克补披露训练栈细节：日历训练时间较6月快约50倍、纯C非面向对象C++、动态looping是下一步",
+      "summary": "【言论】马斯克12月25日晚至26日凌晨（美东时间）在X连续回复补充：SpaceX的AI日历训练时间较6月改善约50倍（自称基数弱），且已达到此前任意算力都达不到的loss水平；低层训练栈是纯C、非面向对象C++；GPU机架功率平均远超50%、峰值约达英伟达MaxP额定的90%；工程精力此前集中在基础、补充与监督微调阶段，强化学习栈仍需大量工作；looping小规模更差、大规模优秀，下一步是动态looping（未定义、未上线）。均为本人帖子口径，无技术论文、独立基准或审计遥测，1.8万亿Grok 4.8 beta与3.6万亿模型均未公开上线。基线对照：确认——继12月25日披露22万颗GB300与约2…（来源：Supercharged Daily（引马斯克X帖））",
+      "link": "https://superchargeddaily.com/dispatch/musk-spacex-ai-training-50x-faster-since-june-pure-c-stack-dynamic-looping-next.html",
+      "source_url": "https://superchargeddaily.com/dispatch/musk-spacex-ai-training-50x-faster-since-june-pure-c-stack-dynamic-looping-next.html",
+      "category": "上市公司高管",
+      "source": "executives",
+      "score": null,
+      "verdict": "言论",
+      "published_at": "2026-12-27T09:31:00+08:00",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "executives-20261227-02",
+      "title": "俞敏洪（东方甄选）：东方甄选联名泸州老窖、宝丰、珍酒推浓清酱三香型自营白酒，俞敏洪主持当晚对谈，12月27日开售",
+      "summary": "【公司动作】12月26日下午东方甄选在北京举行自营白酒上市发布会，分别与泸州老窖、宝丰酒业、贵州珍酒联名推出浓香、清香、酱香三款新品，12月27日起在东方甄选直播间及APP正式开售；当晚20时30分直播间白酒对谈会由俞敏洪主持，泸州老窖副总经理张宿义、华致酒行董事长兼珍酒李渡集团董事长吴向东、宝丰酒业董事长王若飞出席。报道未披露三款产品定价与销量目标。基线对照：确认——东方甄选自营品从农产品向高毛利酒水品类延伸，走联名定制而非单纯带货分佣；俞敏洪仍亲自站台新品类首发。（来源：中国酒茶网（引微酒、云酒头条））",
+      "link": "https://jiutea.com/xinwen/jiuxinwen/238176.html",
+      "source_url": "https://jiutea.com/xinwen/jiuxinwen/238176.html",
+      "category": "上市公司高管",
+      "source": "executives",
+      "score": null,
+      "verdict": "公司动作",
+      "published_at": "2026-12-27T09:31:00+08:00",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "executives-20261227-03",
+      "title": "何小鹏（小鹏汽车）：何小鹏宣布小鹏Robotaxi正式面向公众开放：广州是商业化第一站，先跑通产品、服务与商业模式",
+      "summary": "【公司动作】12月26日何小鹏在微博宣布小鹏Robotaxi正式面向公众开放，用户可通过微信搜索小鹏YOYO自动驾驶体验。他回顾从去年11月官宣Robotaxi计划，到今年量产车下线、开启内测、获得L4级示范运营资质，再到正式对公众开放仅一年多；内测有5000多位用户参与、上万次出行。他表示广州是小鹏Robotaxi商业化的第一站，希望先在广州把产品、服务与商业模式跑通，未来把整套Robotaxi解决方案带给全球合作伙伴；首款Robotaxi定制车型YOYO-01将于2027年正式发布。基线对照：确认——继12月25日获批广州L4示范运营资质后次日即向公众开放，仍走先单城跑通模式、再向伙伴输出整套方案的赋…（来源：同花顺（转凤凰网科技））",
+      "link": "https://news.10jqka.com.cn/20261222/c683130479.shtml",
+      "source_url": "https://news.10jqka.com.cn/20261222/c683130479.shtml",
+      "category": "上市公司高管",
+      "source": "executives",
+      "score": null,
+      "verdict": "公司动作",
+      "published_at": "2026-12-27T09:31:00+08:00",
+      "date": "2026-12-27"
+    },
     {
       "id": "executives-20261226-00",
       "title": "雷军（小米）：雷军直播划边界：10年内不造摩托车、目前无造火箭计划；小米机器人已在汽车工厂实习一年多，预期未来5年大批人形机器人上岗",
@@ -601,58 +653,6 @@
       "verdict": "公司动作",
       "published_at": "2026-12-19T09:31:00+08:00",
       "date": "2026-12-19"
-    },
-    {
-      "id": "executives-20261219-04",
-      "title": "黄仁勋（英伟达）：英伟达董事会致函国会：无明显继任者、担心公司未来，才恢复黄仁勋CEO职务",
-      "summary": "【公司动作】纽约时报12月18日报道，英伟达董事会致参议员Cory Booker等国会议员的信称，恢复黄仁勋CEO职务是因为没有明显的替代人选、担心没有联合创始人公司的未来；信中披露，英伟达在黄仁勋11月11日辞职次日（11月12日）即开始与特朗普政府官员讨论，11月12日至16日与国家情报总监Jay Clayton、财政部长Scott Bessent谈公司在国家与经济安全中的角色，副总统万斯方面后来保证黄仁勋回归不构成国家安全风险；黄仁勋11月23日复职。而董事会主席Harvey Jones 11月17日在财报电话会上曾称无意恢复黄仁勋职务。Booker称回复未回答关键问题、已发跟进信；参议院银行委员会…（来源：TipRanks（引纽约时报））",
-      "link": "https://www.tipranks.com/news/nvidias-nvda-board-of-directors-tells-congress-it-had-no-choice-but-to-rehire-jensen-huang-as-ceo",
-      "source_url": "https://www.tipranks.com/news/nvidias-nvda-board-of-directors-tells-congress-it-had-no-choice-but-to-rehire-jensen-huang-as-ceo",
-      "category": "上市公司高管",
-      "source": "executives",
-      "score": null,
-      "verdict": "公司动作",
-      "published_at": "2026-12-19T09:31:00+08:00",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "executives-20261219-05",
-      "title": "刘强东（京东）：京东产发拟与IMC Octave在新加坡设合营企业开发冷链仓储园区，市监总局公示中",
-      "summary": "【投资动作】观点网12月18日报道，市场监管总局12月16日公示，京东智能产发集团拟与IMC Octave Holding设立合营企业，共同投资开发冷链仓储园区；目前处于公示阶段，项目地块、规模及投运时间尚未披露。京东产发在新加坡管理运营的高标仓面积已接近35万平方米，此前与曹宝记达成合作，拟设食品供应链与基础设施基金，优先投资东南亚冷链与常温仓储。基线对照：确认——延续京东供应链基础设施出海、冷链先行的布局，非刘强东本人当日发言。（来源：观点网）",
-      "link": "https://www.guandian.hk/article/20261218/10102706.html",
-      "source_url": "https://www.guandian.hk/article/20261218/10102706.html",
-      "category": "上市公司高管",
-      "source": "executives",
-      "score": null,
-      "verdict": "投资动作",
-      "published_at": "2026-12-19T09:31:00+08:00",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "executives-20261219-06",
-      "title": "何小鹏（小鹏汽车）：消息称小鹏拆分图灵芯片业务为极睿智芯并计划引入外部融资，公司未确认",
-      "summary": "【公司动作】IT之家12月18日引36氪援引多位行业人士消息称，小鹏汽车正将其自研图灵芯片拆分、计划引入外部融资，但尚未大范围接触投资人；图灵芯片业务已有公司实体极睿智芯。华尔街见闻求证时小鹏称不予回应。小鹏总裁顾宏地此前表示在售车型均已搭载图灵芯片、不再采用英伟达芯片，未来计划向其他车企及机器人企业供应；IRON人形机器人与大众与众09已搭载，小鹏也在寻找大众之外的车企、具身智能客户。图灵芯片单颗有效算力750TOPS，截至2026年3月累计出货超20万片、全年目标接近100万片。基线对照：修正——芯片从自用走向独立融资与外供，仍属媒体援引人士消息、待公司确认。（来源：IT之家（引36氪））",
-      "link": "https://www.ithome.com/1/044/003.htm",
-      "source_url": "https://www.ithome.com/1/044/003.htm",
-      "category": "上市公司高管",
-      "source": "executives",
-      "score": null,
-      "verdict": "公司动作",
-      "published_at": "2026-12-19T09:31:00+08:00",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "executives-20261218-00",
-      "title": "段永平（独立投资人）：段永平谈平常心：旁观者清，当局者迷，当局者很难理性",
-      "summary": "【言论】段永平12月17日11:26在雪球回复网友提问时表示，自己思考与己无关的事或给朋友出主意时较客观、碰到自己的事易受家人朋友意见影响，这很正常：旁观者清，当局者迷，主要原因可能是当你是当局者的时候，你很难理性。基线对照：确认——延续其平常心框架，未涉及具体持仓表态。（来源：雪球（大道无形我有型，阿段笔记收录））",
-      "link": "https://learnduan.com/posts/2026.html",
-      "source_url": "https://learnduan.com/posts/2026.html",
-      "category": "上市公司高管",
-      "source": "executives",
-      "score": null,
-      "verdict": "言论",
-      "published_at": "2026-12-18T09:31:00+08:00",
-      "date": "2026-12-18"
     }
   ]
 }

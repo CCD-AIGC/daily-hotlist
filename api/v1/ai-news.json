@@ -1,129 +1,75 @@
 {
-  "date": "2026-12-26",
-  "fetched_at_cst": "2026-12-26 06:35",
+  "date": "2026-12-27",
+  "fetched_at_cst": "2026-12-27 06:35",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
-  "count": 20,
+  "count": 11,
   "items": [
     {
-      "title": "Devin发布iOS手机端，写代码不必守着电脑",
-      "url": "https://www.aibase.com/news/33120",
-      "category": "开发者工具",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
-      "url": "https://www.aibase.com/news/33118",
-      "category": "模型/产品",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "BestBlogs.dev Issue #127：Sleeping on It（圣诞周刊，讨论等更便宜的模型还是提前动手）",
-      "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-      "category": "讨论",
-      "source": "www.bestblogs.dev"
-    },
-    {
-      "title": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
-      "url": "https://www.aibase.com/news/33119",
-      "category": "模型/产品",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点",
-      "url": "https://www.aibase.com/news/33117",
-      "category": "模型/产品",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "连最稳的AI代理也会“脑补”?DeepMind新基准揭露日常任务失误率",
-      "url": "https://www.aibase.com/news/33123",
+      "title": "密钥扫描新增 Anthropic 和 Baseten 检测器",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
       "category": "风险/合规",
-      "source": "www.aibase.com"
+      "source": "blog.github.com"
     },
     {
-      "title": "阿里发布 HappyShrimp2.0:人声模仿、全能参考、精细编辑、10分钟长曲四大能力，同步开放 API",
-      "url": "https://www.aibase.com/news/33122",
-      "category": "模型/产品",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "ChatGPT 和 Codex 现已支持声音生成——为游戏、视频和动画生成逼真音效",
-      "url": "https://www.producthunt.com/products/chatgpt",
+      "title": "ChatGPT 版 Figma —— 无需离开 ChatGPT，就能完成设计、编写规格并交接给代码",
+      "url": "https://www.producthunt.com/products/figma",
       "category": "模型/产品",
       "source": "www.producthunt.com"
     },
     {
-      "title": "Inference Cooperative 是由用户掌控的 AI",
-      "url": "https://docs.inference.coop",
-      "category": "创业方向",
-      "source": "docs.inference.coop"
+      "title": "anthropics/claude-code-action 登上 GitHub Trending（Claude Code 的 GitHub Action）",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "category": "开发者工具",
+      "source": "github.com"
     },
     {
-      "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-      "url": "https://www.aibase.com/news/33111",
-      "category": "风险/合规",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "TypeSafe AI发布首个System One模型Jev 1.16，开启早期访问",
-      "url": "https://typesafe.ai/blog/jev-1-16",
+      "title": "GPT-6.2 Cyber——OpenAI 面向漏洞利用、补丁和二进制文件的安全模型",
+      "url": "https://www.producthunt.com/products/openai",
       "category": "模型/产品",
-      "source": "typesafe.ai"
+      "source": "www.producthunt.com"
     },
     {
-      "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-      "url": "https://news.ycombinator.com/item?id=51050528",
+      "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "category": "讨论",
+      "source": "epoch.ai"
+    },
+    {
+      "title": "患者抵触时，大语言模型放弃安全的医疗建议",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "category": "风险/合规",
+      "source": "www.science.org"
+    },
+    {
+      "title": "Ask HN: 你希望如何在人工智能时代创业？",
+      "url": "https://news.ycombinator.com/item?id=51063812",
       "category": "讨论",
       "source": "news.ycombinator.com"
     },
     {
-      "title": "Google 如何用 ADK 和 MCP 打造数据中心供应链 AI 平台",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
-      "category": "开发者工具",
-      "source": "developers.googleblog.com"
-    },
-    {
-      "title": "Grug 脑 AI 开发者：一份 LLM 附录",
-      "url": "https://news.ycombinator.com/item?id=51050198",
-      "category": "讨论",
-      "source": "news.ycombinator.com"
-    },
-    {
-      "title": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-      "url": "https://www.aibase.com/news/33113",
-      "category": "创业方向",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "Anthropic 收了我 265.62 美元，48 小时后锁定了我的账户，并拒绝退款 [pdf]",
-      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "category": "风险/合规",
-      "source": "rockdesk.io"
+      "source": "futurism.com"
     },
     {
-      "title": "Show HN：Microsprite——支持 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
-      "url": "https://microsprite.com",
+      "title": "Second Brain for AI 4.2 —— 一个开源记忆，Claude、ChatGPT 和 Cursor 通用",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
       "category": "开发者工具",
-      "source": "microsprite.com"
+      "source": "www.producthunt.com"
     },
     {
-      "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-      "url": "https://www.aibase.com/news/33112",
-      "category": "创业方向",
-      "source": "www.aibase.com"
+      "title": "LLM 中的邪恶吸引子状态",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "category": "讨论",
+      "source": "www.lesswrong.com"
     },
     {
-      "title": "热门待办事项应用Things公开测试版接入 MCP，支持ChatGPT与 Claude 调用",
-      "url": "https://www.aibase.com/news/33115",
+      "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数榜首",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
       "category": "模型/产品",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "给狗狗戴上 AI“体检仪”:Maven Pet 实测曝光，实用与短板并存",
-      "url": "https://www.aibase.com/news/33116",
-      "category": "创业方向",
-      "source": "www.aibase.com"
+      "source": "artificialanalysis.ai"
     }
   ]
 }
