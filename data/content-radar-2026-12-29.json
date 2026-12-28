@@ -1,0 +1,430 @@
+{
+ "title": "AI 内容雷达",
+ "tagline": "海外先火的 AI 视频格式，国内还没火之前先看到：每天找一个值得低成本试的拍法。",
+ "date": "2026-12-29",
+ "generated_at_cst": "2026-12-29 06:30",
+ "formats": [
+  {
+   "name": "与 2026 的自己握手 / 2026 vs 2027 Handshake",
+   "format_en": "2026 vs 2027 Handshake",
+   "score": 86,
+   "scores": {
+    "heat": 38,
+    "ease": 27,
+    "novelty": 21
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "源站第 2、跨年只剩 2 天：与 2026 的自己握手走进 2027 烟火，时效最强，要试就今天。本土化：用今年的自己与明年的自己/自家猫握手。标注 AI 生成。",
+   "overseas_heat": "TrendTemplate 2026-12-28 版：第 2 名，24 小时 28 个账号、合计约 80.6 万播放，AI 占比 78%，主音轨约 844 条/天，状态 Peaking；最火一支约 2,130 万播放。",
+   "overseas_first_seen": "2026-12-20（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-29.json 为准，05:00 晨间快照复核）；抖音今日热搜 49 条未见同类；未见指今日热榜快照，不等于国内从未出现过。小红书/快手/视频号未核实。",
+   "lag": "海外近期升温，国内热榜暂未出现；窗口正开",
+   "recipe": {
+    "effect": "你与 2026 的自己握手，跨步走进 2027 烟火",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片）"
+   }
+  },
+  {
+   "name": "地铁大合唱 / La Bamba New York Subway",
+   "format_en": "La Bamba New York Subway",
+   "score": 82,
+   "scores": {
+    "heat": 37,
+    "ease": 26,
+    "novelty": 19
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "源站第 3 仍 Peaking，24 小时播放回升。本土化：全车厢/全办公室合唱大家都会的歌，注意歌曲版权优先平台曲库。标注 AI 生成，勿冒充真实地铁事件。",
+   "overseas_heat": "TrendTemplate 2026-12-28 版：第 3 名，24 小时 22 个账号、合计约 25.4 万播放，AI 占比 98%，状态 Peaking；最火一支约 150 万播放。",
+   "overseas_first_seen": "2026-12-10（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-29.json 为准，05:00 晨间快照复核）；抖音今日热搜 49 条未见同类；未见指今日热榜快照，不等于国内从未出现过。小红书/快手/视频号未核实。",
+   "lag": "海外近期升温，国内热榜暂未出现；窗口正开",
+   "recipe": {
+    "effect": "你在地铁车厢领唱，全车乘客跟着唱、拍手摇摆",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（人群动作易糊，需重抽）"
+   }
+  },
+  {
+   "name": "逮捕滤镜 / Arrest Filter",
+   "format_en": "Arrest Filter",
+   "score": 80,
+   "scores": {
+    "heat": 36,
+    "ease": 25,
+    "novelty": 19
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "源站第 4、状态 Rising，AI 占比 100%。本土化切口须避开冒充真实执法：做成明显戏仿的猫咪/老板被请去加班。必须标注 AI 生成，不得冒充真实事件。",
+   "overseas_heat": "TrendTemplate 2026-12-28 版：第 4 名，24 小时 22 个账号、合计约 11.1 万播放，AI 占比 100%，状态 Rising；最火一支约 23.0 万播放。",
+   "overseas_first_seen": "2026-11-02（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-29.json 为准，05:00 晨间快照复核）；抖音今日热搜 49 条未见同类；未见指今日热榜快照，不等于国内从未出现过。小红书/快手/视频号未核实。",
+   "lag": "海外近期升温，国内热榜暂未出现；窗口正开",
+   "recipe": {
+    "effect": "主角被夸张戏仿式带走，镜头晃动如执法记录仪（戏仿）",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "中（合规边界需把控）"
+   }
+  },
+  {
+   "name": "草坪情绪歌 / Lalala Pipipi",
+   "format_en": "Lalala Pipipi",
+   "score": 79,
+   "scores": {
+    "heat": 35,
+    "ease": 26,
+    "novelty": 18
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "源站第 7 Rising、主音轨约 3,300 条/天为榜内高位，俯拍草坪唱歌情绪反差易复刻。注意音乐版权，优先平台曲库。标注 AI 生成。",
+   "overseas_heat": "TrendTemplate 2026-12-28 版：第 7 名，24 小时 16 个账号、合计约 11.4 万播放，AI 占比 48%，主音轨约 3,300 条/天，状态 Rising；最火一支约 190 万播放。",
+   "overseas_first_seen": "2026-12-18（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-29.json 为准，05:00 晨间快照复核）；抖音今日热搜 49 条未见同类；未见指今日热榜快照，不等于国内从未出现过。小红书/快手/视频号未核实。",
+   "lag": "海外近期升温，国内热榜暂未出现；窗口正开",
+   "recipe": {
+    "effect": "俯拍阳光草坪，主角情绪反差式唱歌",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片）"
+   }
+  },
+  {
+   "name": "黑帮大佬共舞 / Don Moretti Mafia Boss Dance",
+   "format_en": "Don Moretti Mafia Boss Dance",
+   "score": 76,
+   "scores": {
+    "heat": 34,
+    "ease": 24,
+    "novelty": 18
+   },
+   "verdict": "观望",
+   "verdict_note": "源站第 10 Peaking 但账号数回落；双人舞对齐易糊且涉犯罪人物美化风险，换自家猫/老板更安全。观望：窗口收窄。",
+   "overseas_heat": "TrendTemplate 2026-12-28 版：第 10 名，24 小时 13 个账号、合计约 10.6 万播放，AI 占比 65%，状态 Peaking；最火一支约 150 万播放。",
+   "overseas_first_seen": "2026-12-17（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-29.json 为准，05:00 晨间快照复核）；抖音今日热搜 49 条未见同类；未见指今日热榜快照，不等于国内从未出现过。小红书/快手/视频号未核实。",
+   "lag": "海外近期升温，国内热榜暂未出现；窗口正开",
+   "recipe": {
+    "effect": "你与西装大佬在豪华酒店走廊并肩同步跳舞",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "中（双人舞蹈对齐易糊）"
+   }
+  },
+  {
+   "name": "时装周前排 / Fashion Show Front Row",
+   "format_en": "Fashion Show Front Row",
+   "score": 75,
+   "scores": {
+    "heat": 35,
+    "ease": 25,
+    "novelty": 15
+   },
+   "verdict": "观望",
+   "verdict_note": "源站第 11 转 Cooling，昨日榜首的时装秀热度退潮；最火一支仍高但新增账号仅 8 个。观望，不追尾。",
+   "overseas_heat": "TrendTemplate 2026-12-28 版：第 11 名，24 小时 8 个账号、合计约 40.2 万播放，AI 占比 97%，主音轨约 1,200 条/天，状态 Cooling；最火一支约 750 万播放。",
+   "overseas_first_seen": "2026-12-26（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-29.json 为准，05:00 晨间快照复核）；抖音今日热搜 49 条未见同类；未见指今日热榜快照，不等于国内从未出现过。小红书/快手/视频号未核实。",
+   "lag": "海外近期升温，国内热榜暂未出现；窗口正开",
+   "recipe": {
+    "effect": "你坐时装周前排，镜头推近、眨眼",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（一张照片）"
+   }
+  },
+  {
+   "name": "猫咪剁肉舞 / Cat Chopping Meat Dance",
+   "format_en": "Cat Chopping Meat Dance",
+   "score": 74,
+   "scores": {
+    "heat": 32,
+    "ease": 25,
+    "novelty": 17
+   },
+   "verdict": "值得低成本试",
+   "verdict_note": "源站第 12 Peaking，猫题材与自家呼噜猫咪天然契合、成本低；账号数少但最火一支约 180 万。标注 AI 生成。",
+   "overseas_heat": "TrendTemplate 2026-12-28 版：第 12 名，24 小时 7 个账号、合计约 5.5 万播放，AI 占比 95%，主音轨约 264 条/天，状态 Peaking；最火一支约 180 万播放。",
+   "overseas_first_seen": "2026-12-28（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-29.json 为准，05:00 晨间快照复核）；抖音今日热搜 49 条未见同类；未见指今日热榜快照，不等于国内从未出现过。小红书/快手/视频号未核实。",
+   "lag": "海外近期升温，国内热榜暂未出现；窗口正开",
+   "recipe": {
+    "effect": "猫咪站在案板前有节奏地剁肉跳舞",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "低（猫爪动作易糊）"
+   }
+  },
+  {
+   "name": "新登顶未核实梗 / Lil Tony Boogers Money",
+   "format_en": "Lil Tony Boogers Money",
+   "score": 68,
+   "scores": {
+    "heat": 37,
+    "ease": 16,
+    "novelty": 15
+   },
+   "verdict": "观望",
+   "verdict_note": "今日新上榜直接登顶，但具体玩法与原素材本轮未核实，梗依赖海外语境。观望：先看原视频确认内容与合规再决定。",
+   "overseas_heat": "TrendTemplate 2026-12-28 版：第 1 名（新上榜），24 小时 34 个账号、合计约 5.2 万播放，AI 占比 86%，状态 New；最火一支约 10.4 万播放。",
+   "overseas_first_seen": "2026-12-28（TikTok；TrendTemplate 首次记录）",
+   "platforms_overseas": [
+    "TikTok"
+   ],
+   "platforms_domestic": [
+    "抖音",
+    "Bilibili",
+    "小红书"
+   ],
+   "domestic_status": "未传入",
+   "domestic_first_seen": "未见",
+   "domestic_evidence": "今日 Bilibili 热榜前 50 未见同类（以 data/2026-12-29.json 为准，05:00 晨间快照复核）；抖音今日热搜 49 条未见同类；未见指今日热榜快照，不等于国内从未出现过。小红书/快手/视频号未核实。",
+   "lag": "海外近期升温，国内热榜暂未出现；窗口正开",
+   "recipe": {
+    "effect": "把照片换进该趋势主角位置（具体玩法未核实）",
+    "tool": "Seedance 2.6 / Kling 3.0；或模板站",
+    "length": "6–15 秒",
+    "cost": "低：模板站约十余元",
+    "difficulty": "中（原素材未核实）"
+   }
+  }
+ ],
+ "aihot_signals": [
+  {
+   "date": "2026-12-29",
+   "item": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
+   "signal": "新模型信号：12-28 16:00（UTC）发布，支持 T2V/R2V/首帧 I2V、原生音视频、540p/720p 同步音频。开源视频基座可能降低自托管复刻成本，实际推理成本未核实。",
+   "source": "https://aihot.news/items/lsjbf8qslmnhk6ebjnamhxylz"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "Greg Brockman 用手机在 Codex Cloud 建成首个 iOS 应用",
+   "signal": "新工具信号：12-28 19:41（UTC）。移动端描述需求、聊天旁实时预览迭代、无需 Xcode，降低 Toy/独立站原型门槛，与视频生成本身无关。",
+   "source": "https://aihot.news/items/nyqdptkwjw9pydkw9j0mnxg8n"
+  },
+  {
+   "date": "2026-12-29",
+   "item": "腾讯混元发布 Hypa 物理智能体框架",
+   "signal": "工具信号：12-28 14:19（UTC）。复用 Coding Agent 脚手架以五个极简工具接口连接物理世界并开源 RUA 框架，对具身/硬件玩法有参考，与视频格式本身无关。",
+   "source": "https://aihot.news/items/sk0lu7kevfvvmtwwa7qizje5j"
+  }
+ ],
+ "domestic_today": {
+  "bilibili_ai": "Bilibili 今日前 50（05:00 快照）：标题直接提及 AI/GPT/可灵的 4 条——#5《天师且慢》第一回（GPT6.3 配合可灵4.5preview，约 207.4 万播放）、#8《做题王被困在了那年苦夏》（可灵AI动画百万挑战赛，约 182.6 万）、#30《假如你成了古偶剧里被连累的九族》（AI全民制作人，约 217.2 万）、#43《谁是最绿茶的AI？》（约 81.4 万）。本期 8 个格式今日均未进前 50。以上按标题转述，不据此认定制作方式。",
+  "douyin_ai": "抖音今日热搜 49 条（官方公开 API，本轮只返回 49 条）：榜首《美国打击古巴》（热度约 1,121.2 万），#5《跨年夜跟着烟花环游世界》（约 1,027.7 万）；标题提及 AI 的 0 条。本期格式未进抖音热搜。",
+  "note": "与昨日对比（TrendTemplate 12-28 版）：Lil Tony Boogers Money 新上榜登顶（34 个账号，玩法未核实）；2026 vs 2027 Handshake 升至第 2（28 个账号、约 80.6 万播放）接棒跨年；Fashion Show 跌至第 11 转 Cooling；Goodbye 2026 Welcome 2027 24 小时 0 个账号跌出榜单；Arrest Filter、Lalala Pipipi 上升。跨年窗口只剩 2 天，握手格式优先。"
+ },
+ "backtest": {
+  "conclusion": "按格式级滞后约 4–5 周算，10 月初海外起势的 CCTV 历史 / 灵异版，本应在 11 月初就进入国内观察池；本雷达若当时已运行，武松打虎可提前约 1 个月进入“值得低成本试”名单，而不是等国内报道后再追。",
+  "note": "用户原说法“一个多月前在海外就开始火了”在格式层面成立：AI CCTV 格式 2025 年 7 月动物版已火，2026 年 10 月初历史 / 灵异版在海外起势；但武松打虎这一条本身海外出现（11-07）只比国内报道（11-09）早约 2 天。机会不在跟拍同一条，而在格式刚在海外起势时就搬运与本土化。",
+  "timeline": [
+   {
+    "date": "2025-07",
+    "event": "AI CCTV 动物版（兔子蹦床）TikTok 爆火，格式起源（KreatorFlow 指南）"
+   },
+   {
+    "date": "2026-10-07",
+    "event": "“CCTV AI Trend”教学贴发布（IG @naise_ai，Seedance 2.5 / Flow 工作流）"
+   },
+   {
+    "date": "2026-10-13",
+    "event": "特朗普与老虎 AI 视频（Truth Social @realDonaldTrump）"
+   },
+   {
+    "date": "2026-10-19",
+    "event": "约克郡老虎袭击疑似 AI 造假事件发酵"
+   },
+   {
+    "date": "2026-10-21",
+    "event": "多机位深夜 CCTV 灵异合集（IG，画面时间戳 10-21）"
+   },
+   {
+    "date": "2026-11-07",
+    "event": "武松打虎“CAM 05 景阳冈”剪辑出现在海外 FB / IG（检索到的最早海外帖）"
+   },
+   {
+    "date": "2026-11-09",
+    "event": "半月谈、新京报集中报道“古早监控”走红，国内出圈"
+   },
+   {
+    "date": "2026-11-10",
+    "event": "封面评论等持续跟进，讨论真假边界"
+   }
+  ],
+  "title": "武松打虎回测：格式级滞后约 4–5 周，单条滞后约 2 天"
+ },
+ "indie_sites": [
+  {
+   "domain": "aiengineeringfromscratch.com",
+   "name": "AI Engineering from Scratch",
+   "category": "垂直行业工具",
+   "industry": "教育与知识",
+   "what": "542 节免费开源 AI 工程课（20 阶段、5 种语言），网站阅读或让编码智能体当导师；分类按其垂直课程工具定、行业按教育定。",
+   "maker": "Rohit Ghumare 与贡献者",
+   "viral_channel": "Product Hunt 日榜",
+   "viral_date": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "traction": "Product Hunt 2026-12-28 日榜第 1（聚合页记约 209 票）；官网今日打开返回 200；星数二手报道不一，未独立核实",
+   "verification": "创始人自述",
+   "pricing": "免费（MIT 开源，无需注册）",
+   "model": "免费开源",
+   "verdict": "跟进",
+   "verdict_note": "日榜第 1 证据实、官网可打开、MIT 可商用教学；与 AI 培训业务直接相关，值得跟进评估汉化/课程结构借鉴，内容质量需抽查。",
+   "sources": [
+    "https://hunted.space/product-hunt-launch-history/2026/December",
+    "https://aiengineeringfromscratch.com/"
+   ]
+  },
+  {
+   "domain": "ai-book-writer.org",
+   "name": "AIWriteBook",
+   "category": "内容与社交玩法",
+   "industry": "出版与阅读",
+   "what": "按作者文风写、改、排版并分发整本书：Word 导入、逐条接受/拒绝修改、EPUB/印刷 PDF/封面与 KDP 表单辅助；分类按内容生产定、行业按出版定。",
+   "maker": "Artem Korchunov 与 Mykyta Chernenko（团队自述）",
+   "viral_channel": "Product Hunt 日榜",
+   "viral_date": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "traction": "Product Hunt 2026-12-28 日榜第 2（聚合页记约 174 票）；官网今日打开返回 200；5 万用户为团队/转述，未独立核实",
+   "verification": "创始人自述",
+   "pricing": "免费层；Plus 约 $12/月、Pro 约 $30/月（年付，二手汇总）",
+   "model": "免费增值",
+   "verdict": "观望",
+   "verdict_note": "日榜前 5 证据实、已有付费档；但稿件送第三方模型处理、KDP 平台对 AI 书审查是结构性风险，先观望。",
+   "sources": [
+    "https://hunted.space/product-hunt-launch-history/2026/December",
+    "https://ai-book-writer.org/"
+   ]
+  },
+  {
+   "domain": "withgordon.ai",
+   "name": "World Model for Agentic Commerce (Gordon)",
+   "category": "Agent 与自动化",
+   "industry": "电商与消费",
+   "what": "用 AI 智能体模拟购物者在店铺结账，压力测试协议/支付/钱包策略并给风险报告；分类按智能体模拟定、行业按电商定。",
+   "maker": "Gordon AI（Ankit Srivastava 与 Debjyoti Paul）",
+   "viral_channel": "Product Hunt 日榜",
+   "viral_date": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "traction": "Product Hunt 2026-12-28 日榜第 4（聚合页记约 160 票）；官网今日打开返回 200；5,200 万交易训练为创始人自述",
+   "verification": "创始人自述",
+   "pricing": "免费版可探索（限额未核实）",
+   "model": "免费增值",
+   "verdict": "观望",
+   "verdict_note": "切口新（智能体结账风险），但技术披露与免费限额未核实、与当前业务距离远，先观望。",
+   "sources": [
+    "https://hunted.space/product-hunt-launch-history/2026/December",
+    "https://withgordon.ai/blog/gordon-world-model"
+   ]
+  }
+ ],
+ "indie_seed": [],
+ "method": {
+  "domestic_check": "国内状态以当日 repo 热榜 data/<date>.json 快照为准；“未见”指当日热榜前 50 未见，不等于国内从未出现过。",
+  "overseas_check": "海外热度来自公开指南、检索结果与平台公开帖的二手汇总；未直接读取 TikTok / Instagram 趋势页（需登录或地区限制），未编造任何播放量。本期工具侧：MAGI-2 开源视频基座、Codex Cloud 手机建 iOS 应用、Hypa 物理智能体框架；格式配方仍以 Seedance 2.6 / Kling 3.0 为主。",
+  "scoring": "三维度：海外热度 40 / 复刻容易度 30 / 新颖度 30；评分是主观判断，依据写在每条理由里，不是真实市场统计数字。",
+  "verdicts": [
+   "值得低成本试：海外已验证、国内热榜未见、单条成本低",
+   "观望：已传入正热但成本高，或本土化风险大",
+   "已传入别追了：国内已爆，跟拍同一条无窗口（模板可迁移）"
+  ]
+ },
+ "channel_health": {
+  "Bilibili / 抖音热榜（repo data）": "正常：data/2026-12-29.json（Bilibili 50，05:00 快照，标题提及 AI 的 4 条；抖音 49 条，官方公开 API，0 条 AI 相关标题）",
+  "Bilibili 晨间快照（shared-snapshots）": "采用：bilibili-popular-morning.json（05:00 CST 快照，出刊时约 90 分钟内）",
+  "TrendTemplate": "正常（browser.open 读取）：2026-12-28 版已定榜；Lil Tony Boogers Money 新登顶、2026 vs 2027 Handshake 第 2、Goodbye 2026 跌出榜单",
+  "日报 RSS（feed.xml）": "正常（browser.open 读取）：最新精选含 MAGI-2、Codex Cloud iOS、Hypa；只取简短摘要加链接",
+  "Product Hunt 日榜": "正常（公开聚合页读取）：12-28 日榜；第 1 AI Engineering from Scratch、第 2 AIWriteBook、第 4 World Model 入表；其余未凑数",
+  "V2EX 分享创造": "未拉取：本期以 Product Hunt 为主，未从 V2EX 猎取",
+  "Hacker News 前页": "未拉取：本期未读 HN 前页"
+ },
+ "sources": [
+  "日报 RSS（feed.xml，2026-12-29 读取：MAGI-2、Codex Cloud iOS、Hypa）",
+  "repo data/2026-12-29.json（Bilibili 50，05:00 快照，AI 标题 4 条；抖音 49 条，官方公开 API）",
+  "trendtemplate.com/tiktok-ai-trends（2026-12-28 版，2026-12-29 读取：Lil Tony 第 1、Handshake 第 2、La Bamba 第 3、Arrest Filter 第 4、Lalala Pipipi 第 7）",
+  "Product Hunt 日榜 2026-12-28（hunted.space 聚合：AI Engineering from Scratch 第 1、AIWriteBook 第 2、World Model 第 4；2026-12-29 读取；入表 3 站）",
+  "aiengineeringfromscratch.com（2026-12-29 打开返回 200）",
+  "ai-book-writer.org（2026-12-29 打开返回 200）",
+  "withgordon.ai（2026-12-29 打开返回 200）"
+ ]
+}
