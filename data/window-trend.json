@@ -552,6 +552,60 @@
       "metric": "notes",
       "value": null,
       "note": "趋势：截稿仍未公布、窗口仍开；胖蟹单日+20139至474399破47万、较12-27的+23799略放缓，来搞君+2477、MakerJackie+823，自有号+961至3756（单日涨幅再创新高）、BomboCat+52；监控名单最新轮1096（12-27晚轮），低粉确认65持平（S48/A17）、低粉供给仍旺。S2创作者/投稿/Toy量无新官方或媒体数据（最新仍12-14/12-18口径），未追加。"
+    },
+    {
+      "date": "2026-12-29",
+      "metric": "contest_cutoff_announced",
+      "value": 0,
+      "note": "两次搜索未见S2截稿公告，最新仍为12-14黑马榜报道（近7000创作者/投稿破1.5万），官方承诺提前>=30天"
+    },
+    {
+      "date": "2026-12-29",
+      "metric": "followers_pangxie",
+      "value": 488662,
+      "note": "07:10 relation/stat，UID5551432，较12-28 474399 +14263，逼近48.9万"
+    },
+    {
+      "date": "2026-12-29",
+      "metric": "followers_laigaojun",
+      "value": 57647,
+      "note": "07:10 relation/stat，较12-28 55415 +2232"
+    },
+    {
+      "date": "2026-12-29",
+      "metric": "followers_makerjackie",
+      "value": 19745,
+      "note": "07:10 relation/stat，较12-28 19412 +333"
+    },
+    {
+      "date": "2026-12-29",
+      "metric": "followers_ours",
+      "value": 3990,
+      "note": "07:10 relation/stat，较12-28 3756 +234，逼近4000"
+    },
+    {
+      "date": "2026-12-29",
+      "metric": "bombocat_followers",
+      "value": 38377,
+      "note": "07:10 relation/stat，较12-28 38358 +19"
+    },
+    {
+      "date": "2026-12-29",
+      "metric": "solo3a_accounts",
+      "value": 1179,
+      "note": "12-28 20:05监控轮snapshots.jsonl最新轮（今早无新轮）；分布<1k:498,1-10k:430,10-100k:229,>=100k:22"
+    },
+    {
+      "date": "2026-12-29",
+      "metric": "lowfan_confirmed",
+      "value": 51,
+      "note": "12-29早筛tracker-2026-12-29-morning确认爆涨51（S39/A12），较12-28的65下降"
+    },
+    {
+      "date": "2026-12-29",
+      "metric": "notes",
+      "value": null,
+      "note": "趋势：截稿仍未公布、窗口仍开；胖蟹单日+14263至488662、较12-28的+20139继续放缓，来搞君+2232、MakerJackie+333，自有号+234至3990（较12-28的+961回落，12-28含付费推广因素）、BomboCat+19；监控名单最新轮1179（12-28晚轮），低粉确认65->51明显下降（S39/A12），低粉供给热度边际降温。S2创作者/投稿/Toy量无新官方或媒体数据（最新仍12-14/12-18口径），未追加。"
     }
   ]
 }
