@@ -6,7 +6,23 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sat, 26 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] T3 Code v0.1.18（github.com/pingdotgg/t3code）— 开源桌面工作区，在一个窗口里运行 Claude Code、Codex、O…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-28.html</link>
+<guid isPermaLink="false">indie-20261228-00</guid>
+<pubDate>Sun, 27 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 1 证据实、仓库可打开、MIT 开源；多智能体统一工作区与 /secret 密钥传递是真实痛点，值得跟进试装评估能否替代现有编码智能体切换方式；星数与性能数字为自述/转述，先小范围验证。（创始人自述，未独立核实）</description>
+</item>
+<item>
+<title>[新站 观望] Reverse API Engineer（github.com/kalil0321/reverse-api-engineer）— 录制浏览网站时的网络流量，由模型生…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-28.html</link>
+<guid isPermaLink="false">indie-20261228-01</guid>
+<pubDate>Sun, 27 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜前 5 证据实、仓库可打开，把网站转成类型化客户端/MCP 的切口对数据采集与 Toy 后端有参考价值；但涉及目标站条款与敏感流量处理，先观望并只在自有/授权站点上评估。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 跟进] Second Brain for AI 4.2（www.thesecondbrain.dev）— 给 Claude/ChatGPT/Cursor 等 MCP 客户端…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-27.html</link>
@@ -390,22 +406,6 @@
 <pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 4；“agent 有自己的电脑、10 分钟独立出一条 YouTube 视频”是可验证的卖点，5 美元/月起可直接试；注意 1000+ 模型、10 分钟出片均为创始人自述，未独立核实。</description>
-</item>
-<item>
-<title>[新站 跟进] Wellows（wellows.com）— AI 搜索可见性工具：监测品牌在 ChatGPT / Google AI 回答中的引用，Stickiness Score…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-03.html</link>
-<guid isPermaLink="false">indie-20261203-00</guid>
-<pubDate>Thu, 03 Dec 2026 04:00:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 1；“引用留存率”是 AI 搜索优化的新卖点，7 天免费试用可直接测自家域名；注意 85% 引用每周变化等数字引自 SISTRIX 第三方研究，未称自家数据，且订阅档位未核实。</description>
-</item>
-<item>
-<title>[新站 跟进] readywhen（readywhen.com）— 手机上的个人助理：电话、消息或语音备忘交代的事全记下来，提醒谁在等你，还能把白板照片转成方案、找开会咖啡馆、按项…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-03.html</link>
-<guid isPermaLink="false">indie-20261203-01</guid>
-<pubDate>Thu, 03 Dec 2026 04:00:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 2；“记住你答应过什么”是手机助理的真痛点，免费下载可直接试；注意 1000+ 工具为发帖方说法，未独立核实。</description>
 </item>
 </channel>
 </rss>

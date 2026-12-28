@@ -1,7 +1,196 @@
 {
-  "generated_at": "2026-12-27T21:28:17+08:00",
-  "count": 1596,
+  "generated_at": "2026-12-28T21:28:18+08:00",
+  "count": 1623,
   "items": [
+    {
+      "id": "content-radar-20261228-00",
+      "title": "[内容雷达 86分] 时装秀滤镜 / Fashion Show Filter — 值得低成本试",
+      "summary": "连续第二天登顶：39 个账号（昨日 31）、合计约 57.54 万播放，但状态已转 Peaking。本人/猫走 T 台换装秀无文化门槛，国内热榜未见，今天是最后的高性价比窗口，速试。",
+      "category": "AI内容格式",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "content-radar-20261228-01",
+      "title": "[内容雷达 84分] 2027 湖面跳跃 / 2027 Lake Jump — 值得低成本试",
+      "summary": "跨年新格式：踩碎湖面石刻 2026、金色 2027 从水中升起。TrendRundown 12-27 列为最新跨年模板，爆发版约 150 万–190 万播放（二手汇总）；国内热榜未见，12-31 前窗口明确，速试。",
+      "category": "AI内容格式",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "content-radar-20261228-02",
+      "title": "[内容雷达 82分] 与 2026 的自己握手 / 2026 vs 2027 Handshake — 值得低成本试",
+      "summary": "新上榜直接第 2：22 个账号、合计约 44.69 万播放、最火一支约 240 万。与 2026 的自己握手走进 2027 烟花，情绪点清晰，国内热榜未见，跨年窗口内速试；状态标 Cooling，宜当天做当天发。",
+      "category": "AI内容格式",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "content-radar-20261228-03",
+      "title": "[内容雷达 80分] 雪地热狗冲刺 / Sent for a Hotdog — 值得低成本试",
+      "summary": "新上榜第 5 且 Rising：20 个账号。在雪地球场一脸难以置信地冲刺离场，表情梗无语言门槛，可本土化为雪地/操场版，国内热榜未见。",
+      "category": "AI内容格式",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "content-radar-20261228-04",
+      "title": "[内容雷达 78分] 猫咪剁肉舞 / Cat Chopping Meat Dance — 值得低成本试",
+      "summary": "第 10 名（昨日第 15 重新入榜）：9 个账号、AI 占比 100%、最火一支约 180 万播放。猫咪剁肉跳舞与自家猫/Toy 账号天然契合，成本低，国内热榜未见，值得用呼噜猫咪形象试一版。",
+      "category": "AI内容格式",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "indie-20261228-00",
+      "title": "[新站 跟进] T3 Code v0.1.18（github.com/pingdotgg/t3code）— 开源桌面工作区，在一个窗口里运行 Claude Code、Codex、O…",
+      "summary": "日榜第 1 证据实、仓库可打开、MIT 开源；多智能体统一工作区与 /secret 密钥传递是真实痛点，值得跟进试装评估能否替代现有编码智能体切换方式；星数与性能数字为自述/转述，先小范围验证。（创始人自述，未独立核实）",
+      "category": "AI独立站",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "indie-20261228-01",
+      "title": "[新站 观望] Reverse API Engineer（github.com/kalil0321/reverse-api-engineer）— 录制浏览网站时的网络流量，由模型生…",
+      "summary": "日榜前 5 证据实、仓库可打开，把网站转成类型化客户端/MCP 的切口对数据采集与 Toy 后端有参考价值；但涉及目标站条款与敏感流量处理，先观望并只在自有/授权站点上评估。（创始人自述，未独立核实）",
+      "category": "AI独立站",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "repo-radar-20261228-00",
+      "title": "[GitHub雷达 92分] anomalyco/bloodshot — 用 Blood 写的 code-first 影视工作室：3D 建模、路径追踪、合成、剪辑、声音合成同一份代…",
+      "summary": "4432★ · P1已确认（AF88 报警）；约24h +1,702（2,730→4,432），AF92 后约4h +257；fork 率约 5.0% 改善中 · 上手：v0.1.0 无向后兼容承诺，硬件路径追踪偏 Apple Silicon，门槛中高",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "repo-radar-20261228-01",
+      "title": "[GitHub雷达 90分] context-dot-dev/blood-browser — 用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwri…",
+      "summary": "3200★ · P1已确认（AF87 报警）；约24h +1,250（1,950→3,200）；ossradar 今日 +1.3k 第 5 位；fork 率约 6.7% 健康 · 上手：pre-alpha，厂商性能数字未经独立复现，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "repo-radar-20261228-02",
+      "title": "[GitHub雷达 89分] kalil0321/reverse-api-engineer — 把任意网站逆向成类型化 API 客户端，兼容 Claude Code/Codex/C…",
+      "summary": "13834★ · 约24h +1,070（12,764→13,834）；fork 率约 9.2% 健康 · 上手：Agent Skill 接入，门槛中低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "repo-radar-20261228-03",
+      "title": "[GitHub雷达 88分] 0x0funky/agent-sprite-forge — 把需求变成 2D 游戏美术（角色/动作/地图）乃至浏览器可玩整款游戏的 Agent Ski…",
+      "summary": "8875★ · 约24h +899（7,976→8,875）；Trending 第 2 位今日 +770（UTC 日口径）；fork 率约 9.2% 健康 · 上手：Skills 接入编码 Agent 即可，门槛中低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "repo-radar-20261228-04",
+      "title": "[GitHub雷达 85分] LewisOrton/tailremote — 0.5MB 原生远程桌面宿主，macOS/Windows/Linux、Tailscale 与局域网、浏…",
+      "summary": "18345★ · 约24h +837（17,508→18,345）；ossradar 今日 +720 · 上手：免装查看端，AGPL-3.0，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "repo-radar-20261228-05",
+      "title": "[GitHub雷达 93分] yetone/alma — 跨桌面/手机 AI agent harness + herdr 图形客户端，把 Claude Code/Codex/pi …",
+      "summary": "6822★ · P1已确认（AF82）；约24h +702（6,120→6,822），增速较昨日 +1,378 回落；ossradar 今日 +634；fork 率约 15.5% 健康 · 上手：有现成安装包、自备 Key，MIT，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "repo-radar-20261228-06",
+      "title": "[GitHub雷达 84分] Leonxlnx/cinetic — 编码 Agent 动效设计 Skill：写脚本/动画/卡音乐剪辑，产出电影级产品发布片并交付源代码",
+      "summary": "14322★ · 约24h +663（13,659→14,322） · 上手：Claude Code/Codex 插件接入，配 Remotion/HyperFrames，门槛中低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "repo-radar-20261228-07",
+      "title": "[GitHub雷达 87分] google-gemini/demolab — Gemini 团队官方 Agent Skills 库：deep-research、gemini-fro…",
+      "summary": "11246★ · P1已确认（AF80）；约24h +515（10,731→11,246）；Trending 第 7 位今日 +505（UTC 日口径） · 上手：npx skills add 按需装，Apache-2.0，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "repo-radar-20261228-08",
+      "title": "[GitHub雷达 86分] 21ar/open-ui — 2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent …",
+      "summary": "5427★ · 约24h +467（4,960→5,427）；fork 率约 10.1% 健康 · 上手：无许可证无安装包，克隆取素材，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "repo-radar-20261228-09",
+      "title": "[GitHub雷达 85分] pingdotgg/t3os — 把闲置 PC 变成专供 Claude Code/Codex/T3 Code 的无头 Ubuntu 工作机，agent…",
+      "summary": "1602★ · P1已确认（AF87 报警）；约24h +300（1,302→1,602），增速回落；fork 率约 7.6% 健康 · 上手：早期 alpha 且擦除整盘，只适合闲置 Intel/AMD PC，门槛高",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "ai-intel-20261228-00",
+      "title": "比亚迪拟增持地平线至约 7.8 亿港元并签五年合作：智驾、座舱、具身智能打包：地平线（09660.HK）12 月 27 …",
+      "summary": "整车厂用股权加长期框架把智驾芯片供应商绑进自己的供应链，并把合作外溢到具身智能——车端 AI 的钱在从单点采购变成战略锁定。",
+      "category": "AI商业情报",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "ai-intel-20261228-01",
+      "title": "因时科技完成 C3 轮数亿元融资：灵巧手一年连融三轮：北京灵巧手公司因时科技 12 月 27 日宣布完成 C3 轮融资，…",
+      "summary": "人形机器人整机还没量产，灵巧手这个核心零部件先被资本连追三轮——具身智能的钱先流向能单独卖的部件与操作算法。",
+      "category": "AI商业情报",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "ai-intel-20261228-02",
+      "title": "Palo Alto Networks 拟收购 Terra Security：持续渗透测试 Agent 被安全巨头买下：P…",
+      "summary": "AI 攻击工具扩散后，防御侧的持续自测成为刚需岗位：两年的公司、3800 万美元融资，被安全巨头以媒体报 5 亿至 5.5 亿美元收购。",
+      "category": "AI商业情报",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "ai-intel-20261228-03",
+      "title": "Plaud 披露 7300 万美元 A 轮、估值超 10 亿美元：AI 录音硬件年销售额自报 2.8 亿美元：AI 录音…",
+      "summary": "消费 AI 硬件里少见的真收入案例：硬件加订阅把录音转笔记做成数亿美元销售额，A 轮就站上 10 亿美元估值。",
+      "category": "AI商业情报",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "ai-intel-20261228-04",
+      "title": "Pickle 完成 7300 万美元融资：韩国个人 AI Agent 两个月月活破 100 万：个人 AI Agent …",
+      "summary": "替用户打电话办事的 Agent 在单一市场跑出百万月活，证明代办型 Agent 有真实高频需求，资本愿意在收入披露前下注。",
+      "category": "AI商业情报",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "ai-intel-20261228-05",
+      "title": "星拓微电子完成近 20 亿元 Pre-IPO 轮：互联芯片冲刺科创板：成都星拓微电子 12 月 21 日披露完成近 20…",
+      "summary": "AI 服务器的互联瓶颈继续被资本定价：继昨日羲禾科技上市后，又一家互联芯片公司以近 20 亿元 Pre-IPO 轮冲刺科创板。",
+      "category": "AI商业情报",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "ai-intel-20261228-06",
+      "title": "Mujin 完成 1.68 亿美元 D 轮扩展：工厂机器人软件拿到 9800 万美元债务融资：日本工业自动化公司 Muj…",
+      "summary": "机器人软件公司能拿到近亿美元债务，说明银行把其合同当基础设施看待；产业客户 DENSO 同时入股，客户与股东合一。",
+      "category": "AI商业情报",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "ai-intel-opp-20261228-00",
+      "title": "[AI商业情报 机会 78分] 做高频记录场景的采集加结构化闭环：会议、巡检、问诊、课堂",
+      "summary": "每天发生的口头信息（会议决定、巡检问题、客户需求）靠人记，记完没人回查，丢了就重开会",
+      "category": "AI商业情报",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "ai-intel-opp-20261228-01",
+      "title": "[AI商业情报 机会 72分] 给中型企业做 AI 辅助安全自测服务：授权范围内的持续渗透与暴露清单",
+      "summary": "中型企业没有专职红队，一年一次渗透测试跟不上 AI 攻击工具的扩散速度",
+      "category": "AI商业情报",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "ai-intel-opp-20261228-02",
+      "title": "[AI商业情报 机会 66分] 做垂直代办 Agent：订位、售后、预约类电话代办加人工兜底",
+      "summary": "订位、改签、售后、预约这类电话办事耗时且低频，用户愿意交出去但怕办砸",
+      "category": "AI商业情报",
+      "date": "2026-12-28"
+    },
     {
       "id": "content-radar-20261227-00",
       "title": "[内容雷达 88分] 时装秀滤镜 / Fashion Show Filter — 值得低成本试",

@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sat, 26 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-28｜最值得研究（78分）：做高频记录场景的采集加结构化闭环：会议、巡检、问诊、课堂</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-28.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261228</guid>
+<pubDate>Sun, 27 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、具身与车端 AI 的钱在年末集中落地：比亚迪 12 月 27 日拟增持地平线至约 7.8 亿港元并签五年合作（智驾、座舱、具身智能打包），因时科技同日完成 C3 轮数亿元、灵巧手一年连融三轮，Mujin 以 1.68 亿美元 D 轮扩展（含 9800 万美元债务）把工厂机器人软件做成银行认可的资产。 2、真收入与真用户继续被定价：Plaud 以公司自报 2025 年销售额 2.8 亿美元完成 7300 万美元 A 轮、估值超 10 亿美元；Pickle 代办型 Agent 在韩国两个月月活破 100 万（公司口径）同额融资。硬件闭环与代办 Agent 是消费侧两个跑通的形态。 3、防御侧收购给出安全自测的价格锚：Palo Alto Networks 拟收购持续渗透测试 Agent 公司 Terra Security，媒体报 5 亿至 5.5 亿美元、未确认；互联芯片则有星拓微电子近 20 亿元 Pre-IPO 轮接力昨日羲禾科技上市。 【最值得研究的机会（78分）】做高频记录场景的采集加结构化闭环：会议、巡检、问诊、课堂——每天发生的口头信息（会议决定、巡检问题、客户需求）靠人记，记完没人回查，丢了就重开会 【赚钱案例】Plaud：AI 录音笔记设备商，12 月 21 日披露 7300 万美元 A 轮、估值超 10 亿美元，公司称 2025 年销售额 2.8 亿美元、用户超 300 万、企业客户超 8000 家（公司口径，未审计） 【今日行动】今天验证记录闭环的付费意愿：找 3 位每周开会或巡检超过 5 次的朋友，问他们纪要谁记、记完谁看、丢过什么决定，愿不愿意用自动转写加结构化纪要加待办的工具试点一周；2 位愿意就先选一个场景做演示。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-28.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-27｜最值得研究（80分）：给垂直行业做报价与计划工作流 AI：从图纸/需求到报价单整条链</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-27.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、平台捆绑正在变成采购与监管的战场：谷歌告诉洛杉矶 50 万学生的学区——禁 AI 就等于禁搜索，学区反手考虑弃用谷歌全家桶；同一天 OpenAI 反诉苹果施压供应商、不让工程师流动。大厂把 AI 能力焊进核心产品里卖，客户开始用「弃用」反制。卖 AI 工具的人要准备「可拆卸」方案：AI 能关、核心功能照常，才进得了教育与政企采购。 2、免费 AI 的账单时代加速：DeepSeek 安卓 2.10.0 亮出每轮对话的资费，科创板日报称这是为 App 付费模式铺路；同一周谷歌 Antigravity 把 quota 按档位卖、OpenAI 收紧重度用户限额——「先免费后收费」的窗口正在收窄。对创业者：定价要早做，别等平台先收你的用户。 3、钱在逃离「整机」与「通用」，流向能算清账的环节：具身智能 48 小时三笔亿元融资全绕开人形整机（灵巧手、操作子系统、垂直硬件），白泽通境四个月融近亿靠的是工厂巡操场景与超千万元意向订单；编码数据市场一年内冒出多家年合同约 1 亿美元的初创。买单的都是「可验证的交付」，不是参数与演示。 【最值得研究的机会（72分）】卖编码数据给前沿实验室：一年冒出多家年合同约 1 亿美元的初创——前沿实验室训练编码 Agent 需要大量「带验证器」的真实编码任务与专家标注，公开数据已不够用，独家数据成为竞价品。 【赚钱案例】傲意科技：不造人形整机，卖灵巧手给整机厂 【今日行动】今晚花 30 分钟做一件事：打开 Antigravity，把 Orchestrator 的 Planner 设为 Gemini 4 Neon（High）、Executor 设为 Hydrogen（High），拿你教师日报里最耗时的一个生成任务跑一遍，记下耗时与 quota 消耗；再对照 Anthropic 公开的 claude-code-playground，给你的日报生成脚本加一道「跑完自动校验… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-28｜最值得研究（68分）：AI 陪伴合规化改造：给陪伴类应用做年龄核验、内容护栏与数据处置审计</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261128</guid>
-<pubDate>Sat, 28 Nov 2026 00:55:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、算力租赁市场出现降价信号：SpaceX 把 Blackwell 小集群现货价下调 20–35%（约 15.5 美元→10–12 美元/卡·小时），Anthropic 约 5 万卡 H200 不续租、SpaceX 以约 5 美元/卡·小时对外重租——叠加美国 BIS 远程算力新规，2027 年现货租金可能继续下探；买算力的一方议价权在上升，囤卡出租的一方要重新算账。 2、免费 AI 的账单时代来了：DeepSeek 在聊天框里亮出每轮对话的 Token 账单（按 V4.1-Flash 空闲价计费），聊天仍免费、收费方案未官宣；同一周 OpenAI 被曝收紧 GPT-6.2 用量、德国消保机构因退订难起诉 OpenAI——免费层正在从“无限量”变成“有价目、有上限”，订阅与按量计费的边界正在重划。 3、AI 陪伴赛道一周内连遭三记重击：苹果全球下架 MiniMax Talkie（约 1100 万月活，订阅占 MiniMax 2024 年收入 60% 以上）、弗吉尼亚与俄勒冈州检察长起诉 SpaceX/Grok、Character.AI 2100 万用户私聊 12 月 1 日待拍遭 42 州反对——未成年人保护与数据处置正在变成陪伴类产品的生死线，不是功能问题。 【最值得研究的机会（68分）】AI 陪伴合规化改造：给陪伴类应用做年龄核验、内容护栏与数据处置审计——一周内三起执法动作指向同一缺口：苹果全球下架 Talkie（11 月 25 日）、弗吉尼亚与俄勒冈州检察长起诉 Grok（11 月 23 日）、42 州联盟反对 Character.AI 拍卖 2100 万用户私聊（11 月 24 日）；叠加纽约州 5 年 AI 玩具聊天禁令与中国 7 月整顿——陪伴类应用突然发现，年龄核验、内容护栏、数据删除流程不是“上线后再补”的功能，而是决定生死的合规底座；… 【赚钱案例】MiniMax Talkie：AI 陪伴订阅生意，1100 万月活，订阅占 2024 年收入 60% 以上，如今被苹果全球下架 【今日行动】今晚花 30 分钟做一件事：打开 DeepSeek APP，对你教师日报里的 5 个真实任务各跑一轮，点开每轮对话下方的账单图标，记下每千次问答的 Token 成本（对照 V4.1-Flash 空闲价：输入缓存命中 0.02 元/百万 Token、未命中 1 元、输出 4 元）；再把这个数字和你现在用的 API 月账单对比——如果教师日报的生成成本能压到每千次问答几分钱，免费层就有定价空间；把对比… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-28.html</description>
 </item>
 </channel>
 </rss>

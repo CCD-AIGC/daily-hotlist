@@ -1,75 +1,75 @@
 {
-  "date": "2026-12-27",
-  "fetched_at_cst": "2026-12-27 06:35",
+  "date": "2026-12-28",
+  "fetched_at_cst": "2026-12-28 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 11,
   "items": [
     {
-      "title": "密钥扫描新增 Anthropic 和 Baseten 检测器",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "title": "Gemini 专用密码分析防护措施",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "category": "风险/合规",
-      "source": "blog.github.com"
+      "source": "deepmind.google"
     },
     {
-      "title": "ChatGPT 版 Figma —— 无需离开 ChatGPT，就能完成设计、编写规格并交接给代码",
-      "url": "https://www.producthunt.com/products/figma",
-      "category": "模型/产品",
-      "source": "www.producthunt.com"
+      "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+      "category": "讨论",
+      "source": "hex2077.dev"
     },
     {
-      "title": "anthropics/claude-code-action 登上 GitHub Trending（Claude Code 的 GitHub Action）",
-      "url": "https://github.com/anthropics/claude-code-action",
+      "title": "lusor-ai/lusor — 把 Agent 带到移动端。在云端大规模部署真机 iPhone 和 Android 设备。",
+      "url": "https://github.com/lusor-ai/lusor",
       "category": "开发者工具",
       "source": "github.com"
     },
     {
-      "title": "GPT-6.2 Cyber——OpenAI 面向漏洞利用、补丁和二进制文件的安全模型",
-      "url": "https://www.producthunt.com/products/openai",
+      "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "category": "模型/产品",
-      "source": "www.producthunt.com"
+      "source": "www.intel.com"
     },
     {
-      "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "category": "讨论",
       "source": "epoch.ai"
     },
     {
-      "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "category": "风险/合规",
-      "source": "www.science.org"
-    },
-    {
-      "title": "Ask HN: 你希望如何在人工智能时代创业？",
-      "url": "https://news.ycombinator.com/item?id=51063812",
+      "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+      "url": "https://www.nippon.com/en/articles/-/58275",
       "category": "讨论",
-      "source": "news.ycombinator.com"
+      "source": "www.nippon.com"
     },
     {
-      "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "category": "风险/合规",
-      "source": "futurism.com"
-    },
-    {
-      "title": "Second Brain for AI 4.2 —— 一个开源记忆，Claude、ChatGPT 和 Cursor 通用",
-      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "title": "openai/whisper — 基于大规模弱监督的稳健语音识别",
+      "url": "https://github.com/openai/whisper",
       "category": "开发者工具",
-      "source": "www.producthunt.com"
+      "source": "github.com"
     },
     {
-      "title": "LLM 中的邪恶吸引子状态",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "category": "讨论",
-      "source": "www.lesswrong.com"
+      "title": "AI债务保险成本飙升至历史新高",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "category": "风险/合规",
+      "source": "www.ft.com"
     },
     {
-      "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数榜首",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "category": "风险/合规",
+      "source": "www.biometricupdate.com"
+    },
+    {
+      "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+      "url": "https://osaidefense.org",
       "category": "模型/产品",
-      "source": "artificialanalysis.ai"
+      "source": "osaidefense.org"
+    },
+    {
+      "title": "AI 能帮你报税吗？还差得远",
+      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+      "category": "讨论",
+      "source": "blog.colelabs.dev"
     }
   ]
 }
