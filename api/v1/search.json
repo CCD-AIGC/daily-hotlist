@@ -1,7 +1,203 @@
 {
-  "generated_at": "2026-12-28T21:28:18+08:00",
-  "count": 1623,
+  "generated_at": "2026-12-29T21:28:23+08:00",
+  "count": 1651,
   "items": [
+    {
+      "id": "content-radar-20261229-00",
+      "title": "[内容雷达 86分] 与 2026 的自己握手 / 2026 vs 2027 Handshake — 值得低成本试",
+      "summary": "源站第 2、跨年只剩 2 天：与 2026 的自己握手走进 2027 烟火，时效最强，要试就今天。本土化：用今年的自己与明年的自己/自家猫握手。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "content-radar-20261229-01",
+      "title": "[内容雷达 82分] 地铁大合唱 / La Bamba New York Subway — 值得低成本试",
+      "summary": "源站第 3 仍 Peaking，24 小时播放回升。本土化：全车厢/全办公室合唱大家都会的歌，注意歌曲版权优先平台曲库。标注 AI 生成，勿冒充真实地铁事件。",
+      "category": "AI内容格式",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "content-radar-20261229-02",
+      "title": "[内容雷达 80分] 逮捕滤镜 / Arrest Filter — 值得低成本试",
+      "summary": "源站第 4、状态 Rising，AI 占比 100%。本土化切口须避开冒充真实执法：做成明显戏仿的猫咪/老板被请去加班。必须标注 AI 生成，不得冒充真实事件。",
+      "category": "AI内容格式",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "content-radar-20261229-03",
+      "title": "[内容雷达 79分] 草坪情绪歌 / Lalala Pipipi — 值得低成本试",
+      "summary": "源站第 7 Rising、主音轨约 3,300 条/天为榜内高位，俯拍草坪唱歌情绪反差易复刻。注意音乐版权，优先平台曲库。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "content-radar-20261229-06",
+      "title": "[内容雷达 74分] 猫咪剁肉舞 / Cat Chopping Meat Dance — 值得低成本试",
+      "summary": "源站第 12 Peaking，猫题材与自家呼噜猫咪天然契合、成本低；账号数少但最火一支约 180 万。标注 AI 生成。",
+      "category": "AI内容格式",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "indie-20261229-00",
+      "title": "[新站 跟进] AI Engineering from Scratch（aiengineeringfromscratch.com）— 542 节免费开源 AI 工程课（20 阶段、…",
+      "summary": "日榜第 1 证据实、官网可打开、MIT 可商用教学；与 AI 培训业务直接相关，值得跟进评估汉化/课程结构借鉴，内容质量需抽查。（创始人自述，未独立核实）",
+      "category": "AI独立站",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "indie-20261229-01",
+      "title": "[新站 观望] AIWriteBook（ai-book-writer.org）— 按作者文风写、改、排版并分发整本书：Word 导入、逐条接受/拒绝修改、EPUB/印刷 PDF/封…",
+      "summary": "日榜前 5 证据实、已有付费档；但稿件送第三方模型处理、KDP 平台对 AI 书审查是结构性风险，先观望。（创始人自述，未独立核实）",
+      "category": "AI独立站",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "indie-20261229-02",
+      "title": "[新站 观望] World Model for Agentic Commerce (Gordon)（withgordon.ai）— 用 AI 智能体模拟购物者在店铺结账，压力测试协…",
+      "summary": "切口新（智能体结账风险），但技术披露与免费限额未核实、与当前业务距离远，先观望。（创始人自述，未独立核实）",
+      "category": "AI独立站",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "repo-radar-20261229-00",
+      "title": "[GitHub雷达 92分] anomalyco/bloodshot — 用 Blood 写的 code-first 影视工作室：3D 建模、路径追踪、合成、剪辑、声音合成同一份代…",
+      "summary": "5790★ · P1已确认（AF88 报警）；约24h +1,358（4,432→5,790），连续两日千级增量不衰减；fork 率约 5.3% · 上手：v0.1.0 无向后兼容承诺，硬件路径追踪偏 Apple Silicon，门槛中高",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "repo-radar-20261229-01",
+      "title": "[GitHub雷达 90分] context-dot-dev/blood-browser — 用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwri…",
+      "summary": "4209★ · P1已确认（AF87 报警）；约24h +1,009（3,200→4,209）；ossradar 今日 +570；fork 率约 6.9% 健康 · 上手：pre-alpha，厂商性能数字未经独立复现，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "repo-radar-20261229-02",
+      "title": "[GitHub雷达 88分] LiteLoaderCC/LiteloaderCC — Claude Desktop 插件框架，内置 Anti Check 展示设备检查项与本机取值、…",
+      "summary": "2419★ · P1已确认（AF95 报警）；12-28 14:00 分片 1,392→本版 2,419，约16h +1,027；fork 率约 11.0% 健康 · 上手：安装器改本地应用文件且未签名，修改上报可能违反服务条款、不承诺防封，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "repo-radar-20261229-03",
+      "title": "[GitHub雷达 87分] lusor-ai/lusor — 让 Claude/Codex 等直接操作真 iPhone/Android（含已登录 App），本地 CLI/MCP …",
+      "summary": "2527★ · P1已确认（AF93 报警）；约24h +878（1,649→2,527）；Trending 第 6 位；fork 率约 15.6% 健康 · 上手：Android npx 无账号可试，iPhone 需 Mac/Xcode 或 TestFlight，云手机付费，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "repo-radar-20261229-04",
+      "title": "[GitHub雷达 88分] 0x0funky/agent-sprite-forge — 把需求变成 2D 游戏美术（角色/动作/地图）乃至浏览器可玩整款游戏的 Agent Ski…",
+      "summary": "10606★ · 约24h +1,731（8,875→10,606），增速较昨日 +899 近翻倍；Trending 第 1 位；fork 率约 8.7% 健康 · 上手：Skills 接入编码 Agent 即可，门槛中低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "repo-radar-20261229-05",
+      "title": "[GitHub雷达 93分] yetone/alma — 跨桌面/手机 AI agent harness + herdr 图形客户端，把 Claude Code/Codex/pi …",
+      "summary": "7656★ · P1已确认（AF82）；约24h +834（6,822→7,656）；ossradar 今日 +648；fork 率约 15.4% 健康 · 上手：有现成安装包、自备 Key，MIT，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "repo-radar-20261229-06",
+      "title": "[GitHub雷达 82分] sergebulaev/linkedin-skills — 12 个 Claude Code/Codex Skills 写 LinkedIn 帖子与评…",
+      "summary": "8858★ · 约24h +899（7,959→8,858）；Trending 第 11 位；fork 率约 13.5% 健康 · 上手：Skills 接入编码 Agent 即可，MIT，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "repo-radar-20261229-07",
+      "title": "[GitHub雷达 85分] thisnick/agent-wechat — 不用官方微信，桌面/CLI/HTTP API/OpenClaw 四入口共用一套后台直连 Linux 微…",
+      "summary": "3410★ · P1已确认（AF95 报警）；12-28 20:00 首核 2,848→本版 3,410，约10h +562；Trending 第 3 位；fork 率约 45.3% · 上手：非官方协议客户端有账号被限制风险，先用小号，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "repo-radar-20261229-08",
+      "title": "[GitHub雷达 84分] yushui2022/Moltskin-Browser — patched Chromium 反指纹浏览器，隔离 profile/代理/本地运行时供 …",
+      "summary": "1642★ · P1已确认（AF94 报警）；约24h +547（1,095→1,642）；Trending 第 8 位；fork 率约 17.1% 健康 · 上手：beta、无独立安全审计，多账号用途有平台 ToS 风险，门槛中",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "repo-radar-20261229-09",
+      "title": "[GitHub雷达 86分] 21ar/open-ui — 2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent …",
+      "summary": "6035★ · 约24h +608（5,427→6,035）；fork 率约 10.4% 健康 · 上手：无许可证无安装包，克隆取素材，门槛低",
+      "category": "GitHub早期爆款",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "ai-intel-20261229-00",
+      "title": "MirroS 完成天使+轮、三轮累计超亿美元：禾赛与理想入股物理基础模型：通用物理基础模型公司 MirroS（北京无限镜…",
+      "summary": "产业资本（激光雷达厂商与车企）买的不是整机，而是仿真环境与场景反馈的期权：物理 AI 的瓶颈被定价在训练环境层。",
+      "category": "AI商业情报",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "ai-intel-20261229-01",
+      "title": "杭州注册约 20 亿元具身智能股权投资基金：市属科创集团间接全资持有：企查查显示，杭州华樟行知具身智能股权投资基金合伙企…",
+      "summary": "地方政府把具身智能做成专用资本池，信号强于金额本身：落在杭州的机器人产业链项目多了一条市属资金通道。",
+      "category": "AI商业情报",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "ai-intel-20261229-02",
+      "title": "NanoTrix 完成 Pre-A 与 Pre-A+ 两轮合计数亿元：云端推理芯片准备量产：杭州云端 AI 推理芯片公司…",
+      "summary": "推理成本是 2027 年所有 AI 应用的账单项：存储堆叠路线被产业资本与存储厂商同时下注，说明降本硬件仍有融资窗口。",
+      "category": "AI商业情报",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "ai-intel-20261229-03",
+      "title": "Sakana AI 获 NEDO 选中：物理 AI 模型研发支持上限 220 亿日元：日本经济产业省与 NEDO 12 …",
+      "summary": "国家把物理 AI 当主权赛道直接出钱，且成果将供给国内 44 家企业组成的 Noetra 联盟（媒体报道口径）：政府订单成为模型公司的一条收入线。",
+      "category": "AI商业情报",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "ai-intel-20261229-04",
+      "title": "灵通机器人完成近亿元 Pre-A：桌面人形与表情机器人先用众筹验付费：上海灵通机器人（Figurobot 品牌）完成近亿…",
+      "summary": "消费机器人先拿众筹的真实付款再融资建厂，顺序是对的；但 128 名支持者证明的是小众热情，量产良率与复购还没被证明。",
+      "category": "AI商业情报",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "ai-intel-20261229-05",
+      "title": "IndraMind 达成协议收购 Graphext 资产：主权 AI 买下将停运的分析工具：西班牙 Indra 集团子公…",
+      "summary": "通用数据分析工具的订阅生意没跑通时，退出价由主权与国防买家按资产定价：图分析与 Agent 能力被装进国家级情报平台。",
+      "category": "AI商业情报",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "ai-intel-20261229-06",
+      "title": "RunYoung 完成超 3 亿元种子与天使轮：脑世界模型走授权路线：杭州脑机接口公司 RunYoung 12 月 22…",
+      "summary": "不卖设备、卖模型与数据授权，是深科技公司把收入前置的标准动作；蚂蚁领投说明平台型买家在提前卡位。",
+      "category": "AI商业情报",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "ai-intel-opp-20261229-00",
+      "title": "[AI商业情报 机会 74分] 给桌面机器人与虚拟角色做 IP 内容与互动软件层：先卖角色，不碰硬件",
+      "summary": "桌面机器人与手办缺持续更新的角色性格、表情、语音与剧情，硬件买完就吃灰",
+      "category": "AI商业情报",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "ai-intel-opp-20261229-01",
+      "title": "[AI商业情报 机会 71分] 给机器人团队做单场景仿真环境与回归评测服务：卖失败案例库",
+      "summary": "机器人团队每次改模型都要真机回归，慢且贵，失败场景没有沉淀成可复跑的用例",
+      "category": "AI商业情报",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "ai-intel-opp-20261229-02",
+      "title": "[AI商业情报 机会 80分] 做 AI API 成本审计与缓存路由服务：赶在 1 月调价前帮客户算账",
+      "summary": "用 API 的产品每月账单涨了却不知道涨在哪，调价与缓存规则变化没人跟踪",
+      "category": "AI商业情报",
+      "date": "2026-12-29"
+    },
     {
       "id": "content-radar-20261228-00",
       "title": "[内容雷达 86分] 时装秀滤镜 / Fashion Show Filter — 值得低成本试",

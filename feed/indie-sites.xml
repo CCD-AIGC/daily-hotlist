@@ -6,7 +6,31 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sun, 27 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 跟进] AI Engineering from Scratch（aiengineeringfromscratch.com）— 542 节免费开源 AI 工程课（20 阶段、…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-29.html</link>
+<guid isPermaLink="false">indie-20261229-00</guid>
+<pubDate>Mon, 28 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 1 证据实、官网可打开、MIT 可商用教学；与 AI 培训业务直接相关，值得跟进评估汉化/课程结构借鉴，内容质量需抽查。（创始人自述，未独立核实）</description>
+</item>
+<item>
+<title>[新站 观望] AIWriteBook（ai-book-writer.org）— 按作者文风写、改、排版并分发整本书：Word 导入、逐条接受/拒绝修改、EPUB/印刷 PDF/封…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-29.html</link>
+<guid isPermaLink="false">indie-20261229-01</guid>
+<pubDate>Mon, 28 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜前 5 证据实、已有付费档；但稿件送第三方模型处理、KDP 平台对 AI 书审查是结构性风险，先观望。（创始人自述，未独立核实）</description>
+</item>
+<item>
+<title>[新站 观望] World Model for Agentic Commerce (Gordon)（withgordon.ai）— 用 AI 智能体模拟购物者在店铺结账，压力测试协…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-29.html</link>
+<guid isPermaLink="false">indie-20261229-02</guid>
+<pubDate>Mon, 28 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>切口新（智能体结账风险），但技术披露与免费限额未核实、与当前业务距离远，先观望。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 跟进] T3 Code v0.1.18（github.com/pingdotgg/t3code）— 开源桌面工作区，在一个窗口里运行 Claude Code、Codex、O…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-28.html</link>
@@ -382,30 +406,6 @@
 <pubDate>Sat, 05 Dec 2026 04:00:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 2 + GitHub 近万星；“一个 agent 干活、另一个 agent 按验收标准复核、最后人签字确认”是 AI 产出可信度的真解法，自托管 MIT 开源可直接试；注意 PH 产品页显示首次发布 2026-11-03，本次 12-04 冲榜第 2 疑似二次上榜，星数高但产品仍标 public beta，生产使用前先评估。</description>
-</item>
-<item>
-<title>[新站 跟进] hiCreator（hicreator.ai）— AI agent 跑网红营销：给产品链接或 brief，agent 找内容与受众匹配的创作者、联系谈判、签合同、全…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-04.html</link>
-<guid isPermaLink="false">indie-20261204-00</guid>
-<pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 1；“产品链接变签约合作”是网红营销的真痛点，agent 包办找人、谈判、签约、打款，链路完整；注意订阅档位未核实，且“无平台打款费”为创始人自述的卖点表述。</description>
-</item>
-<item>
-<title>[新站 跟进] CreateOS Sandbox OSS（createos.sh）— 给 AI agent 用的开源沙箱：每个工作负载跑在 Firecracker 微型虚拟机里，独…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-04.html</link>
-<guid isPermaLink="false">indie-20261204-01</guid>
-<pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 3；这是 CreateOS 的第 3 次 PH 发布，底层平台 2026-02-04 曾拿 PH 日榜第 1，自称 2026 年 6 月以来已创建 260 万个沙箱（截至 10-01，未独立核实）；新意在开源版沙箱本身，不是新公司。</description>
-</item>
-<item>
-<title>[新站 跟进] Wiro AI（wiro.ai）— 给 AI agent 配“自己的电脑”：agent 在云端私有容器里装软件、用浏览器、登录你接的工具，按排程 24/7 干活——…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-04.html</link>
-<guid isPermaLink="false">indie-20261204-02</guid>
-<pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 4；“agent 有自己的电脑、10 分钟独立出一条 YouTube 视频”是可验证的卖点，5 美元/月起可直接试；注意 1000+ 模型、10 分钟出片均为创始人自述，未独立核实。</description>
 </item>
 </channel>
 </rss>

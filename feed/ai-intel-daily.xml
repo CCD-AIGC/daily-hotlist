@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sun, 27 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-29｜最值得研究（80分）：做 AI API 成本审计与缓存路由服务：赶在 1 月调价前帮客户算账</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-29.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261229</guid>
+<pubDate>Mon, 28 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、物理 AI 的钱在年末从整机外溢到环境层与地方基金：MirroS 三轮累计超亿美元（公司/36氪口径）卖的是代码化仿真环境，杭州新注册约 20 亿元具身智能基金（认缴口径、未投出），日本 NEDO 给 Sakana AI 最高 220 亿日元支持上限（非已到账）。三笔都是先买基础设施与期权，不是买收入。 2、消费机器人出现可核实的付费信号但规模还小：灵通机器人近亿元 Pre-A 之前，FR-NIA 在 Kickstarter 从 128 名支持者筹得 717,753 港元、日本众筹另有报道称约 490 人筹 4,880 万日元。众筹验证的是小众付费意愿，不是量产与复购。 3、防御与主权侧继续买资产：西班牙 Indra 旗下 IndraMind 12 月 28 日达成协议收购 Graphext 四款数据分析产品与知识产权（价格未披露），而 Graphext 此前已通知用户将停运——分析工具的退出价由主权买家决定，不由订阅收入决定。 【最值得研究的机会（80分）】做 AI API 成本审计与缓存路由服务：赶在 1 月调价前帮客户算账——用 API 的产品每月账单涨了却不知道涨在哪，调价与缓存规则变化没人跟踪 【赚钱案例】灵通机器人（Figurobot）：12 月 28 日报道完成近亿元 Pre-A；FR-NIA 表情机器人 Kickstarter 从 128 名支持者筹得 717,753 港元（目标 78,484 港元），日本 12 月 7 日发售、计划 2027 年 4 月发货 【今日行动】今天验证 API 成本审计的付费意愿：找 3 位正在用多家模型 API 的独立开发者或小团队，问他们上月账单多少、涨在哪、知不知道 1 月调价与缓存收费变化，愿不愿意拿一周用量日志换一份成本拆分报告；2 位愿意就先人工做一份。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-29.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-28｜最值得研究（78分）：做高频记录场景的采集加结构化闭环：会议、巡检、问诊、课堂</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-28.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Mon, 30 Nov 2026 00:30:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、实验室的「自我进化」账本第一次被摊开算：Aschenbrenner 泄露信披露 Anthropic 内部算力 Q3 暴涨至每月 4.2 亿美元、30% 的 Claude 推理算力被自家吃掉、Token 开销 4 月起超过全员工资、推理毛利率 86%——AI 实验室正在变成「自己就是最大客户」的生意。同一天腾讯 WorkBuddy 交出 1000 万 DAU 与 5 亿美元年化毛收入：办公 Agent 的钱，不在卖模型，在卖「替人干活」的订阅与用量。 2、Vibe-coding 的赢家通吃正在收网：印度 Rocket 40 万用户、号称 450 万美元 ARR，融资尽调未过就宣布 12 月 31 日关停；钱与用户都在向 Lovable、Replit 头部集中。同一周微软警告 AI 让漏洞上报量 9 倍暴涨、GGUF 恶意模型致 2400 人中招——Agent 越能干，攻防两端的生意越大，安全审计与可信分发正在变成刚需。 3、芯片管制的账越算越细：美司法部四起案件累计追踪 9.74 亿美元英伟达芯片流向中国，黄仁勋本周赴国会作证；与此同时国产路线继续降本——阿里官方 GGUF 构建 8 天 80 万下载、Qwen3-30B 瘦身到单卡可跑、腾讯混元视频 14GB 显存可跑。管制抬高了「合规算力」的价格，正在给国产部署方案让出市场。 【最值得研究的机会（72分）】WorkBuddy 生态的垂直 Skill 包与落地服务（教师/中小机构）——WorkBuddy 1000 万 DAU、企业版 50+ 行业，但它是通用办公工作台；教师、医生、律师等垂直人群的专用工作流（备课、病历、案卷）没有现成 Skill，学校与中小机构更缺「把工作流搬上去」的人。 【赚钱案例】Rocket（印度 vibe-coding 创业公司）：40 万用户也救不了的关停——证伪案例 【今日行动】今晚花 30 分钟做一件事：打开 WorkBuddy（免费额度即可），把你教师日报里最耗时的一个任务——比如「把教研组通知改写成三条可执行的家校消息」——从头到尾跑一遍，记下耗时、Token 消耗与出错点；再把这个任务写成一张「今日可试」三步卡片（打开 WorkBuddy → 粘贴通知原文 → 按模板提三个要求），发到你的教师微信群，记录打开与完成数。如果一周内有 3 位以上老师照着做并反馈有用，… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-30.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-29｜最值得研究（72分）：卖编码数据给前沿实验室：一年冒出多家年合同约 1 亿美元的初创</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261129</guid>
-<pubDate>Sun, 29 Nov 2026 00:42:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、平台捆绑正在变成采购与监管的战场：谷歌告诉洛杉矶 50 万学生的学区——禁 AI 就等于禁搜索，学区反手考虑弃用谷歌全家桶；同一天 OpenAI 反诉苹果施压供应商、不让工程师流动。大厂把 AI 能力焊进核心产品里卖，客户开始用「弃用」反制。卖 AI 工具的人要准备「可拆卸」方案：AI 能关、核心功能照常，才进得了教育与政企采购。 2、免费 AI 的账单时代加速：DeepSeek 安卓 2.10.0 亮出每轮对话的资费，科创板日报称这是为 App 付费模式铺路；同一周谷歌 Antigravity 把 quota 按档位卖、OpenAI 收紧重度用户限额——「先免费后收费」的窗口正在收窄。对创业者：定价要早做，别等平台先收你的用户。 3、钱在逃离「整机」与「通用」，流向能算清账的环节：具身智能 48 小时三笔亿元融资全绕开人形整机（灵巧手、操作子系统、垂直硬件），白泽通境四个月融近亿靠的是工厂巡操场景与超千万元意向订单；编码数据市场一年内冒出多家年合同约 1 亿美元的初创。买单的都是「可验证的交付」，不是参数与演示。 【最值得研究的机会（72分）】卖编码数据给前沿实验室：一年冒出多家年合同约 1 亿美元的初创——前沿实验室训练编码 Agent 需要大量「带验证器」的真实编码任务与专家标注，公开数据已不够用，独家数据成为竞价品。 【赚钱案例】傲意科技：不造人形整机，卖灵巧手给整机厂 【今日行动】今晚花 30 分钟做一件事：打开 Antigravity，把 Orchestrator 的 Planner 设为 Gemini 4 Neon（High）、Executor 设为 Hydrogen（High），拿你教师日报里最耗时的一个生成任务跑一遍，记下耗时与 quota 消耗；再对照 Anthropic 公开的 claude-code-playground，给你的日报生成脚本加一道「跑完自动校验… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-29.html</description>
 </item>
 </channel>
 </rss>

@@ -1,75 +1,129 @@
 {
-  "date": "2026-12-28",
-  "fetched_at_cst": "2026-12-28 06:30",
+  "date": "2026-12-29",
+  "fetched_at_cst": "2026-12-29 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
-  "count": 11,
+  "count": 20,
   "items": [
     {
-      "title": "Gemini 专用密码分析防护措施",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "category": "风险/合规",
-      "source": "deepmind.google"
-    },
-    {
-      "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-      "category": "讨论",
-      "source": "hex2077.dev"
-    },
-    {
-      "title": "lusor-ai/lusor — 把 Agent 带到移动端。在云端大规模部署真机 iPhone 和 Android 设备。",
-      "url": "https://github.com/lusor-ai/lusor",
-      "category": "开发者工具",
-      "source": "github.com"
-    },
-    {
-      "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "title": "用Search坚持2027年决心的6种方法",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
       "category": "模型/产品",
-      "source": "www.intel.com"
+      "source": "blog.google"
     },
     {
-      "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "category": "讨论",
-      "source": "epoch.ai"
-    },
-    {
-      "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "category": "讨论",
-      "source": "www.nippon.com"
-    },
-    {
-      "title": "openai/whisper — 基于大规模弱监督的稳健语音识别",
-      "url": "https://github.com/openai/whisper",
+      "title": "重新架构 GitHub 的 DNS：打造更简单、更有韧性的技术栈",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
       "category": "开发者工具",
-      "source": "github.com"
+      "source": "blog.github.com"
     },
     {
-      "title": "AI债务保险成本飙升至历史新高",
+      "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+      "url": "https://www.aibase.com/news/43142",
+      "category": "讨论",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+      "url": "https://www.aibase.com/news/43143",
+      "category": "风险/合规",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+      "url": "https://www.aibase.com/news/43141",
+      "category": "模型/产品",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+      "url": "https://www.aibase.com/news/43134",
+      "category": "风险/合规",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+      "url": "https://www.aibase.com/news/43139",
+      "category": "开发者工具",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "Google称将添加安全护栏，防止Gemini削弱加密技术",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "category": "风险/合规",
+      "source": "techcrunch.com"
+    },
+    {
+      "title": "从零开始学 AI 工程——从神经网络到生产级 AI，542 节免费课程",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "category": "开发者工具",
+      "source": "www.producthunt.com"
+    },
+    {
+      "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+      "url": "https://www.aibase.com/news/43136",
+      "category": "模型/产品",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持）",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+      "category": "开发者工具",
+      "source": "fastapi.tiangolo.com"
+    },
+    {
+      "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+      "url": "https://www.aibase.com/news/43131",
+      "category": "风险/合规",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "category": "讨论",
+      "source": "twitter.com"
+    },
+    {
+      "title": "SomebodyGPT——人类取代AI",
+      "url": "https://somebodygpt.com",
+      "category": "模型/产品",
+      "source": "somebodygpt.com"
+    },
+    {
+      "title": "Mistral AI 披露泄露事件，要求用户轮换凭证",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "category": "风险/合规",
+      "source": "www.bleepingcomputer.com"
+    },
+    {
+      "title": "2050年的AI：三大执念与一个乌托邦",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "category": "讨论",
+      "source": "royalsociety.org"
+    },
+    {
+      "title": "Claude 保存登录信息——让 Claude 登录网站，继续替你干活",
+      "url": "https://www.producthunt.com/products/claude",
+      "category": "模型/产品",
+      "source": "www.producthunt.com"
+    },
+    {
+      "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+      "url": "https://www.aibase.com/news/43135",
+      "category": "模型/产品",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "AI债务保险成本飙升至创纪录水平",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "category": "风险/合规",
       "source": "www.ft.com"
     },
     {
-      "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "category": "风险/合规",
-      "source": "www.biometricupdate.com"
-    },
-    {
-      "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-      "url": "https://osaidefense.org",
-      "category": "模型/产品",
-      "source": "osaidefense.org"
-    },
-    {
-      "title": "AI 能帮你报税吗？还差得远",
-      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+      "title": "Anthropic 是时候建塔了",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
       "category": "讨论",
-      "source": "blog.colelabs.dev"
+      "source": "kevin.burke.dev"
     }
   ]
 }
