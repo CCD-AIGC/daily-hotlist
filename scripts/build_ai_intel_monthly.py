@@ -46,7 +46,7 @@ def industry_section(m):
     ind = m.get("industry_changes", {})
     val = "\n".join(f"<li>{esc(x)}</li>" for x in ind.get("validated", []))
     fal = "\n".join(f"<li>{esc(x)}</li>" for x in ind.get("falsified", []))
-    return f"""<section><h2>03 行业变化：商业模式、定价、成本与竞争格局<small>逐项对照本月 24 期日报与 4 期周报，不凭记忆</small></h2>
+    return f"""<section><h2>03 行业变化：商业模式、定价、成本与竞争格局<small>逐项对照本月全部日报与周报，不凭记忆</small></h2>
 <div class="card"><p><strong>定价模式：</strong>{esc(ind.get("pricing_model", ""))}</p>
 <p><strong>成本结构：</strong>{esc(ind.get("cost_structure", ""))}</p>
 <p><strong>竞争格局：</strong>{esc(ind.get("competition", ""))}</p></div>
@@ -100,7 +100,7 @@ def money_section(m):
             f'<td>{esc(mc["line"])}</td></tr>'
         )
     gh = "\n".join(f"<li>{esc(x)}</li>" for x in m.get("github_month", {}).get("highlights", []))
-    return f"""<section><h2>05 本月每日赚钱案例一览<small>24 期日报的每日案例各一行，详情见各期日报原文</small></h2>
+    return f"""<section><h2>05 本月每日赚钱案例一览<small>本月每期日报的每日案例各一行，详情见各期日报原文</small></h2>
 <div style="overflow-x:auto"><table><tr><th>日期</th><th>案例</th><th>一句话</th></tr>
 {"\n".join(rows)}</table></div>
 <h3 style="margin-top:18px">GitHub 开源侧本月要点</h3>
