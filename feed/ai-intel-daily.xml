@@ -6,7 +6,15 @@
 <description>每天 08:30，一天一条：3 条关键结论 + 最值得研究的机会 + 赚钱案例 + 今日行动。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/ai-intel-daily.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Mon, 28 Dec 2026 21:30:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:30:00 +0000</lastBuildDate>
+<item>
+<title>AI商业情报日报 2026-12-30｜最值得研究（78分）：做长上下文 Agent 的缓存命中率优化服务：把命中率变成毛利率</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-30.html</link>
+<guid isPermaLink="false">ai-intel-daily-20261230</guid>
+<pubDate>Tue, 29 Dec 2026 21:30:00 +0000</pubDate>
+<category>AI商业情报日报</category>
+<description>【今日 3 条关键结论】1、具身智能的钱在年末向头部集中：蚂蚁灵波 60 亿元 A 轮（公司宣布口径）买的是通用大脑加集成商网络，而有 3.40 亿元年营收（招股书口径）的优艾智合却在挂牌前两日延期港股 IPO。一级热、二级冷，同一赛道两种定价。 2、成本结构继续被厂商改写：Kimi K3.2 Flash 缓存命中价只有输入价的 2%（官方定价页），长上下文 Agent 的毛利率开始由缓存命中率决定；Nvidia 参投的 Simplismart 则把少用 GPU 做成独立收费层。 3、AI 采用的门槛环节开始收费：Mayflower Specialty 卖 AI 责任保险，公司称单月报价保费超 100 万美元；Wand AI 收购结构化金融数据、Wolters Kluwer 收购临床 AI，都是先买过门槛的资产，不是买模型。 【最值得研究的机会（78分）】做长上下文 Agent 的缓存命中率优化服务：把命中率变成毛利率——用长上下文的 Agent 产品每轮重复发送系统提示、工具定义与知识库，缓存没命中时成本成倍放大却无人跟踪 【赚钱案例】Mayflower Specialty：美国 AI 责任保险公司，12 月 29 日宣布获 Clocktower Ventures 与 Antler 融资并新增 2027 年再保险承保能力，融资金额未披露 【今日行动】今天验证缓存优化服务的付费意愿：找 3 位在用长上下文 Agent 或代码工具的独立开发者，问他们上月 API 账单多少、缓存命中率知不知道、愿不愿意拿一周用量日志换一份命中率报告；2 位愿意就先人工做一份。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-30.html</description>
+</item>
 <item>
 <title>AI商业情报日报 2026-12-29｜最值得研究（80分）：做 AI API 成本审计与缓存路由服务：赶在 1 月调价前帮客户算账</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-29.html</link>
@@ -238,14 +246,6 @@
 <pubDate>Tue, 01 Dec 2026 00:30:00 +0000</pubDate>
 <category>AI商业情报日报</category>
 <description>【今日 3 条关键结论】1、密码学与「放慢前沿」同一天摊牌：Anthropic 公开格密码量子加速论文、把下一代模型预训练从 11 月推迟到明年 1 月、100 多名技术员工转去做对齐与安全；OpenAI 同日发文呼应「人类必须掌控未来」。实验室第一次用排期承认：数学突破的速度已经快到需要「限速」——而市场居然奖励了它，ANT 当日 +15.86%。 2、办公套件战争进入 AI 原生阶段：亚马逊 AWS Quick Docs/Sheets/Slides 上线（$20/人/月），9 月 OpenAI 的 Space/Pages、Anthropic 的 Docs/Slides 之后第三家巨头入场；Lovable 同日把「生成应用」扩到「全生命周期」，年化收入跑道第三方估计超 6 亿美元。办公软件的钱，正在从「卖席位」转向「卖 Agent 干活」。 3、AI 定价第一次站上反垄断被告席：Kalibrate 案指控 6 家连锁加油站把定价交给同一套 AI 系统、涉嫌协同抬价；与此同时马斯克帝国合并谈判（SpaceX+特斯拉，3.4 万亿美元）与英伟达收紧芯片管控同日推进——AI 商业化的主线正在从「谁模型更强」变成「谁掌握定价权、供应链与合规」。 【最值得研究的机会（68分）】卖「AI 定价合规审计」给用算法定价的公司——Kalibrate 案把「共享算法定价=协同抬价」的诉讼模板立起来了；酒店、机票、零售、打车、外卖都在用动态定价，法务与合规团队现在要回答「我们的定价算法会不会被诉」。 【赚钱案例】Axiom Math（AI 数学公司）：9 天连破两个黎曼级难题，9 个月估值 16 亿美元 【今日行动】今晚花 30 分钟做一件事：打开 Lovable，用免费的 Chats 额度把你教师日报里最耗时的一个任务——比如「把教研组通知改写成三条可执行的家校消息」——规划成一个小应用：先不生成代码，只用 Chats 把需求、页面与数据流写清楚，截图发到你的教师微信群，问 3 位老师「如果有这样一个工具你会用吗」。如果 2 位以上说会，下一步再点生成；如果没人理，说明这个任务不值得做成工具，换下一个试。 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-12-01.html</description>
-</item>
-<item>
-<title>AI商业情报日报 2026-11-30｜最值得研究（72分）：WorkBuddy 生态的垂直 Skill 包与落地服务（教师/中小机构）</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-30.html</link>
-<guid isPermaLink="false">ai-intel-daily-20261130</guid>
-<pubDate>Mon, 30 Nov 2026 00:30:00 +0000</pubDate>
-<category>AI商业情报日报</category>
-<description>【今日 3 条关键结论】1、实验室的「自我进化」账本第一次被摊开算：Aschenbrenner 泄露信披露 Anthropic 内部算力 Q3 暴涨至每月 4.2 亿美元、30% 的 Claude 推理算力被自家吃掉、Token 开销 4 月起超过全员工资、推理毛利率 86%——AI 实验室正在变成「自己就是最大客户」的生意。同一天腾讯 WorkBuddy 交出 1000 万 DAU 与 5 亿美元年化毛收入：办公 Agent 的钱，不在卖模型，在卖「替人干活」的订阅与用量。 2、Vibe-coding 的赢家通吃正在收网：印度 Rocket 40 万用户、号称 450 万美元 ARR，融资尽调未过就宣布 12 月 31 日关停；钱与用户都在向 Lovable、Replit 头部集中。同一周微软警告 AI 让漏洞上报量 9 倍暴涨、GGUF 恶意模型致 2400 人中招——Agent 越能干，攻防两端的生意越大，安全审计与可信分发正在变成刚需。 3、芯片管制的账越算越细：美司法部四起案件累计追踪 9.74 亿美元英伟达芯片流向中国，黄仁勋本周赴国会作证；与此同时国产路线继续降本——阿里官方 GGUF 构建 8 天 80 万下载、Qwen3-30B 瘦身到单卡可跑、腾讯混元视频 14GB 显存可跑。管制抬高了「合规算力」的价格，正在给国产部署方案让出市场。 【最值得研究的机会（72分）】WorkBuddy 生态的垂直 Skill 包与落地服务（教师/中小机构）——WorkBuddy 1000 万 DAU、企业版 50+ 行业，但它是通用办公工作台；教师、医生、律师等垂直人群的专用工作流（备课、病历、案卷）没有现成 Skill，学校与中小机构更缺「把工作流搬上去」的人。 【赚钱案例】Rocket（印度 vibe-coding 创业公司）：40 万用户也救不了的关停——证伪案例 【今日行动】今晚花 30 分钟做一件事：打开 WorkBuddy（免费额度即可），把你教师日报里最耗时的一个任务——比如「把教研组通知改写成三条可执行的家校消息」——从头到尾跑一遍，记下耗时、Token 消耗与出错点；再把这个任务写成一张「今日可试」三步卡片（打开 WorkBuddy → 粘贴通知原文 → 按模板提三个要求），发到你的教师微信群，记录打开与完成数。如果一周内有 3 位以上老师照着做并反馈有用，… 全文：https://ccd-aigc.github.io/daily-hotlist/archive/ai-intel-2026-11-30.html</description>
 </item>
 </channel>
 </rss>

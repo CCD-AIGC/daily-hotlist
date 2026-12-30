@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-29",
-  "fetched_at_cst": "2026-12-29 06:30",
+  "date": "2026-12-30",
+  "fetched_at_cst": "2026-12-30 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 20,
   "items": [
     {
-      "title": "用Search坚持2027年决心的6种方法",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "title": "Niels Provos 谈 bcrypt、蜜罐、AI Agent，以及设想事情会怎样出错",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "category": "讨论",
+      "source": "blog.github.com"
+    },
+    {
+      "title": "2026年我们最重磅的60项发布",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
       "category": "模型/产品",
       "source": "blog.google"
     },
     {
-      "title": "重新架构 GitHub 的 DNS：打造更简单、更有韧性的技术栈",
-      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-      "category": "开发者工具",
-      "source": "blog.github.com"
+      "title": "我们于2026年12月发布的最新AI资讯",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "category": "模型/产品",
+      "source": "blog.google"
     },
     {
-      "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
-      "url": "https://www.aibase.com/news/43142",
+      "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+      "url": "https://www.aibase.com/news/43170",
       "category": "讨论",
       "source": "www.aibase.com"
     },
     {
-      "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
-      "url": "https://www.aibase.com/news/43143",
-      "category": "风险/合规",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
-      "url": "https://www.aibase.com/news/43141",
+      "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
+      "url": "https://www.aibase.com/news/43171",
       "category": "模型/产品",
       "source": "www.aibase.com"
     },
     {
-      "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
-      "url": "https://www.aibase.com/news/43134",
+      "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+      "url": "https://www.aibase.com/news/43169",
+      "category": "讨论",
+      "source": "www.aibase.com"
+    },
+    {
+      "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
+      "url": "https://www.aibase.com/news/43165",
       "category": "风险/合规",
       "source": "www.aibase.com"
     },
     {
-      "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
-      "url": "https://www.aibase.com/news/43139",
-      "category": "开发者工具",
+      "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "category": "风险/合规",
+      "source": "www.theverge.com"
+    },
+    {
+      "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
+      "url": "https://www.aibase.com/news/43164",
+      "category": "讨论",
       "source": "www.aibase.com"
     },
     {
-      "title": "Google称将添加安全护栏，防止Gemini削弱加密技术",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "category": "风险/合规",
-      "source": "techcrunch.com"
-    },
-    {
-      "title": "从零开始学 AI 工程——从神经网络到生产级 AI，542 节免费课程",
-      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-      "category": "开发者工具",
-      "source": "www.producthunt.com"
-    },
-    {
-      "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-      "url": "https://www.aibase.com/news/43136",
+      "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
+      "url": "https://www.aibase.com/news/43158",
       "category": "模型/产品",
       "source": "www.aibase.com"
     },
     {
-      "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持）",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp",
-      "category": "开发者工具",
-      "source": "fastapi.tiangolo.com"
+      "title": "Anthropic：糟糕透顶、一无是处的坏公司",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "category": "讨论",
+      "source": "osano.ai"
     },
     {
-      "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-      "url": "https://www.aibase.com/news/43131",
-      "category": "风险/合规",
-      "source": "www.aibase.com"
+      "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+      "category": "讨论",
+      "source": "www.reddit.com"
     },
     {
-      "title": "Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+      "url": "https://emeraldbook.org/news/dec-2526-2",
+      "category": "讨论",
+      "source": "emeraldbook.org"
+    },
+    {
+      "title": "我开始觉得，和 Claude 交谈时需要有律师在场",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "category": "讨论",
       "source": "twitter.com"
     },
     {
-      "title": "SomebodyGPT——人类取代AI",
-      "url": "https://somebodygpt.com",
+      "title": "智元发布超拟人机器人NORA，全身自由度达103个",
+      "url": "https://www.aibase.com/news/43166",
       "category": "模型/产品",
-      "source": "somebodygpt.com"
+      "source": "www.aibase.com"
     },
     {
-      "title": "Mistral AI 披露泄露事件，要求用户轮换凭证",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-      "category": "风险/合规",
-      "source": "www.bleepingcomputer.com"
-    },
-    {
-      "title": "2050年的AI：三大执念与一个乌托邦",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-      "category": "讨论",
-      "source": "royalsociety.org"
-    },
-    {
-      "title": "Claude 保存登录信息——让 Claude 登录网站，继续替你干活",
+      "title": "Claude 跨项目消息——让你的 Claude 项目互相交流",
       "url": "https://www.producthunt.com/products/claude",
       "category": "模型/产品",
       "source": "www.producthunt.com"
     },
     {
-      "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
-      "url": "https://www.aibase.com/news/43135",
-      "category": "模型/产品",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "AI债务保险成本飙升至创纪录水平",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
       "category": "风险/合规",
-      "source": "www.ft.com"
+      "source": "blog.google"
     },
     {
-      "title": "Anthropic 是时候建塔了",
-      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+      "title": "索尼更新 PlayStation 隐私政策，加入用户无法选择退出的 AI 规则",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "category": "风险/合规",
+      "source": "www.notebookcheck.net"
+    },
+    {
+      "title": "AI 正让一切听起来都一样",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
       "category": "讨论",
-      "source": "kevin.burke.dev"
+      "source": "thereader.mitpress.mit.edu"
+    },
+    {
+      "title": "Anthropic 已经迷失方向",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "category": "讨论",
+      "source": "garymarcus.substack.com"
     }
   ]
 }
