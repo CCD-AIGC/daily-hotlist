@@ -1,0 +1,457 @@
+{
+ "date": "2027-01-02",
+ "generated_at_cst": "2027-01-02 06:00",
+ "top_potential": [
+  {
+   "repo": "DeadInternetStudios/wet-pixels",
+   "stars": 5158,
+   "category": "Skills 生态",
+   "score": 88,
+   "what": "带动态光照的像素美术 AI Agent Skill + Python 工具包，支持 Godot 实时 3D 光照与天气",
+   "setup": "Skill 接入编码 Agent + Python，门槛中低",
+   "basis": "P1已确认（AF105）；约24h +1,405（3,753→5,158），fork 率约 5.2% 健康"
+  },
+  {
+   "repo": "colombo-77/Trapman",
+   "stars": 2253,
+   "category": "安全",
+   "score": 84,
+   "what": "给 AI 攻击 Agent 的无尽蜜罐迷宫/焦油坑，虚构货运公司网络层层泄漏假线索耗其时间与 token",
+   "setup": "Node 20+ 零依赖，门槛低",
+   "basis": "P1已确认（AF110，昨日版后确认报警）；约24h +978（1,275→2,253），fork 率约 13.5% 健康"
+  },
+  {
+   "repo": "anomalyco/bleed",
+   "stars": 2025,
+   "category": "生产力/自动化",
+   "score": 85,
+   "what": "浏览器免费设计工具：排版、修图、实时 shader 与代码同一画布，人与 AI Agent 经 MCP 同改一文件",
+   "setup": "免账号浏览器打开即用，门槛低",
+   "basis": "P1已确认（AF111，昨日版后确认报警）；AF112 02:00 为 1,878，本版 2,025，约4h +147；昨日版未直核、无约24h基线差分"
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "stars": 16655,
+   "category": "Skills 生态",
+   "score": 89,
+   "what": "把需求变成 2D 游戏美术（角色/动作/地图）乃至浏览器可玩整款游戏的 Agent Skills",
+   "setup": "Skills 接入编码 Agent 即可，门槛中低",
+   "basis": "约24h +774（15,881→16,655）；Trending 2027-01-01 版今日 +1,260（UTC 口径）；fork 率约 8.1% 健康"
+  },
+  {
+   "repo": "anomalyco/bloodshot",
+   "stars": 9048,
+   "category": "AI 视频/内容生成",
+   "score": 90,
+   "what": "用 Blood 写的 code-first 影视工作室：3D 建模、路径追踪、合成、剪辑、声音合成同一份代码，整部影片编译成约 5MB 单文件原生程序，agent 可逐帧校验",
+   "setup": "v0.1.0 无向后兼容承诺，硬件路径追踪偏 Apple Silicon，门槛中高",
+   "basis": "P1已确认（AF88）；约24h +604（8,444→9,048）"
+  },
+  {
+   "repo": "shinyobjectz/raea",
+   "stars": 10256,
+   "category": "AI 视频/内容生成",
+   "score": 85,
+   "what": "Render Anything Engine：用 AI 做视频/动效/3D/游戏，本地 GPU 渲染",
+   "setup": "需本地 GPU，门槛中",
+   "basis": "约24h +808（9,448→10,256），破万；Trending 2027-01-01 版今日 +318（UTC 口径）"
+  },
+  {
+   "repo": "context-dot-dev/blood-browser",
+   "stars": 6325,
+   "category": "MCP/协议与工具",
+   "score": 86,
+   "what": "用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwright/Puppeteer/Selenium/MCP 单文件",
+   "setup": "pre-alpha，厂商性能数字未经独立复现，门槛中",
+   "basis": "P1已确认（AF87）；约24h +439（5,886→6,325）"
+  },
+  {
+   "repo": "AliSharjeell/BUADive",
+   "stars": 1655,
+   "category": "Agent/编程助手",
+   "score": 81,
+   "what": "Rust 极速电脑操作 Agent，边说边改任务、用已有订阅",
+   "setup": "门槛中",
+   "basis": "P1待确认：约24h +217（1,438→1,655）仍 < B档 300 线，不确认；fork 率约 15.5% 健康"
+  },
+  {
+   "repo": "AgentlyLabs/OpenFactory",
+   "stars": 1669,
+   "category": "Agent/编程助手",
+   "score": 80,
+   "what": "AI 工厂开放标准，在一个终端里连接 Claude Code、Codex、Grok 等已有付费计划协同构建",
+   "setup": "需已有 AI 编程订阅，门槛中",
+   "basis": "P1待确认：AF109 1,506→本版 1,669，约22h +163 < B档 300 线，不确认；fork 率约 13.1% 健康"
+  },
+  {
+   "repo": "yushui2022/Moltskin-Browser",
+   "stars": 3343,
+   "category": "MCP/协议与工具",
+   "score": 85,
+   "what": "patched Chromium 反指纹浏览器，隔离 profile/代理/本地运行时供 Claude/Codex/MCP",
+   "setup": "beta、无独立安全审计，多账号用途有平台 ToS 风险，门槛中",
+   "basis": "P1已确认（AF94）；约24h +172（3,171→3,343）"
+  }
+ ],
+ "fastest_24h": [
+  {
+   "repo": "anomalyco/blood",
+   "stars": 35383,
+   "delta": "约24h +3,123（基线核实 32,260→35,383）；blood 生态母仓",
+   "status": "基线核实增量与 Trending UTC 今日增量口径不同，分开标注"
+  },
+  {
+   "repo": "stablyai/orca",
+   "stars": 229772,
+   "delta": "约24h +1,573（228,199→229,772）；D档对照",
+   "status": "基线核实增量"
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "stars": 88721,
+   "delta": "约24h +1,440（87,281→88,721）；D档对照",
+   "status": "基线核实增量"
+  },
+  {
+   "repo": "DeadInternetStudios/wet-pixels",
+   "stars": 5158,
+   "delta": "约24h +1,405（3,753→5,158）；P1已确认（AF105）",
+   "status": "基线核实增量"
+  },
+  {
+   "repo": "mattpocock/skills",
+   "stars": 364681,
+   "delta": "约24h +1,154（363,527→364,681）；D档对照，Trending 2027-01-01 版今日 +1,489（UTC 口径）",
+   "status": "基线核实增量与 Trending UTC 口径分开标注"
+  },
+  {
+   "repo": "morluto/rea",
+   "stars": 519364,
+   "delta": "约24h +1,063（518,301→519,364）；D档对照",
+   "status": "基线核实增量"
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "stars": 34083,
+   "delta": "约24h +979（33,104→34,083）",
+   "status": "基线核实增量"
+  },
+  {
+   "repo": "colombo-77/Trapman",
+   "stars": 2253,
+   "delta": "约24h +978（1,275→2,253）；P1已确认（AF110）",
+   "status": "基线核实增量"
+  },
+  {
+   "repo": "BaaRai/ARTEX",
+   "stars": 61784,
+   "delta": "约24h +854（60,930→61,784）；FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐",
+   "status": "基线核实增量；不评分、不推荐"
+  },
+  {
+   "repo": "shinyobjectz/raea",
+   "stars": 10256,
+   "delta": "约24h +808（9,448→10,256）",
+   "status": "基线核实增量"
+  }
+ ],
+ "new_projects": [
+  {
+   "repo": "anomalyco/bleed",
+   "stars": 2025,
+   "created": "2026-12-29",
+   "score": 85,
+   "what": "浏览器免费设计工具，人与 AI Agent 经 MCP 同改一文件；P1已确认（AF111），AF112 02:00 为 1,878、本版 2,025"
+  },
+  {
+   "repo": "colombo-77/Trapman",
+   "stars": 2253,
+   "created": "2026-12-28",
+   "score": 84,
+   "what": "给 AI 攻击 Agent 的无尽蜜罐迷宫（安全）；P1已确认（AF110），约24h +978"
+  },
+  {
+   "repo": "anomalyco/switchblade",
+   "stars": 1385,
+   "created": "2026-12-28",
+   "score": 77,
+   "what": "用 Blood 写的原生键盘启动器（macOS/Windows/Linux）；约24h +286（1,099→1,385），非 AI 主线只记线索"
+  },
+  {
+   "repo": "andrewtdiz/anime-pilot",
+   "stars": 1414,
+   "created": "2026-12-26",
+   "score": 76,
+   "what": "用代码在 Clay Engine 里构建动漫角色；约24h +58（1,356→1,414）"
+  },
+  {
+   "repo": "farrashaykar/not-just-x",
+   "stars": 1201,
+   "created": "2026-12-28",
+   "score": 74,
+   "what": "全媒介 anti-slop/人性化写作 Skill（英/印尼语，中文 beta）；约24h +35（1,166→1,201）"
+  }
+ ],
+ "revived": [
+  {
+   "repo": "dkaraush/tinyasr",
+   "stars": 16098,
+   "age": "创建于 2026-11-09",
+   "status": "端侧语音识别（75 语言、约 30–38 MiB/模型）；第三方增速榜 2026-12-31 UTC 窗口 +2,140，本版首次直核、无基线差分，只记库待差分"
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "stars": 12429,
+   "age": "创建于 2026-10-20",
+   "status": "老仓复活；P1已确认（AF80），约24h +162"
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "stars": 15560,
+   "age": "创建于 2024-12-09",
+   "status": "P1已确认；约24h +67，明显放缓"
+  },
+  {
+   "repo": "stablyai/orca",
+   "stars": 229772,
+   "age": "D档对照",
+   "status": "约24h +1,573"
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "stars": 88721,
+   "age": "D档对照",
+   "status": "约24h +1,440，dsh 生态续涨"
+  }
+ ],
+ "trending_major": [
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "stars": 16655,
+   "what": "把需求变成 2D 游戏美术/可玩浏览器游戏的 Agent Skills；约24h +774，Trending 2027-01-01 版第 1 位、今日 +1,260（UTC 口径）",
+   "today_gain": "今日 +1,260（UTC）"
+  },
+  {
+   "repo": "mattpocock/skills",
+   "stars": 364681,
+   "what": "Matt Pocock 的 Agent Skills 合集；D档对照；约24h +1,154，Trending 今日 +1,489（UTC 口径）",
+   "today_gain": "今日 +1,489（UTC）"
+  },
+  {
+   "repo": "BaaRai/ARTEX",
+   "stars": 61784,
+   "what": "约24h +854；FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐",
+   "today_gain": "—"
+  },
+  {
+   "repo": "shinyobjectz/raea",
+   "stars": 10256,
+   "what": "Render Anything Engine：AI 视频/动效/3D/游戏本地 GPU 渲染；约24h +808，Trending 今日 +318（UTC 口径）",
+   "today_gain": "今日 +318（UTC）"
+  },
+  {
+   "repo": "cursor/plugins",
+   "stars": 34365,
+   "what": "Cursor 插件规范与官方插件；约24h +479（33,886→34,365）",
+   "today_gain": "—"
+  },
+  {
+   "repo": "Thysrael/Horizon",
+   "stars": 25257,
+   "what": "AI 新闻雷达，生成中英双语每日简报；约24h +317",
+   "today_gain": "—"
+  },
+  {
+   "repo": "HeyPuter/everything",
+   "stars": 19599,
+   "what": "Puter 团队重构一切的实验仓；约24h +346",
+   "today_gain": "—"
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "stars": 132166,
+   "what": "给 AI agent 一双眼睛读遍全网，一条 CLI 零 API 费；D档对照；约24h +418",
+   "today_gain": "—"
+  },
+  {
+   "repo": "pbakaus/impeccable",
+   "stars": 135078,
+   "what": "面向 AI 编程 Agent 的设计词汇/指南；D档对照；约24h +432",
+   "today_gain": "—"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "stars": 278779,
+   "what": "Nous Research 的 Hermes Agent；D档对照；约24h +216",
+   "today_gain": "—"
+  }
+ ],
+ "yesterday_alerts": [
+  {
+   "repo": "colombo-77/Trapman",
+   "stars": 2253,
+   "follow": "P1已确认（AF110，昨日版后确认报警）；约24h +978（1,275→2,253）"
+  },
+  {
+   "repo": "anomalyco/bleed",
+   "stars": 2025,
+   "follow": "P1已确认（AF111，昨日版后确认报警）；AF112 02:00 为 1,878，本版 2,025，约4h +147"
+  },
+  {
+   "repo": "DeadInternetStudios/wet-pixels",
+   "stars": 5158,
+   "follow": "P1已确认（AF105）；约24h +1,405，续涨破 5,000"
+  },
+  {
+   "repo": "anomalyco/bloodshot",
+   "stars": 9048,
+   "follow": "P1已确认（AF88）；约24h +604，续涨"
+  },
+  {
+   "repo": "context-dot-dev/blood-browser",
+   "stars": 6325,
+   "follow": "P1已确认（AF87）；约24h +439，续涨"
+  },
+  {
+   "repo": "fournarin/claymation",
+   "stars": 2292,
+   "follow": "P1已确认（AF100）；约24h +99"
+  },
+  {
+   "repo": "thisnick/agent-wechat",
+   "stars": 5856,
+   "follow": "P1已确认（AF95）；约24h +15，简介 Paused 后基本停涨"
+  },
+  {
+   "repo": "LiteLoaderCC/LiteloaderCC",
+   "stars": 3634,
+   "follow": "P1已确认（AF95）；约24h +101，增速回落"
+  },
+  {
+   "repo": "yushui2022/Moltskin-Browser",
+   "stars": 3343,
+   "follow": "P1已确认（AF94）；约24h +172"
+  },
+  {
+   "repo": "BaaRai/ARTEX",
+   "stars": 61784,
+   "follow": "约24h +854；FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐"
+  }
+ ],
+ "entrepreneur_top3": [
+  {
+   "repo": "DeadInternetStudios/wet-pixels",
+   "stars": 5158,
+   "category": "Skills 生态",
+   "score": 88,
+   "what": "带动态光照的像素美术 AI Agent Skill + Python 工具包，支持 Godot 实时 3D 光照与天气",
+   "setup": "Skill 接入编码 Agent + Python，门槛中低",
+   "basis": "P1已确认（AF105）；约24h +1,405（3,753→5,158）"
+  },
+  {
+   "repo": "anomalyco/bleed",
+   "stars": 2025,
+   "category": "生产力/自动化",
+   "score": 85,
+   "what": "浏览器免费设计工具，人与 AI Agent 经 MCP 同改一文件",
+   "setup": "免账号浏览器打开即用，门槛低",
+   "basis": "P1已确认（AF111）；AF112 02:00 为 1,878，本版 2,025"
+  },
+  {
+   "repo": "colombo-77/Trapman",
+   "stars": 2253,
+   "category": "安全",
+   "score": 84,
+   "what": "给 AI 攻击 Agent 的无尽蜜罐迷宫/焦油坑，耗其时间与 token",
+   "setup": "Node 20+ 零依赖，门槛低",
+   "basis": "P1已确认（AF110）；约24h +978（1,275→2,253）"
+  }
+ ],
+ "rea_backtest": {
+  "conclusion": "按日度数据，P2/P1 理论最早在 10-03（累计 540 星），P0 在 10-04（累计 2,962 星）。但候选发现未验证：没有任何证据表明系统能在 10-03 当天实际把它从候选池中捞出来——created 搜索必然漏掉（创建于 2026-04-14），Trending 到 10-07 才第 8 名（累计已 1.7 万星），最早可验证传播信号是 10-04 的 X @_vmlops 首发帖（当天已是 P0 级），HN 主帖 10-10 已是滞后信号。纯日度监测相对小时级快照监测晚约半天到 1 天。",
+  "daily": [
+   {
+    "cum": 414,
+    "date": "10-02",
+    "gain": 11
+   },
+   {
+    "cum": 540,
+    "date": "10-03",
+    "gain": 126
+   },
+   {
+    "cum": 2962,
+    "date": "10-04",
+    "gain": 2422
+   },
+   {
+    "cum": 6107,
+    "date": "10-05",
+    "gain": 3145
+   },
+   {
+    "cum": 10388,
+    "date": "10-06",
+    "gain": 4281
+   },
+   {
+    "cum": 17113,
+    "date": "10-07",
+    "gain": 6725
+   },
+   {
+    "cum": 30493,
+    "date": "10-08",
+    "gain": 13380
+   },
+   {
+    "cum": 53408,
+    "date": "10-09",
+    "gain": 22915
+   },
+   {
+    "cum": 78344,
+    "date": "10-10",
+    "gain": 24936
+   },
+   {
+    "cum": 118211,
+    "date": "10-11",
+    "gain": 39867
+   },
+   {
+    "cum": 172189,
+    "date": "10-12",
+    "gain": 53978
+   }
+  ],
+  "first_trigger": {
+   "p0": "2026-10-04（24h +2,422），小时级 1h≥100/6h≥150 规则在 10-04 白天发酵后数小时内即可触发，日度确认比真实小时级晚约 6–12 小时。",
+   "p1": "日度代理下与 P2 同日 10-03；真实小时级下很可能要到 10-04 白天（6h 新增随 @_vmlops 帖冲上 ≥50）才触发，比日度代理晚约 12–24 小时。",
+   "p2": "2026-10-03（24h +126，前 24h 11，11.45 倍），累计 540 星；真实小时级下 P2 很可能在 10-03 下午触发，比日度确认早约 6–12 小时。"
+  },
+  "source": "官方 Star History API（全量求和 434,921，与当前星数一致）+ 仓库详情 API + 公开搜索。换算：week 均为周日 00:00 UTC，days[0]=周日；UTC 日后 8 小时属北京时间次日，日度桶有约 ±1/3 天时区不确定性。",
+  "title": "REA 回测：2026-09-25 至 2026-10-12",
+  "trigger": "10-03 无明确公开引爆点，只有 3.2.0/3.2.1 发布（此前沉寂近 2 个月）；10-04 X @_vmlops 首发帖（315,000 浏览）；10-07/08 Replit CEO 帖 + Matthew Berman“Software is done”（2.8M 浏览）第二波放大。",
+  "warning": "2026-08-13 单日 +117 星后次日即衰减至 +8 星：单日峰值不等于趋势，需连续两日确认；P1 误报多来自单日峰值。"
+ },
+ "levels_today": {
+  "p0_new": "本版新增P0 0 个；最大约24h增量 anomalyco/blood +3,123（已知生态母仓，未达单日 +10,000 重报线）。",
+  "p1_confirmed_new": "本版新增P1已确认 0 个；昨日版后 AF110/AF111 已确认报警 2 个：colombo-77/Trapman、anomalyco/bleed。P1已确认共 100 个。",
+  "p1_pending": "P1待确认 24 个（AF112 口径，均不确认）：kajisho5/ffmpeg-skill 本版 20,080、约22h +320 < C档 500 线；AliSharjeell/BUADive 约24h +217 < B档 300 线；AgentlyLabs/OpenFactory 约22h +163；Joker-x-dev/DeftHand 1,233 持平；andrew-babo/gflow4ai 2,172 fork 率约3.2% 疑似刷星定性不变；sherwinvishesh/clara 1,808；omega/clipy/tear fork 异常未解除；k-graph-saas 假信号定性不变；LokoSpace-AI-Desktop 79 星重建仓涨星中；其余 paywall-expert、usb-rea、transitions.dev、linker、apksim、shift、divemakeup、lowb、AI-IAM、phonebox、sleepytoken、icode-dive、universal-brain 均在线下。",
+  "p2": "P2 保持 25 个，本版无新增慢燃 P2。"
+ },
+ "channel_health": {
+  "trending": "Trending 2027-01-01 版（公开搜索镜像）：agent-sprite-forge 第 1 位今日 +1,260、mattpocock/skills +1,489、raea +318（UTC 口径）；ghtrends 2026-12-31 UTC 窗口 blood +3,268、tinyasr +2,140、orca +1,783、nv-uefi-unlocker +1,647。tinyasr 本版首次直核只记库，其余均为已知/已报警/D档对照或非 AI 主线，无其他新面孔立 P 线。",
+  "ossradar": "ossradar 本版未直读榜单（覆盖缺口已记）；第三方线索以 Trending 镜像 + 新仓分片为主。BaaRai/ARTEX 本版约24h +854；FBI FLASH-20261113-001 已确认其被用于真实入侵（11月初发现1600+公开暴露的ARTEX控制台），Talos与F5确认犯罪组织和APT在用；原作者Autumn-27于2026-10-08停更、转闭源（仓库变私有），BaaRai/ARTEX是同日出现的英文翻译版、非GitHub fork；不评分、不推荐",
+  "search_shards": "新仓分片 total 2,020（created >2026-12-26、stars 20..5000）：头部 Droidmony 3,619/gln 3,133/NatuPy 2,457（非 AI 主线或无简介只记库）、Trapman 2,254（分片读数，P1已确认）、gflow4ai 2,172（疑似刷星）、bleed 2,025（P1已确认）。复活分片 total 12,969（created <2026-10-04、pushed >2026-12-26、stars 1000..10000）头部 Windows-Auto-Night-Mode 9,990、gorse 9,984、sonnet 9,982 等已知或常规老仓，无新面孔。厂商监测 org:anthropics total 100，skills/claude-code/claude-cookbooks/claude-plugins-official/financial-services/rattle 等常规仓居前，无新仓/新发布关注点。"
+ },
+ "method": {
+  "thresholds_v1_revised": [],
+  "note": "本版快照窗口约24小时（2027-01-01 约06:00 → 2027-01-02 约06:00 CST，AF109–AF112 为中间快照）；GitHub 连接器直核 61 仓 + 新仓/复活分片 + org:anthropics 监测；Trending 2027-01-01 版公开搜索镜像；池子状态（本版后）：热池 24 个、温池 76 个、冷池 0 个，共 100 个；新入池 0 个，降级 0 个，移出 0 个（池满，新面孔只记库）。"
+ },
+ "archive_note": "本版快照窗口约24小时（2027-01-01 约06:00 → 2027-01-02 约06:00 CST）；连接器直核 61 仓 + 分片 2 + org 1；池子热 24、温 76、冷 0，共 100；新入池 0、降级 0、移出 0。",
+ "scores_note": "评分是主观判断，不是真实市场统计数字；星数只代表关注度，不代表可用性与收入。“上手”只写一句话部署门槛。",
+ "spam_note": "反刷星：gflow4ai 2,172 星、fork 率约3.2% 仍异常，疑似刷星定性不变、不入榜；clipy fork 率约80.8%、omega 约2.1%、tear 约4.7% 异常未解除；k-graph-saas 假信号定性不变；shrooms.md 1,152 星 fork 43 率约3.7% 偏低、简介仅口号，只记库待差分；wet-pixels 约5.2%、Trapman 约13.5%、bleed 约5.5%、agent-sprite-forge 约8.1% 健康；tinydroid/gln/nobody/switchblade 非 AI 主线或无简介只记线索。"
+}
