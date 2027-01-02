@@ -6,7 +6,63 @@
 <description>每天 0–5 个首次发现的新爆款 AI 独立站。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/indie-sites.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 29 Dec 2026 22:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 22:30:00 +0000</lastBuildDate>
+<item>
+<title>[新站 观望] Skope（producthunt.com/products/skope）— 给 AI Agent 注入设计品味，让 Agent 做出的界面不土，给独立开发者用</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2027-01-02.html</link>
+<guid isPermaLink="false">indie-20270102-00</guid>
+<pubDate>Fri, 01 Jan 2027 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜第 1 证据实；但定价与留存未核实，设计品味类工具靠持续更新审美库，先观望一周。</description>
+</item>
+<item>
+<title>[新站 观望] Metal（producthunt.com/products/metal）— 在 Mac 上并行运行多个编码 Agent，给开发者用</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2027-01-02.html</link>
+<guid isPermaLink="false">indie-20270102-01</guid>
+<pubDate>Fri, 01 Jan 2027 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>并行 Agent 是真实痛点；但同类工具多、留存未核实，先观望。</description>
+</item>
+<item>
+<title>[新站 观望] Grumbo（producthunt.com/products/grumbo）— 一只哥布林在 Agent 干完活后把你赶回工位，给用 Agent 的人用</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2027-01-02.html</link>
+<guid isPermaLink="false">indie-20270102-02</guid>
+<pubDate>Fri, 01 Jan 2027 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>玩法梗强、传播性好；但工具价值薄、留存存疑，观望其是否长出付费点。</description>
+</item>
+<item>
+<title>[新站 观望] 0security（producthunt.com/products/0security）— 开源 AI Agent，自动审查仓库、依赖与其他 AI Agent 的…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2027-01-01.html</link>
+<guid isPermaLink="false">indie-20270101-00</guid>
+<pubDate>Thu, 31 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜前 5 证据实、开源模式可复制；但作者与留存未核实，安全类 Agent 误报率决定生死，先观望一周。</description>
+</item>
+<item>
+<title>[新站 跟进] Unsloth Creative Studio（producthunt.com/products/unsloth）— 本地运行的 AI 创作工作室，在自己电脑上生成…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2027-01-01.html</link>
+<guid isPermaLink="false">indie-20270101-01</guid>
+<pubDate>Thu, 31 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>本地生成图片/视频/音频一体，正对低成本试格式的成本痛点；支持 FLUX-3、Qwen-Image-2.1、MiniMax-H3 等模型（据报道，未独立核实），值得装来验证本地出片成本。</description>
+</item>
+<item>
+<title>[新站 跟进] Bloodmotion（producthunt.com/products/bloodmotion）— 开源命令行工具：自带 HTML/CSS 渲染引擎，不启动浏览器…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-31.html</link>
+<guid isPermaLink="false">indie-20261231-00</guid>
+<pubDate>Wed, 30 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜前 5 证据实、免费开源且直击 HTML 转视频管线（与 Remotion/HyperFrames 同赛道），可低成本试装对比；风险是自研引擎兼容子集与所用 Blood 语言生态尚早，先小范围验证。同日榜首 Dingbat、第 2 Wislet 为非 AI 工具未入表。（创始人自述，未独立核实）</description>
+</item>
+<item>
+<title>[新站 观望] Left on README（producthunt.com/products/left-on-readme）— 本地开源工具：读取 Claude Code、Cod…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-31.html</link>
+<guid isPermaLink="false">indie-20261231-01</guid>
+<pubDate>Wed, 30 Dec 2026 22:30:00 +0000</pubDate>
+<category>AI独立站</category>
+<description>日榜前 5 证据实、本地不上传是真卖点，适合自查 Agent 成本；但免费开源无付费点、留存与商业模式不明，观望。同日第 5 workflou（AI 应用可观测）信息不足未入表。（创始人自述，未独立核实）</description>
+</item>
 <item>
 <title>[新站 观望] Mito Upload Your Existing Labs (Mito Health)（mitohealth.com）— 上传既往化验报告，约 30 秒读出异常项…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-30.html</link>
@@ -350,62 +406,6 @@
 <pubDate>Sun, 06 Dec 2026 22:30:00 +0000</pubDate>
 <category>AI独立站</category>
 <description>PH 日榜第 2；“年度总结 + 分享卡”是每年 12 月的固定流量，去年 20 万开发者是创始人自述、未独立核实，但今年重做版免费、无需登录、4 种风格 × 5 配色分享卡 + 好友 PK，传播链路完整；注意窗口只剩本月，属季节性产品。（创始人自述，未独立核实）</description>
-</item>
-<item>
-<title>[新站 跟进] PandaProbe（pandaprobe.com）— 开源 agent 工程平台：追踪、评估、复盘 agent 运行；检查失败时 agent 拿证据提议修改自己的…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-07.html</link>
-<guid isPermaLink="false">indie-20261207-02</guid>
-<pubDate>Sun, 06 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 3；“agent 越跑越错、同一错误反复出现”是生产级 agent 的真痛点，失败复盘后自动改规则 + 人工校验才生效是可落地的解法；注意 5 月已发过一次，本次是版本回归而非全新首发，技术报告称 16 组对照全胜（论文自述，待同行验证）。</description>
-</item>
-<item>
-<title>[新站 跟进] Ultramock（ultramock.io）— 浏览器里的 3D 产品图与视频编辑器：把 App / 网站 / SaaS 界面做成高级产品视觉；V3 新增多设备同…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-07.html</link>
-<guid isPermaLink="false">indie-20261207-03</guid>
-<pubDate>Sun, 06 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 4；浏览器里做 3D 产品图 + 动画 + 音乐同步是独立开发者发版物料的真痛点，MCP 接 Claude / Cursor 用自然语言改 mockup 是明确卖点；注意 4 月已上线，V3 是大版本更新而非全新产品。</description>
-</item>
-<item>
-<title>[新站 跟进] Spyfolio（spyfolio.tech）— 免费 AI 竞品分析工具：输入自己的网站发现相关 SaaS 竞品，任选两个并排比较定价、套餐上限、功能、集成、试用…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-07.html</link>
-<guid isPermaLink="false">indie-20261207-04</guid>
-<pubDate>Sun, 06 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 5；“对手改价、改套餐，创始人总在事后才知道”是 SaaS 定价的真痛点，48 小时邮件盯竞品 + 并排比价是轻量解法；注意目前免费、变现模式未公布，留存与付费转化待观察。</description>
-</item>
-<item>
-<title>[新站 跟进] Clipjack（clipjack.com）— 把 GTA VI 直播录像剪成竖屏带字幕短视频：粘贴 Twitch / Kick / YouTube 链接，AI 像…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-06.html</link>
-<guid isPermaLink="false">indie-20261206-00</guid>
-<pubDate>Sat, 05 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 1；“直播几小时、高光剪辑要一晚上”是主播与剪辑号的真痛点，粘贴链接几分钟出竖屏带字幕成片，付费链路清晰（按观看量结算的剪辑号、Whop 剪辑页）；注意 GTA VI 刚发售，热度与游戏发售周期绑定，窗口随发售热度走。</description>
-</item>
-<item>
-<title>[新站 跟进] CybeDefend Open Source（cybedefend.com）— 开源 Snyk 平替：编程 agent 里敲 /cybedefend 就跑一次完整安…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-06.html</link>
-<guid isPermaLink="false">indie-20261206-01</guid>
-<pubDate>Sat, 05 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 4 + Show HN 同期；“每个漏洞附带 exploit 测试证明”是 AI 编程时代安全审计的真解法，AGPL-3.0 开源可直接自托管试；注意这是 2025 年成立的 11–50 人公司将其已有平台开源，不是全新初创，商业模式靠云端版。</description>
-</item>
-<item>
-<title>[新站 跟进] Toat（toat.ai）— 云端有自己手机的个人 AI 助手：接上常用 App，替你盯外卖、比价、复购、订餐厅，只在需要你时才汇报；不用在手机上装一堆 App</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-06.html</link>
-<guid isPermaLink="false">indie-20261206-02</guid>
-<pubDate>Sat, 05 Dec 2026 22:30:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 5；“助手在云端有自己的手机，能进 App 里办事”是个人助手从网页 API 走向应用内操作的真解法，免费 + 已覆盖购物比价、复购、订餐；注意目前仅限美国与印度、18+，国内用户暂不能用，变现模式未公布。</description>
-</item>
-<item>
-<title>[新站 跟进] finerd split（finerd.ai）— AI agent 跑群聊分账：加进 WhatsApp / Telegram / iMessage 群聊，发一句“我…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/content-radar-2026-12-05.html</link>
-<guid isPermaLink="false">indie-20261205-00</guid>
-<pubDate>Sat, 05 Dec 2026 04:00:00 +0000</pubDate>
-<category>AI独立站</category>
-<description>PH 日榜第 1；“群聊里记账分账、不用另装 App”是 Splitwise 式痛点的真解法，免费 + 任意币种 + Wise / Venmo / PayPal 还款链路完整；注意 finerd 本身是既有记账 App（App Store 有 finerd.ai），split 是其新推的群聊 agent 功能，不是全新公司。</description>
 </item>
 </channel>
 </rss>

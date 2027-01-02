@@ -6,7 +6,311 @@
 <description>每天 08:30 的 GitHub 早期爆款雷达 TOP10。</description>
 <language>zh-CN</language>
 <atom:link href="https://ccd-aigc.github.io/daily-hotlist/feed/repo-radar.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 29 Dec 2026 22:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 22:00:00 +0000</lastBuildDate>
+<item>
+<title>[GitHub雷达 88分] DeadInternetStudios/wet-pixels — 带动态光照的像素美术 AI Agent Skill + Python 工具包，支持 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-20270102-00</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>5158★ · P1已确认（AF105）；约24h +1,405（3,753→5,158），fork 率约 5.2% 健康 · 上手：Skill 接入编码 Agent + Python，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 84分] colombo-77/Trapman — 给 AI 攻击 Agent 的无尽蜜罐迷宫/焦油坑，虚构货运公司网络层层泄漏假线索耗其时间与 token</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-20270102-01</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>2253★ · P1已确认（AF110，昨日版后确认报警）；约24h +978（1,275→2,253），fork 率约 13.5% 健康 · 上手：Node 20+ 零依赖，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 85分] anomalyco/bleed — 浏览器免费设计工具：排版、修图、实时 shader 与代码同一画布，人与 AI Agent 经 MCP 同改一文件</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-20270102-02</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>2025★ · P1已确认（AF111，昨日版后确认报警）；AF112 02:00 为 1,878，本版 2,025，约4h +147；昨日版未直核、无约24h基线差分 · 上手：免账号浏览器打开即用，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 89分] 0x0funky/agent-sprite-forge — 把需求变成 2D 游戏美术（角色/动作/地图）乃至浏览器可玩整款游戏的 Agent Ski…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-20270102-03</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>16655★ · 约24h +774（15,881→16,655）；Trending 2027-01-01 版今日 +1,260（UTC 口径）；fork 率约 8.1% 健康 · 上手：Skills 接入编码 Agent 即可，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 90分] anomalyco/bloodshot — 用 Blood 写的 code-first 影视工作室：3D 建模、路径追踪、合成、剪辑、声音合成同一份代…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-20270102-04</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>9048★ · P1已确认（AF88）；约24h +604（8,444→9,048） · 上手：v0.1.0 无向后兼容承诺，硬件路径追踪偏 Apple Silicon，门槛中高</description>
+</item>
+<item>
+<title>[GitHub雷达 85分] shinyobjectz/raea — Render Anything Engine：用 AI 做视频/动效/3D/游戏，本地 GPU 渲染</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-20270102-05</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>10256★ · 约24h +808（9,448→10,256），破万；Trending 2027-01-01 版今日 +318（UTC 口径） · 上手：需本地 GPU，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 86分] context-dot-dev/blood-browser — 用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwri…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-20270102-06</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>6325★ · P1已确认（AF87）；约24h +439（5,886→6,325） · 上手：pre-alpha，厂商性能数字未经独立复现，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 81分] AliSharjeell/BUADive — Rust 极速电脑操作 Agent，边说边改任务、用已有订阅</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-20270102-07</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>1655★ · P1待确认：约24h +217（1,438→1,655）仍 &lt; B档 300 线，不确认；fork 率约 15.5% 健康 · 上手：门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 80分] AgentlyLabs/OpenFactory — AI 工厂开放标准，在一个终端里连接 Claude Code、Codex、Grok 等已有付费计划…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-20270102-08</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>1669★ · P1待确认：AF109 1,506→本版 1,669，约22h +163 &lt; B档 300 线，不确认；fork 率约 13.1% 健康 · 上手：需已有 AI 编程订阅，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 85分] yushui2022/Moltskin-Browser — patched Chromium 反指纹浏览器，隔离 profile/代理/本地运行时供 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-20270102-09</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>3343★ · P1已确认（AF94）；约24h +172（3,171→3,343） · 上手：beta、无独立安全审计，多账号用途有平台 ToS 风险，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 77分] anomalyco/switchblade — 用 Blood 写的原生键盘启动器（macOS/Windows/Linux）；约24h +286（1,…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-new-20270102-02</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>用 Blood 写的原生键盘启动器（macOS/Windows/Linux）；约24h +286（1,099→1,385），非 AI 主线只记线索</description>
+</item>
+<item>
+<title>[GitHub雷达 76分] andrewtdiz/anime-pilot — 用代码在 Clay Engine 里构建动漫角色；约24h +58（1,356→1,414）</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-new-20270102-03</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>用代码在 Clay Engine 里构建动漫角色；约24h +58（1,356→1,414）</description>
+</item>
+<item>
+<title>[GitHub雷达 74分] farrashaykar/not-just-x — 全媒介 anti-slop/人性化写作 Skill（英/印尼语，中文 beta）；约24h +35…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-02.html</link>
+<guid isPermaLink="false">repo-radar-new-20270102-04</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>全媒介 anti-slop/人性化写作 Skill（英/印尼语，中文 beta）；约24h +35（1,166→1,201）</description>
+</item>
+<item>
+<title>[GitHub雷达 88分] DeadInternetStudios/wet-pixels — 带动态光照的像素美术 AI Agent Skill + Python 工具包，支持 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-20270101-00</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>3753★ · P1已确认（AF105）；约24h +2,209（1,544→3,753），创建约1.2天破3,700；fork 率约 6.0% 健康 · 上手：Skill 接入编码 Agent + Python，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 89分] 0x0funky/agent-sprite-forge — 把需求变成 2D 游戏美术（角色/动作/地图）乃至浏览器可玩整款游戏的 Agent Ski…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-20270101-01</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>15881★ · 约24h +1,192（14,689→15,881），Trending 2026-12-31 版今日 +2,326（UTC 口径）；fork 率约 8.1% 健康 · 上手：Skills 接入编码 Agent 即可，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 90分] anomalyco/bloodshot — 用 Blood 写的 code-first 影视工作室：3D 建模、路径追踪、合成、剪辑、声音合成同一份代…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-20270101-02</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>8444★ · P1已确认（AF88）；约24h +787（7,657→8,444），连续千级/高百级增量 · 上手：v0.1.0 无向后兼容承诺，硬件路径追踪偏 Apple Silicon，门槛中高</description>
+</item>
+<item>
+<title>[GitHub雷达 85分] shinyobjectz/raea — Render Anything Engine：用 AI 做视频/动效/3D/游戏，本地 GPU 渲染</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-20270101-03</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>9448★ · 约24h +698（8,750→9,448），Trending 在榜续涨 · 上手：需本地 GPU，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 86分] context-dot-dev/blood-browser — 用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwri…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-20270101-04</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>5886★ · P1已确认（AF87）；约24h +405（5,481→5,886） · 上手：pre-alpha，厂商性能数字未经独立复现，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 85分] yushui2022/Moltskin-Browser — patched Chromium 反指纹浏览器，隔离 profile/代理/本地运行时供 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-20270101-05</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>3171★ · P1已确认（AF94）；约24h +403（2,768→3,171），较昨日 +668 回落但仍高位 · 上手：beta、无独立安全审计，多账号用途有平台 ToS 风险，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 82分] 21ar/open-ui — 开源 UI 生成/组件工具（open-ui）</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-20270101-06</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>6905★ · 约24h +246（6,659→6,905）；fork 率约 11% 健康 · 上手：门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 84分] yetone/alma — 跨桌面/手机 AI agent harness + herdr 图形客户端</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-20270101-07</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>8468★ · P1已确认（AF82）；约24h +206（8,262→8,468），低位续涨 · 上手：门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 82分] LiteLoaderCC/LiteloaderCC — Claude Desktop 插件框架，内置 Anti Check 展示设备检查项与本机取值、…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-20270101-08</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>3533★ · P1已确认（AF95）；约24h +184（3,349→3,533），增速继续回落 · 上手：安装器改本地应用文件且未签名，修改上报可能违反服务条款、不承诺防封，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 81分] AliSharjeell/BUADive — Rust 极速电脑操作 Agent，边说边改任务、用已有订阅</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-20270101-09</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>1438★ · P1待确认：约24h +153（1,285→1,438），仍 &lt; B档 300 线，不确认；fork 率约 15% 健康 · 上手：门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 76分] andrewtdiz/anime-pilot — 用代码在 Clay Engine 里构建动漫角色；单快照只记库，待差分</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-new-20270101-01</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>用代码在 Clay Engine 里构建动漫角色；单快照只记库，待差分</description>
+</item>
+<item>
+<title>[GitHub雷达 78分] colombo-77/Trapman — 给 AI 攻击 Agent 的无尽蜜罐迷宫（安全）；AF108 02:00 为 1,211，约4h +64，…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-new-20270101-02</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>给 AI 攻击 Agent 的无尽蜜罐迷宫（安全）；AF108 02:00 为 1,211，约4h +64，池满只记库</description>
+</item>
+<item>
+<title>[GitHub雷达 74分] farrashaykar/not-just-x — 全媒介 anti-slop/人性化写作 Skill（英/印尼语，中文 beta）；单快照只记库</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-new-20270101-03</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>全媒介 anti-slop/人性化写作 Skill（英/印尼语，中文 beta）；单快照只记库</description>
+</item>
+<item>
+<title>[GitHub雷达 77分] anomalyco/switchblade — 用 Blood 写的原生键盘启动器（macOS/Windows/Linux）；blood 生态新仓，单…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2027-01-01.html</link>
+<guid isPermaLink="false">repo-radar-new-20270101-04</guid>
+<pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>用 Blood 写的原生键盘启动器（macOS/Windows/Linux）；blood 生态新仓，单快照只记库</description>
+</item>
+<item>
+<title>[GitHub雷达 90分] 0x0funky/agent-sprite-forge — 把需求变成 2D 游戏美术（角色/动作/地图）乃至浏览器可玩整款游戏的 Agent Ski…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-31.html</link>
+<guid isPermaLink="false">repo-radar-20261231-00</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>14689★ · 约24h +1,828（12,861→14,689），Trending 第 1 位、今日 +2,086（UTC 口径）；fork 率约 8.1% 健康 · 上手：Skills 接入编码 Agent 即可，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 91分] anomalyco/bloodshot — 用 Blood 写的 code-first 影视工作室：3D 建模、路径追踪、合成、剪辑、声音合成同一份代…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-31.html</link>
+<guid isPermaLink="false">repo-radar-20261231-01</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>7657★ · P1已确认（AF88）；约24h +872（6,785→7,657），千级增量后仍高位；fork 率约 6.0% · 上手：v0.1.0 无向后兼容承诺，硬件路径追踪偏 Apple Silicon，门槛中高</description>
+</item>
+<item>
+<title>[GitHub雷达 86分] yushui2022/Moltskin-Browser — patched Chromium 反指纹浏览器，隔离 profile/代理/本地运行时供 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-31.html</link>
+<guid isPermaLink="false">repo-radar-20261231-02</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>2768★ · P1已确认（AF94）；约24h +668（2,100→2,768），较昨日 +458 再加速；fork 率约 15.3% 健康 · 上手：beta、无独立安全审计，多账号用途有平台 ToS 风险，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 85分] thisnick/agent-wechat — 不用官方微信，桌面/CLI/HTTP API/OpenClaw 四入口共用一套后台直连 Linux 微…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-31.html</link>
+<guid isPermaLink="false">repo-radar-20261231-03</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>5767★ · P1已确认（AF95）；约24h +694（5,073→5,767），Trending 第 4 位、今日 +1,877（UTC 口径）；简介已改 Paused，续涨需观察 · 上手：非官方协议客户端有账号被限制风险，先用小号，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 87分] context-dot-dev/blood-browser — 用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwri…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-31.html</link>
+<guid isPermaLink="false">repo-radar-20261231-04</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>5481★ · P1已确认（AF87）；约24h +576（4,905→5,481）；fork 率约 7.8% 健康 · 上手：pre-alpha，厂商性能数字未经独立复现，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 84分] DeadInternetStudios/wet-pixels — 带动态光照的像素美术 AI Agent Skill + Python 工具包，支持 …</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-31.html</link>
+<guid isPermaLink="false">repo-radar-20261231-05</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>1544★ · 今日首次发现：2026-12-31 01:21 CST 创建，约 4.6 小时 1,544 星，单快照无差分、不编造增速；fork 189、率约 12.2% 健康，待下轮差分定级 · 上手：Skill 接入编码 Agent + Python，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 86分] fournarin/claymation — three.js 黏土定格工具包 + Agent Skill：描述场景，编程 Agent 用代码捏黏土、…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-31.html</link>
+<guid isPermaLink="false">repo-radar-20261231-06</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>2095★ · P1已确认（AF100）；约24h +252（1,843→2,095），HN 热帖后续涨；fork 率约 6.6% 健康 · 上手：npx skills add 安装，需 Node 22.20+ 与 ffmpeg，MIT，门槛中低</description>
+</item>
+<item>
+<title>[GitHub雷达 83分] LiteLoaderCC/LiteloaderCC — Claude Desktop 插件框架，内置 Anti Check 展示设备检查项与本机取值、…</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-31.html</link>
+<guid isPermaLink="false">repo-radar-20261231-07</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>3349★ · P1已确认（AF95）；约24h +266（3,083→3,349），增速较昨日 +664 回落；fork 率约 9.7% 健康 · 上手：安装器改本地应用文件且未签名，修改上报可能违反服务条款、不承诺防封，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 82分] AliSharjeell/BUADive — Rust 极速电脑操作 Agent，边说边改任务、用已有订阅</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-31.html</link>
+<guid isPermaLink="false">repo-radar-20261231-08</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>1285★ · P1待确认（AF103 新增）：1,285 星，AF104 02:00 为 1,252、约4h +33；实际 24h 估算约 +235–250 仍 &lt; B档 300 线，fork 率约 15.2% 健康，待差分确认 · 上手：本地运行 Rust 程序 + 已有 AI 订阅，门槛中</description>
+</item>
+<item>
+<title>[GitHub雷达 80分] 21ar/open-ui — 2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-31.html</link>
+<guid isPermaLink="false">repo-radar-20261231-09</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>6659★ · 约24h +294（6,365→6,659）；fork 率约 11.2% 健康 · 上手：查阅录屏与指南即可，门槛低</description>
+</item>
+<item>
+<title>[GitHub雷达 85分] yetone/alma — 跨桌面/手机 AI agent harness + herdr 图形客户端；约24h +234，增速回落</title>
+<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-31.html</link>
+<guid isPermaLink="false">repo-radar-new-20261231-04</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub早期爆款</category>
+<description>跨桌面/手机 AI agent harness + herdr 图形客户端；约24h +234，增速回落</description>
+</item>
 <item>
 <title>[GitHub雷达 90分] 0x0funky/agent-sprite-forge — 把需求变成 2D 游戏美术（角色/动作/地图）乃至浏览器可玩整款游戏的 Agent Ski…</title>
 <link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-30.html</link>
@@ -102,310 +406,6 @@
 <pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
 <category>GitHub早期爆款</category>
 <description>5790★ · P1已确认（AF88 报警）；约24h +1,358（4,432→5,790），连续两日千级增量不衰减；fork 率约 5.3% · 上手：v0.1.0 无向后兼容承诺，硬件路径追踪偏 Apple Silicon，门槛中高</description>
-</item>
-<item>
-<title>[GitHub雷达 90分] context-dot-dev/blood-browser — 用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwri…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-29.html</link>
-<guid isPermaLink="false">repo-radar-20261229-01</guid>
-<pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>4209★ · P1已确认（AF87 报警）；约24h +1,009（3,200→4,209）；ossradar 今日 +570；fork 率约 6.9% 健康 · 上手：pre-alpha，厂商性能数字未经独立复现，门槛中</description>
-</item>
-<item>
-<title>[GitHub雷达 88分] LiteLoaderCC/LiteloaderCC — Claude Desktop 插件框架，内置 Anti Check 展示设备检查项与本机取值、…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-29.html</link>
-<guid isPermaLink="false">repo-radar-20261229-02</guid>
-<pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>2419★ · P1已确认（AF95 报警）；12-28 14:00 分片 1,392→本版 2,419，约16h +1,027；fork 率约 11.0% 健康 · 上手：安装器改本地应用文件且未签名，修改上报可能违反服务条款、不承诺防封，门槛中</description>
-</item>
-<item>
-<title>[GitHub雷达 87分] lusor-ai/lusor — 让 Claude/Codex 等直接操作真 iPhone/Android（含已登录 App），本地 CLI/MCP …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-29.html</link>
-<guid isPermaLink="false">repo-radar-20261229-03</guid>
-<pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>2527★ · P1已确认（AF93 报警）；约24h +878（1,649→2,527）；Trending 第 6 位；fork 率约 15.6% 健康 · 上手：Android npx 无账号可试，iPhone 需 Mac/Xcode 或 TestFlight，云手机付费，门槛中</description>
-</item>
-<item>
-<title>[GitHub雷达 88分] 0x0funky/agent-sprite-forge — 把需求变成 2D 游戏美术（角色/动作/地图）乃至浏览器可玩整款游戏的 Agent Ski…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-29.html</link>
-<guid isPermaLink="false">repo-radar-20261229-04</guid>
-<pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>10606★ · 约24h +1,731（8,875→10,606），增速较昨日 +899 近翻倍；Trending 第 1 位；fork 率约 8.7% 健康 · 上手：Skills 接入编码 Agent 即可，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 93分] yetone/alma — 跨桌面/手机 AI agent harness + herdr 图形客户端，把 Claude Code/Codex/pi …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-29.html</link>
-<guid isPermaLink="false">repo-radar-20261229-05</guid>
-<pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>7656★ · P1已确认（AF82）；约24h +834（6,822→7,656）；ossradar 今日 +648；fork 率约 15.4% 健康 · 上手：有现成安装包、自备 Key，MIT，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 82分] sergebulaev/linkedin-skills — 12 个 Claude Code/Codex Skills 写 LinkedIn 帖子与评…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-29.html</link>
-<guid isPermaLink="false">repo-radar-20261229-06</guid>
-<pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>8858★ · 约24h +899（7,959→8,858）；Trending 第 11 位；fork 率约 13.5% 健康 · 上手：Skills 接入编码 Agent 即可，MIT，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 85分] thisnick/agent-wechat — 不用官方微信，桌面/CLI/HTTP API/OpenClaw 四入口共用一套后台直连 Linux 微…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-29.html</link>
-<guid isPermaLink="false">repo-radar-20261229-07</guid>
-<pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>3410★ · P1已确认（AF95 报警）；12-28 20:00 首核 2,848→本版 3,410，约10h +562；Trending 第 3 位；fork 率约 45.3% · 上手：非官方协议客户端有账号被限制风险，先用小号，门槛中</description>
-</item>
-<item>
-<title>[GitHub雷达 84分] yushui2022/Moltskin-Browser — patched Chromium 反指纹浏览器，隔离 profile/代理/本地运行时供 …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-29.html</link>
-<guid isPermaLink="false">repo-radar-20261229-08</guid>
-<pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>1642★ · P1已确认（AF94 报警）；约24h +547（1,095→1,642）；Trending 第 8 位；fork 率约 17.1% 健康 · 上手：beta、无独立安全审计，多账号用途有平台 ToS 风险，门槛中</description>
-</item>
-<item>
-<title>[GitHub雷达 86分] 21ar/open-ui — 2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-29.html</link>
-<guid isPermaLink="false">repo-radar-20261229-09</guid>
-<pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>6035★ · 约24h +608（5,427→6,035）；fork 率约 10.4% 健康 · 上手：无许可证无安装包，克隆取素材，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 92分] anomalyco/bloodshot — 用 Blood 写的 code-first 影视工作室：3D 建模、路径追踪、合成、剪辑、声音合成同一份代…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-28.html</link>
-<guid isPermaLink="false">repo-radar-20261228-00</guid>
-<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>4432★ · P1已确认（AF88 报警）；约24h +1,702（2,730→4,432），AF92 后约4h +257；fork 率约 5.0% 改善中 · 上手：v0.1.0 无向后兼容承诺，硬件路径追踪偏 Apple Silicon，门槛中高</description>
-</item>
-<item>
-<title>[GitHub雷达 90分] context-dot-dev/blood-browser — 用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwri…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-28.html</link>
-<guid isPermaLink="false">repo-radar-20261228-01</guid>
-<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>3200★ · P1已确认（AF87 报警）；约24h +1,250（1,950→3,200）；ossradar 今日 +1.3k 第 5 位；fork 率约 6.7% 健康 · 上手：pre-alpha，厂商性能数字未经独立复现，门槛中</description>
-</item>
-<item>
-<title>[GitHub雷达 89分] kalil0321/reverse-api-engineer — 把任意网站逆向成类型化 API 客户端，兼容 Claude Code/Codex/C…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-28.html</link>
-<guid isPermaLink="false">repo-radar-20261228-02</guid>
-<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>13834★ · 约24h +1,070（12,764→13,834）；fork 率约 9.2% 健康 · 上手：Agent Skill 接入，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 88分] 0x0funky/agent-sprite-forge — 把需求变成 2D 游戏美术（角色/动作/地图）乃至浏览器可玩整款游戏的 Agent Ski…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-28.html</link>
-<guid isPermaLink="false">repo-radar-20261228-03</guid>
-<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>8875★ · 约24h +899（7,976→8,875）；Trending 第 2 位今日 +770（UTC 日口径）；fork 率约 9.2% 健康 · 上手：Skills 接入编码 Agent 即可，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 85分] LewisOrton/tailremote — 0.5MB 原生远程桌面宿主，macOS/Windows/Linux、Tailscale 与局域网、浏…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-28.html</link>
-<guid isPermaLink="false">repo-radar-20261228-04</guid>
-<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>18345★ · 约24h +837（17,508→18,345）；ossradar 今日 +720 · 上手：免装查看端，AGPL-3.0，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 93分] yetone/alma — 跨桌面/手机 AI agent harness + herdr 图形客户端，把 Claude Code/Codex/pi …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-28.html</link>
-<guid isPermaLink="false">repo-radar-20261228-05</guid>
-<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>6822★ · P1已确认（AF82）；约24h +702（6,120→6,822），增速较昨日 +1,378 回落；ossradar 今日 +634；fork 率约 15.5% 健康 · 上手：有现成安装包、自备 Key，MIT，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 84分] Leonxlnx/cinetic — 编码 Agent 动效设计 Skill：写脚本/动画/卡音乐剪辑，产出电影级产品发布片并交付源代码</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-28.html</link>
-<guid isPermaLink="false">repo-radar-20261228-06</guid>
-<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>14322★ · 约24h +663（13,659→14,322） · 上手：Claude Code/Codex 插件接入，配 Remotion/HyperFrames，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 87分] google-gemini/demolab — Gemini 团队官方 Agent Skills 库：deep-research、gemini-fro…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-28.html</link>
-<guid isPermaLink="false">repo-radar-20261228-07</guid>
-<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>11246★ · P1已确认（AF80）；约24h +515（10,731→11,246）；Trending 第 7 位今日 +505（UTC 日口径） · 上手：npx skills add 按需装，Apache-2.0，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 86分] 21ar/open-ui — 2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-28.html</link>
-<guid isPermaLink="false">repo-radar-20261228-08</guid>
-<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>5427★ · 约24h +467（4,960→5,427）；fork 率约 10.1% 健康 · 上手：无许可证无安装包，克隆取素材，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 85分] pingdotgg/t3os — 把闲置 PC 变成专供 Claude Code/Codex/T3 Code 的无头 Ubuntu 工作机，agent…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-28.html</link>
-<guid isPermaLink="false">repo-radar-20261228-09</guid>
-<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>1602★ · P1已确认（AF87 报警）；约24h +300（1,302→1,602），增速回落；fork 率约 7.6% 健康 · 上手：早期 alpha 且擦除整盘，只适合闲置 Intel/AMD PC，门槛高</description>
-</item>
-<item>
-<title>[GitHub雷达 92分] anomalyco/bloodshot — 用 Blood 写的 code-first 影视工作室：3D 建模、路径追踪、合成、剪辑、声音合成同一份代…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
-<guid isPermaLink="false">repo-radar-20261227-00</guid>
-<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>2730★ · P1已确认（AF88 报警）；12-25 创建，AF87 首核 1,464→AF88 2,360→本版 2,730，约4h +370；fork 率约 3.8% 偏低但 fork 同步增长 · 上手：v0.1.0 无向后兼容承诺，硬件路径追踪偏 Apple Silicon，门槛中高</description>
-</item>
-<item>
-<title>[GitHub雷达 90分] context-dot-dev/blood-browser — 用 Blood 从零写的无头浏览器，HTML/Markdown/截图与 Playwri…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
-<guid isPermaLink="false">repo-radar-20261227-01</guid>
-<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>1950★ · P1已确认（AF87 报警）；12-25 创建，AF88 1,667→本版 1,950，约4h +283；ossradar 今日 +1.7k 第 4 位；fork 率约 6.2% 健康 · 上手：pre-alpha，厂商性能数字未经独立复现，门槛中</description>
-</item>
-<item>
-<title>[GitHub雷达 93分] yetone/alma — 跨桌面/手机 AI agent harness + herdr 图形客户端，把 Claude Code/Codex/pi …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
-<guid isPermaLink="false">repo-radar-20261227-02</guid>
-<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>6120★ · P1已确认（AF82）；约24h +1,378；ossradar 今日 +1.4k；fork 率约 15.8% 健康 · 上手：有现成安装包、自备 Key，MIT，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 86分] 21ar/open-ui — 2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
-<guid isPermaLink="false">repo-radar-20261227-03</guid>
-<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>4960★ · 约24h +382；新仓分片头部；fork 率约 10.1% 健康 · 上手：无许可证无安装包，克隆取素材，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 85分] pingdotgg/t3os — 把闲置 PC 变成专供 Claude Code/Codex/T3 Code 的无头 Ubuntu 工作机，agent…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
-<guid isPermaLink="false">repo-radar-20261227-04</guid>
-<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>1302★ · P1已确认（AF87 报警）；AF88 1,236→本版 1,302，约4h +66，增速回落；fork 率约 6.8% 健康 · 上手：早期 alpha 且擦除整盘，只适合闲置 Intel/AMD PC，门槛高</description>
-</item>
-<item>
-<title>[GitHub雷达 80分] PycKamil/skyfall — 本地优先 macOS computer-use agent，Gemma 驱动、动作预览、带 MCP</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
-<guid isPermaLink="false">repo-radar-20261227-05</guid>
-<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>3065★ · 约24h +162，增速回落；fork 率约 7.4% 健康 · 上手：仅 Apple silicon + macOS，首装约 3.2GB 模型，门槛中</description>
-</item>
-<item>
-<title>[GitHub雷达 89分] kalil0321/reverse-api-engineer — 把任意网站逆向成类型化 API 客户端，兼容 Claude Code/Codex/C…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
-<guid isPermaLink="false">repo-radar-20261227-06</guid>
-<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>12764★ · 约24h +1,372；Trending 第 5 位；fork 率约 9.2% 健康 · 上手：Agent Skill 接入，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 87分] google-gemini/demolab — Gemini 团队官方 Agent Skills 库：deep-research、gemini-fro…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
-<guid isPermaLink="false">repo-radar-20261227-07</guid>
-<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>10731★ · P1已确认（AF80）；约24h +610；Trending 第 9 位今日 +736（UTC 日口径） · 上手：npx skills add 按需装，Apache-2.0，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 85分] LewisOrton/tailremote — 0.5MB 原生远程桌面宿主，macOS/Windows/Linux、Tailscale 与局域网、浏…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
-<guid isPermaLink="false">repo-radar-20261227-08</guid>
-<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>17508★ · 约24h +773；ossradar 今日 +725 · 上手：免装查看端，AGPL-3.0，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 84分] Leonxlnx/cinetic — 编码 Agent 动效设计 Skill：写脚本/动画/卡音乐剪辑，产出电影级产品发布片并交付源代码</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-27.html</link>
-<guid isPermaLink="false">repo-radar-20261227-09</guid>
-<pubDate>Sat, 26 Dec 2026 21:57:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>13659★ · 约24h +805 · 上手：Claude Code/Codex 插件接入，配 Remotion/HyperFrames，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 93分] yetone/alma — 跨桌面/手机 AI agent harness + herdr 图形客户端，把 Claude Code/Codex/pi …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-26.html</link>
-<guid isPermaLink="false">repo-radar-20261226-00</guid>
-<pubDate>Fri, 25 Dec 2026 21:59:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>4742★ · P1已确认（AF82 报警）；12-24 创建，AF82 首核 2,424→本版 4,742，约16h +2,318；ossradar 今日 +3.6k 为估算值；fork 率约 16.4% 健康 · 上手：有现成安装包、自备 Key，MIT，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 92分] anomalyco/blood — OpenCode 母公司 Anomaly 自举编译系统语言，带给 coding agent 的 skill 文件</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-26.html</link>
-<guid isPermaLink="false">repo-radar-20261226-01</guid>
-<pubDate>Fri, 25 Dec 2026 21:59:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>11447★ · P1已确认（AF77 报警）；约24h +1,909（基线核实 9,538→11,447），ossradar 今日 +1k；fork 率约 3.6% 偏低；非 AI 工具主线 · 上手：pre-alpha，尝鲜门槛中高</description>
-</item>
-<item>
-<title>[GitHub雷达 91分] kalil0321/reverse-api-engineer — 把任意网站逆向成类型化 API 客户端，兼容 Claude Code/Codex/C…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-26.html</link>
-<guid isPermaLink="false">repo-radar-20261226-02</guid>
-<pubDate>Fri, 25 Dec 2026 21:59:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>11392★ · P1已确认（AF73）；约24h +1,525（基线核实），Trending 第 7 位；fork 率约 9.3% 健康 · 上手：Agent Skill 接入，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 90分] google-gemini/demolab — Gemini 团队官方 Agent Skills 库：deep-research、gemini-fro…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-26.html</link>
-<guid isPermaLink="false">repo-radar-20261226-03</guid>
-<pubDate>Fri, 25 Dec 2026 21:59:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>10121★ · P1已确认（AF80 报警）；约24h +799（基线核实），Trending 第 3 位今日 +882（UTC 日口径）；fork 率约 6.2% · 上手：npx skills add 按需装，Apache-2.0，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 89分] NVIDIA/NOCA — NVIDIA 官方 computer-use agent 与 CLI，在隔离目标机上跑桌面/浏览器/终端工作流</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-26.html</link>
-<guid isPermaLink="false">repo-radar-20261226-04</guid>
-<pubDate>Fri, 25 Dec 2026 21:59:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>12966★ · P1已确认（AF73）；约24h +773（基线核实）；fork 率约 8.6% · 上手：官方仓，隔离机部署，门槛中</description>
-</item>
-<item>
-<title>[GitHub雷达 88分] Leonxlnx/cinetic — 编码 Agent 动效设计 Skill：写脚本/动画/卡音乐剪辑，产出电影级产品发布片并交付源代码</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-26.html</link>
-<guid isPermaLink="false">repo-radar-20261226-05</guid>
-<pubDate>Fri, 25 Dec 2026 21:59:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>12854★ · P1已确认；约24h +576（基线核实） · 上手：Claude Code/Codex 插件接入，配 Remotion/HyperFrames，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 87分] PopostAI/popost — 贴链接复刻 TikTok/小红书等爆款视频与图文为可编辑工程，Skill 接入 20+ Agent</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-26.html</link>
-<guid isPermaLink="false">repo-radar-20261226-06</guid>
-<pubDate>Fri, 25 Dec 2026 21:59:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>11137★ · P1已确认；约24h +571（基线核实）；ossradar 今日 +430 · 上手：Skill 接入 Codex/Claude Code 等，门槛中低</description>
-</item>
-<item>
-<title>[GitHub雷达 86分] LewisOrton/tailremote — 0.5MB 原生远程桌面宿主，macOS/Windows/Linux、Tailscale 与局域网、浏…</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-26.html</link>
-<guid isPermaLink="false">repo-radar-20261226-07</guid>
-<pubDate>Fri, 25 Dec 2026 21:59:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>16735★ · P1已确认（AF79 报警）；约24h +543（基线核实），ossradar 今日 +373；fork 率约 8.5% 健康 · 上手：免装查看端，AGPL-3.0，门槛低</description>
-</item>
-<item>
-<title>[GitHub雷达 85分] 21ar/open-ui — 2500+ 真实 App 交互录屏配 DESIGN.md 指南与 Swift 片段，供设计师与 AI 编程 Agent …</title>
-<link>https://ccd-aigc.github.io/daily-hotlist/archive/repo-radar-2026-12-26.html</link>
-<guid isPermaLink="false">repo-radar-20261226-08</guid>
-<pubDate>Fri, 25 Dec 2026 21:59:00 +0000</pubDate>
-<category>GitHub早期爆款</category>
-<description>4578★ · P1已确认（AF72）；约24h +391（基线核实）；fork 率约 10.4% 健康；创建 2026-12-21 · 上手：无许可证无安装包，克隆取素材，门槛低</description>
 </item>
 </channel>
 </rss>

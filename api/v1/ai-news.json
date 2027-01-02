@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-30",
-  "fetched_at_cst": "2026-12-30 06:30",
+  "date": "2027-01-02",
+  "fetched_at_cst": "2027-01-02 06:30",
   "source": "ai-news",
   "note": "标题 + 原文链接，不写我们没核实的摘要。",
   "count": 20,
   "items": [
     {
-      "title": "Niels Provos 谈 bcrypt、蜜罐、AI Agent，以及设想事情会怎样出错",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-      "category": "讨论",
-      "source": "blog.github.com"
-    },
-    {
-      "title": "2026年我们最重磅的60项发布",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "category": "模型/产品",
-      "source": "blog.google"
-    },
-    {
-      "title": "我们于2026年12月发布的最新AI资讯",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "category": "模型/产品",
-      "source": "blog.google"
-    },
-    {
-      "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
-      "url": "https://www.aibase.com/news/43170",
-      "category": "讨论",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
-      "url": "https://www.aibase.com/news/43171",
-      "category": "模型/产品",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
-      "url": "https://www.aibase.com/news/43169",
-      "category": "讨论",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
-      "url": "https://www.aibase.com/news/43165",
-      "category": "风险/合规",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "title": "Anthropic 称其“无意中”将聊天内容和位置数据发送给了第三方",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
       "category": "风险/合规",
       "source": "www.theverge.com"
     },
     {
-      "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-      "url": "https://www.aibase.com/news/43164",
-      "category": "讨论",
-      "source": "www.aibase.com"
-    },
-    {
-      "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-      "url": "https://www.aibase.com/news/43158",
+      "title": "Xiaomi-Robotics-2 — 一个 AI 模型搞定 200 多种真实场景机器人任务",
+      "url": "https://www.producthunt.com/products/xiaomi",
       "category": "模型/产品",
-      "source": "www.aibase.com"
+      "source": "www.producthunt.com"
     },
     {
-      "title": "Anthropic：糟糕透顶、一无是处的坏公司",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "category": "讨论",
-      "source": "osano.ai"
+      "title": "huggingface/speech-to-speech — 用开源模型构建语音Agent",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "category": "开发者工具",
+      "source": "github.com"
     },
     {
-      "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
-      "category": "讨论",
-      "source": "www.reddit.com"
-    },
-    {
-      "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-      "url": "https://emeraldbook.org/news/dec-2526-2",
-      "category": "讨论",
-      "source": "emeraldbook.org"
-    },
-    {
-      "title": "我开始觉得，和 Claude 交谈时需要有律师在场",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "title": "SpaceX取得所有输入Grok内容的版权",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
       "category": "讨论",
       "source": "twitter.com"
     },
     {
-      "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-      "url": "https://www.aibase.com/news/43166",
-      "category": "模型/产品",
-      "source": "www.aibase.com"
+      "title": "新版 Claude 似乎更愿意实现用户追踪",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "category": "风险/合规",
+      "source": "www.lesswrong.com"
     },
     {
-      "title": "Claude 跨项目消息——让你的 Claude 项目互相交流",
+      "title": "Grok 5 和 River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "category": "模型/产品",
+      "source": "simonwillison.net"
+    },
+    {
+      "title": "AI时代 Show HN 的烦恼",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "category": "讨论",
+      "source": "timjansen.id"
+    },
+    {
+      "title": "硅谷对AI的痴迷看起来很像宗教",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "category": "讨论",
+      "source": "thereader.mitpress.mit.edu"
+    },
+    {
+      "title": "Open Game Master – 自托管 D&D 服务器，内置 AI 地下城主",
+      "url": "https://opengamemaster.com",
+      "category": "模型/产品",
+      "source": "opengamemaster.com"
+    },
+    {
+      "title": "不用 AI，仅靠 18 KiB 的 C 代码就能检测语音",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "category": "讨论",
+      "source": "arxiv.org"
+    },
+    {
+      "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "category": "风险/合规",
+      "source": "github.com"
+    },
+    {
+      "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "category": "讨论",
+      "source": "news.ycombinator.com"
+    },
+    {
+      "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "category": "风险/合规",
+      "source": "support.claude.com"
+    },
+    {
+      "title": "失控的不是 AI，而是它的 CEO 们",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "category": "讨论",
+      "source": "broligarchy.substack.com"
+    },
+    {
+      "title": "无心之失还是欺诈？AI审计科学论文引发诸多疑问",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "category": "风险/合规",
+      "source": "www.science.org"
+    },
+    {
+      "title": "Claude 保存登录信息——让 Claude 登录网站，继续替你干活",
       "url": "https://www.producthunt.com/products/claude",
       "category": "模型/产品",
       "source": "www.producthunt.com"
     },
     {
-      "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "category": "风险/合规",
-      "source": "blog.google"
-    },
-    {
-      "title": "索尼更新 PlayStation 隐私政策，加入用户无法选择退出的 AI 规则",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "category": "风险/合规",
-      "source": "www.notebookcheck.net"
-    },
-    {
-      "title": "AI 正让一切听起来都一样",
-      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+      "title": "《Crusader Kings III》与 AI 的使用",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
       "category": "讨论",
-      "source": "thereader.mitpress.mit.edu"
+      "source": "forum.paradoxplaza.com"
     },
     {
-      "title": "Anthropic 已经迷失方向",
-      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+      "url": "https://news.ycombinator.com/item?id=51145835",
       "category": "讨论",
-      "source": "garymarcus.substack.com"
+      "source": "news.ycombinator.com"
+    },
+    {
+      "title": "Anthropic 称已将两年的用户数据发送给外部公司",
+      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+      "category": "风险/合规",
+      "source": "www.businessinsider.com"
+    },
+    {
+      "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "category": "讨论",
+      "source": "news.ycombinator.com"
     }
   ]
 }
